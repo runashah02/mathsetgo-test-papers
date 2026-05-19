@@ -1,0 +1,306 @@
+{
+  "paperTitle": "Olympiad 26",
+  "contestCode": "division-e",
+  "paperYear": 1984,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the day of the week of February 22 given January 1 is a Monday",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "isQuestionCopyrighted": true,
+      "tags": [
+        "calendar",
+        "days-of-week",
+        "modular-arithmetic"
+      ],
+      "skillCategoryCode": "DIVMOD-CALENDAR",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The month of January has 31 days. Suppose January 1 occurs on Monday. What day of the week is February 22 of the next month?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "26a01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "Thursday"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>From January 1 to February 22 is 31 + 22 = 53 days total. February 22 is 52 days after January 1.</span></p><p><span class='audio-enabled'>52 = 7 × 7 + 3. So 52 days after Monday is 3 days after Monday = <span class='em-answer'>Thursday</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Count the number of X marks in a diagram with blank rectangular and triangular interior regions",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "tags": [
+        "counting",
+        "area",
+        "pattern"
+      ],
+      "skillCategoryCode": "CSHAPE-SQ-GRID-FORM",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>How many times does X occur in the diagram at the right?</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---1984-1985---G-04-05-06---actual---001-Q02-001.svg' style='width:280px; height:auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "26a02"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "120"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>If all blank interior spaces were filled with Xs, the entire figure would contain 8 × 18 = 144 Xs.</span></p><p><span class='audio-enabled'>The blank rectangular region contains 3 × 5 = 15 Xs, and the blank triangular region contains 1 + 3 + 5 = 9 Xs.</span></p><p><span class='audio-enabled'>Number of Xs = 144 − (15 + 9) = <span class='em-answer'>120</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Count how many different sets of 3 counting numbers have a product of 24",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "isQuestionCopyrighted": true,
+      "tags": [
+        "combinations",
+        "product",
+        "counting"
+      ],
+      "skillCategoryCode": "PERM-COMB-LIST",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The product of three counting numbers is 24. How many different sets of 3 numbers have this property if the order of the 3 numbers in a set does not matter?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "26a03"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "6"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>The sets are: {1, 1, 24}, {1, 2, 12}, {1, 3, 8}, {1, 4, 6}, {2, 2, 6}, {2, 3, 4}.</span></p><p><span class='audio-enabled'>There are <span class='em-answer'>6</span> different sets.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find how many days food lasts when 4 more scouts join a group of 12 with 8 days of food",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "isQuestionCopyrighted": true,
+      "tags": [
+        "rate",
+        "inverse-proportion",
+        "word-problem"
+      ],
+      "skillCategoryCode": "BAR-WORK-RATE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A group of 12 girl scouts had enough food to last for 8 days when they arrived in camp. However, 4 more scouts joined them without the amount of food being increased. How long will the food last if each scout is given the same daily ration as originally planned?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "26a04"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "6",
+                    "6 days"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Total individual daily rations = 12 × 8 = 96.</span></p><p><span class='audio-enabled'>With 16 scouts: 96 ÷ 16 = <span class='em-answer'>6 days</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "List all two-digit values of N that divide 171 with remainder 6",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "tags": [
+        "divisors",
+        "remainder",
+        "number-theory"
+      ],
+      "skillCategoryCode": "DIVMOD-CRT-SAME-R",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Let N be a number that divides 171 with a remainder of 6. List all the two-digit numbers that N can be.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "26a05"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "11, 15, 33, 55",
+                    "11,15,33,55"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>N divides 171 − 6 = 165 exactly. Factor 165 = 3 × 5 × 11.</span></p><p><span class='audio-enabled'>Divisors of 165: 1, 3, 5, 11, 15, 33, 55, 165.</span></p><p><span class='audio-enabled'>Two-digit divisors: <span class='em-answer'>11, 15, 33, 55</span>.</span></p>"
+    }
+  ]
+}

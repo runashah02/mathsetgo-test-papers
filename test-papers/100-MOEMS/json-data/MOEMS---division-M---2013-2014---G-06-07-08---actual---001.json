@@ -1,0 +1,301 @@
+{
+  "paperTitle": "Set 13: Olympiad 1",
+  "contestCode": "division-m",
+  "paperYear": 2013,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Maximum number of intersection points between a circle and a square",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 3,
+      "tags": [
+        "geometry",
+        "circle",
+        "square",
+        "intersection"
+      ],
+      "skillCategoryCode": "GEOM-REASON-SHAPES",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A circle and a square are drawn on the same flat surface. What is the greatest number of points on their section?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "1a01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "8"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Create a diagram.</em></span></p><p><span class='audio-enabled'>Count the intersections. The diagram shows that the maximum number of intersections for a circle and a square is <strong>8</strong>.</span></p><img src='/assets/MOEMS/division-M/MOEMS---division-M---2013-2014---G-06-07-08---actual---001-Q01-001.svg' style='width:150px; height: auto;' class='mb-2' /><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Consider intersections of a circle and a line.</em></span></p><p><span class='audio-enabled'>Each side of the square can intersect the circle in at most 2 points. Since there are 4 sides to the square the maximum number of intersections between the square and the circle is 2 × 4 = <strong>8</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Cyclic letter pattern - find when both words appear correctly",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "tags": [
+        "pattern",
+        "LCM",
+        "cyclic"
+      ],
+      "skillCategoryCode": "MF-LCM-WP",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The letters in each word on the sign \"MY CANDY\" are cycled separately as shown. The next correct spelling of both words appears on line <em>n</em>.</span></p><p><span class='audio-enabled'>What is the smallest value of <em>n</em>?</span></p><table class='tbl-blue'><tr><td>1.</td><td>MY</td><td>CANDY</td></tr><tr><td>2.</td><td>YM</td><td>ANDYC</td></tr><tr><td>3.</td><td>MY</td><td>NDYCA</td></tr><tr><td>⋮</td><td></td><td></td></tr><tr><td><em>n</em>.</td><td>MY</td><td>CANDY</td></tr></table>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "1b01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "11"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Look for patterns.</em></span></p><p><span class='audio-enabled'>The word MY occurs in this form on every odd-numbered row. The word CANDY occurs in row 1 and then every 5 rows after that. Therefore it occurs in row 1, 6, 11, 16, and so on. The first time after row 1 that both occur in the correct order is row 11. Thus <em>n</em> = <strong>11</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Use the concept of LCM.</em></span></p><p><span class='audio-enabled'>MY has two letters and CANDY has 5 letters. The least common multiple (LCM) of 2 and 5 is 10. Therefore it will take 10 additional lines for the words to appear in the same order as row 1. Therefore the row number when this occurs is <em>n</em> = <strong>11</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Least sum of two palindromic years that is not a palindrome",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": [
+        "palindrome",
+        "number-theory",
+        "addition"
+      ],
+      "skillCategoryCode": "PATTERN-DIGIT-BASED",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A palindrome is a whole number which reads the same forward as backwards. For example: 17571 is a palindrome, but 1234 is not a palindrome. Find the least sum of two palindromic years after the year 2013, such that this sum is <u>not</u> a palindrome.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "1c01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "5104"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Observe the characteristics when adding two palindromic numbers together.</em></span></p><p><span class='audio-enabled'>The sum of two palindromic numbers is also palindromic when the sum of each pair of digits is less than 10. Therefore we are looking for two palindromic years after 2013 for which there will be a sum for two corresponding digits that is greater than 10. The next few palindromic years are: 2112, 2222, 2332, 2442, 2552, 2662, 2772, 2882, 2992, etc. Observe that 2112 + 2992 = 2222 + 2882 = 2332 + 2772 = 2442 + 2662 = 5104. Hence, the least non-palindromic sum for two palindromic years after 2013 is <strong>5104</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find A + B in an equation true for all x",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": [
+        "algebra",
+        "distributive-property",
+        "identity"
+      ],
+      "skillCategoryCode": "CHAIN-SYMBOL-VALUE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The equation 8(<em>A</em>x − 7) − 5(2x − 1) = 14x + <em>B</em> is true for every number that can replace the letter x.</span></p><p><span class='audio-enabled'>Find <em>A</em> + <em>B</em>.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "1d01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "-48"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Apply the distributive property and combine like terms.</em></span></p><p><span class='audio-enabled'>8(<em>A</em>x − 7) − 5(2x − 1) = 14x + <em>B</em></span></p><p><span class='audio-enabled'>8<em>A</em>x − 56 − 10x + 5 = 14x + <em>B</em></span></p><p><span class='audio-enabled'>(8<em>A</em> − 10)x − 51 = 14x + <em>B</em></span></p><p><span class='audio-enabled'>Since this last equation is true for all x, 8<em>A</em> − 10 = 14 and <em>B</em> = −51. Solve for <em>A</em> by adding 10 to both sides of the equation and then divide both results by 14. This results in 8<em>A</em> = 24 and <em>A</em> = 3.</span></p><p><span class='audio-enabled'>Hence <em>A</em> + <em>B</em> = 3 + (−51) = <strong>−48</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Probability that three randomly selected points lie in a straight line",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 7,
+      "tags": [
+        "probability",
+        "combinatorics",
+        "geometry",
+        "collinear-points"
+      ],
+      "skillCategoryCode": "PROB-EVENT-CERTAIN",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In the figure shown, 10 points lie in four equally spaced columns, and four equally spaced rows. [Consecutive rows are 1 cm apart, and consecutive columns are 1 cm apart.] Find the probability, as a fraction in lowest terms, that three points selected at random lie in a straight line.</span></p><img src='/assets/MOEMS/division-M/MOEMS---division-M---2013-2014---G-06-07-08---actual---001-Q05-001.svg' style='width:100px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "1e01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "1/8"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Count the cases using columns, rows, and diagonals.</em></span></p><p><span class='audio-enabled'><u>Columns:</u> The first column contains 4 dots and there are <sub>4</sub>C<sub>3</sub> = 4 ways to choose three of the dots to form a line. In the second column there are only 3 dots so only one way to select them to form a line. In the third and fourth columns there are only 2 dots and 1 dot so no lines of 3 dots are possible. Thus there are 5 ways to form a 3 dotted line in the columns.</span></p><p><span class='audio-enabled'><u>Rows:</u> The exact same patterns exist in the 4 rows. The top 2 rows have no possible 3 dotted lines. The row with 3 dots has 1 and the row with 4 dots has 4 for a total of 5 more ways.</span></p><p><span class='audio-enabled'><u>Diagonals:</u> There are the same number of dots in the 4 diagonals as there were in the columns and the rows. Thus there are 5 more ways to connect 3 dots to form a line.</span></p><p><span class='audio-enabled'>The total number of lines is 5 + 5 + 5 = 15. The total number of ways to choose 3 dots out of 10 dots is <sub>10</sub>C<sub>3</sub> = (10 × 9 × 8)/(3 × 2 × 1) = 120 ways. Therefore the probability that 3 chosen dots lie in a straight line is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"15/120\"><mstyle displaystyle=\"true\"><mfrac><mn>15</mn><mn>120</mn></mfrac></mstyle></math> = <strong><math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/8\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>8</mn></mfrac></mstyle></math></strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Replace the dots with letters and make a list of all possible 3-dot lines.</em></span></p><p><span class='audio-enabled'>Use the diagram to verify this list of 15 sets of 3-dot lines:</span></p><img src='/assets/MOEMS/division-M/MOEMS---division-M---2013-2014---G-06-07-08---actual---001-Q05-002.svg' style='width:100px; height: auto;' class='mb-2' /><p><span class='audio-enabled'>Vertical Column: ABD, ABG, ADG, BDG, CEH</span></p><p><span class='audio-enabled'>Horizontal Row: GHI, GHJ, GIJ, HIJ, DEF</span></p><p><span class='audio-enabled'>Diagonal: ACF, ACJ, AFJ, CFJ, BEI</span></p><p><span class='audio-enabled'>There are 120 groups of 3 dots calculated as follows:</span></p><p><span class='audio-enabled'>Any one of the 10 can be the first dot, followed by any of 9 remaining dots, followed by one of the remaining 8 dots. Therefore 10 × 9 × 8 = 720 might appear to be the correct number. However choosing dot A then B then C is the same as choosing B, A, and C. So we must divide 720 by 6, all the different arrangements of any 3 given dots. 720 ÷ 6 = 120.</span></p><p><span class='audio-enabled'>The probability of choosing 3 dots that form a line is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"15/120\"><mstyle displaystyle=\"true\"><mfrac><mn>15</mn><mn>120</mn></mfrac></mstyle></math> = <strong><math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/8\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>8</mn></mfrac></mstyle></math></strong>.</span></p>"
+    }
+  ]
+}

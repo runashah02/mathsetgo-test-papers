@@ -1,0 +1,302 @@
+{
+  "paperTitle": "Set 13: Olympiad 5",
+  "contestCode": "division-m",
+  "paperYear": 2013,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the fourth vertex of a parallelogram given three vertices",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 3,
+      "tags": [
+        "coordinate-geometry",
+        "parallelogram",
+        "quadrant"
+      ],
+      "skillCategoryCode": "COORD-IDENTIFY-QUADRANT",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Three vertices of a parallelogram have coordinates A(-3, -5), B(-1, 2) and C(11, 4). The fourth vertex lies in quadrant IV. Find its coordinates expressed as an ordered pair.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "5a01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "(9, -3)",
+                    "(9,-3)"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>Strategy:</strong> <em>Make a sketch.</em></span></p><p><span class='audio-enabled'>To move from B to A move down 7 units and to the left 2 units. Repeat the process starting at C to find D. When we move down 7 from C and then 2 to the left we end at (9, -3). The fourth point of the parallelogram is <strong>(9, -3)</strong>.</span></p><p><span class='audio-enabled'><em>FOLLOW-UP: Given three non-collinear points in a plane what is the number of spots to place a fourth point to form a parallelogram?</em> [3]</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the length of wire bent into four squares",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "perimeter",
+        "squares",
+        "algebra"
+      ],
+      "skillCategoryCode": "MENS-FIND-PERIMETER",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A single strand of wire is bent into four squares as seen in the diagram. If the distance from A to B is 12, find the length of the strand of wire used to construct the figure.</span></p><img src='/assets/MOEMS/division-m/MOEMS---division-M---2013-2014---G-06-07-08---actual---005-Q02-001.svg' style='width:200px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "5b01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "48"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>Strategy:</strong> <em>Consider the whole length as the sum of its parts.</em></span></p><p><span class='audio-enabled'>Let the lengths of the sides of the four squares be c, d, e, and f as seen in the diagram. The perimeter of each square is 4c, 4d, 4e, and 4f. The wire is bent to exactly form the perimeters of the four squares. We know that AB = c + d + e + f = 12. Therefore the length of wire needed to construct the figure is 4(c + d + e + f) = 4(12) = <strong>48</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find K where total surface area of 8 smaller cubes is K times the original cube",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": [
+        "3D-geometry",
+        "surface-area",
+        "cubes",
+        "ratio"
+      ],
+      "skillCategoryCode": "VIS3D-PAINT-CUBE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The cube in the diagram is cut into eight identical smaller cubes whose total surface area is K times the surface area of the original larger cube. Find K.</span></p><img src='/assets/MOEMS/division-m/MOEMS---division-M---2013-2014---G-06-07-08---actual---005-Q03-001.svg' style='width:150px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "5c01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "2"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>Strategy:</strong> <em>Choose a convenient value.</em></span></p><p><span class='audio-enabled'>In order to cut a cube into 8 identical smaller cubes we must split (bisect) the cube along each edge. The length of each side of the small cube will be one-half the length of the sides of the original cube. Let the length of a side of the original cube be 10. The surface area of the cube would be 6(s)² = 6(10)² = 600. Each side of the 8 identical smaller cubes would be 5.</span></p><p><span class='audio-enabled'>The surface area of each smaller cube is 6(5)² = 150. The total surface area of all 8 cubes is 8(150) = 1200. The total surface area of the smaller cubes is two times the surface area of the original cube so K = <strong>2</strong>.</span></p><p><span class='audio-enabled'>[Note: Since all cubes are similar, the ratio of the areas of two cubes equals the ratio of the squares of their sides. The sides are in a ratio of 1:2, their areas are in the ratio 1:4.]</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the sum of all integer values of x for which (x - 5)^(x+2) = 1",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": [
+        "exponents",
+        "algebra",
+        "casework"
+      ],
+      "skillCategoryCode": "EXP-LAWS-BASIC",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Find the sum of all integer values of x for which: (x - 5)<sup>x+2</sup> = 1.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "5d01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "8"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>Strategy:</strong> <em>Organized search by considering different cases.</em></span></p><p><span class='audio-enabled'>Let a = x - 5 and b = x + 2. When a number is in the form a<sup>b</sup> = 1, the left side of the equation must be in one of the forms: a<sup>0</sup> and a ≠ 0, 1<sup>ANY NUMBER</sup> or (-1)<sup>EVEN NUMBER</sup>.</span></p><p><span class='audio-enabled'>Case I: b = 0 → x = -2 so a = -7 and (-7)<sup>0</sup> = 1.</span></p><p><span class='audio-enabled'>Case II: a = 1 → x = 6 so b = 8 and (1)<sup>8</sup> = 1.</span></p><p><span class='audio-enabled'>Case III: a = -1 → x = 4 so b = 6 and (-1)<sup>6</sup> = 1.</span></p><p><span class='audio-enabled'>Thus the three solutions are -2, 6, and 4 and the sum of these numbers is <strong>8</strong>.</span></p><p><span class='audio-enabled'><em>FOLLOW-UP: How many different three-digit positive numbers of the form A5B are divisible by 11? Note that A and B could be the same digit.</em> [8]</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find probability that sum of two randomly selected cards is a multiple of 3",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 7,
+      "tags": [
+        "probability",
+        "counting",
+        "combinations",
+        "divisibility"
+      ],
+      "skillCategoryCode": "PROB-CARDS-MULTIPLE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Seven cards are face-down on a table. Each of the cards has exactly one of the numbers 1, 2, 4, 6, 7, 8, and 10 facing down. No two cards have the same number on it. Two cards are randomly selected and turned over. What is the probability that their sum is a multiple of 3?</span></p><p><span class='audio-enabled'>[Express your answer as a fraction in lowest terms]</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "5e01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "8/21"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>Strategy:</strong> <em>Make an organized list.</em></span></p><p><span class='audio-enabled'>Create a list of multiples of 3 (3, 6, 9, 12, 15, 18, ...). Form a list of pairs of numbers that sum to a multiple of 3 using all the seven cards: 1 + 2, 1 + 8, 2 + 4, 2 + 7, 2 + 10, 4 + 8, 7 + 8, and 8 + 10. There are 8 such pairs. The number of possible pairs chosen from 7 objects is <sub>7</sub>C<sub>2</sub> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"7×6/2\"><mstyle displaystyle=\"true\"><mfrac><mrow><mn>7</mn><mo>×</mo><mn>6</mn></mrow><mn>2</mn></mfrac></mstyle></math> = 21.</span></p><p><span class='audio-enabled'>Therefore the probability the sum of two randomly chosen cards is a multiple of 3 is <strong><math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"8/21\"><mstyle displaystyle=\"true\"><mfrac><mn>8</mn><mn>21</mn></mfrac></mstyle></math></strong>.</span></p>"
+    }
+  ]
+}

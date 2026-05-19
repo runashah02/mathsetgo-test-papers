@@ -1,0 +1,242 @@
+{
+  "paperTitle": "SET 6 OLYMPIAD 1",
+  "contestCode": "division-e",
+  "paperYear": 2000,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "isQuestionCopyrighted": true,
+  "credit": "Math Olympiads for Elementary and Middle Schools (MOEMS), Division E, 2000–2001",
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Evaluate an arithmetic expression by comparing and grouping similar numbers",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 3,
+      "tags": ["arithmetic", "grouping", "addition", "subtraction"],
+      "skillCategoryCode": "GAUSS-PAIRING-ADD-SUB",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>What is the value of the following?</span></p><p><span class='audio-enabled'>268 + 1375 + 6179 &minus; 168 &minus; 1275 &minus; 6079</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["1a01"],
+              "allowedAnswers": [[["300"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Compare similar numbers.</em></span></p><p><span class='audio-enabled'>Each number being added is 100 more than one of the numbers being subtracted: 268 &minus; 168 = 100, 1375 &minus; 1275 = 100, 6179 &minus; 6079 = 100.</span></p><p><span class='audio-enabled'>The value is 100 + 100 + 100 = <strong>300</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Group by operation.</em></span></p><p><span class='audio-enabled'>Add the positive numbers: 268 + 1375 + 6179 = 7822. Then add the numbers being subtracted: 168 + 1275 + 6079 = 7522. Finally, subtract the totals: 7822 &minus; 7522 = <strong>300</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the fewest marbles in 8 boxes with specific constraints",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": ["counting", "constraints", "minimum", "marbles"],
+      "skillCategoryCode": "SYSCOUNT-CONSTRAINT",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Each of 8 boxes contains at least one marble. Each box contains a different number of marbles, except for two boxes which contain the same number of marbles. What is the fewest marbles that the 8 boxes could contain in all?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["1b01"],
+              "allowedAnswers": [[["29"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Draw a picture.</em></span></p><p><span class='audio-enabled'>Draw 8 boxes. Put the least possible number of marbles in each box. Put 1 marble in box 1. Then put 1 marble in box 2. You cannot have 3 boxes with the same number of marbles, so put 2 marbles in box 3, 3 marbles in box 4, and so on.</span></p><p><span class='audio-enabled'>The fewest marbles is 1 + 1 + 2 + 3 + 4 + 5 + 6 + 7 = <strong>29 marbles</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find a whole number satisfying multiple divisibility and digit sum conditions",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": ["divisibility", "odd-numbers", "digit-sum", "multiples"],
+      "skillCategoryCode": "DIVMOD-2DIGIT-MULTI",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Find the whole number which is less than 100, a multiple of 3, a multiple of 5, odd, and such that the sum of its digits is odd.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["1c01"],
+              "allowedAnswers": [[["45"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Consider one statement at a time. Eliminate numbers which do not satisfy all conditions.</em></span></p><p><span class='audio-enabled'>Numbers which are multiples of both 3 and 5 are the multiples of 15. Begin with the set of whole numbers and then pare it down by considering the given conditions consecutively.</span></p><div class='scroller-h'><table class='number-tbl'><tr><th>Condition</th><th>Whole numbers that satisfy all conditions</th></tr><tr><td>Less than 100</td><td>0, 1, 2, 3, &hellip;, 99</td></tr><tr><td>Multiples of 15</td><td>0, 15, 30, 45, 60, 75, 90</td></tr><tr><td>Odd</td><td>15, 45, 75</td></tr><tr><td>Sum of digits is odd</td><td>45</td></tr></table></div><p><span class='audio-enabled'>The number is <strong>45</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Count different postage amounts using combinations of stamps",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": ["counting", "combinations", "stamps", "postage"],
+      "skillCategoryCode": "PERM-MULT-PRINCIPLE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Takeru has four 1-cent stamps, three 5-cent stamps, and three 25-cent stamps. How many different postage amounts of at least 1 cent can Takeru make?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["1d01"],
+              "allowedAnswers": [[["79"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Include a 0&cent; stamp and count the number of combinations.</em></span></p><p><span class='audio-enabled'>Number of choices for 1&cent; stamps, including 0, is 5: (0, 1, 2, 3, 4).</span></p><p><span class='audio-enabled'>Number of choices for 5&cent; stamps, including 0, is 4: (0, 1, 2, 3).</span></p><p><span class='audio-enabled'>Number of choices for 25&cent; stamps, including 0, is 4: (0, 1, 2, 3).</span></p><p><span class='audio-enabled'>The total number of choices for all stamps is 5 &times; 4 &times; 4 = 80. However, 80 includes the choice of having no stamps at all. Since every choice must be 1&cent; or greater, there are <strong>79 different amounts</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Separate the stamps into three groups.</em></span></p><p><span class='audio-enabled'>(a) Four amounts can be formed using 1&cent; stamps only: 1, 2, 3, 4.</span></p><p><span class='audio-enabled'>(b) Fifteen amounts can be formed using 5&cent; and 25&cent; stamps only: 5, 10, 15, 25, 30, 35, 40, 50, 55, 60, 65, 75, 80, 85, 90.</span></p><p><span class='audio-enabled'>(c) Each of the four amounts in (a) can be combined with each of the fifteen amounts in (b), producing 15 &times; 4 = 60 different amounts. Total: 4 + 15 + 60 = <strong>79 different amounts</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find area of a figure made of five congruent squares given its perimeter",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": ["perimeter", "area", "congruent-squares", "composite-figures"],
+      "skillCategoryCode": "COMPAREA-ADD",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>This figure is made up of five congruent squares. The perimeter of the figure is 72 cm. Find the area of the figure, in sq cm.</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---2000-2001---G-04-05-06---actual---001-Q05-001.svg' style='width:150px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["1e01"],
+              "allowedAnswers": [[["180"]]],
+              "answerUnit": "sq cm"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Find the length of one side of the figure.</em></span></p><p><span class='audio-enabled'>Because of the common sides, all the squares are congruent to each other. The perimeter consists of 12 equal sides. The length of a side is 72 &divide; 12 = 6 cm. The area of each square is 6 &times; 6 = 36 cm&sup2;.</span></p><p><span class='audio-enabled'>The area of the figure is 5 &times; 36 = <strong>180 cm&sup2;</strong>.</span></p>"
+    }
+  ]
+}

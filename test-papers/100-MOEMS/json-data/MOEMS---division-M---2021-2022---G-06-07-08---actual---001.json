@@ -1,0 +1,204 @@
+{
+  "paperTitle": "Set 10: Olympiad 1 (Division M), 2021–2022",
+  "contestCode": "division-m",
+  "paperYear": 2022,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": { "points": 1, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "How many square centimeters are equivalent to 1 square meter?",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 3,
+      "isStarQuestion": false,
+      "tags": ["unit-conversion", "measurement", "area", "metric"],
+      "skillCategoryCode": "CHAIN-EVALUATE",
+      "rangeDesc": "",
+      "credit": "MOEMS Division M, 2021–2022, Olympiad 1, Problem 1A",
+      "isQuestionCopyrighted": true,
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>How many square centimeters are equivalent to 1 square meter?</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false, "ignoreSpaces": true,
+              "answerCodes": ["1a01"],
+              "allowedAnswers": [[["10000"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Draw a diagram, or model with concrete materials.</em></span></p><p><span class='audio-enabled'>Since 1 meter is equivalent to 100 cm, we can use 100 square cm to construct a meter-long stick that is 1 cm wide. To construct 1 square meter, we could use 100 of the 1 cm-wide sticks, or 100 squares that have 10 cm sides. Therefore 1 square meter is equivalent to 100 &times; 100 = <strong>10000</strong> square centimeters.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 2, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Heather vs Pauline jeans discount – how much more did Heather pay?",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isStarQuestion": false,
+      "tags": ["percentages", "discounts", "money", "compound-discount"],
+      "skillCategoryCode": "WKBACK-WP-MONEY",
+      "rangeDesc": "",
+      "credit": "MOEMS Division M, 2021–2022, Olympiad 1, Problem 1B",
+      "isQuestionCopyrighted": true,
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The original price of a pair of jeans is $50.</span></p><p><span class='audio-enabled'>Heather purchased a pair of these jeans after a 20% discount was applied, and had a further 10% discount applied to the already discounted price.</span></p><p><span class='audio-enabled'>Pauline purchased a pair of jeans after a single 30% discount was applied to the original price.</span></p><p><span class='audio-enabled'>How much more did Heather pay than Pauline, in dollars?</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false, "ignoreSpaces": true,
+              "answerCodes": ["1b01"],
+              "allowedAnswers": [[["1"], ["$1"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1</strong> <em>Strategy: Draw a diagram.</em></span></p><p><span class='audio-enabled'>20% of $50 = $10, so Heather&rsquo;s price after first discount = $50 &minus; $10 = $40. Then 10% of $40 = $4, so Heather paid $40 &minus; $4 = $36. For Pauline: 30% of $50 = $15, so Pauline paid $50 &minus; $15 = $35. Heather paid $36 &minus; $35 = <strong>$1</strong> more than Pauline.</span></p><p><span class='audio-enabled'><strong>METHOD 2</strong> <em>Strategy: Represent each discount as the percentage that is paid.</em></span></p><p><span class='audio-enabled'>Heather paid 80% &times; 90% &times; $50 = 0.8 &times; 0.9 &times; $50 = $36. Pauline paid 70% &times; $50 = 0.7 &times; $50 = $35. Heather paid $36 &minus; $35 = <strong>$1</strong> more than Pauline.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 3, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Sequence of figures made of square tiles – find N such that Nth figure has 1000 tiles",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isStarQuestion": false,
+      "tags": ["pattern-recognition", "sequences", "algebra", "nth-term"],
+      "skillCategoryCode": "PATTERN-NTH-ELEMENT",
+      "rangeDesc": "",
+      "credit": "MOEMS Division M, 2021–2022, Olympiad 1, Problem 1C",
+      "isQuestionCopyrighted": true,
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Each figure in the sequence shown is made of identical square tiles.</span></p><img src='/assets/MOEMS/division-m/MOEMS---division-M---2021-2022---G-06-07-08---actual---001-Q03-001.svg' style='width:220px; height: auto;' class='mb-2' /><p><span class='audio-enabled'>If the pattern is continued, the Nth figure will consist of exactly 1000 square tiles.</span></p><p><span class='audio-enabled'>Find N.</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false, "ignoreSpaces": true,
+              "answerCodes": ["1c01"],
+              "allowedAnswers": [[["333"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1</strong> <em>Strategy: Convert to a more convenient form, and work backwards.</em></span></p><p><span class='audio-enabled'>Every figure requires 3 tiles more than the previous figure. The figures have 4, 7, 10, 13, &hellip; tiles, which can be expressed as 3N + 1 for figure N. Working backwards: 3N + 1 = 1000; 3N = 1000 &minus; 1 = 999; N = 999 &divide; 3 = <strong>333</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2</strong> <em>Strategy: Examine the construction of the figure, and use algebra.</em></span></p><p><span class='audio-enabled'>From the diagram, the number of tiles for Figure N is equal to 3N + 1. Setting 3N + 1 = 1000 gives 3N = 999, so N = <strong>333</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 4, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Four-digit 'step up' numbers with no repeated digits",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "isStarQuestion": false,
+      "tags": ["digits", "counting", "systematic-listing", "number-properties"],
+      "skillCategoryCode": "SYSCOUNT-LIST-ALL",
+      "rangeDesc": "",
+      "credit": "MOEMS Division M, 2021–2022, Olympiad 1, Problem 1D",
+      "isQuestionCopyrighted": true,
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A four-digit &ldquo;step up&rdquo; number is a whole number in which the number formed by the leftmost two digits is 1 less than the number formed by the rightmost two digits.</span></p><p><span class='audio-enabled'>For example, 1011 is a four-digit &ldquo;step up&rdquo; number since 10 = 11 &minus; 1.</span></p><p><span class='audio-enabled'>How many four-digit &ldquo;step up&rdquo; numbers have no repeated digits?</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false, "ignoreSpaces": true,
+              "answerCodes": ["1d01"],
+              "allowedAnswers": [[["7"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1</strong> <em>Strategy: Build a table, and eliminate numbers that do not satisfy the criteria.</em></span></p><p><span class='audio-enabled'>Since there is only one &ldquo;step-up&rdquo; number for every 2-digit number, it is reasonable to list all &ldquo;step-up&rdquo; numbers. By eliminating all numbers that have repeated digits, there are exactly <strong>7</strong> &ldquo;step-up&rdquo; numbers with no repeated digits.</span></p><p><span class='audio-enabled'><strong>METHOD 2</strong> <em>Strategy: Make an organized list.</em></span></p><p><span class='audio-enabled'>If the ones value of the first 2-digit number is in the range 0&ndash;8, both 2-digit numbers will share the same tens digit, creating repeated digits. The only way to create a &ldquo;step-up&rdquo; number with no repeated digits is by selecting the first 2-digit number so that its ones value is 9. The valid numbers are: 1920, 2930, 3940, 4950, 5960, 6970, 7980. By inspection, there are <strong>7</strong> &ldquo;step-up&rdquo; numbers with no repeated digits.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 5, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Bookshelf with 6 textbooks, 5 notebooks, 23 cookbooks – pairs of different types",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "isStarQuestion": false,
+      "tags": ["combinations", "counting", "multiplication-principle", "pairs"],
+      "skillCategoryCode": "COMB-LIST",
+      "rangeDesc": "",
+      "credit": "MOEMS Division M, 2021–2022, Olympiad 1, Problem 1E",
+      "isQuestionCopyrighted": true,
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A bookshelf holds 6 different textbooks, 5 different notebooks, and 23 different cookbooks.</span></p><p><span class='audio-enabled'>How many different pairs of books can I select from the shelf, if the two books must be of different types?</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false, "ignoreSpaces": true,
+              "answerCodes": ["1e01"],
+              "allowedAnswers": [[["283"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Draw a diagram or build a table, and solve a simpler related problem.</em></span></p><p><span class='audio-enabled'>With 2 textbooks, 3 notebooks, and 4 cookbooks, there would be (2 &times; 3) + (2 &times; 4) + (3 &times; 4) = 6 + 8 + 12 = 26 different pairs. Using this pattern for 6 textbooks, 5 notebooks, and 23 cookbooks:</span></p><p><span class='audio-enabled'>(6 &times; 5) + (6 &times; 23) + (5 &times; 23) = 30 + 138 + 115 = <strong>283</strong> different pairs of books where the two books are of different types.</span></p>"
+    }
+  ]
+}

@@ -1,0 +1,259 @@
+{
+  "paperTitle": "Olympiad 72",
+  "contestCode": "division-e",
+  "paperYear": 1993,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find smallest N with remainder 3 when divided by 7 and remainder 4 when divided by 5",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "tags": ["modular-arithmetic", "remainders", "Chinese-remainder"],
+      "skillCategoryCode": "DIVMOD-2DIGIT-MULTI",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "Source: MOEMS (Mathematical Olympiads for Elementary and Middle Schools), Division E, 1993–1994",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A counting number N has a remainder of 3 when divided by 7 and also has a remainder of 4 when divided by 5. What is the smallest value N can have?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["g101"],
+              "allowedAnswers": [[["24"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>Method 1:</strong> Numbers which leave a remainder of 3 when divided by 7: 3, 10, 17, 24, 31, 38, 45, 52, 59, &hellip;</span></p><p><span class='audio-enabled'>Numbers which leave a remainder of 4 when divided by 5: 4, 9, 14, 19, 24, 29, 34, 39, 44, 49, 54, 59, &hellip;</span></p><p><span class='audio-enabled'>The numbers which satisfy both conditions are 24, 59, 94, &hellip; The smallest of these is <strong>24</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Square ABCD with E and F as midpoints — find fractional area of triangle AEF",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": ["fractional-area", "midpoints", "geometry", "triangle"],
+      "skillCategoryCode": "COMPAREA-HALF-SHAPES",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "Source: MOEMS (Mathematical Olympiads for Elementary and Middle Schools), Division E, 1993–1994",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>ABCD is a square, and E and F are midpoints of sides AD and AB respectively as shown. What fractional part of the total area of the square is the area of triangle AEF?</span></p><div><img src='/assets/MOEMS/division-e/MOEMS---division-E---1993-1994---G-04-05-06---actual---002-Q02-001.svg' style='width:150px; height: auto;' class='mb-2' /></div>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["g201"],
+              "allowedAnswers": [[["1/8"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>Method 1:</strong> Let L be the length of a side of the square. The area of the square is L &times; L = L&sup2;.</span></p><p><span class='audio-enabled'>The legs of the right triangle AEF are each L/2. Area of &Delta;AEF = &frac12; &times; L/2 &times; L/2 = &frac18; &times; L&sup2;.</span></p><p><span class='audio-enabled'>Area of &Delta;AEF is <strong>1/8</strong> of the area of square ABCD. This will always be true no matter what value is assigned to L.</span></p><p><span class='audio-enabled'><strong>Method 2:</strong> Partition the square as shown. The interior of the square has 8 congruent triangles. The area of each triangle is 1/8 of the area of the square. Then the area of &Delta;AEF is <strong>1/8</strong> of the area of square ABCD.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Average of 5 tests is 88; dropping lowest gives average 90 — find lowest grade",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": ["average", "totals", "algebra"],
+      "skillCategoryCode": "TWOQ-SUM-DIFF",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "Source: MOEMS (Mathematical Olympiads for Elementary and Middle Schools), Division E, 1993–1994",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Mary&rsquo;s average grade on 5 Math tests was 88. If her lowest grade was dropped, her average on the other 4 tests would be 90. What was Mary&rsquo;s lowest grade in the original set of 5 grades?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["g301"],
+              "allowedAnswers": [[["80"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>The sum of N grades = N &times; the average of those grades.</span></p><p><span class='audio-enabled'>The total scored on 5 tests: 5 &times; 88 = 440.</span></p><p><span class='audio-enabled'>The total scored on 4 tests: 4 &times; 90 = 360.</span></p><p><span class='audio-enabled'>The difference between these two totals, 440 &minus; 360 = 80, must be the test grade that was removed.</span></p><p><span class='audio-enabled'>Mary&rsquo;s lowest grade was <strong>80</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "$5 bill exchanged for 72 nickels and dimes — find number of dimes",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": ["coin-exchange", "algebra", "arithmetic"],
+      "skillCategoryCode": "CHICK-REPLACE",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "Source: MOEMS (Mathematical Olympiads for Elementary and Middle Schools), Division E, 1993–1994",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A $5 bill is exchanged for 72 coins having a total value of $5. Some of the coins are nickels and the rest are dimes. How many dimes are in the exchange?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["g401"],
+              "allowedAnswers": [[["28"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>Method 1:</strong> Suppose all 72 coins were nickels. The value of these coins would then be 72 &times; 5 = 360&cent;, which is 140&cent; short of being $5 or 500&cent;. For each nickel of the 72 exchanged for a dime, the 360&cent; value goes up 5&cent;. Since the value is 140&cent; short of 500&cent;, we need to exchange 140 &divide; 5 = 28 nickels for dimes. Therefore <strong>28 dimes</strong> were in the exchange.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Sum of 10-term sequence 2, 22, 222, ... — find hundreds digit",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": ["digit-sum", "sequence", "column-addition"],
+      "skillCategoryCode": "PATTERN-DIGIT-BASED",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "Source: MOEMS (Mathematical Olympiads for Elementary and Middle Schools), Division E, 1993–1994",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In the following sequence, there are 10 numbers. Each number has one more 2 than the preceding number:</span></p><p><span class='audio-enabled'>2, 22, 222, 2222, &hellip;, 2222222222</span></p><p><span class='audio-enabled'>What is the hundreds digit of the sum of these 10 numbers?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["g501"],
+              "allowedAnswers": [[["8"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>List the given numbers in columnar form.</span></p><p><span class='audio-enabled'>Units column sum = 10 &times; 2 = 20 [enter 0, carry 2].</span></p><p><span class='audio-enabled'>Tens column sum = 9 &times; 2 = 18; 18 + carry 2 = 20 [enter 0, carry 2].</span></p><p><span class='audio-enabled'>Hundreds column sum = 8 &times; 2 = 16; 16 + carry 2 = 18 [enter 8, carry 1].</span></p><p><span class='audio-enabled'>The hundreds digit of the sum is <strong>8</strong>.</span></p>"
+    }
+  ]
+}

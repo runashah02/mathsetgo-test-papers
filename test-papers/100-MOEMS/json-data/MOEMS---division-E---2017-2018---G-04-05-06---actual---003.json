@@ -1,0 +1,305 @@
+{
+  "paperTitle": "Olympiad 3 (Div E), January 16, 2018",
+  "contestCode": "division-e",
+  "paperYear": 2018,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Add five 3-digit numbers using place value decomposition",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 3,
+      "tags": [
+        "addition",
+        "place-value",
+        "arithmetic"
+      ],
+      "skillCategoryCode": "ADD-MULTI-NUMBERS",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Add: 531 + 642 + 753 + 864 + 975.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "3a01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "3765"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Write in expanded form and then find the sum.</em></span></p><p><span class='audio-enabled'>531 + 642 + 753 + 864 + 975 =</span></p><p><span class='audio-enabled'>(500 + 30 + 1) + (600 + 40 + 2) + (700 + 50 + 3) + (800 + 60 + 4) + (900 + 70 + 5) =</span></p><p><span class='audio-enabled'>(500 + 600 + 700 + 800 + 900) + (30 + 40 + 50 + 60 + 70) + (1 + 2 + 3 + 4 + 5) =</span></p><p><span class='audio-enabled'>(3500) + (250) + (15) = <strong>3765</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Decompose and compose by place value using a table.</em></span></p><div class='scroller-h'><table class='tbl-blue-grid'><tr><th>Hundreds</th><th>Tens</th><th>Ones</th></tr><tr><td>5</td><td>3</td><td>1</td></tr><tr><td>6</td><td>4</td><td>2</td></tr><tr><td>7</td><td>5</td><td>3</td></tr><tr><td>8</td><td>6</td><td>4</td></tr><tr><td>9</td><td>7</td><td>5</td></tr><tr><td>Totals: 35</td><td>25</td><td>15</td></tr></table></div><p><span class='audio-enabled'>Finally, 3500 + 250 + 15 = <strong>3765</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Count occurrences of digit 3 in first 40 odd counting numbers",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "counting",
+        "odd-numbers",
+        "digit-counting",
+        "pattern"
+      ],
+      "skillCategoryCode": "SYSCOUNT-CONSTRAINT",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The first 40 odd counting numbers are written. How many times does '3' appear as a digit?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "3b01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "13"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Count using place value.</em></span></p><p><span class='audio-enabled'>The first 40 odd counting numbers begin with 1 and end with 79. The number '3' will appear in the tens place 5 times (31, 33, 35, 37, and 39) and it will appear in the ones place 8 times (3, 13, 23, 33, 43, 53, 63, and 73). Therefore the number '3' will appear 5 + 8 = <strong>13</strong> times in the first 40 odd counting numbers.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Make a list and count.</em></span></p><p><span class='audio-enabled'>List the first 40 odd counting numbers: 1, 3, 5, 7, 9, 11, 13, 15, 17, 19, 21, 23, 25, 27, 29, 31, 33, 35, 37, 39, 41, 43, 45, 47, 49, 51, 53, 55, 57, 59, 61, 63, 65, 67, 69, 71, 73, 75, 77, 79. The number of times that the digit '3' appears is <strong>13</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find area of rectangle after folding in half twice",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "area",
+        "rectangle",
+        "folding",
+        "geometry"
+      ],
+      "skillCategoryCode": "MENS-FIND-AREA",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Ashley has a rectangle made out of paper that is 8 cm by 12 cm. She folds it in half twice, first vertically and then horizontally. The new rectangle looks just like the original rectangle but smaller. What is the area of the new smaller rectangle in square cm?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "3c01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "24"
+                  ]
+                ]
+              ],
+              "answerUnit": "sq cm"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Draw diagrams to represent the folded paper.</em></span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---2017-2018---G-04-05-06---actual---003-Q03-001.svg' style='width:300px; height: auto;' class='mb-2' /><p><span class='audio-enabled'>The area of the final rectangle is 4 × 6 = <strong>24 sq cm</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Use spatial reasoning.</em></span></p><p><span class='audio-enabled'>The area of the original rectangle is 8 × 12 = 96 sq cm. When it is folded in half, the area is cut in half and 96/2 = 48 sq cm. When the paper is again folded in half the area is once again cut in half and 48/2 = <strong>24 sq cm</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find least possible product of numbers in gray row with equal column and diagonal sums",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 7,
+      "tags": [
+        "number-placement",
+        "logic",
+        "grid",
+        "optimization"
+      ],
+      "skillCategoryCode": "TRAIL-GRID-PRODUCT",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In the figure, the whole numbers from 1 through 7 are to be placed, one per square. The sum of the numbers in the left column, the sum of the numbers in the right column, and the sum of the numbers in each diagonal are the same. What is the least possible product of the numbers across the gray row?</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---2017-2018---G-04-05-06---actual---003-Q04-001.svg' style='width:100px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "3d01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "6"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Use number sense applied to trial and error.</em></span></p><p><span class='audio-enabled'>Since we wish to have the least possible product for the three numbers in the gray row, try using 1, 2, and 3.</span></p><p><span class='audio-enabled'>The sum of the numbers in the first column must equal the sum of the numbers in the second column. Therefore, the sum of the two remaining numbers in the first column must be 2 more than the sum of the two missing numbers in the second column. The missing numbers in the first column must be 5 and 7 while the two missing numbers in the second column must be 4 and 6.</span></p><p><span class='audio-enabled'>The diagonals also have the same sum (5 + 1 + 7 = 13). One possible arrangement for the four remaining numbers can be seen in the second diagram. The product of the numbers in the gray row is 1 × 2 × 3 = <strong>6</strong>.</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---2017-2018---G-04-05-06---actual---003-Q04-002.svg' style='width:150px; height: auto;' class='mb-2' />"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Cryptarithm: BETTER + BITTER + BATTER = BUTTER, find least sum",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 7,
+      "tags": [
+        "cryptarithm",
+        "addition",
+        "logic",
+        "minimize"
+      ],
+      "skillCategoryCode": "CRYPT-ALPHA-ADD-3-PLUS-DIGIT",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In the following cryptarithm, each different letter represents a different digit in the 6-digit numbers. If B ≠ 0, what is the least sum possible?</span></p><table class='tbl-blue' style='text-align:right;'><tr><td></td><td>B</td><td>E</td><td>T</td><td>T</td><td>E</td><td>R</td></tr><tr><td></td><td>B</td><td>I</td><td>T</td><td>T</td><td>E</td><td>R</td></tr><tr><td>+</td><td>B</td><td>A</td><td>T</td><td>T</td><td>E</td><td>R</td></tr><tr style='border-top: 2px solid black;'><td></td><td>B</td><td>U</td><td>T</td><td>T</td><td>E</td><td>R</td></tr></table>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "3e01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "512024",
+                    "512,024"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Use place value and number sense to problem solve.</em></span></p><p><span class='audio-enabled'>Since the question asks for the least sum possible, start with the hundred-thousands place and assign B the least possible value, which is 1, since B ≠ 0. Assign the letters in the ten-thousands place with the least remaining unused digits. Since E repeats in the tens place, assign E = 0. Then assign 2, 3, and 4 to I, A, and U in some order. As a result, the next least available digits for T and R are 5 and 6, respectively. Therefore, the least possible sum is <strong>512,024</strong>.</span></p><table class='tbl-blue' style='text-align:right;'><tr><td></td><td>1</td><td>0</td><td>5</td><td>5</td><td>0</td><td>6</td></tr><tr><td></td><td>1</td><td>2</td><td>5</td><td>5</td><td>0</td><td>6</td></tr><tr><td></td><td>1</td><td>3</td><td>5</td><td>5</td><td>0</td><td>6</td></tr><tr><td>+</td><td>1</td><td>4</td><td>5</td><td>5</td><td>0</td><td>6</td></tr><tr style='border-top: 2px solid black;'><td></td><td>5</td><td>1</td><td>2</td><td>0</td><td>2</td><td>4</td></tr></table>"
+    }
+  ]
+}

@@ -1,0 +1,305 @@
+{
+  "paperTitle": "Olympiad 2 (Div E), December 12, 2017",
+  "contestCode": "division-e",
+  "paperYear": 2017,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the sum of six two-digit numbers using symmetry",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 3,
+      "tags": [
+        "arithmetic",
+        "addition",
+        "symmetry",
+        "mental-math"
+      ],
+      "skillCategoryCode": "GAUSS-PAIRING-METHOD",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Find the sum: 66 + 55 + 44 + 33 + 22 + 11.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "2a01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "231"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Regroup to take advantage of the symmetry of the addends.</em></span></p><p><span class='audio-enabled'>(66 + 11) + (55 + 22) + (44 + 33) = (77) + (77) + (77) = 3 × 77 = <strong>231</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Use the symmetry of place value.</em></span></p><p><span class='audio-enabled'>There are 6 + 5 + 4 + 3 + 2 + 1 ones and 6 + 5 + 4 + 3 + 2 + 1 tens. That's a total of 21 ones + 21 tens. Group the 21 ones into 2 tens and 1 one. Add the 21 tens that we already have to get 23 tens and 1 one, or more simply <strong>231</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find remainder when stickers arranged in piles of 12 given remainders for piles of 3 and 4",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "remainders",
+        "LCM",
+        "divisibility",
+        "number-theory"
+      ],
+      "skillCategoryCode": "MF-LCM-WP",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Joseph has a collection of stickers. When the stickers are arranged in piles of 3, there are 2 stickers left over. When the stickers are arranged in piles of 4, there are 2 stickers left over. When the stickers are arranged in piles of 12, how many stickers are left over?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "2b01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "2"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Use properties of whole numbers.</em></span></p><p><span class='audio-enabled'>Note that 3 and 4 have no common factor greater than 1 (relatively prime) and their least common multiple (LCM) is 3 × 4 = 12. Since dividing the number of stickers by both 3 and 4 leaves the same remainder of 2, then dividing the number of stickers by their LCM, 12, will also yield a remainder of <strong>2</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Find a pattern.</em></span></p><div class='scroller-h'><table class='tbl-blue-grid'><tr><td>(Multiples of 3) + 2</td><td>5</td><td>8</td><td>11</td><td>14</td><td>17</td><td>20</td><td>23</td><td>26</td><td>29</td><td>32</td><td>35</td><td>38</td></tr><tr><td>(Multiples of 4) + 2</td><td>6</td><td>10</td><td>14</td><td>18</td><td>22</td><td>26</td><td>30</td><td>34</td><td>38</td><td>42</td><td>46</td><td>50</td></tr><tr><td>(Multiples of 12) + 2</td><td>14</td><td>26</td><td>38</td><td>50</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr></table></div><p><span class='audio-enabled'>When the piles of 3 and 4 both have 2 left over, the number of stickers is either 14, 26, 38, etc., all multiples of 12 with <strong>2</strong> left over.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "System of three equations with shape symbols – find sum of diamond and square",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "simultaneous-equations",
+        "symbols",
+        "algebra",
+        "system-of-equations"
+      ],
+      "skillCategoryCode": "CHAIN-SYMBOL-VALUE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>There are three numbers each represented by one of the symbols ☐, △, and ◇. Given that the following statements are true, what number does the sum ◇ + ☐ represent?</span></p><p><span class='audio-enabled'>☐ + △ = 10</span></p><p><span class='audio-enabled'>△ + ◇ = 16</span></p><p><span class='audio-enabled'>☐ + △ + ◇ = 22</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "2c01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "18"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Solve for individual values.</em></span></p><p><span class='audio-enabled'>Since ☐ + (△ + ◇) = 22 and (△ + ◇) = 16, ☐ + 16 = 22 so ☐ = 6. Since ☐ + △ = 10, 6 + △ = 10 so △ = 4. Since ☐ + △ + ◇ = 22, 6 + 4 + ◇ = 22 so ◇ = 12. Finally, ◇ + ☐ = 12 + 6 = <strong>18</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Establish convenient groups.</em></span></p><p><span class='audio-enabled'>We know that ☐ + △ + ◇ = 22, so double everything and regroup to get (☐ + △) + (◇ + ☐) + (△ + ◇) = 44. Next, remove (☐ + △) = 10 from the equation to get (◇ + ☐) + (△ + ◇) = 34. Then, remove (△ + ◇) = 16 to get (◇ + ☐) = <strong>18</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find minimum number of tiles to cover a floor using square and L-shaped tiles",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 7,
+      "tags": [
+        "area",
+        "tiling",
+        "geometry",
+        "optimization"
+      ],
+      "skillCategoryCode": "COMPAREA-L-SHAPE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Matthew wants to tile a floor that is 12 feet by 20 feet. There are two types of tiles: a square that is 2 feet on a side and an L-shape as shown. The L-shaped tile can be turned over or rotated if needed. What is the least number of tiles Matthew needs to tile the floor completely?</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---2017-2018---G-04-05-06---actual---002-Q04-001.svg' style='width:100px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "2d01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "60"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Use subdivisions of the area.</em></span></p><p><span class='audio-enabled'>First note that both the 2 × 2 and L-shape fill 4 units of area. Because the floor is 20 × 12 = 240 area units, the best we can hope for is 240 ÷ 4 = 60 tiles. Now, let's put a few tiles together at a time. Two L-shapes can fill a 2 × 4 rectangle, if one L is flipped and rotated. Two 2 × 2 squares can also join to become a 2 × 4 rectangle. Either way, the 12 rows of the floor's grid can be filled by all squares, all L-shapes, or a combination of both. That would yield 6 row blocks by 5 column blocks, each with 2 matching tiles. That is, 6 × 5 × 2 = <strong>60</strong> tiles, the optimal solution.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Use objects.</em></span></p><p><span class='audio-enabled'>Draw a grid of 20 × 12. Create L-shaped and square tiles as described in the problem (perhaps by tearing paper). The area of a square tile is 4, and the area of an L-shaped tile is also 4. Fifteen blocks comprised of four 2 × 2 tiles would fit on the grid (15 × 4 = 60). Thirty blocks comprised of two L-shaped tiles (one flipped and rotated) would also fit on the grid (30 × 2 = 60). Twenty blocks comprised of two L-shaped tiles and one square tile would also fit on the grid (20 × 3 = 60). Because both 12 and 20 are divisible by 4; 4 × 4, 2 × 4, and 3 × 4 rectangles can cover the grid. In any configuration, the least number of tiles that would cover the floor would be <strong>60</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find length of rectangular billboard given area and perimeter constraints",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 7,
+      "tags": [
+        "area",
+        "perimeter",
+        "rectangles",
+        "geometry"
+      ],
+      "skillCategoryCode": "MENS-FIND-PERIMETER",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A rectangular billboard has a length greater than its height and has an area of 120 square meters. There are lights around the perimeter of the billboard, one every meter. There are 46 lights around the perimeter of the billboard. How long is the billboard, in meters?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "2e01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "15"
+                  ]
+                ]
+              ],
+              "answerUnit": "meters"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Use multiplication properties to limit possibilities.</em></span></p><p><span class='audio-enabled'>Since 120 is a multiple of 5, we can assume that one dimension is 5 × n and the other is 24 ÷ n for some whole number n. The perimeter would need to be twice the sum of those expressions: 2[5 × n + 24 ÷ n], and this needs to equal 46. Already, we see that n = 5 is too big (from 10 × n), so try smaller values. If n = 4, we get 40 + 12 = 52. If n = 3, we get 30 + 16 = 46. So, the measurements of the rectangle are 5 × 3 = <strong>15 meters</strong> long and 24 ÷ 3 = 8 meters high.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Make a table of reasonable values based on area.</em></span></p><div class='scroller-h'><table class='tbl-blue-grid'><tr><td>Length</td><td>120</td><td>60</td><td>40</td><td>30</td><td>24</td><td>20</td><td>15</td><td>12</td></tr><tr><td>Width</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>8</td><td>10</td></tr><tr><td>Perimeter</td><td>242</td><td>124</td><td>86</td><td>68</td><td>58</td><td>52</td><td>46</td><td>44</td></tr></table></div><p><span class='audio-enabled'>When the perimeter is 46 meters, the length is <strong>15 meters</strong>.</span></p>"
+    }
+  ]
+}

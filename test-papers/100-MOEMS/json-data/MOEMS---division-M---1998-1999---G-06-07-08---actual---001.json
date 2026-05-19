@@ -1,0 +1,301 @@
+{
+  "paperTitle": "SET 11 OLYMPIAD 1",
+  "contestCode": "division-m",
+  "paperYear": 1998,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find greatest sum of three numbers on faces meeting at a corner of a cube net",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "tags": [
+        "cube-net",
+        "spatial-reasoning",
+        "3D-geometry"
+      ],
+      "skillCategoryCode": "VIS3D-CUBE-NET",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The figure at the right is folded on the thin lines to form a cube. What is the <em>greatest sum</em> that can be found by adding the three numbers on the three faces which meet at a corner?</span></p><img src='/assets/MOEMS/division-m/MOEMS---division-M---1998-1999---G-06-07-08---actual---001-Q01-001.svg' style='width:120px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "1a01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "14"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Consider pairs of opposite faces.</em></span></p><p><span class='audio-enabled'>Fold the figure mentally into a cube. Pairs of opposite faces: 1 and 3, 2 and 6, 4 and 5. The sum of the greater number of each pair yields 3 + 6 + 5 = 14. <strong>The greatest sum of three numbers whose faces meet at a corner is 14.</strong></span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Search for the greatest sum without regard to corners.</em></span></p><p><span class='audio-enabled'>Fold the figure mentally into a cube. The greatest possible sum is 6 + 5 + 4 = 15. But while the faces containing 6 and 5 have a corner in common, the faces containing 4 and 5 cannot touch because they are opposite each other. The next greatest possible sum is 6 + 5 + 3 = 14. The sum of 14 works because 3 shares a corner with both 5 and 6.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the mean of all counting numbers less than 100 which are multiples of 3",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "mean",
+        "average",
+        "multiples",
+        "arithmetic-sequence"
+      ],
+      "skillCategoryCode": "GAUSS-PAIRING-METHOD",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>What is the mean (average) of all the counting numbers less than 100 which are multiples of 3?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "1b01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "51"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Average the least and greatest multiples.</em></span></p><p><span class='audio-enabled'>List the set of multiples in order. It is an arithmetic sequence (one with a constant difference between terms). The average of the first and last terms is (3 + 99) ÷ 2 = 51. The average of the second and next-to-last terms is (6 + 96) ÷ 2 = 51. The average of the third and second-to-last terms is (9 + 93) ÷ 2 = 51. In fact, the average of every pair of corresponding terms is 51. Therefore, <strong>the average of the entire set of multiples is 51</strong>. The easiest way to find the average of such a set of numbers is just to average the first and last terms.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Use the definition of average.</em></span></p><p><span class='audio-enabled'>By definition, the average is the sum of all the multiples divided by the number of multiples. The number of multiples is 33, because 3 is the first multiple and 99 is the 33rd. The sum is 1683, and the average is 1683 ÷ 33 = 51.</span></p><p><span class='audio-enabled'>An easier way to find the sum is to use an approach often attributed to Gauss, by writing the sequence horizontally twice and adding vertically.</span></p><p><span class='audio-enabled'>sum = 3 + 6 + 9 + ... + 96 + 99 and again as</span></p><p><span class='audio-enabled'>sum = 99 + 96 + 93 + ... + 6 + 3 adding yields</span></p><p><span class='audio-enabled'>2 × sum = 102 + 102 + 102 + ... + 102 + 102 (102 appears 33 times)</span></p><p><span class='audio-enabled'>Each 102 is the sum of two multiples. Since each number was counted twice in the addition, the sum of all the multiples is half of 33 × 102, or just 33 × 51. Then the average of all the multiples is (33 × 51) ÷ 33 = <strong>51</strong>. Observe that in this method, very little computation was done.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Count different sums possible when three darts land on a dartboard",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "counting",
+        "combinations",
+        "dartboard"
+      ],
+      "skillCategoryCode": "SYSCOUNT-CONSTRAINT",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Each of three darts lands in a numbered region of the dart board, scoring the number of points shown. How many different sums are possible for the three darts?</span></p><img src='/assets/MOEMS/division-m/MOEMS---division-M---1998-1999---G-06-07-08---actual---001-Q03-001.svg' style='width:100px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "1c01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "7"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Examine the differences between scores.</em></span></p><p><span class='audio-enabled'>The least sum is 3 × 2 = 6 and the greatest sum is 3 × 8 = 24. The 5-ring scores 3 points more than the 2-ring and the 8-circle scores 3 points more than the 5-ring. Thus \"moving\" a dart from the 2-ring increases the sum by a multiple of 3. Hence, all possible sums are multiples of 3 and are between 6 and 24, inclusive; <strong>7 sums are possible.</strong></span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: List the possibilities in an organized way.</em></span></p><p><span class='audio-enabled'>Here, the solver must be careful to list each possible outcome exactly once, so a systematic method of enumeration is required. An organized list works well. Consider scores in which:</span></p><div class='scroller-h'><table class='tbl-blue-grid'><tr><td>A. three scores are equal</td><td>B. two scores are equal</td><td>C. No scores equal</td></tr><tr><td>8 + 8 + 8 = 24</td><td>8 + 8 + 5 = 21</td><td>8 + 5 + 2 = 15</td></tr><tr><td>5 + 5 + 5 = 15</td><td>8 + 8 + 2 = 18</td><td></td></tr><tr><td>2 + 2 + 2 = 6</td><td>5 + 5 + 8 = 18</td><td></td></tr><tr><td></td><td>5 + 5 + 2 = 12</td><td></td></tr><tr><td></td><td>2 + 2 + 8 = 12</td><td></td></tr><tr><td></td><td>2 + 2 + 5 = 9</td><td></td></tr></table></div><p><span class='audio-enabled'>There are <strong>7</strong> different possible sums.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find least value of N such that 45 × N is a perfect cube",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "perfect-cube",
+        "prime-factorization",
+        "number-theory"
+      ],
+      "skillCategoryCode": "MF-PRIME-FACTORIZATION",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The product of 45 and the counting number <em>N</em> is a perfect cube. Find the least possible value for <em>N</em>.</span></p><p><span class='audio-enabled'>(<em>Definition: a perfect cube is the product of three identical factors. For example: 64 is a perfect cube because 64 = 4 × 4 × 4.</em>)</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "1d01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "75"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Use the definition of a perfect cube.</em></span></p><p><span class='audio-enabled'>A perfect cube is the product of three identical factors. For example, 8 = 2³ = 2 × 2 × 2. Consider the prime factors of 45 = 3² × 5. Since 45<em>N</em> must be the smallest perfect cube, then <em>N</em> must contribute a <em>minimum</em> number of additional factors to the product to make 45<em>N</em> a cube. One additional factor of 3, and two additional factors of 5 will produce the least cube. Then <em>N</em> = 3 × 5 × 5 = 75. <strong>The least whole number value of <em>N</em> is 75.</strong></span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find area of shaded region formed by two overlapping identical squares",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": [
+        "area",
+        "overlapping-squares",
+        "geometry"
+      ],
+      "skillCategoryCode": "COMPAREA-OVERLAP",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Two identical squares with sides of length 10 centimeters overlap to form a shaded region as shown. A corner of one square lies at the intersection of the diagonals of the other square. Find the area of the shaded region, in sq cm.</span></p><img src='/assets/MOEMS/division-m/MOEMS---division-M---1998-1999---G-06-07-08---actual---001-Q05-001.svg' style='width:120px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "1e01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "25"
+                  ]
+                ]
+              ],
+              "answerUnit": "sq cm"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Rotate the lower square about the center of the upper square.</em></span></p><p><span class='audio-enabled'>The diagonals meet at the center of the upper square. <em>Figure 1</em> shows the lower square rotated about this center. The area of the shaded region is one-fourth of the area of the upper square. Thus, since the area of the upper square is 100 sq cm, the area of the shaded region in <em>figure 1</em> is 25 sq cm.</span></p><img src='/assets/MOEMS/division-m/MOEMS---division-M---1998-1999---G-06-07-08---actual---001-Q05-002.svg' style='width:100px; height: auto;' class='mb-2' /><p><span class='audio-enabled'>To see that the rotated shaded region is equal in area to the original shaded region, use <em>figure 2</em>. If we draw perpendicular line segments from the center to the sides of the upper square, we form two identical triangles, equal in area. Thus, both the original and the rotated shaded regions are equal in area and <strong>the area of the original shaded region is 25 sq cm</strong>.</span></p><img src='/assets/MOEMS/division-m/MOEMS---division-M---1998-1999---G-06-07-08---actual---001-Q05-003.svg' style='width:100px; height: auto;' class='mb-2' />"
+    }
+  ]
+}

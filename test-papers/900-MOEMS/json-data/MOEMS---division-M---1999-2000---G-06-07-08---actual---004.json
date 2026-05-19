@@ -1,0 +1,300 @@
+{
+  "paperTitle": "SET 12 OLYMPIAD 4",
+  "contestCode": "division-m",
+  "paperYear": 1999,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Work backwards to find the original number from a sequence of operations",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 3,
+      "tags": [
+        "algebra",
+        "inverse-operations",
+        "work-backwards"
+      ],
+      "skillCategoryCode": "CHAIN-REVERSE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Carol chooses a number. She multiplies it by 4, then adds 8, then divides by 4, and finally subtracts 8. Her end result is 4. What number did she choose?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "4a01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "10"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Work backwards.</em></span></p><p><span class='audio-enabled'>Represent the sequence as D →<sup>×4</sup> C →<sup>+8</sup> B →<sup>÷4</sup> A →<sup>−8</sup> 4. The end result is 4, so A = 12. Then B = 48, C = 40 and D = 10. <strong>Carol chose the number 10</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Use algebra.</em></span></p><p><span class='audio-enabled'>Represent the starting number as n.</span></p><p><span class='audio-enabled'>Carol multiplies n by 4 (result: 4n),</span></p><p><span class='audio-enabled'>then adds 8 (result: 4n + 8),</span></p><p><span class='audio-enabled'>then divides by 4 (result: n + 2), and</span></p><p><span class='audio-enabled'>finally subtracts 8 (result: n − 6).</span></p><p><span class='audio-enabled'>We are told that this result equals 4. That is, n − 6 = 4, so n = 10.</span></p><p><span class='audio-enabled'><strong>Carol chose the number 10</strong>.</span></p><p><span class='audio-enabled'><em>(Note: Algebraic solutions are shown as alternatives to more elemental approaches.)</em></span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the greatest odd factor of a number by eliminating factors of 2",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "tags": [
+        "factors",
+        "odd-numbers",
+        "divisibility"
+      ],
+      "skillCategoryCode": "MF-FACTORS-MEANING",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>What is the greatest odd factor of 4,664?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "4b01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "583"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Eliminate all factors of 2.</em></span></p><p><span class='audio-enabled'>Repeated division by 2 leads to 4664 = 2 × 2332 = 2 × 2 × 1166 = 2 × 2 × 2 × 583. Thus, the <strong>greatest odd factor of 4664 is 583</strong>.</span></p><p><span class='audio-enabled'><em>Follow-Ups: (1) List all odd factors of 4664 [11, 53, 583 − this reviews the test for divisibility by 11.] (2) List all odd factors of 3360. [1, 3, 5, 7, 15, 21, 35, 105] How do you know when you have found them all? [Use a factor table.]</em></span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find under which letter a number appears in a columnar arrangement",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "pattern",
+        "modular-arithmetic",
+        "number-arrangement"
+      ],
+      "skillCategoryCode": "DIVMOD-PATTERN-DIGIT",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Suppose all counting numbers are arranged in columns as shown at the right. Under what letter will the number 100 appear?</span></p><div class='scroller-h'><table class='tbl-blue-grid'><tr><td>A</td><td>B</td><td>C</td><td>D</td><td>E</td><td>F</td></tr><tr><td></td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td></tr><tr><td>10</td><td>9</td><td>8</td><td>7</td><td>6</td><td></td></tr><tr><td>11</td><td>12</td><td>13</td><td>14</td><td>15</td><td>16</td></tr><tr><td>22</td><td>21</td><td>20</td><td>19</td><td>18</td><td>17</td></tr><tr><td>23</td><td>24</td><td>25</td><td>26</td><td>27</td><td>28</td></tr><tr><td colspan='6'>... and so on</td></tr></table></div>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "4c01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "F"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Break up the table into 2 tables.</em></span></p><p><span class='audio-enabled'>Move the even-numbered rows into a second table, to the right of the original table, and reverse the columns in the second table. Each entry is now 12 less than the entry directly below it. Then 100 is in the same column as 88, 76, 64, and so on. The number at the top of the column is the remainder if 100 is divided by 12, namely 4. Since column F contains the number 4, <strong>the number 100 appears under the letter F</strong>.</span></p><div class='scroller-h'><table class='tbl-blue-grid'><tr><td>A</td><td>B</td><td>C</td><td>D</td><td>E</td><td>F</td><td></td><td>F</td><td>E</td><td>D</td><td>C</td><td>B</td><td>A</td></tr><tr><td></td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td></td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td></tr><tr><td>11</td><td>12</td><td>13</td><td>14</td><td>15</td><td>16</td><td></td><td>17</td><td>18</td><td>19</td><td>20</td><td>21</td><td>22</td></tr><tr><td>23</td><td>24</td><td>25</td><td>26</td><td>27</td><td>28</td><td></td><td>29</td><td>30</td><td>31</td><td>32</td><td>33</td><td>34</td></tr><tr><td>35</td><td>36</td><td>37</td><td>38</td><td>39</td><td>40</td><td></td><td>41</td><td>42</td><td>43</td><td>44</td><td>45</td><td>46</td></tr><tr><td colspan='13'>... and so on</td></tr></table></div><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Find a pattern in a column.</em></span></p><p><span class='audio-enabled'>Pick any column, say, the original column C. Reading down, the differences from one row to the next are consistent. In column C, they are 7, 5, 7, 5, 7, 5, ... Then column C contains 1, 8, 13, 20, 25, 32, 37, 44, 49, 56, 61, 68, 73, 80, 85, 92, and 97. Thus, the number 100 appears three columns to the right of column C, under the letter <strong>F</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find ABC given ABC − 3D8 = 269 and 3D8 is divisible by 9",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "divisibility",
+        "algebra",
+        "digit-substitution"
+      ],
+      "skillCategoryCode": "MF-DIVISIBILITY-RULES",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Both <em>ABC</em> and 3<em>D</em>8 are three-digit numbers such that <em>ABC</em> − 3<em>D</em>8 = 269. If 3<em>D</em>8 is divisible by 9, what number does <em>ABC</em> represent?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "4d01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "647"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Use the test of divisibility for 9 first.</em></span></p><p><span class='audio-enabled'>The number 3D8 is divisible by 9 so the sum of the digits, 11 + D, is divisible by 9. Then D = 7.</span></p><p><span class='audio-enabled'>Since ABC − 378 = 269, ABC = 378 + 269, which equals 647. <strong>Then ABC = 647</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the greatest number of intersection points for six chords in a circle",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": [
+        "geometry",
+        "combinatorics",
+        "chords",
+        "intersections"
+      ],
+      "skillCategoryCode": "SYSCOUNT-CONSTRAINT",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Any segment that joins two points of a circle is called a chord of that circle. For example, PQ is a chord of the circle shown. Suppose six different chords are drawn in a circle. What is the greatest number of points in which the chords can intersect with each other?</span></p><img src='/assets/MOEMS/division-m/MOEMS---division-M---1999-2000---G-06-07-08---actual---004-Q05-001.svg' style='width:100px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "4e01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "15"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Build up from simpler cases.</em></span></p><p><span class='audio-enabled'>Two chords can intersect in 1 point.</span></p><p><span class='audio-enabled'>A third chord can intersect the first two chords in 2 more points.</span></p><p><span class='audio-enabled'>A fourth chord can intersect the first three chords in 3 more points.</span></p><p><span class='audio-enabled'>A fifth chord can intersect the first four chords in 4 more points.</span></p><p><span class='audio-enabled'>A sixth chord can intersect the first five chords in 5 more points.</span></p><p><span class='audio-enabled'><strong>The greatest number of intersections is 1 + 2 + 3 + 4 + 5 = 15</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Use Combinatorics.</em></span></p><p><span class='audio-enabled'>Each of the six chords can intersect any of the 5 others. That would seem to indicate 30 intersections. However, chord #1 intersects chord #2 in the same point that chord #2 intersects chord #1. Thus, the greatest number of intersections is (6 × 5) ÷ 2 = <strong>15</strong>.</span></p><p><span class='audio-enabled'><em>Follow-Ups: (1) Upon entering a room, ten people shake hands with each other once. How many handshakes took place? [45] (2) Each of the 16 teams in a tournament plays every other team once. How many matches must be scheduled? [120] (3) Is there an easy way to calculate the maximum number of intersections if there are 100 chords? [(100 × 99) ÷ 2]</em></span></p>"
+    }
+  ]
+}

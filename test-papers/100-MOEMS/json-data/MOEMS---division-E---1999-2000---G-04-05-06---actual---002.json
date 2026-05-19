@@ -1,0 +1,154 @@
+{
+    "paperTitle": "Division E Olympiads – Set 5, Olympiad 2",
+    "contestCode": "division-e",
+    "paperYear": 1999,
+    "actualPaper": true,
+    "paperByConductingBody": true,
+    "questions": [
+        {
+            "scoringPolicy": {"points": 1, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Kristen's cat: multiply age by 4, divide by 12, get 5 – find cat's age",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 0,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 3,
+            "tags": ["work-backwards", "inverse-operations", "age", "word-problem"],
+            "skillCategoryCode": "WKBACK-WP-COMPLEX",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>Kristen has had her cat since it was a kitten. She said, &ldquo;If you multiply my cat&rsquo;s age by 4, and then divide by 12, you get 5. How old is my cat?&rdquo;</span></p>",
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+                    "answerKeys": [{"caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["2a01"], "allowedAnswers": [[["15"]]], "answerUnit": "years"}]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Combine operations.</em></span></p><p><span class='audio-enabled'>If you multiply by 4 and then divide by 12, that is equivalent to dividing by 3. If her cat&rsquo;s age is divided by 3, the result is 5, so <strong>her cat&rsquo;s age is 15.</strong></span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Work backwards.</em></span></p><p><span class='audio-enabled'>A number divided by 12 is 5, so the number is 60. Then her cat&rsquo;s age multiplied by 4 is 60, so <strong>her cat&rsquo;s age is 15.</strong></span></p>"
+        },
+        {
+            "scoringPolicy": {"points": 2, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Amy has 5 coins totaling $1.90; after losing one, has 7 times brother's money – which coin lost?",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 4,
+            "tags": ["coins", "divisibility", "money", "word-problem", "trial-and-error"],
+            "skillCategoryCode": "EXCESS-MONEY",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>Amy had a nickel, a dime, a quarter, a half-dollar, and a silver dollar. After she lost one coin, she had exactly seven times as much money as her brother had. Which coin did she lose?</span></p>",
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+                    "answerKeys": [{"caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["2b01"], "allowedAnswers": [[["the half-dollar", "half-dollar", "50 cent", "50¢"]]]}]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Remove each coin, one at a time and check for divisibility by 7.</em></span></p><p><span class='audio-enabled'>The total value of all the coins is $1.90. One coin can be removed in 5 different ways:</span></p><div class='scroller-h'><table class='number-tbl'><tr><th>Coin removed</th><td>nickel</td><td>dime</td><td>quarter</td><td><strong>half-dollar</strong></td><td>dollar</td></tr><tr><th>Sum of remaining coins</th><td>$1.85</td><td>$1.80</td><td>$1.65</td><td><strong>$1.40</strong></td><td>$0.90</td></tr></table></div><p><span class='audio-enabled'>Only $1.40 is divisible by 7. <strong>Amy lost the half-dollar.</strong></span></p>"
+        },
+        {
+            "scoringPolicy": {"points": 3, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Four-digit number: thousands+hundreds=3, tens=4×hundreds, ones=thousands+7, all digits different",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 2,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 5,
+            "tags": ["digit-constraints", "four-digit", "logical-deduction", "word-problem"],
+            "skillCategoryCode": "CRYPT-ALPHA-ADD",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>In a four-digit number, the sum of the thousands and hundreds digits is 3. The tens digit is 4 times the hundreds digit. The ones digit is seven more than the thousands digit. No two digits are equal. What is the four-digit number?</span></p>",
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+                    "answerKeys": [{"caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["2c01"], "allowedAnswers": [[["2149"]]]}]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Proceed one sentence at a time.</em></span></p><p><span class='audio-enabled'>(1) The number is 12_ _ or 21_ _ or 30_ _.</span></p><p><span class='audio-enabled'>(2) The number is 128_ or 214_ or 300_. Reject 300_ (2 equal digits).</span></p><p><span class='audio-enabled'>(3) The number is 1288 or 2149. Reject 1288 (2 equal digits).</span></p><p><span class='audio-enabled'><strong>The number is 2149.</strong></span></p>"
+        },
+        {
+            "scoringPolicy": {"points": 4, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Square paper folded in half forms rectangle with perimeter 24 cm – find area of original square",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 5,
+            "tags": ["area", "square", "folding", "perimeter", "rectangle"],
+            "skillCategoryCode": "TWOQ-SUM-DIFF",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>A square piece of paper is folded in half to form a rectangle. This rectangle has a perimeter of 24 cm. Find the area of the original square, in sq cm.</span></p>",
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+                    "answerKeys": [{"caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["2d01"], "allowedAnswers": [[["64"]]], "answerUnit": "sq cm"}]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Compare the width to the length of the rectangle.</em></span></p><p><span class='audio-enabled'>The length of the rectangle is also the length of one side of the square (&ldquo;side&rdquo;). The width of the rectangle (&ldquo;<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/2\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math> side&rdquo;) is half the length of one side of the square. Therefore the perimeter of the rectangle (given as 24 cm) is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/2\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math> + 1 + <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/2\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math> + 1 = 3 times the length of one side of the square (&ldquo;3 &times; side&rdquo;). Then the length of one side of the square is 24 &divide; 3 = 8 cm, and <strong>the area of the square is 64 sq cm.</strong></span></p>"
+        },
+        {
+            "scoringPolicy": {"points": 5, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Boston to NYC 295 mi; car A starts 1:00PM at 50mph, car B starts 1:30PM at 40mph toward each other – when do they pass?",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 2,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 6,
+            "tags": ["speed", "distance", "meet", "two-cars", "word-problem", "time"],
+            "skillCategoryCode": "SPEED-MEET",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>Boston is 295 miles from New York City along a certain route. A car starts from Boston at 1:00 PM and travels along this route toward New York at a steady rate of 50 mph. Another car starts from New York at 1:30 PM and travels along this route toward Boston at a steady rate of 40 mph. At what time do the cars pass each other?</span></p>",
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+                    "answerKeys": [{"caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["2e01"], "allowedAnswers": [[["4:30 PM", "4:30"]]]}]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'>From 1:00 to 1:30, the car from Boston travels 25 miles. There are 270 miles left for the two cars to travel. From 1:30 until they pass each other, the car from Boston travels 50 miles each hour while the car from New York travels 40 miles each hour. Together they travel a total of 90 miles toward each other each hour. Thus, to travel 270 miles they need 3 hours starting at 1:30.</span></p><p><span class='audio-enabled'><strong>The cars pass each other at 4:30.</strong></span></p>"
+        }
+    ]
+}

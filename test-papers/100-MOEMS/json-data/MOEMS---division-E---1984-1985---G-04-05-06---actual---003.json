@@ -1,0 +1,306 @@
+{
+  "paperTitle": "Olympiad 28",
+  "contestCode": "division-e",
+  "paperYear": 1984,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Maximize A×B/(A-B) where A and B are different numbers from 1 to 40",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 3,
+      "isQuestionCopyrighted": true,
+      "tags": [
+        "optimization",
+        "fractions",
+        "algebra"
+      ],
+      "skillCategoryCode": "TWOQ-OPTIMIZATION",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A and B are two different numbers selected from the first forty counting numbers, 1 through 40 inclusive.</span></p><p><span class='audio-enabled'>What is the largest value that <span style='font-style:italic;'>A × B / (A − B)</span> can have?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "28a01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "1560"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>To maximize A × B / (A − B), minimize the denominator (set A − B = 1) and maximize the numerator.</span></p><p><span class='audio-enabled'>With A = 40 and B = 39: (40 × 39) / (40 − 39) = 1560 / 1 = <span class='em-answer'>1,560</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find how many hours until a clock losing 1 minute per hour will show the correct time again",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "isQuestionCopyrighted": true,
+      "tags": [
+        "clock",
+        "time",
+        "modular-arithmetic"
+      ],
+      "skillCategoryCode": "CLOCK-CHIME-TOTAL",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A twelve-hour clock loses 1 minute every hour. Suppose it shows the correct time now. What is the least number of hours from now when it will again show the correct time?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "28a02"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "720",
+                    "720 hours"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>The slow clock must lose the equivalent of 12 hours = 720 minutes before it will again show the correct time.</span></p><p><span class='audio-enabled'>Since it loses 1 minute every hour, it will take <span class='em-answer'>720 hours</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the smallest counting number divisible by both 3 and 5 that leaves remainder 4 when divided by 7",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "tags": [
+        "divisibility",
+        "remainder",
+        "CRT"
+      ],
+      "skillCategoryCode": "DIVMOD-CRT-SAME-R",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A certain counting number is divisible by 3 and also by 5. When the number is divided by 7, the remainder is 4. What is the smallest number that satisfies these conditions?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "28a03"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "60"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Divisible by 3 and 5 means divisible by 15. Multiples of 15: 15, 30, 45, 60, 75, ...</span></p><p><span class='audio-enabled'>Check remainder when divided by 7: 15÷7 rem 1, 30÷7 rem 2, 45÷7 rem 3, 60÷7 rem 4. ✓</span></p><p><span class='audio-enabled'>The smallest number is <span class='em-answer'>60</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find how many cubes in a painted 3-layer figure have exactly 3 red faces",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "tags": [
+        "painted-cube",
+        "3d-counting",
+        "spatial-reasoning"
+      ],
+      "skillCategoryCode": "VIS3D-IDENTIFY-NET",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The figure shown consists of 3 layers of cubes with no gaps. Suppose the complete exterior of the figure (including the bottom) is painted red and then separated into individual cubes. How many of these cubes have exactly 3 red faces?</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---1984-1985---G-04-05-06---actual---003-Q04-001.svg' style='width:200px; height:auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "28a04"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "16"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>The top face of each cube that has exactly 3 red faces is marked with a star. Counting the stars: there are <span class='em-answer'>16</span> cubes with exactly 3 red faces.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find how many minutes it takes Alice (1 hr) and Betty (½ hr) to do a job together",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "isQuestionCopyrighted": true,
+      "tags": [
+        "work-rate",
+        "fractions",
+        "algebra"
+      ],
+      "skillCategoryCode": "BAR-WORK-RATE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Alice needs 1 hour to do a certain job. Betty, her older sister, can do the same job in 1/2 hour. How many minutes will it take them to do the job if they work together at the given rates?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "28a05"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "20",
+                    "20 minutes"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>In 1 minute: Alice does 1/60 of the job, Betty does 1/30 of the job.</span></p><p><span class='audio-enabled'>Together: 1/60 + 1/30 = 1/60 + 2/60 = 3/60 = 1/20 of the job per minute.</span></p><p><span class='audio-enabled'>The entire job takes <span class='em-answer'>20 minutes</span>.</span></p>"
+    }
+  ]
+}

@@ -1,0 +1,266 @@
+{
+    "paperTitle": "Division E Olympiads – Set 1, Olympiad 3",
+    "contestCode": "division-e",
+    "paperYear": 1995,
+    "actualPaper": true,
+    "paperByConductingBody": true,
+    "questions": [
+        {
+            "scoringPolicy": {
+                "points": 1,
+                "negativePoints": 0,
+                "unansweredPenalty": 0,
+                "allowPartialScoring": 0
+            },
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "12-hour clock shows 10:45 – find the time 100 hours later",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 0,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 4,
+            "tags": [
+                "clock",
+                "modular-arithmetic",
+                "time",
+                "12-hour"
+            ],
+            "skillCategoryCode": "DIVMOD-CALENDAR",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>Suppose a standard twelve-hour clock now shows a time of 10:45. What time will the clock show 100 hours from now?</span></p>",
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": [
+                        {
+                            "caseSensitive": false,
+                            "ignoreSpaces": true,
+                            "answerCodes": ["3a01"],
+                            "allowedAnswers": [[["2:45"]]]
+                        }
+                    ]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Consider the time every 12 hours from now.</em></span></p><p><span class='audio-enabled'>At the end of 96 hours (8 groups of 12 hours each), the clock will still show 10:45, with 4 hours left over from the original 100 hours. <strong>4 hours after 10:45 is 2:45.</strong></span></p>"
+        },
+        {
+            "scoringPolicy": {
+                "points": 2,
+                "negativePoints": 0,
+                "unansweredPenalty": 0,
+                "allowPartialScoring": 0
+            },
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Count the total number of cubes in a staircase tower with hidden cubes",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 5,
+            "tags": [
+                "3D-visualization",
+                "cube-counting",
+                "spatial-reasoning",
+                "hidden-cubes"
+            ],
+            "skillCategoryCode": "VIS3D-CUBE-COUNT",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>The tower shown at the right is made by placing congruent cubes on top of each other with no gaps. Not all cubes are visible. How many cubes does the tower contain?</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---1995-1996---G-04-05-06---actual---003-Q02-001.svg' style='width:160px; height: auto;' class='mb-2' />",
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": [
+                        {
+                            "caseSensitive": false,
+                            "ignoreSpaces": true,
+                            "answerCodes": ["3b01"],
+                            "allowedAnswers": [[["23"]]]
+                        }
+                    ]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Count vertical stacks and add.</em></span></p><p><span class='audio-enabled'>4 columns of 1 each = 4</span></p><p><span class='audio-enabled'>2 columns of 2 each = 4</span></p><p><span class='audio-enabled'>2 columns of 3 each = 6</span></p><p><span class='audio-enabled'>1 column of 4 = 4</span></p><p><span class='audio-enabled'>1 column of 5 = 5</span></p><p><span class='audio-enabled'><strong>The tower contains 23 cubes.</strong></span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---1995-1996---G-04-05-06---actual---003-Q02-EXPLANATION-001.svg' style='width:160px; height: auto;' class='mb-2' /><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Count horizontally from the top and add.</em></span></p><p><span class='audio-enabled'>Top layer: 1</span></p><p><span class='audio-enabled'>Second layer: 2</span></p><p><span class='audio-enabled'>Third layer: 4</span></p><p><span class='audio-enabled'>Fourth layer: 6</span></p><p><span class='audio-enabled'>Bottom layer: 10</span></p><p><span class='audio-enabled'><strong>The tower contains 23 cubes.</strong></span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---1995-1996---G-04-05-06---actual---003-Q02-EXPLANATION-002.svg' style='width:160px; height: auto;' class='mb-2' />"
+        },
+        {
+            "scoringPolicy": {
+                "points": 3,
+                "negativePoints": 0,
+                "unansweredPenalty": 0,
+                "allowPartialScoring": 0
+            },
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Panthers team wins exactly half its games – find N remaining games needed",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 4,
+            "tags": [
+                "fractions",
+                "ratio",
+                "wins-losses",
+                "word-problem",
+                "algebra"
+            ],
+            "skillCategoryCode": "TWOQ-RATIO",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>The Panthers team won exactly 2 of its first 9 games. By winning all its remaining <em>N</em> games, the Panthers ended with victories in exactly half of the games it played. What number does <em>N</em> represent?</span></p>",
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": [
+                        {
+                            "caseSensitive": false,
+                            "ignoreSpaces": true,
+                            "answerCodes": ["3c01"],
+                            "allowedAnswers": [[["5"]]]
+                        }
+                    ]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Consider the number of games the Panthers have lost.</em></span></p><p><span class='audio-enabled'>The team played 9 games, winning 2 and losing 7. To win exactly half of its games, it must have won a total of 7 games. <strong>The number <em>N</em> represents 5, the number of remaining games.</strong></span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Make a table.</em></span></p><div class='scroller-h'><table class='number-tbl'><tr><td><em>N</em></td><td>0</td><td>1</td><td>2</td><td>3</td><td>4</td><td><strong>5</strong></td></tr><tr><td>Games won</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td><strong>7</strong></td></tr><tr><td>Games played</td><td>9</td><td>10</td><td>11</td><td>12</td><td>13</td><td><strong>14 = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/2\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math></strong></td></tr></table></div><p><span class='audio-enabled'><em>N</em> represents <strong>5</strong>.</span></p>"
+        },
+        {
+            "scoringPolicy": {
+                "points": 4,
+                "negativePoints": 0,
+                "unansweredPenalty": 0,
+                "allowPartialScoring": 0
+            },
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Find the least number of students: remainder 1 when grouped by 4, remainder 2 when grouped by 5",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 2,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 6,
+            "tags": [
+                "remainder",
+                "LCM",
+                "Chinese-remainder",
+                "least-number",
+                "word-problem"
+            ],
+            "skillCategoryCode": "DIVMOD-SMALLEST-R",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>If Mrs. Murphy separates her class into groups of 4 students each, 1 student is left over. If she separates her class into groups of 5 students each, 2 students are left over. What is the least number of students the class could have?</span></p>",
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": [
+                        {
+                            "caseSensitive": false,
+                            "ignoreSpaces": true,
+                            "answerCodes": ["3d01"],
+                            "allowedAnswers": [[["17"]]]
+                        }
+                    ]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Consider the common multiples of 4 and 5.</em></span></p><p><span class='audio-enabled'>If we had 3 students more, there would be no students left over for groups of 4 or for groups of 5. The positive multiples of 4 and 5 are 20, 40, 60, etc. If we now subtract the three students we added earlier, our possible answers will be 17, 37, 57, etc. <strong>Then, the least number of students the class could have is 17.</strong></span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Use the given conditions to consider only possible numbers.</em></span></p><p><span class='audio-enabled'>Since, after division by 5, the remainder is 2, the units digit is either 2 or 7. Since after division by 4, the remainder is 1, the units digit is odd, making the units digit 7. Divide 7, 17, 27, &hellip; by 4. There are at least <strong>17 students</strong> in the class.</span></p>"
+        },
+        {
+            "scoringPolicy": {
+                "points": 5,
+                "negativePoints": 0,
+                "unansweredPenalty": 0,
+                "allowPartialScoring": 0
+            },
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "If 16 is added to one-third of a number, the result is three times the number – find the number",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 5,
+            "tags": [
+                "algebra",
+                "fractions",
+                "word-problem",
+                "linear-equation"
+            ],
+            "skillCategoryCode": "WKBACK-WP-COMPLEX",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>If 16 is added to one-third of a number, the result is three times the number. What is the number?</span></p>",
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": [
+                        {
+                            "caseSensitive": false,
+                            "ignoreSpaces": true,
+                            "answerCodes": ["3e01"],
+                            "allowedAnswers": [[["6"]]]
+                        }
+                    ]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Represent visually.</em></span></p><p><span class='audio-enabled'>Let each &square; = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/3\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>3</mn></mfrac></mstyle></math> of the number, so that 3 boxes = the number. Then:</span></p><p><span class='audio-enabled'>&square; + 16 = &square;&square;&square;</span></p><p><span class='audio-enabled'>16 = &square;&square;</span></p><p><span class='audio-enabled'>Since 2 boxes represent 16, one box represents 2.</span></p><p><span class='audio-enabled'>Since 3 boxes represent the number itself, <strong>the number is 6.</strong></span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Reasoning.</em></span></p><p><span class='audio-enabled'>If we add <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/3\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>3</mn></mfrac></mstyle></math> of a number to 16, we get the number three times. Therefore, 16 alone must equal <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"2 2/3\"><mstyle displaystyle=\"true\"><mn>2</mn><mfrac><mn>2</mn><mn>3</mn></mfrac></mstyle></math> times the number. This is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"8/3\"><mstyle displaystyle=\"true\"><mfrac><mn>8</mn><mn>3</mn></mfrac></mstyle></math> of the number. If <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"8/3\"><mstyle displaystyle=\"true\"><mfrac><mn>8</mn><mn>3</mn></mfrac></mstyle></math> of the number is 16, then <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/3\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>3</mn></mfrac></mstyle></math> of the number is 2 and <strong>the number is 6</strong>.</span></p>"
+        }
+    ]
+}

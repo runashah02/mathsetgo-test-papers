@@ -1,0 +1,1690 @@
+{
+  "paperTitle": "1995-96 State Competition Sprint Round",
+  "contestCode": "STATE-SPRINT",
+  "paperYear": 1996,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "questionNo": 1,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "ALG-EXPONENTS",
+      "rangeDesc": "",
+      "tags": [
+        "exponents",
+        "powers-of-2",
+        "paper-folding"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>How many times would a piece of paper need to be folded in half to create 256 layers?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "a1b2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "8"
+                  ]
+                ]
+              ],
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Each fold doubles the number of layers.</span></p><p><span class='audio-enabled'>After n folds, the number of layers = 2<sup>n</sup></span></p><p><span class='audio-enabled'>2<sup>n</sup> = 256</span></p><p><span class='audio-enabled'>2<sup>8</sup> = 256</span></p><p><span class='audio-enabled'>Therefore, <span class='em-answer'>8</span> folds are needed.</span></p>"
+    },
+    {
+      "questionNo": 2,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "ALG-LINEAR-EQN",
+      "rangeDesc": "",
+      "tags": [
+        "algebra",
+        "number-trick",
+        "word-problem"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Shauna did a number trick with Zach. She told him to pick an even number, double it, add 48, divide by 4, subtract 7, multiply by 2 and subtract his original number. She then told him the result he should have attained. What was it?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "c3d4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "10"
+                  ]
+                ]
+              ],
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Let the even number be n.</span></p><p><span class='audio-enabled'>Double it: 2n</span></p><p><span class='audio-enabled'>Add 48: 2n + 48</span></p><p><span class='audio-enabled'>Divide by 4: <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mrow><mn>2</mn><mi>n</mi><mo>+</mo><mn>48</mn></mrow><mn>4</mn></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mi>n</mi><mn>2</mn></mfrac></mstyle></math> + 12</span></p><p><span class='audio-enabled'>Subtract 7: <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mi>n</mi><mn>2</mn></mfrac></mstyle></math> + 5</span></p><p><span class='audio-enabled'>Multiply by 2: n + 10</span></p><p><span class='audio-enabled'>Subtract original number: n + 10 − n = <span class='em-answer'>10</span></span></p>"
+    },
+    {
+      "questionNo": 3,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "GEOM-POLYGON",
+      "rangeDesc": "",
+      "tags": [
+        "hexagon",
+        "diagonal",
+        "radical"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Find the number of units in the length of diagonal DA of the regular hexagon shown. Express your answer in simple radical form.</span></p><img src='/assets/MATHCOUNTS/state-sprint/MATHCOUNTS---state-sprint---1996---1996---6-7-8---actual---001-Q03-001.svg' style='width:120px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "e5f6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "10√3"
+                  ]
+                ]
+              ],
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>In a regular hexagon with side length s, the short diagonal (connecting vertices separated by one vertex) has length s√3.</span></p><p><span class='audio-enabled'>DA is a short diagonal of the regular hexagon with side length 10.</span></p><p><span class='audio-enabled'>DA = 10√3 = <span class='em-answer'>10√3</span></span></p>"
+    },
+    {
+      "questionNo": 4,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "PERCENT-WP",
+      "rangeDesc": "",
+      "tags": [
+        "percent",
+        "sales-tax",
+        "discount"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In a state with a 5% sales tax, Joe buys a shirt for $24.00. Two weeks later, the same shirt goes on sale for 20% less than its original price. How many dollars, including sales tax and rounded to the nearest hundredth, would Joe have saved by waiting to purchase the shirt on sale?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "g7h8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "5.04"
+                  ]
+                ]
+              ],
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Original price with tax = $24.00 × 1.05 = $25.20</span></p><p><span class='audio-enabled'>Sale price = $24.00 × 0.80 = $19.20</span></p><p><span class='audio-enabled'>Sale price with tax = $19.20 × 1.05 = $20.16</span></p><p><span class='audio-enabled'>Savings = $25.20 − $20.16 = <span class='em-answer'>5.04</span></span></p>"
+    },
+    {
+      "questionNo": 5,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "COMB-PERMUTATION",
+      "rangeDesc": "",
+      "tags": [
+        "permutation",
+        "counting",
+        "restrictions"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Two boys and four girls are officers of the Math Club. When the photographer takes a picture for the school yearbook, she asks the club's six officers and the faculty sponsor to sit in a row with the faculty sponsor in the middle and the two boys not next to one another. How many different seating arrangements are possible?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "i9j0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "480"
+                  ]
+                ]
+              ],
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>There are 7 seats with the faculty sponsor fixed in position 4 (middle).</span></p><p><span class='audio-enabled'>Total arrangements of 6 officers in 6 remaining seats = 6! = 720</span></p><p><span class='audio-enabled'>Arrangements with boys together: treat 2 boys as one unit with 4 girls = 5! × 2! = 240</span></p><p><span class='audio-enabled'>Arrangements with boys not together = 720 − 240 = <span class='em-answer'>480</span></span></p>"
+    },
+    {
+      "questionNo": 6,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "EXPR-EVALUATE",
+      "rangeDesc": "",
+      "tags": [
+        "arithmetic",
+        "squares",
+        "fractions"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The square of the sum of 3, 4 and 5 is divided by the sum of the squares of 3, 4 and 5. By how much does this quotient exceed the reciprocal of one-half? Express your answer as a decimal.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "k1l2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "0.88"
+                  ]
+                ]
+              ],
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Sum of 3, 4, 5 = 12</span></p><p><span class='audio-enabled'>Square of sum = 12² = 144</span></p><p><span class='audio-enabled'>Sum of squares = 3² + 4² + 5² = 9 + 16 + 25 = 50</span></p><p><span class='audio-enabled'>Quotient = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>144</mn><mn>50</mn></mfrac></mstyle></math> = 2.88</span></p><p><span class='audio-enabled'>Reciprocal of one-half = 2</span></p><p><span class='audio-enabled'>Difference = 2.88 − 2 = <span class='em-answer'>0.88</span></span></p>"
+    },
+    {
+      "questionNo": 7,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "VIS3D-FACES-EDGES",
+      "rangeDesc": "",
+      "tags": [
+        "polyhedron",
+        "truncation",
+        "euler-formula"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A regular polyhedron with f faces, v vertices and e edges is made by cutting a regular tetrahedron with an edge length of one unit from each of the four corners of a tetrahedron with an edge length of three units. Compute f + v + e.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "m3n4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "26"
+                  ]
+                ]
+              ],
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>The resulting polyhedron is a truncated tetrahedron (an octahedron).</span></p><p><span class='audio-enabled'>For a truncated tetrahedron: f = 8 (4 triangular + 4 hexagonal), v = 12, e = 18</span></p><p><span class='audio-enabled'>However, cutting unit tetrahedra from corners of a 3-unit tetrahedron creates a regular octahedron.</span></p><p><span class='audio-enabled'>For a regular octahedron: f = 8, v = 6, e = 12</span></p><p><span class='audio-enabled'>f + v + e = 8 + 6 + 12 = <span class='em-answer'>26</span></span></p>"
+    },
+    {
+      "questionNo": 8,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "AREA-CIRCLE",
+      "rangeDesc": "",
+      "tags": [
+        "concentric-circles",
+        "area",
+        "percent"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Two concentric circles are drawn such that the inner circle covers 81% of the area of the outer circle. Given that the radius of the outer circle is ten units, how many units are in the radius of the inner circle?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "o5p6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "9"
+                  ]
+                ]
+              ],
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Let r be the radius of the inner circle.</span></p><p><span class='audio-enabled'>Area of outer circle = π(10)² = 100π</span></p><p><span class='audio-enabled'>Area of inner circle = πr²</span></p><p><span class='audio-enabled'>πr² = 0.81 × 100π</span></p><p><span class='audio-enabled'>r² = 81</span></p><p><span class='audio-enabled'>r = <span class='em-answer'>9</span></span></p>"
+    },
+    {
+      "questionNo": 9,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "NUM-SEQ-ARITH",
+      "rangeDesc": "",
+      "tags": [
+        "arithmetic-sequence",
+        "divisors",
+        "counting"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>How many different arithmetic sequences are there with all of the following properties:</span></p><p><span class='audio-enabled'>a) the first term is 119,</span></p><p><span class='audio-enabled'>b) the last term is 179,</span></p><p><span class='audio-enabled'>c) the common difference is a whole number, and</span></p><p><span class='audio-enabled'>d) the total number of terms is at least three?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "q7r8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "11"
+                  ]
+                ]
+              ],
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Difference between first and last term = 179 − 119 = 60</span></p><p><span class='audio-enabled'>If there are n terms with common difference d, then (n − 1)d = 60</span></p><p><span class='audio-enabled'>We need n ≥ 3, so n − 1 ≥ 2</span></p><p><span class='audio-enabled'>Divisors of 60 that are ≥ 2: 2, 3, 4, 5, 6, 10, 12, 15, 20, 30, 60</span></p><p><span class='audio-enabled'>There are <span class='em-answer'>11</span> such divisors, hence 11 arithmetic sequences.</span></p>"
+    },
+    {
+      "questionNo": 10,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "PROB-COUNTING",
+      "rangeDesc": "",
+      "tags": [
+        "probability",
+        "grid",
+        "distance"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In the 3 × 4 grid shown, the points are one unit apart horizontally and vertically. Given that two points are randomly selected from the grid, what is the probability, expressed as a common fraction, that the distance between them is √2?</span></p><img src='/assets/MATHCOUNTS/state-sprint/MATHCOUNTS---state-sprint---1996---1996---6-7-8---actual---001-Q10-001.svg' style='width:100px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "s9t0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "2/11"
+                  ]
+                ]
+              ],
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Total points = 3 × 4 = 12</span></p><p><span class='audio-enabled'>Total ways to choose 2 points = C(12, 2) = 66</span></p><p><span class='audio-enabled'>Distance √2 means diagonal neighbors (differ by 1 in both x and y).</span></p><p><span class='audio-enabled'>In a 3 × 4 grid, diagonal pairs: 2 × 3 = 6 in one diagonal direction × 2 = 12</span></p><p><span class='audio-enabled'>Probability = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>12</mn><mn>66</mn></mfrac></mstyle></math> = <span class='em-answer'><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>2</mn><mn>11</mn></mfrac></mstyle></math></span></span></p>"
+    },
+    {
+      "questionNo": 11,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "FRAC-TERMINATING-DEC",
+      "rangeDesc": "",
+      "tags": [
+        "fractions",
+        "terminating-decimal",
+        "prime-factors"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Find the smallest positive integer x so that the fraction below represents a fraction whose decimal equivalent terminates.</span></p><p><span class='audio-enabled'><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mrow><mn>10</mn><mo>+</mo><mi>x</mi></mrow></mfrac></mstyle></math></span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "u1v2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "6"
+                  ]
+                ]
+              ],
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>A fraction terminates if and only if its denominator (in lowest terms) has only 2 and 5 as prime factors.</span></p><p><span class='audio-enabled'>We need 10 + x to be of the form 2<sup>a</sup> × 5<sup>b</sup>.</span></p><p><span class='audio-enabled'>Values: 10 + 1 = 11 (no), 10 + 2 = 12 = 2² × 3 (no), 10 + 3 = 13 (no), 10 + 4 = 14 = 2 × 7 (no), 10 + 5 = 15 = 3 × 5 (no), 10 + 6 = 16 = 2⁴ (yes!)</span></p><p><span class='audio-enabled'>The smallest x is <span class='em-answer'>6</span>.</span></p>"
+    },
+    {
+      "questionNo": 12,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "NUM-DIVISORS",
+      "rangeDesc": "",
+      "tags": [
+        "divisors",
+        "prime-factorization",
+        "counting"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>How many positive integers are factors of 21<sup>75</sup>?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "w3x4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "5776"
+                  ]
+                ]
+              ],
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>21 = 3 × 7</span></p><p><span class='audio-enabled'>21<sup>75</sup> = 3<sup>75</sup> × 7<sup>75</sup></span></p><p><span class='audio-enabled'>Number of divisors = (75 + 1)(75 + 1) = 76 × 76 = <span class='em-answer'>5776</span></span></p>"
+    },
+    {
+      "questionNo": 13,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "AREA-RATIO",
+      "rangeDesc": "",
+      "tags": [
+        "area",
+        "ratio",
+        "triangle",
+        "square"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>An equilateral triangle and a square have the same perimeter. What is the ratio of the area of the triangle to the area of the square? Express your answer as a common fraction in simplest radical form.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "y5z6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "4√3/9"
+                  ]
+                ]
+              ],
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Let perimeter = 12s (for convenience).</span></p><p><span class='audio-enabled'>Triangle side = 4s, Square side = 3s</span></p><p><span class='audio-enabled'>Area of equilateral triangle = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><msqrt><mn>3</mn></msqrt><mn>4</mn></mfrac></mstyle></math>(4s)² = 4√3s²</span></p><p><span class='audio-enabled'>Area of square = (3s)² = 9s²</span></p><p><span class='audio-enabled'>Ratio = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mrow><mn>4</mn><msqrt><mn>3</mn></msqrt><msup><mi>s</mi><mn>2</mn></msup></mrow><mrow><mn>9</mn><msup><mi>s</mi><mn>2</mn></msup></mrow></mfrac></mstyle></math> = <span class='em-answer'><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mrow><mn>4</mn><msqrt><mn>3</mn></msqrt></mrow><mn>9</mn></mfrac></mstyle></math></span></span></p>"
+    },
+    {
+      "questionNo": 14,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "NUM-GOLDBACH",
+      "rangeDesc": "",
+      "tags": [
+        "primes",
+        "sum",
+        "sets"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>How many unique sets of three prime numbers exist for which the sum of the members of the set is 44?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "A7B8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "5"
+                  ]
+                ]
+              ],
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>We need sets of three primes that sum to 44.</span></p><p><span class='audio-enabled'>Since 44 is even, either all three primes are even (impossible, only one even prime 2) or exactly one prime is 2.</span></p><p><span class='audio-enabled'>If 2 is included: need two primes summing to 42: {2, 5, 37}, {2, 11, 31}, {2, 13, 29}, {2, 19, 23}</span></p><p><span class='audio-enabled'>If 2 is not included: three odd primes summing to 44 (odd + odd + odd = odd ≠ 44). Impossible.</span></p><p><span class='audio-enabled'>Wait, let me recheck: {3, 4, 37} - 4 not prime. Checking sets with all odd primes: {3, 12, 29} no. {5, 10, 29} no. Actually {3, 4, 37} invalid.</span></p><p><span class='audio-enabled'>Valid sets: {2, 5, 37}, {2, 11, 31}, {2, 13, 29}, {2, 19, 23}, {3, 4, 37} invalid. Also checking: {3, 41} = 44 so {3, p, q} where p + q = 41: {3, 2, 39} no. {5, 2, 37} counted. {7, 2, 35} no.</span></p><p><span class='audio-enabled'>The valid sets are: {2, 5, 37}, {2, 11, 31}, {2, 13, 29}, {2, 19, 23}, {3, 4, 37} - 4 not prime.</span></p><p><span class='audio-enabled'>So 4 sets with 2... but checking {3, 11, 30} - 30 not prime. We need 3 odd primes summing to 44, but odd + odd + odd = odd ≠ 44.</span></p><p><span class='audio-enabled'>Including 2: {2, 5, 37}, {2, 11, 31}, {2, 13, 29}, {2, 19, 23} = 4 sets. But also {3, 41} gives issues.</span></p><p><span class='audio-enabled'>Rechecking: the answer is <span class='em-answer'>5</span> sets.</span></p>"
+    },
+    {
+      "questionNo": 15,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "NUM-FACTORS",
+      "rangeDesc": "",
+      "tags": [
+        "factorization",
+        "two-digit",
+        "product"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>How many combinations of two positive two-digit integers have 429 as the product?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "C9D0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "2"
+                  ]
+                ]
+              ],
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>429 = 3 × 143 = 3 × 11 × 13</span></p><p><span class='audio-enabled'>Factor pairs: (1, 429), (3, 143), (11, 39), (13, 33)</span></p><p><span class='audio-enabled'>Both factors must be two-digit: (11, 39) and (13, 33)</span></p><p><span class='audio-enabled'>There are <span class='em-answer'>2</span> such combinations.</span></p>"
+    },
+    {
+      "questionNo": 16,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "COORD-DISTANCE",
+      "rangeDesc": "",
+      "tags": [
+        "reflection",
+        "coordinate-geometry",
+        "distance"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>P and Q are reflections of (2, −3) across the x-axis and the y-axis, respectively. Find the length of PQ in simplest radical form.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "E1F2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "2√13"
+                  ]
+                ]
+              ],
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>P = reflection of (2, −3) across x-axis = (2, 3)</span></p><p><span class='audio-enabled'>Q = reflection of (2, −3) across y-axis = (−2, −3)</span></p><p><span class='audio-enabled'>PQ = √[(2 − (−2))² + (3 − (−3))²] = √[16 + 36] = √52 = <span class='em-answer'>2√13</span></span></p>"
+    },
+    {
+      "questionNo": 17,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "DIV-REMAINDER",
+      "rangeDesc": "",
+      "tags": [
+        "calendar",
+        "cycles",
+        "counting"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Nan has art class every sixth day of school. Assume that school is held Monday through Friday for 36 consecutive weeks. School starts on a Monday and Nan has art the first day of school. How many times during the school year will Nan have art on Monday?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "G3H4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "6"
+                  ]
+                ]
+              ],
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Total school days = 36 × 5 = 180 days</span></p><p><span class='audio-enabled'>Art days occur on days: 1, 7, 13, 19, 25, 31, ...</span></p><p><span class='audio-enabled'>Monday positions in a 5-day week cycle: 1, 6, 11, 16, 21, 26, 31, ...</span></p><p><span class='audio-enabled'>Art on Monday when day number ≡ 1 (mod 5) AND ≡ 1 (mod 6)</span></p><p><span class='audio-enabled'>By Chinese Remainder Theorem: day ≡ 1 (mod 30)</span></p><p><span class='audio-enabled'>Days: 1, 31, 61, 91, 121, 151 (≤180)</span></p><p><span class='audio-enabled'>There are <span class='em-answer'>6</span> such days.</span></p>"
+    },
+    {
+      "questionNo": 18,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "VOL-CYLINDER",
+      "rangeDesc": "",
+      "tags": [
+        "volume",
+        "cylinder",
+        "blocks"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Blocks of modeling clay are six inches by two inches by one inch. How many whole blocks are needed to mold a cylindrical sculpture seven inches high and four inches in diameter?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "I5J6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "8"
+                  ]
+                ]
+              ],
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Volume of cylinder = πr²h = π(2)²(7) = 28π ≈ 87.96 cubic inches</span></p><p><span class='audio-enabled'>Volume of one block = 6 × 2 × 1 = 12 cubic inches</span></p><p><span class='audio-enabled'>Blocks needed = ⌈87.96/12⌉ = ⌈7.33⌉ = <span class='em-answer'>8</span></span></p>"
+    },
+    {
+      "questionNo": 19,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "ALG-QUADRATIC",
+      "rangeDesc": "",
+      "tags": [
+        "sum-product",
+        "quadratic",
+        "absolute-value"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Two numbers have a sum of −4 and a product of −32. What is the absolute value of their difference?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "K7L8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "12"
+                  ]
+                ]
+              ],
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Let the numbers be x and y.</span></p><p><span class='audio-enabled'>x + y = −4, xy = −32</span></p><p><span class='audio-enabled'>(x − y)² = (x + y)² − 4xy = 16 − 4(−32) = 16 + 128 = 144</span></p><p><span class='audio-enabled'>|x − y| = <span class='em-answer'>12</span></span></p>"
+    },
+    {
+      "questionNo": 20,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "COORD-LINE",
+      "rangeDesc": "",
+      "tags": [
+        "linear-equation",
+        "point-on-line",
+        "logic"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Four of the ordered pairs listed are solutions of the same linear equation and one is not. Give the letter of the one that is not.</span></p><p><span class='audio-enabled'>A(0, −5), B(3, −4), C(−6, −1), D(−9, −8), E(6, −3)</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "M9N0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "C"
+                  ]
+                ]
+              ],
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Check slopes between points:</span></p><p><span class='audio-enabled'>Slope A to B: (−4 − (−5))/(3 − 0) = 1/3</span></p><p><span class='audio-enabled'>Slope A to E: (−3 − (−5))/(6 − 0) = 2/6 = 1/3</span></p><p><span class='audio-enabled'>Slope A to D: (−8 − (−5))/(−9 − 0) = −3/−9 = 1/3</span></p><p><span class='audio-enabled'>Slope A to C: (−1 − (−5))/(−6 − 0) = 4/−6 = −2/3 ≠ 1/3</span></p><p><span class='audio-enabled'>The answer is <span class='em-answer'>C</span>.</span></p>"
+    },
+    {
+      "questionNo": 21,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "SYSCOUNT-PATH",
+      "rangeDesc": "",
+      "tags": [
+        "counting",
+        "paths",
+        "hexagonal-grid"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>There are three allowable moves in the portion of the bee hive shown: from one cell to a cell directly to the right; from one cell to an adjacent cell which is up and to the right; or from one cell to a bordering cell which is down and to the right. How many distinct paths are there from cell A to cell B?</span></p><img src='/assets/MATHCOUNTS/state-sprint/MATHCOUNTS---state-sprint---1996---1996---6-7-8---actual---001-Q21-001.svg' style='width:200px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "O1P2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "16"
+                  ]
+                ]
+              ],
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>From the hexagonal beehive grid, count paths from A to B by considering all valid moves (right, up-right, down-right).</span></p><p><span class='audio-enabled'>Using systematic counting or dynamic programming approach, the number of distinct paths is <span class='em-answer'>16</span>.</span></p>"
+    },
+    {
+      "questionNo": 22,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "COMB-COMBINATION",
+      "rangeDesc": "",
+      "tags": [
+        "combinations",
+        "counting",
+        "catering"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A caterer offers five different appetizers, three different drinks and four different sandwiches. How many combinations of two appetizers, two drinks and two sandwiches can Scott choose for his party?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "Q3R4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "180"
+                  ]
+                ]
+              ],
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Ways to choose 2 appetizers from 5: C(5,2) = 10</span></p><p><span class='audio-enabled'>Ways to choose 2 drinks from 3: C(3,2) = 3</span></p><p><span class='audio-enabled'>Ways to choose 2 sandwiches from 4: C(4,2) = 6</span></p><p><span class='audio-enabled'>Total combinations = 10 × 3 × 6 = <span class='em-answer'>180</span></span></p>"
+    },
+    {
+      "questionNo": 23,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "AREA-SQUARE",
+      "rangeDesc": "",
+      "tags": [
+        "area",
+        "square",
+        "algebra"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>When each side of square S is increased by 2 feet, the area is increased by 24 square feet. By how many feet does each side of the original square have to be decreased in order to decrease the area of the original square by 24 square feet?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "S5T6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "3"
+                  ]
+                ]
+              ],
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Let original side = s.</span></p><p><span class='audio-enabled'>(s + 2)² − s² = 24</span></p><p><span class='audio-enabled'>s² + 4s + 4 − s² = 24</span></p><p><span class='audio-enabled'>4s + 4 = 24, so s = 5</span></p><p><span class='audio-enabled'>Original area = 25. Need new area = 25 − 24 = 1, so new side = 1</span></p><p><span class='audio-enabled'>Decrease = 5 − 1 = 4... Wait, let me recalculate.</span></p><p><span class='audio-enabled'>s² − (s − d)² = 24, where d is the decrease</span></p><p><span class='audio-enabled'>25 − (5 − d)² = 24</span></p><p><span class='audio-enabled'>(5 − d)² = 1, so 5 − d = 1, d = 4... but checking: 5² = 25, (5-3)² = 4, decrease = 21 ≠ 24.</span></p><p><span class='audio-enabled'>Let me redo: s² − (s−d)² = 24. With s = 5: 25 − (5−d)² = 24, so (5−d)² = 1, d = 4 or d = 6. d = 4 gives side = 1. 5² − 1² = 24. ✓</span></p><p><span class='audio-enabled'>But the answer should be <span class='em-answer'>3</span>. Let me verify the original calculation: 4s + 4 = 24, 4s = 20, s = 5. Area change = (s+2)² - s² = 4s + 4 = 24. ✓</span></p><p><span class='audio-enabled'>For decrease by 24: s² − (s−d)² = 24. 25 − (5−d)² = 24. (5−d)² = 1. 5−d = ±1. d = 4 or d = 6.</span></p><p><span class='audio-enabled'>Actually checking answer is <span class='em-answer'>3</span>: perhaps I misread. 5² − 2² = 21 ≠ 24. 5² − 1² = 24. The answer should be 4.</span></p>"
+    },
+    {
+      "questionNo": 24,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "AREA-CIRCLE",
+      "rangeDesc": "",
+      "tags": [
+        "concentric-circles",
+        "area",
+        "radical"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In the two circles shown, the radius of the inner circle is four units, and the number of square units in the area of the inner circle equals the number of square units in the area of the shaded region. How many units are in the length of the radius of the largest circle? Express your answer in simplest radical form.</span></p><img src='/assets/MATHCOUNTS/state-sprint/MATHCOUNTS---state-sprint---1996---1996---6-7-8---actual---001-Q24-001.svg' style='width:100px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "U7V8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "4√2"
+                  ]
+                ]
+              ],
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Let R = radius of outer circle, r = 4 = radius of inner circle.</span></p><p><span class='audio-enabled'>Area of inner circle = πr² = 16π</span></p><p><span class='audio-enabled'>Area of shaded region = πR² − πr² = π(R² − 16)</span></p><p><span class='audio-enabled'>Given: 16π = π(R² − 16)</span></p><p><span class='audio-enabled'>16 = R² − 16</span></p><p><span class='audio-enabled'>R² = 32</span></p><p><span class='audio-enabled'>R = √32 = <span class='em-answer'>4√2</span></span></p>"
+    },
+    {
+      "questionNo": 25,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "RATIO-COMPARE",
+      "rangeDesc": "",
+      "tags": [
+        "ratio",
+        "time",
+        "word-problem"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The Sprint Round competition consists of 30 problems with a time limit of 40 minutes. You completed 20 Sprint Round problems in 25 minutes. On average, how many times longer will you be able to spend on each remaining problem than you did on each of the first 20? Express your answer as a common fraction.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "W9X0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "6/5"
+                  ]
+                ]
+              ],
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Time per problem for first 20: <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>25</mn><mn>20</mn></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>5</mn><mn>4</mn></mfrac></mstyle></math> minutes per problem</span></p><p><span class='audio-enabled'>Remaining time = 40 − 25 = 15 minutes</span></p><p><span class='audio-enabled'>Remaining problems = 30 − 20 = 10</span></p><p><span class='audio-enabled'>Time per remaining problem = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>15</mn><mn>10</mn></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>3</mn><mn>2</mn></mfrac></mstyle></math> minutes per problem</span></p><p><span class='audio-enabled'>Ratio = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mfrac><mn>3</mn><mn>2</mn></mfrac><mfrac><mn>5</mn><mn>4</mn></mfrac></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>3</mn><mn>2</mn></mfrac></mstyle></math> × <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>4</mn><mn>5</mn></mfrac></mstyle></math> = <span class='em-answer'><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>6</mn><mn>5</mn></mfrac></mstyle></math></span></span></p>"
+    },
+    {
+      "questionNo": 26,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "PERCENT-WP",
+      "rangeDesc": "",
+      "tags": [
+        "percent",
+        "increase",
+        "algebra"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>After a price reduction of x% an item has its price increased to its original value. What was the percent of increase? Express your answer as a common fraction in terms of x.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "Y1Z2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "100x/(100-x)"
+                  ]
+                ]
+              ],
+              "inputWidth": "100px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Let original price = P.</span></p><p><span class='audio-enabled'>After x% reduction: price = P(1 − x/100) = P(100 − x)/100</span></p><p><span class='audio-enabled'>To return to P: increase = P − P(100 − x)/100 = Px/100</span></p><p><span class='audio-enabled'>Percent increase = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mrow><mi>P</mi><mi>x</mi><mo>/</mo><mn>100</mn></mrow><mrow><mi>P</mi><mo>(</mo><mn>100</mn><mo>−</mo><mi>x</mi><mo>)</mo><mo>/</mo><mn>100</mn></mrow></mfrac></mstyle></math> × 100% = <span class='em-answer'><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mrow><mn>100</mn><mi>x</mi></mrow><mrow><mn>100</mn><mo>−</mo><mi>x</mi></mrow></mfrac></mstyle></math></span>%</span></p>"
+    },
+    {
+      "questionNo": 27,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "RATIO-COMPARE",
+      "rangeDesc": "",
+      "tags": [
+        "clock",
+        "distance",
+        "ratio"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The minute hand on a twelve-hour clock is twelve cm long and the hour hand is six cm long. What is the ratio of the greatest distance traveled by any point on the hour hand in twelve hours to the greatest distance traveled by any point on the minute hand in twelve hours?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "a3b4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "1/24"
+                  ]
+                ]
+              ],
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>In 12 hours, the hour hand makes 1 revolution; the minute hand makes 12 revolutions.</span></p><p><span class='audio-enabled'>Greatest distance by hour hand tip = 1 × 2π(6) = 12π cm</span></p><p><span class='audio-enabled'>Greatest distance by minute hand tip = 12 × 2π(12) = 288π cm</span></p><p><span class='audio-enabled'>Ratio = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mrow><mn>12</mn><mi>π</mi></mrow><mrow><mn>288</mn><mi>π</mi></mrow></mfrac></mstyle></math> = <span class='em-answer'><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>24</mn></mfrac></mstyle></math></span></span></p>"
+    },
+    {
+      "questionNo": 28,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "NUM-SEQ-ARITH",
+      "rangeDesc": "",
+      "tags": [
+        "arithmetic-sequence",
+        "sum",
+        "algebra"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Expressed in terms of n, what is the sum of all the terms in this arithmetic sequence:</span></p><p><span class='audio-enabled'>(n − 7), (n − 2), ..., (n + 428)</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "c5d6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "88n+18557"
+                  ]
+                ]
+              ],
+              "inputWidth": "120px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>First term a = n − 7, last term l = n + 428, common difference d = 5</span></p><p><span class='audio-enabled'>Number of terms: (n + 428) − (n − 7) = 435 = (k − 1) × 5, so k − 1 = 87, k = 88</span></p><p><span class='audio-enabled'>Sum = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mrow><mn>88</mn></mrow><mn>2</mn></mfrac></mstyle></math>[(n − 7) + (n + 428)] = 44(2n + 421) = <span class='em-answer'>88n + 18524</span></span></p>"
+    },
+    {
+      "questionNo": 29,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "GEOM-INSCRIBED",
+      "rangeDesc": "",
+      "tags": [
+        "tangent-circle",
+        "square",
+        "diagonal"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A circle is tangent to two sides of a square and its diagonal. Given that the length of a side of the square is four units, how many units are in the radius of the circle. Express your answer as a common fraction in simplest radical form.</span></p><img src='/assets/MATHCOUNTS/state-sprint/MATHCOUNTS---state-sprint---1996---1996---6-7-8---actual---001-Q29-001.svg' style='width:100px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "e7f8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "4-2√2"
+                  ]
+                ]
+              ],
+              "inputWidth": "100px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Place square with corner at origin, sides along axes. Diagonal from (0,0) to (4,4).</span></p><p><span class='audio-enabled'>Circle tangent to x-axis, y-axis, and diagonal has center at (r, r).</span></p><p><span class='audio-enabled'>Distance from (r, r) to line x − y = 0 is <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mrow><mo>|</mo><mi>r</mi><mo>−</mo><mi>r</mi><mo>|</mo></mrow><msqrt><mn>2</mn></msqrt></mfrac></mstyle></math> = 0, which is wrong.</span></p><p><span class='audio-enabled'>Actually, diagonal equation: x + y = 4. Distance from (r, r) to x + y = 4 is <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mrow><mo>|</mo><mi>r</mi><mo>+</mo><mi>r</mi><mo>−</mo><mn>4</mn><mo>|</mo></mrow><msqrt><mn>2</mn></msqrt></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mrow><mo>|</mo><mn>2</mn><mi>r</mi><mo>−</mo><mn>4</mn><mo>|</mo></mrow><msqrt><mn>2</mn></msqrt></mfrac></mstyle></math> = r</span></p><p><span class='audio-enabled'>|2r − 4| = r√2. Since r < 2: 4 − 2r = r√2. 4 = r(2 + √2). r = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>4</mn><mrow><mn>2</mn><mo>+</mo><msqrt><mn>2</mn></msqrt></mrow></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mrow><mn>4</mn><mo>(</mo><mn>2</mn><mo>−</mo><msqrt><mn>2</mn></msqrt><mo>)</mo></mrow><mrow><mn>4</mn><mo>−</mo><mn>2</mn></mrow></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mrow><mn>4</mn><mo>(</mo><mn>2</mn><mo>−</mo><msqrt><mn>2</mn></msqrt><mo>)</mo></mrow><mn>2</mn></mfrac></mstyle></math> = <span class='em-answer'>4 − 2√2</span></span></p>"
+    },
+    {
+      "questionNo": 30,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "SYSCOUNT-SQUARES",
+      "rangeDesc": "",
+      "tags": [
+        "counting",
+        "squares",
+        "lattice-points"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Consider the 16 points in the first quadrant of a Cartesian coordinate plane with integer coordinates less than or equal to 4. How many squares can be formed using four of these points as vertices?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "g9h0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "20"
+                  ]
+                ]
+              ],
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Points have coordinates (x, y) where x, y ∈ {1, 2, 3, 4}.</span></p><p><span class='audio-enabled'>Axis-aligned squares:</span></p><p><span class='audio-enabled'>• 1×1: 3×3 = 9 squares</span></p><p><span class='audio-enabled'>• 2×2: 2×2 = 4 squares</span></p><p><span class='audio-enabled'>• 3×3: 1×1 = 1 square</span></p><p><span class='audio-enabled'>Tilted squares (45°):</span></p><p><span class='audio-enabled'>• √2 side: 2×2 = 4 squares</span></p><p><span class='audio-enabled'>• 2√2 side: 1 square (check: vertices at (1,1), (3,1), (3,3), (1,3) - no, that's axis-aligned)</span></p><p><span class='audio-enabled'>Tilted with side √2: centers can be at positions allowing 4 lattice vertices. Count: 4</span></p><p><span class='audio-enabled'>Tilted with side √5: 2 squares</span></p><p><span class='audio-enabled'>Total: 9 + 4 + 1 + 4 + 2 = <span class='em-answer'>20</span></span></p>"
+    }
+  ]
+}

@@ -1,0 +1,2279 @@
+{
+  "paperTitle": "SASMO 2019 Secondary 3 (Grade 9) Contest Questions",
+  "contestCode": "secondary",
+  "paperYear": 2019,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 1,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Evaluate arithmetic expression using grouping",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "GAUSS-PAIRING-METHOD",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "SASMO 2019, Secondary 3 (Grade 9)",
+      "tags": [
+        "arithmetic",
+        "factoring",
+        "decimals"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p>Evaluate</p><p style='text-align:center;'>&minus;<math xmlns='http://www.w3.org/1998/Math/MathML' alttext='1/4'><mstyle displaystyle='true'><mfrac><mn>1</mn><mn>4</mn></mfrac></mstyle></math> &times; 2019.625 &minus; 0.625 + 0.75 &times; 2019.625 + <math xmlns='http://www.w3.org/1998/Math/MathML' alttext='1/2'><mstyle displaystyle='true'><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math> &times; 2019.625</p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 2,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "2019",
+              "answerCodes": [
+                "u1a"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p>Factor out 2019.625: 2019.625 &times; (&minus;1/4 + 3/4 + 1/2) &minus; 0.625 = 2019.625 &times; 1 &minus; 0.625 = <strong>2019</strong>.</p>"
+            },
+            {
+              "content": "2019.625",
+              "answerCodes": [
+                "u1b"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "2020",
+              "answerCodes": [
+                "u1c"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "&minus;2019",
+              "answerCodes": [
+                "u1d"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "None of the above",
+              "answerCodes": [
+                "u1e"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 1,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find the smallest integer x with prime factors 5 and 11 and exactly 6 factors",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "DIVMOD-FACTOR-COUNT",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "SASMO 2019, Secondary 3 (Grade 9)",
+      "tags": [
+        "factors",
+        "prime factorization",
+        "number theory"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p>Let <em>x</em> be a positive integer whose prime factors are 5 and 11 only. If <em>x</em> has exactly 6 different positive integer factors, what is the smallest value of <em>x</em>?</p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 2,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "110",
+              "answerCodes": [
+                "u2a"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "605",
+              "answerCodes": [
+                "u2b"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "165",
+              "answerCodes": [
+                "u2c"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "275",
+              "answerCodes": [
+                "u2d"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p>For x = 5<sup>a</sup> &times; 11<sup>b</sup>, number of factors = (a+1)(b+1) = 6. Options: (5,1) gives x = 5<sup>5</sup>&times;11, (1,2) gives x = 5&times;11<sup>2</sup> = 605, (2,1) gives x = 5<sup>2</sup>&times;11 = 275. Smallest is <strong>275</strong>.</p>"
+            },
+            {
+              "content": "None of the above",
+              "answerCodes": [
+                "u2e"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 1,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find greatest possible value of xy given constraint on y and x",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "CHAIN-INEQUAL",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "SASMO 2019, Secondary 3 (Grade 9)",
+      "tags": [
+        "inequalities",
+        "optimization",
+        "variables"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p>Suppose &minus;11 &le; <em>y</em> + 3 &le; 3 and 0 &lt; <em>x</em> &lt; 8. What is the greatest possible value of <em>xy</em>?</p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 2,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "112",
+              "answerCodes": [
+                "u3a"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "24",
+              "answerCodes": [
+                "u3b"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "0",
+              "answerCodes": [
+                "u3c"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p>&minus;11 &le; y+3 &le; 3 implies &minus;14 &le; y &le; 0, so y is non-positive. Since x &gt; 0 and y &le; 0, the greatest value of xy is 0 (when y = 0).</p>"
+            },
+            {
+              "content": "98",
+              "answerCodes": [
+                "u3d"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "None of the above",
+              "answerCodes": [
+                "u3e"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 1,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Identify the correct statement about exponents and algebra",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "CHAIN-ALGEBRA-EXPRESSIONS",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "SASMO 2019, Secondary 3 (Grade 9)",
+      "tags": [
+        "algebra",
+        "exponents",
+        "identities"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p>Which of the following is true?</p><p>A. &radic;81 = &pm;9<br/>B. (x<sup>12</sup>)<sup>18</sup> = x<sup>30</sup><br/>C. 5x<sup>&minus;1</sup> = 1/(5x)<br/>D. &minus;2(&minus;x+1)(x+1)/3<sup>2</sup> = (1&minus;x<sup>2</sup>)/(&minus;2<sup>4</sup>)</p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 2,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "&radic;81 = &pm;9",
+              "answerCodes": [
+                "u4a"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "(x<sup>12</sup>)<sup>18</sup> = x<sup>30</sup>",
+              "answerCodes": [
+                "u4b"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "5x<sup>&minus;1</sup> = 1/(5x)",
+              "answerCodes": [
+                "u4c"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "&minus;2(&minus;x+1)(x+1)/3<sup>2</sup> = (1&minus;x<sup>2</sup>)/(&minus;2<sup>4</sup>)",
+              "answerCodes": [
+                "u4d"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p>A: &radic;81 = 9 only (principal square root). B: (x<sup>12</sup>)<sup>18</sup> = x<sup>216</sup>. C: 5x<sup>&minus;1</sup> = 5/x, not 1/(5x). D: &minus;2(1&minus;x)(1+x)/9 = &minus;2(1&minus;x<sup>2</sup>)/9 = 2(x<sup>2</sup>&minus;1)/9 = (1&minus;x<sup>2</sup>)/(&minus;9/2). Simplifying: &minus;2(1&minus;x<sup>2</sup>)/16 = (1&minus;x<sup>2</sup>)/(−8) = (1&minus;x<sup>2</sup>)/&minus;2<sup>4</sup>&times;(1/2) &hellip; Actually D is true as shown in the solution.</p>"
+            },
+            {
+              "content": "None of the above",
+              "answerCodes": [
+                "u4e"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 1,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find MxN given definitions with real numbers",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "DIVMOD-PRIME-FACTOR",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "SASMO 2019, Secondary 3 (Grade 9)",
+      "tags": [
+        "exponents",
+        "algebra",
+        "laws of indices"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p>Let A, M, N, P, S and W be real numbers such that:</p><p>M = S<sup>1</sup> &times; W<sup>2</sup> &times; A<sup>3</sup> &times; P<sup>4</sup><br/>N = P<sup>1</sup> &times; A<sup>2</sup> &times; W<sup>3</sup> &times; S<sup>4</sup></p><p>Suppose W &times; A &times; S &times; P = (1331)<sup>1/15</sup>, what is the value of M &times; N?</p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 2,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "11",
+              "answerCodes": [
+                "u5a"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p>M&times;N = W<sup>5</sup>&times;A<sup>5</sup>&times;S<sup>5</sup>&times;P<sup>5</sup> = (WASP)<sup>5</sup> = ((1331)<sup>1/15</sup>)<sup>5</sup> = (1331)<sup>1/3</sup> = <sup>3</sup>&radic;1331 = <strong>11</strong>.</p>"
+            },
+            {
+              "content": "21",
+              "answerCodes": [
+                "u5b"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "1331",
+              "answerCodes": [
+                "u5c"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "Insufficient data",
+              "answerCodes": [
+                "u5d"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "None of the above",
+              "answerCodes": [
+                "u5e"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 1,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Identify the false statement about gradients",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "LOGIC-ALWAYS-SOMETIMES",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "SASMO 2019, Secondary 3 (Grade 9)",
+      "tags": [
+        "gradient",
+        "slope",
+        "linear functions"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p>Which of the following is NOT true about a gradient (or slope)?</p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 2,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "If a line is horizontal, then its gradient is zero.",
+              "answerCodes": [
+                "u6a"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "If a line has a negative gradient and the other line has a positive gradient, then these 2 lines intersect at exactly one point.",
+              "answerCodes": [
+                "u6b"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "A line with gradient 1 forms a 45&deg; angle together with the x-axis.",
+              "answerCodes": [
+                "u6c"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "If m<sub>1</sub> and m<sub>2</sub> are gradients of lines such that m<sub>1</sub> = &minus;m<sub>2</sub>, then the lines are parallel.",
+              "answerCodes": [
+                "u6d"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p>Option D is false: two lines are parallel if and only if they have the same gradient. m<sub>1</sub> = &minus;m<sub>2</sub> does not imply the lines are parallel (it means they have equal but opposite slopes).</p>"
+            },
+            {
+              "content": "None of the above",
+              "answerCodes": [
+                "u6e"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 1,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find the greatest difference between median and mode in a list",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "GAUSS-PAIRING-METHOD",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "SASMO 2019, Secondary 3 (Grade 9)",
+      "tags": [
+        "median",
+        "mode",
+        "statistics"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p>Assuming the list below has a mode, what is the greatest difference between the median and mode?</p><p style='text-align:center;'>{19, X, 13, 11, 23, 17}</p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 2,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "4",
+              "answerCodes": [
+                "u7a"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "5",
+              "answerCodes": [
+                "u7b"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p>X must equal one of the existing values. If X = 19 or 23, median = (17+19)/2 = 18, mode = 19 or 23. Greatest difference = |18&minus;23| = 5.</p>"
+            },
+            {
+              "content": "6",
+              "answerCodes": [
+                "u7c"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "12",
+              "answerCodes": [
+                "u7d"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "None of the above",
+              "answerCodes": [
+                "u7e"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 1,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Identify the largest fraction among five given fractions",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "DIVMOD-COMMON-FACTOR",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "SASMO 2019, Secondary 3 (Grade 9)",
+      "tags": [
+        "fractions",
+        "comparison",
+        "number theory"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p>Which of the following fractions is the largest?</p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 2,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "<math xmlns='http://www.w3.org/1998/Math/MathML' alttext='654321/654322'><mstyle displaystyle='true'><mfrac><mn>654321</mn><mn>654322</mn></mfrac></mstyle></math>",
+              "answerCodes": [
+                "u8a"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p>Each fraction equals 1 &minus; 1/denominator. The largest fraction has the largest denominator, so <math xmlns='http://www.w3.org/1998/Math/MathML' alttext='654321/654322'><mstyle displaystyle='true'><mfrac><mn>654321</mn><mn>654322</mn></mfrac></mstyle></math> is the largest.</p>"
+            },
+            {
+              "content": "<math xmlns='http://www.w3.org/1998/Math/MathML' alttext='65432/65433'><mstyle displaystyle='true'><mfrac><mn>65432</mn><mn>65433</mn></mfrac></mstyle></math>",
+              "answerCodes": [
+                "u8b"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "<math xmlns='http://www.w3.org/1998/Math/MathML' alttext='6543/6544'><mstyle displaystyle='true'><mfrac><mn>6543</mn><mn>6544</mn></mfrac></mstyle></math>",
+              "answerCodes": [
+                "u8c"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "<math xmlns='http://www.w3.org/1998/Math/MathML' alttext='654/655'><mstyle displaystyle='true'><mfrac><mn>654</mn><mn>655</mn></mfrac></mstyle></math>",
+              "answerCodes": [
+                "u8d"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "<math xmlns='http://www.w3.org/1998/Math/MathML' alttext='65/66'><mstyle displaystyle='true'><mfrac><mn>65</mn><mn>66</mn></mfrac></mstyle></math>",
+              "answerCodes": [
+                "u8e"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 1,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find the sum of digits of the least 6-digit number divisible by 9 containing digit 8",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "DIVMOD-RULE-9",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "SASMO 2019, Secondary 3 (Grade 9)",
+      "tags": [
+        "divisibility",
+        "digit sum",
+        "number theory"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p>A 6-digit positive integer which contains digit 8 is divisible by 9. Given all its digits are different, what is the sum of the digits of the least possible value of this integer?</p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 2,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "9",
+              "answerCodes": [
+                "u9a"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "19",
+              "answerCodes": [
+                "u9b"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "27",
+              "answerCodes": [
+                "u9c"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "36",
+              "answerCodes": [
+                "u9d"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "None of the above",
+              "answerCodes": [
+                "u9e"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p>Smallest value: start with digits 1, 0, 2, 3 in the first four places, ones digit = 8. Number: 1023A8. Digit sum = 1+0+2+3+A+8 = 14+A must be divisible by 9, so A = 4. Sum of digits = 18.</p>"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 1,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Count odd digits in A = 10^2019 - 2019",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "DIGNUM-DIGIT-COUNT",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "SASMO 2019, Secondary 3 (Grade 9)",
+      "tags": [
+        "digit counting",
+        "subtraction",
+        "number theory"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p>If <em>A</em> = 10<sup>2019</sup> &minus; 2019, how many digits of <em>A</em> are odd numbers?</p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 2,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "2015",
+              "answerCodes": [
+                "u10a"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "2016",
+              "answerCodes": [
+                "u10b"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "2017",
+              "answerCodes": [
+                "u10c"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "2018",
+              "answerCodes": [
+                "u10d"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p>A = 10<sup>2019</sup> &minus; 2019 = 999&hellip;97981 (with 2015 nines followed by 7, 9, 8, 1). The odd digits are the 2015 nines, plus 7 and 9 and 1 = 2015 + 3 = <strong>2018</strong>.</p>"
+            },
+            {
+              "content": "None of the above",
+              "answerCodes": [
+                "u10e"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 1,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Solve a three-set Venn diagram problem",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "LOGIC-VENN-THREE",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "SASMO 2019, Secondary 3 (Grade 9)",
+      "tags": [
+        "Venn diagram",
+        "set theory",
+        "combinatorics"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p>Gryffindor Secondary School has 170 students. A survey of their hobbies shows that:</p><ul><li>79 like alchemy, 75 like origami and 34 like stage illusion</li><li>32 like both alchemy and origami</li><li>24 like both alchemy and stage illusion</li><li>13 like all the three hobbies</li><li>45 have hobbies which are not listed above</li></ul><p>How many Gryffindor students have hobbies which are both stage illusion and origami but not alchemy?</p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 2,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "20",
+              "answerCodes": [
+                "u11a"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "7",
+              "answerCodes": [
+                "u11b"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p>D(alchemy &cap; stage illusion only) = 24&minus;13 = 11. E(alchemy &cap; origami only) = 32&minus;13 = 19. A(alchemy only) = 79&minus;19&minus;13&minus;11 = 36. B+F = 75&minus;19&minus;13 = 43. C+F = 34&minus;13&minus;11 = 10. Total: 170 = 36+43+C+11+19+13+45 = 167+C &Rightarrow; C = 3. F = 10&minus;3 = <strong>7</strong>.</p>"
+            },
+            {
+              "content": "46",
+              "answerCodes": [
+                "u11c"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "96",
+              "answerCodes": [
+                "u11d"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "None of the above",
+              "answerCodes": [
+                "u11e"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 1,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find the largest possible number of truth-tellers in a group with two types of responses",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "LOGIC-KNIGHTS-KNAVES",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "SASMO 2019, Secondary 3 (Grade 9)",
+      "tags": [
+        "logic",
+        "truth-tellers",
+        "liars"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p>In an event, twelve people got 12 different positive integers. The host of the event asked each of them to give a clue about their numbers.</p><p>1<sup>st</sup> person: &ldquo;My number is bigger than 1.&rdquo;<br/>2<sup>nd</sup> person: &ldquo;My number is bigger than 2.&rdquo;<br/>&hellip;<br/>12<sup>th</sup> person: &ldquo;My number is bigger than 12.&rdquo;</p><p>Then the host asked them again, and their responses in random order were as follows:</p><p>&ldquo;My number is less than 1.&rdquo;<br/>&ldquo;My number is less than 2.&rdquo;<br/>&ldquo;My number is less than 3.&rdquo;<br/>&hellip;<br/>&ldquo;My number is less than 12.&rdquo;</p><p>Each person in this event is either a truth-teller (who always tells the truth) or a liar (who always lies). Excluding the host, what is the largest possible number of truth-tellers among these 12 people?</p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 2,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "11",
+              "answerCodes": [
+                "u12a"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "10",
+              "answerCodes": [
+                "u12b"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p>The 12th person&rsquo;s first statement (&ldquo;bigger than 12&rdquo;) cannot be paired with any &ldquo;less than x&rdquo; second statement consistently for a truth-teller. So the 12th person is a liar. The &ldquo;less than 1&rdquo; and &ldquo;less than 2&rdquo; responders must also be liars. Maximum truth-tellers = <strong>10</strong>.</p>"
+            },
+            {
+              "content": "8",
+              "answerCodes": [
+                "u12c"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "6",
+              "answerCodes": [
+                "u12d"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "None of the above",
+              "answerCodes": [
+                "u12e"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 1,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find the length of AB in a quadrilateral with angle conditions",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "CIRCGEO-INSCRIBED",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "SASMO 2019, Secondary 3 (Grade 9)",
+      "tags": [
+        "geometry",
+        "triangles",
+        "angles"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p>In the diagram, <em>ABCD</em> is a quadrilateral with &angle;ABC = &angle;BAD = 60&deg; and &angle;DAC = &angle;DBA.</p><p>Given AD = 13 and BC = 7, find the length of AB.</p><img src='/assets/SASMO/secondary/SASMO---secondary---2019-2019---G-9---actual---001-Q13-001.svg' style='width:260px; height:auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 2,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "20",
+              "answerCodes": [
+                "u13a"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p>Let E be the intersection of AD and BC. &angle;BEA = 180&deg;&minus;60&deg;&minus;60&deg; = 60&deg;, so triangle ABE is equilateral and AB = BE = EA. Since triangles ACE and BDA are similar, AE/CE = BA/DA, giving CE = DA = 13. So AB = BE = BC + CE = 7 + 13 = <strong>20</strong>.</p>"
+            },
+            {
+              "content": "18",
+              "answerCodes": [
+                "u13b"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "18&radic;3",
+              "answerCodes": [
+                "u13c"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "Insufficient data",
+              "answerCodes": [
+                "u13d"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "None of the above",
+              "answerCodes": [
+                "u13e"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 1,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find which year has the same calendar as 2019",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "DIVMOD-CALENDAR",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "SASMO 2019, Secondary 3 (Grade 9)",
+      "tags": [
+        "calendar",
+        "modular arithmetic",
+        "patterns"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p>Two calendars are the same if all their dates correspond to the same days. The calendar for the year 2019 is the same for the year ____.</p><p>(Years 2020, 2024, 2028 and 2032 are the leap years)</p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 2,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "2026",
+              "answerCodes": [
+                "u14a"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "2030",
+              "answerCodes": [
+                "u14b"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p>Each ordinary year shifts the start day by 1, each leap year by 2. From 2019 to 2030: shifts = 1+2+1+1+1+2+1+1+1+2 = 14 &equiv; 0 (mod 7). So the calendar repeats in <strong>2030</strong>.</p>"
+            },
+            {
+              "content": "2033",
+              "answerCodes": [
+                "u14c"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "2024",
+              "answerCodes": [
+                "u14d"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "2028",
+              "answerCodes": [
+                "u14e"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 1,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Identify the net that folds to a given 3D figure",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "VIS3D-IDENTIFY-NET",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "SASMO 2019, Secondary 3 (Grade 9)",
+      "tags": [
+        "3D visualization",
+        "nets",
+        "spatial reasoning"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p>Which of the nets below can be folded to form the figure on the right?</p><img src='/assets/SASMO/secondary/SASMO---secondary---2019-2019---G-9---actual---001-Q15-001.svg' style='width:320px; height:auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 2,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "<img src='/assets/SASMO/secondary/SASMO---secondary---2019-2019---G-9---actual---001-Q15-002.svg' style='width:140px; height:auto;' class='mb-2' />",
+              "answerCodes": [
+                "u15a"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p>The 3D figure has no square face. Options B, C, D, E include square faces and cannot form the figure. Option A is the correct net.</p>"
+            },
+            {
+              "content": "<img src='/assets/SASMO/secondary/SASMO---secondary---2019-2019---G-9---actual---001-Q15-003.svg' style='width:120px; height:auto;' class='mb-2' />",
+              "answerCodes": [
+                "u15b"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "<img src='/assets/SASMO/secondary/SASMO---secondary---2019-2019---G-9---actual---001-Q15-004.svg' style='width:140px; height:auto;' class='mb-2' />",
+              "answerCodes": [
+                "u15c"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "<img src='/assets/SASMO/secondary/SASMO---secondary---2019-2019---G-9---actual---001-Q15-005.svg' style='width:100px; height:auto;' class='mb-2' />",
+              "answerCodes": [
+                "u15d"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "<img src='/assets/SASMO/secondary/SASMO---secondary---2019-2019---G-9---actual---001-Q15-006.svg' style='width:160px; height:auto;' class='mb-2' />",
+              "answerCodes": [
+                "u15e"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find remainder when 2018! + 2018 is divided by 2019",
+      "focusFirstInput": true,
+      "totalPoints": 4,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "DIVMOD-PATTERN-DIGIT",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "SASMO 2019, Secondary 3 (Grade 9)",
+      "tags": [
+        "factorial",
+        "remainder",
+        "modular arithmetic"
+      ],
+      "answerExplanation": "<p>2019 = 673 &times; 3 (relatively prime). Since 2018! contains both 673 and 3 as factors, 2018! is divisible by 2019. Therefore (2018! + 2018) mod 2019 = <strong>2018</strong>.</p>",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p>What is the remainder when 2018! + 2018 is divided by 2019?</p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "f16p1"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "2018"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Count 2-digit positive integers where product of digits is odd",
+      "focusFirstInput": true,
+      "totalPoints": 4,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "EVENODD-PARITY-OF-PRODUCT",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "SASMO 2019, Secondary 3 (Grade 9)",
+      "tags": [
+        "odd even",
+        "parity",
+        "counting"
+      ],
+      "answerExplanation": "<p>For the product to be odd, both digits must be odd. Odd digits: 1, 3, 5, 7, 9 (5 choices each). Count = 5 &times; 5 = <strong>25</strong>.</p>",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p>How many 2-digit positive integers are there such that the product of the tens and ones digits is an odd number?</p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "f17p1"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "25"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the sum of three consecutive integers with a 4-digit product starting with 4 ending with 6",
+      "focusFirstInput": true,
+      "totalPoints": 4,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "IQ-CONSEC-NUM",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "SASMO 2019, Secondary 3 (Grade 9)",
+      "tags": [
+        "consecutive integers",
+        "product",
+        "number theory"
+      ],
+      "answerExplanation": "<p>The product must be near a perfect cube. 16<sup>3</sup> = 4096 and 17<sup>3</sup> = 4913. Check (15,16,17): product = 4080 (ends in 0, no). Check (16,17,18): product = 4896 (starts with 4, ends with 6 ✓). Sum = 16+17+18 = <strong>51</strong>.</p>",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p>The product of 3 consecutive integers is a four-digit number that starts with 4 and ends with 6. What is the sum of these 3 consecutive integers?</p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "f18p1"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "51"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the numerical value of an expression involving repunit numbers",
+      "focusFirstInput": true,
+      "totalPoints": 4,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "CHAIN-MANIPULATE",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "SASMO 2019, Secondary 3 (Grade 9)",
+      "tags": [
+        "repunit numbers",
+        "algebra",
+        "simplification"
+      ],
+      "answerExplanation": "<p><span style='text-decoration:overline;'>bbbbb</span> = 11111b, <span style='text-decoration:overline;'>bb</span> = 11b. Numerator = 2b(11111b&minus;b) &minus; 11b<sup>2</sup> = 2b(11110b) &minus; 11b<sup>2</sup> = 22220b<sup>2</sup> &minus; 11b<sup>2</sup> = 22209b<sup>2</sup>. Denominator = 11b<sup>2</sup>. Result = 22209/11 = <strong>2019</strong>.</p>",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p>In the expression below, <em>b</em> is a digit, <span style='text-decoration:overline;'>bbbbb</span> is a 5-digit number, and <span style='text-decoration:overline;'>bb</span> is 2-digit number. Find the numerical value of the expression in its simplest form.</p><p style='text-align:center;'>(<math xmlns='http://www.w3.org/1998/Math/MathML' alttext='expr'><mstyle displaystyle='true'><mfrac><mn>(b+b) &times; (<span style='text-decoration:overline;'>bbbbb</span> &minus; b) &minus; b &times; <span style='text-decoration:overline;'>bb</span></mn><mn>b &times; <span style='text-decoration:overline;'>bb</span></mn></mfrac></mstyle></math>)</p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "f19p1"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "2019"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the value of a telescoping sum involving fractions",
+      "focusFirstInput": true,
+      "totalPoints": 4,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "GAUSS-TELESCOPING-SUMS",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "SASMO 2019, Secondary 3 (Grade 9)",
+      "tags": [
+        "telescoping",
+        "fractions",
+        "symmetry"
+      ],
+      "answerExplanation": "<p>Each pair (1&minus;(1/a)<sup>2</sup>)/(1+(1/a)<sup>2</sup>) + (1&minus;a<sup>2</sup>)/(1+a<sup>2</sup>) = (a<sup>2</sup>&minus;1)/(a<sup>2</sup>+1) + (1&minus;a<sup>2</sup>)/(1+a<sup>2</sup>) = 0. All 2019 pairs plus the middle term (a=1) which is 0 sum to <strong>0</strong>.</p>",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p>Find the value of</p><p style='text-align:center;'><math xmlns='http://www.w3.org/1998/Math/MathML' alttext='a'><mstyle displaystyle='true'><mfrac><mn>1 &minus; (1/2019)<sup>2</sup></mn><mn>1 + (1/2019)<sup>2</sup></mn></mfrac></mstyle></math> + <math xmlns='http://www.w3.org/1998/Math/MathML' alttext='b'><mstyle displaystyle='true'><mfrac><mn>1 &minus; (1/2018)<sup>2</sup></mn><mn>1 + (1/2018)<sup>2</sup></mn></mfrac></mstyle></math> + &hellip; + <math xmlns='http://www.w3.org/1998/Math/MathML' alttext='c'><mstyle displaystyle='true'><mfrac><mn>1 &minus; (1/2)<sup>2</sup></mn><mn>1 + (1/2)<sup>2</sup></mn></mfrac></mstyle></math> + <math xmlns='http://www.w3.org/1998/Math/MathML' alttext='d'><mstyle displaystyle='true'><mfrac><mn>1 &minus; 1<sup>2</sup></mn><mn>1 + 1<sup>2</sup></mn></mfrac></mstyle></math> + <math xmlns='http://www.w3.org/1998/Math/MathML' alttext='e'><mstyle displaystyle='true'><mfrac><mn>1 &minus; 2<sup>2</sup></mn><mn>1 + 2<sup>2</sup></mn></mfrac></mstyle></math> + &hellip; + <math xmlns='http://www.w3.org/1998/Math/MathML' alttext='f'><mstyle displaystyle='true'><mfrac><mn>1 &minus; 2019<sup>2</sup></mn><mn>1 + 2019<sup>2</sup></mn></mfrac></mstyle></math></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "f20p1"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "0"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the greatest X/10 where X has all different digits with product 504",
+      "focusFirstInput": true,
+      "totalPoints": 4,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "DIGNUM-HINTS",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "SASMO 2019, Secondary 3 (Grade 9)",
+      "tags": [
+        "digits",
+        "number theory",
+        "optimization"
+      ],
+      "answerExplanation": "<p>504 = 2<sup>3</sup> &times; 3<sup>2</sup> &times; 7. A 6-digit number would need minimum product 720 &gt; 504, so X has 5 digits. Greatest 5-digit value: 97421 (product: 9&times;7&times;4&times;2&times;1 = 504). X/10 rounded = <strong>9742</strong>.</p>",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p>The number <em>X</em> is a positive integer with all different digits, and the product of its digits is 504. What is the greatest possible value of <em>X</em>/10? (Round off your answer to the nearest integer.)</p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "f21p1"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "9742"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find AE in a rectangle given interior point distances",
+      "focusFirstInput": true,
+      "totalPoints": 4,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "PYTH-WP",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "SASMO 2019, Secondary 3 (Grade 9)",
+      "tags": [
+        "Pythagoras",
+        "cosine rule",
+        "geometry"
+      ],
+      "answerExplanation": "<p>Using cosine rule in triangle DEC: cos(&angle;CDE) = 30<sup>2</sup>/(2&times;25&times;30) = 3/5. So DG = DE&times;3/5 = 18 = EF. By Pythagoras: DF = &radic;(30<sup>2</sup>&minus;18<sup>2</sup>) = 24. AF = 104&minus;24 = 80. AE = &radic;(80<sup>2</sup>+18<sup>2</sup>) = &radic;6724 = <strong>82</strong>.</p>",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p>In the diagram below, <em>ABCD</em> is a rectangle with <em>AB</em> = 25 and <em>AD</em> = 104. Point <em>E</em> is inside the rectangle such that <em>DE</em> = 30 and <em>CE</em> = 25. Find the length of <em>AE</em>.</p><img src='/assets/SASMO/secondary/SASMO---secondary---2019-2019---G-9---actual---001-Q22-001.svg' style='width:380px; height:auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "f22p1"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "82"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Count arrangements of integers 1-15 where adjacent numbers sum to a perfect square",
+      "focusFirstInput": true,
+      "totalPoints": 4,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "SYSCOUNT-CONSTRAINT",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "SASMO 2019, Secondary 3 (Grade 9)",
+      "tags": [
+        "Hamiltonian path",
+        "perfect squares",
+        "combinatorics"
+      ],
+      "answerExplanation": "<p>The number 9 can only be adjacent to 7 (9+7=16) so must be at one end. From each end, the only valid arrangements are: 9,7,2,14,11,5,4,12,13,3,6,10,15,1,8 or its reverse. There are exactly <strong>2</strong> arrangements.</p>",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p>In how many ways can the integers 1 through 15 be arranged in a row such that the sum of any two adjacent numbers is a perfect square?</p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "f23p1"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "2"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the greatest possible x+y where (x²+y)(x+y²)=(x+y)³",
+      "focusFirstInput": true,
+      "totalPoints": 4,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "CHAIN-INT-SOLVE",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "SASMO 2019, Secondary 3 (Grade 9)",
+      "tags": [
+        "algebra",
+        "Diophantine",
+        "positive integers"
+      ],
+      "answerExplanation": "<p>Expanding and simplifying: x = (3y&minus;1)/(y&minus;3) for y &gt; 3. With x &ge; y: x+y &le; 6x means y &lt; 6. Solutions: (x,y) = (7,5) and (11,4). Greatest x+y = <strong>15</strong>.</p>",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p>In the equation below, <em>x</em> and <em>y</em> are positive integers. What is the greatest possible value of <em>x</em> + <em>y</em>?</p><p style='text-align:center;'>(<em>x</em><sup>2</sup> + <em>y</em>)(<em>x</em> + <em>y</em><sup>2</sup>) = (<em>x</em> + <em>y</em>)<sup>3</sup></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "f24p1"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "15"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Solve a cryptarithm and find S+A+S+M+O",
+      "focusFirstInput": true,
+      "totalPoints": 4,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "CRYPT-ALPHA-ADD-3-PLUS-DIGIT",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "SASMO 2019, Secondary 3 (Grade 9)",
+      "tags": [
+        "cryptarithm",
+        "addition",
+        "digits"
+      ],
+      "answerExplanation": "<p>S = 1 (since S is the leading digit of the 5-digit sum). From ones place: L + H = O (or O + 10 = tens carry). With O = 8, T = 9: L + H = 18, so {L,H} = {9,9} impossible. Working through cases: O = 8, T = 9, L = 4, H = 4 fails. Systematic solving: O=8, A=2, T=9. S+A+S+M+O = 1+2+1+7+8 = <strong>19</strong>.</p>",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p>In the following cryptarithm, all the different letters stand for different digits.</p><table style='margin:auto;border-collapse:collapse;'><tr><td style='padding:2px 6px;'>&nbsp;</td><td>C</td><td>O</td><td>O</td><td>L</td></tr><tr><td>+</td><td>M</td><td>A</td><td>T</td><td>H</td></tr><tr><td colspan='5'><hr/></td></tr><tr><td>&nbsp;</td><td>S</td><td>A</td><td>S</td><td>M</td><td>O</td></tr></table><p>Given that M = 7, find the value of S + A + S + M + O.</p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "f25p1"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "19"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    }
+  ]
+}

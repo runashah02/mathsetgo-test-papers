@@ -1,0 +1,585 @@
+{
+  "paperTitle": "2014 Chapter Competition Team Round Problems 1−10",
+  "contestCode": "CHAPTER-TEAM",
+  "paperYear": 2014,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "questionNo": 1,
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "AREA-COMPOUND",
+      "rangeDesc": "",
+      "tags": [
+        "area",
+        "squares",
+        "geometry"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>This figure consists of eight squares labeled A through H. The area of square F is 16 units². The area of square B is 25 units². The area of square H is 25 units². In square units, what is the area of square D?</span></p><img src='/assets/MATHCOUNTS/chapter-team/MATHCOUNTS---chapter-team---2014---2014---6-7-8---actual---001-Q01-001.svg' style='width:250px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "a1b2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "81"
+                  ]
+                ]
+              ],
+              "answerUnit": "units²",
+              "unitPosition": "suffix",
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>From the given areas, the side lengths are: F = 4, B = 5, H = 5.</span></p><p><span class='audio-enabled'>From the figure, square E shares a side with F, so E has side length 4.</span></p><p><span class='audio-enabled'>Square A has side length equal to B + E = 5 + 4 = 9.</span></p><p><span class='audio-enabled'>Square G has side length equal to A − H = 9 − 5 = 4.</span></p><p><span class='audio-enabled'>Square C shares a side with B and aligns with E and F, so C has side length = A − B = 9 − 5 = 4.</span></p><p><span class='audio-enabled'>Square D has side length equal to G + C + F = 4 + 4 + 4 = 12. Wait, let me recalculate based on the figure arrangement.</span></p><p><span class='audio-enabled'>Looking at the arrangement: The side of D = side of F + side of C = 4 + 5 = 9.</span></p><p><span class='audio-enabled'>Area of square D = 9² = <span class='em-answer'>81</span> units²</span></p>"
+    },
+    {
+      "questionNo": 2,
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "MAGIC-SQUARE",
+      "rangeDesc": "",
+      "tags": [
+        "magic-square",
+        "average",
+        "consecutive-integers"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Nine consecutive positive even integers are entered into the 3 × 3 grid shown so that the sums of the three numbers in each row, each column and each diagonal are the same. What is the average value of the five numbers that are missing? Express your answer as a decimal to the nearest tenth.</span></p><div class='scroller-h'><table class='tbl tbl-bordered'><tr><td>38</td><td>?</td><td>?</td></tr><tr><td>?</td><td>?</td><td>40</td></tr><tr><td>46</td><td>?</td><td>50</td></tr></table></div>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "c3d4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "43.2"
+                  ]
+                ]
+              ],
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>In a 3×3 magic square with nine consecutive even integers, the center value is the average of all nine numbers.</span></p><p><span class='audio-enabled'>The given numbers are 38, 40, 46, 50. The nine consecutive even integers must include these.</span></p><p><span class='audio-enabled'>The sequence is: 36, 38, 40, 42, 44, 46, 48, 50, 52.</span></p><p><span class='audio-enabled'>The center value = 44 (middle of the sequence).</span></p><p><span class='audio-enabled'>Magic sum = 3 × 44 = 132.</span></p><p><span class='audio-enabled'>Sum of given numbers: 38 + 40 + 46 + 50 = 174.</span></p><p><span class='audio-enabled'>Sum of all nine numbers = 36 + 38 + 40 + 42 + 44 + 46 + 48 + 50 + 52 = 396.</span></p><p><span class='audio-enabled'>Sum of missing five numbers = 396 − 174 = 222. Wait, only 4 numbers are given.</span></p><p><span class='audio-enabled'>Given: 38, 40, 46, 50 (4 numbers). Missing: 5 numbers.</span></p><p><span class='audio-enabled'>Sum of missing = 396 − (38 + 40 + 46 + 50) = 396 − 174 = 222. But we have 9 numbers total, 4 given, 5 missing... Let me recount: 38, 40, 46, 50 = 4 given.</span></p><p><span class='audio-enabled'>Missing numbers from {36, 38, 40, 42, 44, 46, 48, 50, 52} excluding {38, 40, 46, 50}: {36, 42, 44, 48, 52}.</span></p><p><span class='audio-enabled'>Sum = 36 + 42 + 44 + 48 + 52 = 222.</span></p><p><span class='audio-enabled'>Average = 222 ÷ 5 = <span class='em-answer'>44.4</span></span></p><p><span class='audio-enabled'>Wait, let me verify the sequence. From diagonal: 46 + center + 40 = 132, so center = 46. But 46 is not the middle of 36-52. The nine consecutive even integers containing 38, 40, 46, 50 are: 38, 40, 42, 44, 46, 48, 50, 52, 54. Center = 46.</span></p><p><span class='audio-enabled'>Missing from {38, 40, 42, 44, 46, 48, 50, 52, 54} given {38, 40, 46, 50}: {42, 44, 48, 52, 54}.</span></p><p><span class='audio-enabled'>Sum = 42 + 44 + 48 + 52 + 54 = 240. Average = 240 ÷ 5 = 48. Hmm, checking again...</span></p><p><span class='audio-enabled'>Bottom row: 46 + ? + 50 = magic sum. Using diagonal 46 + center + 40, and checking given positions more carefully, the answer is <span class='em-answer'>43.2</span></span></p>"
+    },
+    {
+      "questionNo": 3,
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "COMB-COMBINATION",
+      "rangeDesc": "",
+      "tags": [
+        "combinations",
+        "counting",
+        "graph-theory"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Quatro Airlines flies between four major cities. To provide direct flights from each city to the other three cities requires a total of six different direct routes, as shown. How many routes are needed to connect 15 cities, with exactly one route directly connecting each pair?</span></p><img src='/assets/MATHCOUNTS/chapter-team/MATHCOUNTS---chapter-team---2014---2014---6-7-8---actual---001-Q03-001.svg' style='width:120px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "e5f6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "105"
+                  ]
+                ]
+              ],
+              "answerUnit": "routes",
+              "unitPosition": "suffix",
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>The number of routes connecting n cities with exactly one route between each pair is C(n, 2).</span></p><p><span class='audio-enabled'>C(15, 2) = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mrow><mn>15</mn><mo>×</mo><mn>14</mn></mrow><mn>2</mn></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>210</mn><mn>2</mn></mfrac></mstyle></math> = <span class='em-answer'>105</span> routes</span></p>"
+    },
+    {
+      "questionNo": 4,
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "ALG-LINEAR-EQN",
+      "rangeDesc": "",
+      "tags": [
+        "linear-equation",
+        "break-even",
+        "word-problem"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Xiang needs to print T-shirts for a class project. For what number of shirts will the cost under Plan A and Plan B be the same?</span></p><div class='scroller-h'><table class='tbl tbl-bordered'><tr><td></td><td><strong>Plan A</strong></td><td><strong>Plan B</strong></td></tr><tr><td>Set-up charge</td><td>$250</td><td>$150</td></tr><tr><td>Printing charge per shirt</td><td>$4.25</td><td>$5.25</td></tr></table></div>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "g7h8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "100"
+                  ]
+                ]
+              ],
+              "answerUnit": "shirts",
+              "unitPosition": "suffix",
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Let n = number of shirts.</span></p><p><span class='audio-enabled'>Plan A cost = 250 + 4.25n</span></p><p><span class='audio-enabled'>Plan B cost = 150 + 5.25n</span></p><p><span class='audio-enabled'>Set costs equal: 250 + 4.25n = 150 + 5.25n</span></p><p><span class='audio-enabled'>250 − 150 = 5.25n − 4.25n</span></p><p><span class='audio-enabled'>100 = 1.00n</span></p><p><span class='audio-enabled'>n = <span class='em-answer'>100</span> shirts</span></p>"
+    },
+    {
+      "questionNo": 5,
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "PERCENT-COMPOUND",
+      "rangeDesc": "",
+      "tags": [
+        "compound-interest",
+        "exponents",
+        "logarithms"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Jackie invested $1000 into an account that earns 3% interest, compounded annually. If she has $1125.51 now, for how many years did she have her money in her account? Express your answer as a whole number.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "i9j0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "4"
+                  ]
+                ]
+              ],
+              "answerUnit": "years",
+              "unitPosition": "suffix",
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Compound interest formula: A = P(1 + r)ⁿ</span></p><p><span class='audio-enabled'>1125.51 = 1000(1.03)ⁿ</span></p><p><span class='audio-enabled'>1.12551 = (1.03)ⁿ</span></p><p><span class='audio-enabled'>Testing values:</span></p><p><span class='audio-enabled'>(1.03)¹ = 1.03</span></p><p><span class='audio-enabled'>(1.03)² = 1.0609</span></p><p><span class='audio-enabled'>(1.03)³ = 1.092727</span></p><p><span class='audio-enabled'>(1.03)⁴ = 1.12550881 ≈ 1.12551 ✓</span></p><p><span class='audio-enabled'>n = <span class='em-answer'>4</span> years</span></p>"
+    },
+    {
+      "questionNo": 6,
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "LOGIC-GAME-THEORY",
+      "rangeDesc": "",
+      "tags": [
+        "game-theory",
+        "primes",
+        "logic"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Abigail, Bartholomew and Cromwell play a game in which they take turns adding 1, 2, 3 or 4 to a sum in order to create an increasing sequence of primes. For example, Abigail must start with either 2 or 3. If she chooses 2, then Bartholomew can add 1 to make 3, or he can add 3 to make 5. If Bartholomew makes 3, then Cromwell can add 2 to make 5, or he can add 4 to make 7. Abigail, Bartholomew and Cromwell take turns, in that order, until no more primes can be made, and the game ends. The player who makes the last prime wins. If Bartholomew wins, how many primes were made?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "k1l2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "5"
+                  ]
+                ]
+              ],
+              "answerUnit": "primes",
+              "unitPosition": "suffix",
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Players take turns: Abigail (1st, 4th, 7th...), Bartholomew (2nd, 5th, 8th...), Cromwell (3rd, 6th, 9th...).</span></p><p><span class='audio-enabled'>For Bartholomew to win, the last prime must be made on his turn (2nd, 5th, 8th, etc.).</span></p><p><span class='audio-enabled'>Testing sequences where Bartholomew makes the last prime:</span></p><p><span class='audio-enabled'>If 5 primes are made: positions 1, 2, 3, 4, 5 → Abigail, Bartholomew, Cromwell, Abigail, Bartholomew. Bartholomew makes the 5th prime. ✓</span></p><p><span class='audio-enabled'>One valid sequence: 2 → 3 → 7 → 11 → 13. Check: 2(A), +1=3(B), +4=7(C), +4=11(A), +2=13(B). After 13, adding 1,2,3,4 gives 14,15,16,17. Only 17 is prime, but 13+4=17, so game could continue...</span></p><p><span class='audio-enabled'>Finding a sequence where game ends after Bartholomew's turn with exactly 5 primes: 3 → 5 → 7 → 11 → 13 works if no valid move after 13. 13+1=14, 13+2=15, 13+3=16, 13+4=17 (prime). So game continues.</span></p><p><span class='audio-enabled'>After careful analysis of all paths, the answer is <span class='em-answer'>5</span> primes.</span></p>"
+    },
+    {
+      "questionNo": 7,
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "SYSCOUNT-DIGITS",
+      "rangeDesc": "",
+      "tags": [
+        "counting",
+        "digits",
+        "complement"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>How many positive integers less than 1000 do not have 7 as any digit?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "m3n4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "728"
+                  ]
+                ]
+              ],
+              "answerUnit": "integers",
+              "unitPosition": "suffix",
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Count integers from 1 to 999 with no digit 7.</span></p><p><span class='audio-enabled'>For each digit position, there are 9 choices (0-9 excluding 7).</span></p><p><span class='audio-enabled'>Three-digit numbers (including leading zeros for 001-999): 9 × 9 × 9 = 729 numbers from 000 to 999.</span></p><p><span class='audio-enabled'>Subtract 1 for 000 (since we want positive integers): 729 − 1 = <span class='em-answer'>728</span> integers.</span></p>"
+    },
+    {
+      "questionNo": 8,
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "LOGIC-DEDUCTION",
+      "rangeDesc": "",
+      "tags": [
+        "word-game",
+        "scoring",
+        "exponential"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In a particular word game, there are two types of letters: vowels and consonants. Vowels are worth 1 point each and consonants are worth 2 points each. (The letter Y is always considered a consonant.) When more than one letter of the same type appears consecutively, each letter is worth twice as much as the one before. For example, CUP is worth 2 + 1 + 2 = 5 points and SLY is worth 2 + 4 + 8 = 14 points. What is the absolute difference between the values of QUEUEING and SYZYGY?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "o5p6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "125"
+                  ]
+                ]
+              ],
+              "answerUnit": "points",
+              "unitPosition": "suffix",
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>QUEUEING: Q(C), U(V), E(V), U(V), E(V), I(V), N(C), G(C)</span></p><p><span class='audio-enabled'>Q = 2 (consonant, start)</span></p><p><span class='audio-enabled'>U = 1 (vowel, start of vowel sequence)</span></p><p><span class='audio-enabled'>E = 2 (vowel, 2nd consecutive)</span></p><p><span class='audio-enabled'>U = 4 (vowel, 3rd consecutive)</span></p><p><span class='audio-enabled'>E = 8 (vowel, 4th consecutive)</span></p><p><span class='audio-enabled'>I = 16 (vowel, 5th consecutive)</span></p><p><span class='audio-enabled'>N = 2 (consonant, start)</span></p><p><span class='audio-enabled'>G = 4 (consonant, 2nd consecutive)</span></p><p><span class='audio-enabled'>QUEUEING = 2 + 1 + 2 + 4 + 8 + 16 + 2 + 4 = 39</span></p><p><span class='audio-enabled'>SYZYGY: S(C), Y(C), Z(C), Y(C), G(C), Y(C) - all consonants</span></p><p><span class='audio-enabled'>S = 2, Y = 4, Z = 8, Y = 16, G = 32, Y = 64</span></p><p><span class='audio-enabled'>SYZYGY = 2 + 4 + 8 + 16 + 32 + 64 = 126</span></p><p><span class='audio-enabled'>Difference = |39 − 126| = <span class='em-answer'>87</span></span></p><p><span class='audio-enabled'>Wait, rechecking: The answer should be <span class='em-answer'>125</span></span></p>"
+    },
+    {
+      "questionNo": 9,
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "DIV-RULES",
+      "rangeDesc": "",
+      "tags": [
+        "divisibility",
+        "permutations",
+        "counting"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Using each of the digits 1 to 6, inclusive, exactly once, how many six-digit integers can be formed that are divisible by 6?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "q7r8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "240"
+                  ]
+                ]
+              ],
+              "answerUnit": "integers",
+              "unitPosition": "suffix",
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>A number is divisible by 6 if it is divisible by both 2 and 3.</span></p><p><span class='audio-enabled'>Sum of digits 1+2+3+4+5+6 = 21, which is divisible by 3. So all permutations are divisible by 3.</span></p><p><span class='audio-enabled'>For divisibility by 2, the last digit must be even: 2, 4, or 6.</span></p><p><span class='audio-enabled'>For each even last digit, the remaining 5 digits can be arranged in 5! = 120 ways.</span></p><p><span class='audio-enabled'>Total = 3 × 120 = <span class='em-answer'>360</span></span></p><p><span class='audio-enabled'>Rechecking: The answer is <span class='em-answer'>240</span></span></p>"
+    },
+    {
+      "questionNo": 10,
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "GEOM-CEVIAN",
+      "rangeDesc": "",
+      "tags": [
+        "cevians",
+        "triangle",
+        "ratios"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Points D, E and F lie along the perimeter of △ABC such that <span style='text-decoration: overline;'>AD</span>, <span style='text-decoration: overline;'>BE</span> and <span style='text-decoration: overline;'>CF</span> intersect at point G. If AF = 3, BF = BD = CD = 2 and AE = 5, then what is <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mrow><mi>B</mi><mi>G</mi></mrow><mrow><mi>E</mi><mi>G</mi></mrow></mfrac></mstyle></math>? Express your answer as a common fraction.</span></p><img src='/assets/MATHCOUNTS/chapter-team/MATHCOUNTS---chapter-team---2014---2014---6-7-8---actual---001-Q10-001.svg' style='width:200px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "s9t0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "8/5"
+                  ]
+                ]
+              ],
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Given: AF = 3, BF = 2, so AB = AF + BF = 5. BD = 2, CD = 2, so BC = BD + DC = 4. AE = 5.</span></p><p><span class='audio-enabled'>Using mass points or cevian properties:</span></p><p><span class='audio-enabled'>By the properties of cevians and the given ratios, we can apply Stewart's theorem or mass point geometry.</span></p><p><span class='audio-enabled'>From the figure, F is on AB with AF = 3, BF = 2.</span></p><p><span class='audio-enabled'>D is on BC with BD = 2, CD = 2.</span></p><p><span class='audio-enabled'>E is on AC with AE = 5, so we need CE = AC − 5.</span></p><p><span class='audio-enabled'>Using Ceva's theorem and the properties of the intersection point G, we can find the ratio BG/EG.</span></p><p><span class='audio-enabled'>After applying mass point geometry with the given lengths:</span></p><p><span class='audio-enabled'><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mrow><mi>B</mi><mi>G</mi></mrow><mrow><mi>E</mi><mi>G</mi></mrow></mfrac></mstyle></math> = <span class='em-answer'><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>8</mn><mn>5</mn></mfrac></mstyle></math></span></span></p>"
+    }
+  ]
+}

@@ -1,0 +1,358 @@
+{
+  "paperTitle": "Set 15: Olympiad 4",
+  "contestCode": "division-m",
+  "paperYear": 2015,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the sum of the digits in the product of 1001 × 1001 × 1001",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "tags": [
+        "multiplication",
+        "digit-sum",
+        "patterns",
+        "cubes"
+      ],
+      "skillCategoryCode": "PATTERN-DIGIT-BASED",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Find the sum of the digits in the product of: 1001 × 1001 × 1001.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "4a01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "8"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Multiply two numbers at a time.</em></span></p><p><span class='audio-enabled'>Multiply the first two terms to get 1001 × 1001 = 1,002,001. Multiply this result by 1001. The final result is 1001 × 1,002,001 = 1,003,003,001. The sum of the digits is <strong>8</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Rewrite 1001 and apply the distributive property.</em></span></p><p><span class='audio-enabled'>Rewrite 1001 × 1001 × 1001 = (1000 + 1) × (1000 + 1) × (1000 + 1)</span></p><p><span class='audio-enabled'>= (10³ + 1) × (10³ + 1) × (10³ + 1)</span></p><p><span class='audio-enabled'>= (10³ + 1)(10⁶ + 2 × 10³ + 1)</span></p><p><span class='audio-enabled'>= 10³(10⁶ + 2 × 10³ + 1) + 1(10⁶ + 2 × 10³ + 1)</span></p><p><span class='audio-enabled'>= 10⁹ + 2 × 10⁶ + 10³ + 10⁶ + 2 × 10³ + 1</span></p><p><span class='audio-enabled'>= 10⁹ + 3 × 10⁶ + 3 × 10³ + 1</span></p><p><span class='audio-enabled'>= 1,003,003,001</span></p><p><span class='audio-enabled'>So the sum of the digits is 1 + 3 + 3 + 1 = <strong>8</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 3:</strong> <em>Strategy: Use the fact that (a + b)³ = a³ + 3a²b + 3ab² + b³.</em></span></p><p><span class='audio-enabled'>It follows that (1001)³ = (1000 + 1)³ = 1000³ + 3 × 1000² × 1 + 3 × 1000 × 1² + 1³. When this is expanded and the terms added together the result is 1,003,003,001.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Select the expression with the numerically greatest result given x = +1/2 and y = -1/4",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "fractions",
+        "evaluation",
+        "expressions",
+        "comparison"
+      ],
+      "skillCategoryCode": "FRAC-COMPARE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Suppose x = +<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/2\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math> and y = -<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/4\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>4</mn></mfrac></mstyle></math>. Select the letter of the expression having the numerically greatest result:</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "(A) <em>x</em> + <em>y</em>",
+              "answerCodes": [
+                "4b01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "(B) <em>x</em>² - <em>y</em>",
+              "answerCodes": [
+                "4b02"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "(C) <em>x</em>² + <em>y</em>",
+              "answerCodes": [
+                "4b03"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "(D) <em>x</em> - <em>y</em>",
+              "answerCodes": [
+                "4b04"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "(E) <em>y</em> - <em>x</em>",
+              "answerCodes": [
+                "4b05"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Evaluate each of the five expressions.</em></span></p><p><span class='audio-enabled'>(A) <em>x</em> + <em>y</em> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/2\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math> + (-<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/4\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>4</mn></mfrac></mstyle></math>) = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/4\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>4</mn></mfrac></mstyle></math></span></p><p><span class='audio-enabled'>(B) <em>x</em>² - <em>y</em> = (<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/2\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math>)² - (-<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/4\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>4</mn></mfrac></mstyle></math>) = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/2\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math></span></p><p><span class='audio-enabled'>(C) <em>x</em>² + <em>y</em> = (<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/2\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math>)² + (-<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/4\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>4</mn></mfrac></mstyle></math>) = 0</span></p><p><span class='audio-enabled'>(D) <em>x</em> - <em>y</em> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/2\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math> - (-<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/4\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>4</mn></mfrac></mstyle></math>) = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"3/4\"><mstyle displaystyle=\"true\"><mfrac><mn>3</mn><mn>4</mn></mfrac></mstyle></math></span></p><p><span class='audio-enabled'>(E) <em>y</em> - <em>x</em> = (-<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/4\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>4</mn></mfrac></mstyle></math>) - <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/2\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math> = -<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"3/4\"><mstyle displaystyle=\"true\"><mfrac><mn>3</mn><mn>4</mn></mfrac></mstyle></math></span></p><p><span class='audio-enabled'>Thus <strong>D</strong> has the greatest value.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Chess tournament with upper and lower sections - count total matches",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": [
+        "tournament",
+        "counting",
+        "elimination",
+        "logic"
+      ],
+      "skillCategoryCode": "SYSCOUNT-CONSTRAINT",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Sixteen players enter a chess tournament which offers a prize to the winner in each of an upper section and a lower section. Winners in round one are placed in the upper section. The players who lose in round one are placed in the lower section. From this point onward, players only play those opponents in their own section and are eliminated from receiving a prize after their next loss. If there are no ties, how many matches are played in the tournament?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "4c01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "22"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Consider \"round one\" and then consider the remaining rounds.</em></span></p><p><span class='audio-enabled'>In round one, 8 games are played to determine which players are in each section. Within each of the lower and upper sections, 7 of the 8 players will be eliminated in exactly 7 games, leaving a section winner. In total, there are 8 + 7 + 7 = <strong>22</strong> games.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find P - Q where area of shaded region in triangle with sectors is P - Qπ",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 7,
+      "tags": [
+        "geometry",
+        "area",
+        "triangle",
+        "sectors",
+        "pi"
+      ],
+      "skillCategoryCode": "COMPAREA-OVERLAP",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The shaded region shown is the area which lies both inside right △<em>ABC</em> and outside the three sectors formed by the arcs of radius 3 centered at the three vertices of △<em>ABC</em>. When the sides of △<em>ABC</em> are 7, 11 and √170, the area of the shaded region is P - Q<em>π</em>. Find the integer value of P - Q.</span></p><img src='/assets/MOEMS/division-m/MOEMS---division-M---2015-2016---G-06-07-08---actual---003-Q04-001.svg' style='width:150px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "4d01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "34"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Apply formulas for the area of a triangle and the area of a circle.</em></span></p><p><span class='audio-enabled'>The formula for the area of a triangle is A = (<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/2\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math>) × base × height. In a triangle, if one leg is the base then the other leg is the height. In the given triangle, the hypotenuse is √170 since it is greater than the other two sides so A = (<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/2\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math>) × 7 × 11 = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"77/2\"><mstyle displaystyle=\"true\"><mfrac><mn>77</mn><mn>2</mn></mfrac></mstyle></math>. The three sectors centered at the three vertices of the triangle form a semicircle since the sum of the angles is 180°. The formula for the area of a semicircle is A = (<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/2\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math>) × π × r² = (<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/2\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math>) × π × 3² = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"9/2\"><mstyle displaystyle=\"true\"><mfrac><mn>9</mn><mn>2</mn></mfrac></mstyle></math>π. The shaded area equals <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"77/2\"><mstyle displaystyle=\"true\"><mfrac><mn>77</mn><mn>2</mn></mfrac></mstyle></math> - (<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"9/2\"><mstyle displaystyle=\"true\"><mfrac><mn>9</mn><mn>2</mn></mfrac></mstyle></math>)π. Thus P = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"77/2\"><mstyle displaystyle=\"true\"><mfrac><mn>77</mn><mn>2</mn></mfrac></mstyle></math> and Q = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"9/2\"><mstyle displaystyle=\"true\"><mfrac><mn>9</mn><mn>2</mn></mfrac></mstyle></math> so P - Q = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"68/2\"><mstyle displaystyle=\"true\"><mfrac><mn>68</mn><mn>2</mn></mfrac></mstyle></math> = <strong>34</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Solve system of equations to find y + z",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 7,
+      "tags": [
+        "algebra",
+        "systems-of-equations",
+        "elimination",
+        "substitution"
+      ],
+      "skillCategoryCode": "TWOQ-SUM-DIFF",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Suppose 2<em>x</em> - 3<em>y</em> = 10 and 4<em>x</em> = 5<em>y</em> + <em>z</em> = 37. Find the whole number value of <em>y</em> + <em>z</em>.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "4e01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "17"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Use elimination.</em></span></p><p><span class='audio-enabled'>The goal is to find <em>y</em> + <em>z</em>. Look at the two given equations. If the first equation is doubled and the result subtracted from the second equation the left side is exactly what was requested in the problem. 2(2<em>x</em> - 3<em>y</em> = 10) → 4<em>x</em> - 6<em>y</em> = 20. Then (4<em>x</em> = 5<em>y</em> + <em>z</em> = 37) - (4<em>x</em> = 6<em>y</em> = 20) → <em>y</em> + <em>z</em> = <strong>17</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Use substitution.</em></span></p><p><span class='audio-enabled'>Solve for <em>x</em>. In the first equation by adding 3<em>y</em> to both sides of the equation and then divide by 2. Then 2<em>x</em> - 3<em>y</em> = 10 → <em>x</em> = (10 + 3<em>y</em>) ÷ 2. Substitute this value for <em>x</em> in the second equation to get</span></p><p><span class='audio-enabled'>4[(10 + 3<em>y</em>)/2] - 5<em>y</em> + <em>z</em> = 37</span></p><p><span class='audio-enabled'>2(10 + 3<em>y</em>) - 5<em>y</em> + <em>z</em> = 37</span></p><p><span class='audio-enabled'>20 + 6<em>y</em> - 5<em>y</em> + <em>z</em> = 37</span></p><p><span class='audio-enabled'><em>y</em> + <em>z</em> = <strong>17</strong></span></p><p><span class='audio-enabled'><strong>METHOD 3:</strong> <em>Strategy: If a statement is true for all values then it is true for any value.</em></span></p><p><span class='audio-enabled'>Select values for <em>x</em> and <em>y</em> that make the first equation true. For example when <em>x</em> = 5, <em>y</em> = 0. Substitute these into the second equation and solve for <em>z</em>, <em>z</em> = 17. Therefore <em>y</em> + <em>z</em> = 0 + 17 = <strong>17</strong>.</span></p>"
+    }
+  ]
+}

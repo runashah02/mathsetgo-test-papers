@@ -1,0 +1,309 @@
+{
+  "paperTitle": "Olympiad 16",
+  "contestCode": "division-e",
+  "paperYear": 1982,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the day of the week for the first day of a month given the last Friday falls on the 25th",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 3,
+      "isQuestionCopyrighted": true,
+      "tags": [
+        "calendar",
+        "days-of-week",
+        "modular-arithmetic"
+      ],
+      "skillCategoryCode": "DIVMOD-CALENDAR",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The last Friday of a particular month is on the 25th day of the month. What day of the week is the first day of the month?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "16a01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "Tuesday"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Three weeks (21 days) before Friday the 25th is Friday the 4th.</span></p><p><span class='audio-enabled'>Count back from Friday the 4th to the 1st: 4 − 1 = 3 days back.</span></p><p><span class='audio-enabled'>Three days before Friday is <span class='em-answer'>Tuesday</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the man's age given digit-reversed ages that sum to 99 with a difference of 9",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "isQuestionCopyrighted": true,
+      "tags": [
+        "age",
+        "digit-reversal",
+        "algebra"
+      ],
+      "skillCategoryCode": "PATTERN-DIGIT-BASED",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The age of a man is the same as his wife&#39;s age with the digits reversed. The sum of their ages is 99 and the man is 9 years older than his wife. How old is the man?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "16a02"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "54"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Let the man&#39;s age be AB (tens digit A, units digit B) and his wife&#39;s age be BA.</span></p><p><span class='audio-enabled'>Their sum: AB + BA = 99, so (10A+B) + (10B+A) = 11(A+B) = 99, giving A + B = 9.</span></p><p><span class='audio-enabled'>Their difference: AB − BA = 9(A−B) = 9, giving A − B = 1.</span></p><p><span class='audio-enabled'>Solving: A = 5, B = 4. The man&#39;s age is <span class='em-answer'>54</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find how many people returned on the stagecoach when buggy capacity changed on return trip",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "isQuestionCopyrighted": true,
+      "tags": [
+        "word-problem",
+        "division",
+        "grouping"
+      ],
+      "skillCategoryCode": "TWOQ-WP",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A group of 21 people went to the county fair with 9 people on a stagecoach and 3 people in each buggy. On the return trip, 4 people rode in each buggy. How many people returned on the stagecoach?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "16a03"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "5"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Going to the fair: 21 − 9 = 12 people rode in buggies, so there were 12 ÷ 3 = 4 buggies.</span></p><p><span class='audio-enabled'>On the return trip, 4 people rode in each of the 4 buggies: 4 × 4 = 16 people in buggies.</span></p><p><span class='audio-enabled'>People on the stagecoach: 21 − 16 = <span class='em-answer'>5</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Identify opposite faces on a cube given three views showing letters H, X, Y, E, A, N",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "tags": [
+        "spatial-reasoning",
+        "cube",
+        "3d-visualization"
+      ],
+      "skillCategoryCode": "VIS3D-IDENTIFY-NET",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>At the right are three views of the same cube. What letter is on the face opposite (1) H, (2) X, and (3) Y? (Give your answer in the same order.)</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---1982-1983---G-04-05-06---actual---001-Q04-001.svg' style='width:240px; height:auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "16a04"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "E, A, N",
+                    "E,A,N",
+                    "EAN"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>From the first and third views, the faces adjacent to H are A, Y, X, and N. The remaining letter E must be opposite H.</span></p><p><span class='audio-enabled'>From the second and third views, the faces adjacent to X are E, Y, H, and N. The remaining letter A must be opposite X.</span></p><p><span class='audio-enabled'>The only unpaired letters are Y and N, so they must be opposite each other.</span></p><p><span class='audio-enabled'>The required answer is: (1) <span class='em-answer'>E</span>, (2) <span class='em-answer'>A</span>, (3) <span class='em-answer'>N</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Compare the sum of odd numbers 1 to 99 with the sum of even numbers 2 to 98",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "isQuestionCopyrighted": true,
+      "tags": [
+        "arithmetic-series",
+        "odd-numbers",
+        "even-numbers",
+        "sum"
+      ],
+      "skillCategoryCode": "GAUSS-FIND-SEQ-FROM-SUM",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>D is the sum of the odd numbers from 1 through 99 inclusive, and N is the sum of the even numbers from 2 through 98 inclusive:</span></p><p><span class='audio-enabled'>D = 1 + 3 + 5 + &#8943; + 99 &nbsp;&nbsp; and &nbsp;&nbsp; N = 2 + 4 + 6 + &#8943; + 98</span></p><p><span class='audio-enabled'>Which is greater, D or N, and by how much?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "16a05"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "D is 50 more than N",
+                    "D, 50",
+                    "D by 50"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Align the two series term by term (add 0 to N to pair equal counts):</span></p><p><span class='audio-enabled'>D = 1 + 3 + 5 + 7 + &#8943; + 97 + 99</span></p><p><span class='audio-enabled'>N = 0 + 2 + 4 + 6 + &#8943; + 96 + 98</span></p><p><span class='audio-enabled'>D − N = 1 + 1 + 1 + &#8943; + 1 + 1 (50 ones) = 50.</span></p><p><span class='audio-enabled'><span class='em-answer'>D is 50 more than N</span>.</span></p>"
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "paperTitle": "Olympiad 10",
+  "contestCode": "division-e",
+  "paperYear": 1980,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Cryptarithm: find digits H, E, A in HE + HE + HE + HE = AH",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "isQuestionCopyrighted": true,
+      "tags": ["cryptarithm", "addition", "algebra"],
+      "skillCategoryCode": "CRYPT-ALPHA-ADD",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In the addition problem at the right, each letter stands for a digit and different letters stand for different digits. What digits do the letters H, E, and A each represent?</span></p><div class='scroller-h'><table class='tbl-blue' style='text-align:right; width:auto;'><tr><td></td><td>H</td><td>E</td></tr><tr><td></td><td>H</td><td>E</td></tr><tr><td></td><td>H</td><td>E</td></tr><tr><td>+</td><td>H</td><td>E</td></tr><tr style='border-top: 2px solid black;'><td></td><td>A</td><td>H</td></tr></table></div>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": false,
+          "content": "<div class='question-grid'><span class='audio-enabled'>H = </span><input/><span class='audio-enabled'>, E = </span><input/><span class='audio-enabled'>, A = </span><input/></div>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["10a01"],
+              "allowedAnswers": [[["2"]]]
+            },
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["10a02"],
+              "allowedAnswers": [[["3"]]]
+            },
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["10a03"],
+              "allowedAnswers": [[["9"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>In the tens column, H is less than 3 (otherwise the sum would be a three-digit number). So H = 1 or 2.</span></p><p><span class='audio-enabled'>In the units column, the sum of 4 Es is an even number. Then H in the sum must be 2.</span></p><p><span class='audio-enabled'>It follows that E must be either 3 or 8. If E = 8, the sum will be a three-digit number.</span></p><p><span class='audio-enabled'>Thus E = 3, H = 2, and A = 9. (4 × 23 = 92, so A = 9.)</span></p><p><span class='audio-enabled'>H = <span class='em-answer'>2</span>, E = <span class='em-answer'>3</span>, A = <span class='em-answer'>9</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Sum of two numbers whose product is 144 and difference is 10",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "tags": ["factors", "product-difference", "algebra"],
+      "skillCategoryCode": "TWOQ-DIFF-MULT",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The product of two numbers is 144 and their difference is 10. What is the sum of the two numbers?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["10b01"],
+              "allowedAnswers": [[["26"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Examine the pairs of whole numbers whose product is 144: 144 × 1, 72 × 2, 48 × 3, 36 × 4, 24 × 6, 18 × 8, 16 × 9, 12 × 12.</span></p><p><span class='audio-enabled'>The only pair that has a difference of 10 is 18 and 8.</span></p><p><span class='audio-enabled'>Their sum is 18 + 8 = <span class='em-answer'>26</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find whole numbers A and B: A/11 + B/3 = 31/33",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "tags": ["fractions", "algebra", "equations"],
+      "skillCategoryCode": "DIVMOD-EQUATION-FILL",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A and B are whole numbers, and <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"A/11\"><mstyle displaystyle=\"true\"><mfrac><mi>A</mi><mn>11</mn></mfrac></mstyle></math> + <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"B/3\"><mstyle displaystyle=\"true\"><mfrac><mi>B</mi><mn>3</mn></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"31/33\"><mstyle displaystyle=\"true\"><mfrac><mn>31</mn><mn>33</mn></mfrac></mstyle></math>.</span></p><p><span class='audio-enabled'>Find the value of A and the value of B.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": false,
+          "content": "<div class='question-grid'><span class='audio-enabled'>A = </span><input/><span class='audio-enabled'>, B = </span><input/></div>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["10c01"],
+              "allowedAnswers": [[["3"]]]
+            },
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["10c02"],
+              "allowedAnswers": [[["2"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Rewrite each fraction as an equivalent fraction with denominator 33:</span></p><p><span class='audio-enabled'><math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"3A/33\"><mstyle displaystyle=\"true\"><mfrac><mrow><mn>3</mn><mi>A</mi></mrow><mn>33</mn></mfrac></mstyle></math> + <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"11B/33\"><mstyle displaystyle=\"true\"><mfrac><mrow><mn>11</mn><mi>B</mi></mrow><mn>33</mn></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"31/33\"><mstyle displaystyle=\"true\"><mfrac><mn>31</mn><mn>33</mn></mfrac></mstyle></math></span></p><p><span class='audio-enabled'>Then 3A + 11B = 31.</span></p><p><span class='audio-enabled'>If B = 1, 3A = 20 and A is then 20/3. But A must be a whole number, so B ≠ 1.</span></p><p><span class='audio-enabled'>If B = 2, 11B = 22 and 3A = 9, so A = 3.</span></p><p><span class='audio-enabled'>A = <span class='em-answer'>3</span> and B = <span class='em-answer'>2</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "How many nickels contributed when XYZ club collects $1.21 from members paying with 3 coins each",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "tags": ["coin-problems", "factors", "logic"],
+      "skillCategoryCode": "TWOQ-DIOPHANTINE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The XYZ club collected a total of $1.21 from its members with each member contributing the same amount. If each member paid for his or her share with 3 coins, how many nickels were contributed?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["10d01"],
+              "allowedAnswers": [[["22"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Since 121 = 11 × 11, the club has 11 members and each contributed 11¢.</span></p><p><span class='audio-enabled'>Each 11¢ share was paid in 3 coins, which had to be 2 nickels and 1 penny.</span></p><p><span class='audio-enabled'>Then the 11 members contributed a total of 11 × 2 = <span class='em-answer'>22</span> nickels.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "How many math tests did a student fail given pass/fail award/fine and ratio conditions",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "isQuestionCopyrighted": true,
+      "tags": ["algebra", "systems-of-equations", "word-problem"],
+      "skillCategoryCode": "TWOQ-WP",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>During a school year, a student was given an award of 25¢ for each math test he passed and was fined 50¢ for each math test he failed. At the end of the school year, the student had passed 7 times as many tests as he had failed, and received $3.75. How many tests did he fail?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["10e01"],
+              "allowedAnswers": [[["3"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Let P represent the number of tests passed and F the number of tests failed.</span></p><p><span class='audio-enabled'>Given: P = 7F and 25P − 50F = 375.</span></p><p><span class='audio-enabled'>Divide the second equation by 25: P − 2F = 15.</span></p><p><span class='audio-enabled'>Substitute P = 7F: 7F − 2F = 15, so 5F = 15, therefore F = <span class='em-answer'>3</span>.</span></p>"
+    }
+  ]
+}

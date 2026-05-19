@@ -1,0 +1,327 @@
+{
+    "paperTitle": "Olympiad 1 (Div M), November, 2000",
+    "contestCode": "division-m",
+    "paperYear": 2000,
+    "actualPaper": true,
+    "paperByConductingBody": true,
+    "questions": [
+        {
+            "scoringPolicy": {
+                "points": 1,
+                "negativePoints": 0,
+                "unansweredPenalty": 0,
+                "allowPartialScoring": 0
+            },
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Starting from November, what month will it be 100 calendar months from now",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 0,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 4,
+            "tags": [
+                "calendar",
+                "months",
+                "modular-arithmetic",
+                "pattern"
+            ],
+            "skillCategoryCode": "DIVMOD-CALENDAR",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>Suppose it is now the month of November. What month will it be 100 calendar months from now?</span></p>",
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": [
+                        {
+                            "caseSensitive": false,
+                            "ignoreSpaces": true,
+                            "answerCodes": [
+                                "1a01"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        "March"
+                                    ]
+                                ]
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Find the remainder after division by 12.</em></span></p><p><span class='audio-enabled'>Every 12 months from November will be another November. Because 96 is a multiple of 12, 96 months from now will be November. <strong>The 100<sup>th</sup> month, 4 months later, will be March.</strong></span></p>"
+        },
+        {
+            "scoringPolicy": {
+                "points": 2,
+                "negativePoints": 0,
+                "unansweredPenalty": 0,
+                "allowPartialScoring": 0
+            },
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Ari, Barry, Cara, Dara, Erin have $85 total with given pair sums – find Barry's amount",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 5,
+            "tags": [
+                "algebra",
+                "sums",
+                "word-problem",
+                "systems"
+            ],
+            "skillCategoryCode": "TWOQ-WP",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>Ari, Barry, Cara, Dara, and Erin have a total of $85. Ari and Barry have a total of $40. Cara and Dara have a total of $30. Erin and Ari have a total of $20. How many dollars does Barry have?</span></p>",
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": [
+                        {
+                            "caseSensitive": false,
+                            "ignoreSpaces": true,
+                            "answerCodes": [
+                                "1b01"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        "35"
+                                    ]
+                                ]
+                            ],
+                            "unitPosition": "prefix",
+                            "answerUnit": "$"
+                        }
+                    ]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Compare the sum of some parts to the whole amount.</em></span></p><p><span class='audio-enabled'>Erin and Ari, Cara and Dara have a total of 20 + 30 = $50. Thus <strong>Barry has 85 &minus; 50 = $35.</strong></span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Compare the whole amount to the sum of all parts.</em></span></p><p><span class='audio-enabled'>Ari and Barry, Cara and Dara, and Erin and Ari have a total of 40 + 30 + 20 = $90. Since everyone is counted once except Ari, who is counted twice, Ari has 90 &minus; 85 = $5. Then Barry has $35.</span></p><p><span class='audio-enabled'><em>(Note: Algebra can also be used to solve this problem, following closely one of the above approaches.)</em></span></p>"
+        },
+        {
+            "scoringPolicy": {
+                "points": 3,
+                "negativePoints": 0,
+                "unansweredPenalty": 0,
+                "allowPartialScoring": 0
+            },
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "80% own computers, 40% in band, 10% neither – what percent both own computers and are in band",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 5,
+            "tags": [
+                "venn-diagram",
+                "percentages",
+                "inclusion-exclusion",
+                "set-theory"
+            ],
+            "skillCategoryCode": "QUEUE-OVERLAP-SET",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>Of all the mathletes at Wantagh Middle School, 80% own computers and 40% are in band. However, 10% of all the mathletes neither own computers nor are in band. What percent of all the mathletes both own computers and are in band?</span></p>",
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": [
+                        {
+                            "caseSensitive": false,
+                            "ignoreSpaces": true,
+                            "answerCodes": [
+                                "1c01"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        "30"
+                                    ]
+                                ],
+                                [
+                                    [
+                                        "30%"
+                                    ]
+                                ]
+                            ],
+                            "answerUnit": "%"
+                        }
+                    ]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><em>Strategy for all three methods: Use a Venn Diagram.</em></span></p><img src='/assets/MOEMS/O1-99-1-Q3-M-EXPLANATION.svg' style='width:200px; height: auto;' class='mb-2' /><p><span class='audio-enabled'><strong>METHOD 1:</strong> Since 10% neither own computers nor are in band, 90% either own computers, are in band, or both. However, the sum of 80% and 40% is 120%, but only 90% are in at least one category. Therefore, 30% must have been counted twice. Thus, <strong>30% of all the mathletes both own computers and are in band.</strong></span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> Label the regions 80 &minus; <em>x</em>, 40 &minus; <em>x</em>, and <em>x</em>, as shown. Then (80 &minus; <em>x</em>) + (<em>x</em>) + (40 &minus; <em>x</em>) = 90. Solving, <em>x</em> = 30.</span></p><p><span class='audio-enabled'><strong>METHOD 3:</strong> In percentage problems it often is helpful to let the total number be 100, so assume that there are exactly 100 mathletes. Then follow one of the previous methods.</span></p>"
+        },
+        {
+            "scoringPolicy": {
+                "points": 4,
+                "negativePoints": 0,
+                "unansweredPenalty": 0,
+                "allowPartialScoring": 0
+            },
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Product of 3/5 × 5/7 × 7/9 × … × 25/27 in lowest terms",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 5,
+            "tags": [
+                "fractions",
+                "telescoping-product",
+                "cancellation",
+                "simplification"
+            ],
+            "skillCategoryCode": "FRAC-SIMPLIFY",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>In lowest terms, what is the product of this multiplication?</span></p><p style='text-align:left;'><math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mn>3</mn><mn>5</mn></mfrac><mo>&times;</mo><mfrac><mn>5</mn><mn>7</mn></mfrac><mo>&times;</mo><mfrac><mn>7</mn><mn>9</mn></mfrac><mo>&times;</mo><mfrac><mn>9</mn><mn>11</mn></mfrac><mo>&times;</mo><mfrac><mn>11</mn><mn>13</mn></mfrac><mo>&times;</mo><mfrac><mn>13</mn><mn>15</mn></mfrac><mo>&times;</mo><mfrac><mn>15</mn><mn>17</mn></mfrac><mo>&times;</mo><mfrac><mn>17</mn><mn>19</mn></mfrac><mo>&times;</mo><mfrac><mn>19</mn><mn>21</mn></mfrac><mo>&times;</mo><mfrac><mn>21</mn><mn>23</mn></mfrac><mo>&times;</mo><mfrac><mn>23</mn><mn>25</mn></mfrac><mo>&times;</mo><mfrac><mn>25</mn><mn>27</mn></mfrac></mstyle></math></p>",
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": []
+                },
+                {
+                    "autoContent": false,
+                    "content": "<div class='fraction-display'>\n<div class='fraction-numerator'><input name=\"\" answer-code=\"1d01\" size=\"3\" class=\"form-control compact-input\"/></div>\n<div class='fraction-line'></div>\n<div class='fraction-denominator'><input name=\"\" answer-code=\"1d02\" size=\"3\" class=\"form-control compact-input\"/></div>\n</div>",
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": [
+                        {
+                            "caseSensitive": false,
+                            "ignoreSpaces": true,
+                            "answerCodes": [
+                                "1d01"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        "1"
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "caseSensitive": false,
+                            "ignoreSpaces": true,
+                            "answerCodes": [
+                                "1d02"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        "9"
+                                    ]
+                                ]
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Extend the process of cancellation.</em></span></p><p><span class='audio-enabled'>Cancel identical numerators and denominators with each other (that is, divide out each common factor greater than 1). This can be done eleven times. Then we are left with <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mn>3</mn><mn>27</mn></mfrac></mstyle></math>. <strong>In lowest terms, the product is <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mn>1</mn><mn>9</mn></mfrac></mstyle></math>.</strong></span></p>"
+        },
+        {
+            "scoringPolicy": {
+                "points": 5,
+                "negativePoints": 0,
+                "unansweredPenalty": 0,
+                "allowPartialScoring": 0
+            },
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Using only the segments shown in figure, how many triangles of all sizes can be traced",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 2,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 6,
+            "tags": [
+                "counting-triangles",
+                "composite-figure",
+                "systematic-counting",
+                "geometry"
+            ],
+            "skillCategoryCode": "CSHAPE-COMPOSITE-LARGE",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>Using only the segments shown at the right, how many triangles of all sizes can be traced?</span></p><img src='/assets/MOEMS/O1-99-1-Q5-M.svg' style='width:100px; height:auto;' class='mb-2' />",
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": [
+                        {
+                            "caseSensitive": false,
+                            "ignoreSpaces": true,
+                            "answerCodes": [
+                                "1e01"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        "16"
+                                    ]
+                                ]
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Organize counting by the number of regions needed to make a triangle.</em></span></p><p><span class='audio-enabled'>In the table below, the first column categorizes triangles by the number of regions each contains. The second column specifies the regions within each triangle, and the third column gives the number of such triangles.</span></p><div class='scroller-h'><table class='tbl-blue-grid' style='text-align:center;'><tr><td><strong>Number of Regions</strong></td><td><strong>Regions</strong></td><td><strong>Number of Triangles</strong></td></tr><tr><td>1</td><td>A, B, C, D, E, F</td><td>6</td></tr><tr><td>2</td><td>AF, ED, CB</td><td>3</td></tr><tr><td>3</td><td>AFE, BCD, FAB, EDC, DEF, CBA</td><td>6</td></tr><tr><td>6</td><td>ABCDEF</td><td>1</td></tr><tr><td colspan='2'><strong>TOTAL</strong></td><td><strong>16</strong></td></tr></table></div><img src='/assets/MOEMS/O1-99-1-Q5-M-EXPLANATION.svg' style='width:150px; height: auto;' class='mb-2' /><p><span class='audio-enabled'><strong>There are 16 triangles of all sizes.</strong></span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Organize the triangles by angles.</em></span></p><p><span class='audio-enabled'>How many triangles contain angle 1, 2, 3, and so on? In this table, the first column categorizes triangles by one of its angles. The second column specifies the regions that form each triangle (other than those previously counted), and the third column counts the number of such triangles.</span></p><div class='scroller-h'><table class='tbl-blue-grid' style='text-align:center;'><tr><td><strong>Angle</strong></td><td><strong>Regions</strong></td><td><strong>Number of Triangles</strong></td></tr><tr><td>1</td><td>A, AF, AFE</td><td>3</td></tr><tr><td>2</td><td>B, BC, BCD</td><td>3</td></tr><tr><td>3</td><td>C, CBA</td><td>2</td></tr><tr><td>4</td><td>D, DE, DEF</td><td>3</td></tr><tr><td>5</td><td>E, EDC</td><td>2</td></tr><tr><td>6</td><td>F, FAB</td><td>2</td></tr><tr><td>ALL</td><td>ABCDEF</td><td>1</td></tr><tr><td colspan='2'><strong>TOTAL</strong></td><td><strong>16</strong></td></tr></table></div><img src='/assets/MOEMS/O1-99-1-Q5-M-EXPLANATION-2.svg' style='width:150px; height: auto;' class='mb-2' />"
+        }
+    ]
+}

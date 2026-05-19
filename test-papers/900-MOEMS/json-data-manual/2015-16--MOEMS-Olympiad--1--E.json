@@ -1,0 +1,304 @@
+{
+    "paperTitle": "Olympiad 1 (Div E), November 17, 2015",
+    "contestCode": "division-e",
+    "paperYear": 2015,
+    "actualPaper": true,
+    "paperByConductingBody": true,
+    "questions": [
+        {
+            "scoringPolicy": {
+                "points": 1,
+                "negativePoints": 0,
+                "unansweredPenalty": 0,
+                "allowPartialScoring": 0
+            },
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Difference of two groups of consecutive numbers using pairing",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 0,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 3,
+            "tags": [
+                "arithmetic",
+                "pairing",
+                "subtraction",
+                "consecutive-numbers"
+            ],
+            "skillCategoryCode": "GAUSS-PAIRING-ADD-SUB",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>What is the value of (10 + 9 + 8 + 7 + 6) &minus; (5 + 4 + 3 + 2 + 1)?</span></p>",
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": [
+                        {
+                            "caseSensitive": false,
+                            "ignoreSpaces": true,
+                            "answerCodes": [
+                                "1a01"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        "25"
+                                    ]
+                                ]
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Rearrange the numbers to simplify the arithmetic.</em></span></p><p><span class='audio-enabled'>(10 + 9 + 8 + 7 + 6) &minus; (5 + 4 + 3 + 2 + 1). Rearrange the numbers so that they are in pairs that have a common difference, in this case 5.</span></p><p><span class='audio-enabled'>(10 &minus; 5) + (9 &minus; 4) + (8 &minus; 3) + (7 &minus; 2) + (6 &minus; 1) = 5 + 5 + 5 + 5 + 5 = 5(5) = <strong>25</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Add the numbers in each set of parentheses and then subtract.</em></span></p><p><span class='audio-enabled'>The sum of the first group of numbers is 10 + 9 + 8 + 7 + 6 = 40. </span></p><p><span class='audio-enabled'>The sum of the numbers in the second group is 5 + 4 + 3 + 2 + 1 = 15. </span></p><p><span class='audio-enabled'>The difference is 40 &minus; 15 = <strong>25</strong>.</span></p>"
+        },
+        {
+            "scoringPolicy": {
+                "points": 2,
+                "negativePoints": 0,
+                "unansweredPenalty": 0,
+                "allowPartialScoring": 0
+            },
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Day of week calculation – counting forward 33 days then back 2",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 4,
+            "tags": [
+                "days-of-week",
+                "modular-arithmetic",
+                "calendar",
+                "counting"
+            ],
+            "skillCategoryCode": "DIVMOD-CALENDAR",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>On Wednesday, the store sign said that the new video game would be available in 33 days. On what day of the week should the sign say that it will be available in only 2 days?</span></p>",
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": [
+                        {
+                            "caseSensitive": false,
+                            "ignoreSpaces": true,
+                            "answerCodes": [
+                                "1b01"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        "Saturday"
+                                    ]
+                                ]
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Count by sevens since there are seven days in a week.</em></span></p><p><span class='audio-enabled'>Twenty-eight days (4 wks &times; 7 days/wk) from Wednesday will be another Wednesday. Since the problem states that the game will be available in 33 days, subtract 33 &minus; 28 = 5, so in five more days, it would be Monday. However, we need 2 days left for the sale, counting back 2 days is a <strong>Saturday</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Make a chart.</em></span></p><p><span class='audio-enabled'>Make a chart showing the number of days until the new video game will be released.</span></p><img src='/assets/MOEMS/O1-15-16-Q2-EXPLANATION.svg' style='width:200px; height: auto;' class='mb-2' /><p><span class='audio-enabled'>Notice that every seven days ends up being the same day of the week, so strategically fill in the table by just subtracting 7 each Wednesday. Since we want to know what day the game will be available in 2 days, count until there are just two days left, which is <strong>Saturday</strong>.</span></p>"
+        },
+        {
+            "scoringPolicy": {
+                "points": 3,
+                "negativePoints": 0,
+                "unansweredPenalty": 0,
+                "allowPartialScoring": 0
+            },
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Cryptarithmetic – find 4-digit number ABCD in vertical addition",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 5,
+            "tags": [
+                "cryptarithmetic",
+                "addition",
+                "digits",
+                "carry"
+            ],
+            "skillCategoryCode": "CRYPT-ADD-CARRY",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>In the addition shown, different letters represent different digits. What is the four-digit number <em>ABCD</em>?</span></p><table style='text-align:right; font-family:monospace;'><tr><td>&nbsp;&nbsp;8<em>A</em></td></tr><tr><td>&nbsp;2<em>B</em>9</td></tr><tr><td>1<em>C</em>67</td></tr><tr style='border-bottom: 1px solid black;'><td>+ 1<em>D</em>754</td></tr><tr><td>12345</td></tr></table>",
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": [
+                        {
+                            "caseSensitive": false,
+                            "ignoreSpaces": true,
+                            "answerCodes": [
+                                "1c01"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        "5320"
+                                    ]
+                                ]
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Work right to left to add the known numbers in each column and substitute to make the sum true.</em></span></p><p><span class='audio-enabled'>Starting with the ones column, since we know the sum of all the digits in the ones column will result in a 5 in the ones place of the sum, <em>A</em> has to be 5. The sum of the ones column is 25. Carry the 2 and add it to the sum of the numbers in the tens column to get a sum ending with 4, so <em>B</em> is 3 and the sum is 24. Carry the 2 and add it to the sum of the numbers in the hundreds column. Since the sum ends in a 3, <em>C</em> is 2 and the sum is 13. Carry the 1, so <em>D</em> is 0. The four-digit number is <strong>5320</strong>.</span></p>"
+        },
+        {
+            "scoringPolicy": {
+                "points": 4,
+                "negativePoints": 0,
+                "unansweredPenalty": 0,
+                "allowPartialScoring": 0
+            },
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Find Tom's 4-digit number with digit constraints",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 7,
+            "tags": [
+                "digits",
+                "number-constraints",
+                "algebra",
+                "4-digit-number"
+            ],
+            "skillCategoryCode": "DIGNUM-HINTS",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>Tom&rsquo;s number has four digits in increasing order. The tens digit is the sum of the hundreds digit and the thousands digit. The ones digit is the sum of the other three. The sum of all four digits is 16. Find Tom&rsquo;s number.</span></p>",
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": [
+                        {
+                            "caseSensitive": false,
+                            "ignoreSpaces": true,
+                            "answerCodes": [
+                                "1d01"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        "1348"
+                                    ]
+                                ]
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Work backwards.</em></span></p><p><span class='audio-enabled'>Call the number A B C D. Since D is equal to the sum of the other three digits, and the sum of all four digits is 16, D must be 16/2 = 8. Now C is half of the remaining value (16 &minus; 8 = 8) or 8/2 = 4. The only pair of increasing numbers that adds to the remaining value (8 &minus; 4 = 4) is 1 and 3.</span></p><p><span class='audio-enabled'>Therefore, Tom&rsquo;s number is <strong>1348</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Solve algebraically.</em></span></p><p><span class='audio-enabled'>Let the number be A B C D. We know that C = A + B.</span></p><p><span class='audio-enabled'>We also know that D = A + B + C, so by substitution, D = A + B + (A + B) = 2 &times; (A + B).</span></p><p><span class='audio-enabled'>Finally, we know that A + B + C + D = 16, so by substitution, A + B + (A + B) + 2 &times; (A + B) = 16. This is the same as 4 &times; (A + B) = 16 so A + B = 4. Since A &lt; B, the only possible value for A is 1 and therefore B = 3. Tom&rsquo;s number is <strong>1348</strong>.</span></p>"
+        },
+        {
+            "scoringPolicy": {
+                "points": 5,
+                "negativePoints": 0,
+                "unansweredPenalty": 0,
+                "allowPartialScoring": 0
+            },
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "3×3 grid (middle removed) with corner sum constraint – find A+B+C+D",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 2,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 7,
+            "tags": [
+                "grid",
+                "sum-constraint",
+                "corner-sum",
+                "logical-reasoning"
+            ],
+            "skillCategoryCode": "TRAIL-GRID-CONSTRAINT",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>Consider the three-by-three grid shown (middle square removed). The counting numbers from 1 to 8 are placed in the squares (one number per square) so that the top row adds to 9, the bottom row adds to 21, the left column adds to 13, and the right column adds to 15. What is the sum: <em>A</em> + <em>B</em> + <em>C</em> + <em>D</em>?</span></p><table class='tbl-blue-grid' style='text-align:center;'><tr><td><em>A</em></td><td></td><td><em>B</em></td></tr><tr><td></td><td>&#10006;</td><td></td></tr><tr><td><em>D</em></td><td></td><td><em>C</em></td></tr></table>",
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": [
+                        {
+                            "caseSensitive": false,
+                            "ignoreSpaces": true,
+                            "answerCodes": [
+                                "1e01"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        "22"
+                                    ]
+                                ]
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Find the sum of the numbers from 1 to 8.</em></span></p><p><span class='audio-enabled'>Consider the sum of the digits 1 + 2 + 3 + 4 + 5 + 6 + 7 + 8 = 36. The corner digits labeled A, B, C, and D will each be used twice, once in each row and once in each column. The sum of the rows and columns is 9 + 13 + 15 + 21 = 58. Therefore, the four corner numbers must have a sum of 58 &minus; 36 = 22. That means that <strong>A + B + C + D = 22</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Use guess and check.</em></span></p><p><span class='audio-enabled'>The numbers in the bottom row must be 6, 7, and 8 since those are the only three numbers from 1 to 8 that have a sum of 21. Since the top row has a sum of 9, they must either be 1, 3, and 5 or 2, 3, and 4. The sums for each row and column are odd so each set of three numbers must either contain two even numbers or no even numbers. No matter how you fill the boxes using this information, the sum of the four corners will always be <strong>22</strong>.</span></p>"
+        }
+    ]
+}

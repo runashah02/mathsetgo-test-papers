@@ -1,0 +1,306 @@
+{
+  "paperTitle": "SET 11 OLYMPIAD 2",
+  "contestCode": "division-m",
+  "paperYear": 1998,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find perimeter of rectangle ABCD formed by seven congruent rectangles",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "tags": [
+        "geometry",
+        "rectangles",
+        "perimeter",
+        "congruent-shapes"
+      ],
+      "skillCategoryCode": "MENS-FIND-PERIMETER",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Seven congruent rectangles are arranged as shown to form rectangle <em>ABCD</em>. If <em>AB</em> = 20, find the perimeter of rectangle <em>ABCD</em>.</span></p><img src='/assets/MOEMS/division-m/MOEMS---division-M---1998-1999---G-06-07-08---actual---002-Q01-001.svg' style='width:150px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "2a01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "68"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Use the fact that opposite sides of a rectangle are equal.</em></span></p><p><span class='audio-enabled'>Because all seven rectangles are congruent, <em>AF</em> = <em>FB</em>. Thus, <span style='text-decoration:overline'>BA</span> is divided into two congruent parts and the length of each is 10. Therefore, <em>ED</em> = 10 and <em>GC</em> = 10, also.</span></p><p><span class='audio-enabled'>Since <em>AB</em> = 20, <em>DC</em> = 20. Similarly, <span style='text-decoration:overline'>DC</span> is divided into five equal parts, the corresponding sides of five congruent rectangles. The length of each part is 4. Thus, each of the congruent rectangles are 10 by 4. Hence, <em>AE</em> = 4 and <em>BG</em> = 4.</span></p><p><span class='audio-enabled'>Combining <em>AE</em> and <em>ED</em>, <em>AD</em> = 14, and therefore, <em>BC</em> = 14. The <strong>perimeter of rectangle ABCD is 20 + 14 + 20 + 14 = 68</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Use algebra.</em></span></p><p><span class='audio-enabled'>Since each of the seven rectangles are congruent, they have equal widths. Represent the width of each smaller rectangle by <em>x</em>, and the length of each smaller rectangle by <em>y</em>. Then <em>AB</em> = 20 = 2<em>y</em>, so <em>y</em> = 10. Since <em>CD</em> is the sum of 5 equal widths, <em>CD</em> = <em>x</em> + <em>x</em> + <em>x</em> + <em>x</em> + <em>x</em> = 5<em>x</em>. Then <em>CD</em> = 20 = 5<em>x</em>, so <em>x</em> = 4. Then <em>AD</em> = <em>x</em> + <em>y</em> = 14 and <em>AB</em> = 20, so the perimeter of rectangle <em>ABCD</em> is 2(20 + 14) = <strong>68</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find row number where both MATH and OLYMPIADS are spelled correctly using LCM",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "LCM",
+        "patterns",
+        "cycles",
+        "number-theory"
+      ],
+      "skillCategoryCode": "MF-LCM-WP",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The letters in MATH and OLYMPIADS are cycled separately as shown and placed in a numbered list. The next correct spelling of both words MATH and OLYMPIADS will appear in row number <em>n</em>. Find the value of <em>n</em>.</span></p><div class='scroller-h'><table class='tbl-blue-grid'><tr><td></td><td>MATH</td><td>OLYMPIADS</td></tr><tr><td>1.</td><td>MATH</td><td>OLYMPIADS</td></tr><tr><td>2.</td><td>ATHM</td><td>LYMPIADSO</td></tr><tr><td>3.</td><td>THMA</td><td>YMPIADOL</td></tr><tr><td>⋮</td><td>⋮</td><td>⋮</td></tr><tr><td><em>n</em>.</td><td>MATH</td><td>OLYMPIADS</td></tr></table></div>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "2b01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "37"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Find the length of each cycle, then compute the Least Common Multiple.</em></span></p><p><span class='audio-enabled'>The word \"MATH\" appears every fourth row, beginning with row 1: 1, 5, 9, 13, 17, ...</span></p><p><span class='audio-enabled'>\"OLYMPIADS\" appears every ninth row, also beginning with row 1: 1, 10, 19, 28, ...</span></p><p><span class='audio-enabled'>Using the Least Common Multiple LCM(4, 9) = 36, it can be seen that both \"MATH\" and \"OLYMPIADS\" appear every 36 rows. In the first row (and <em>only</em> the first row) of each set of 36, both words are spelled correctly. The next correct spelling appears in the first row of the second set. The next correct spelling of \"MATH OLYMPIADS\" appears in row 37, so <strong><em>n</em> = 37</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find prime P where 5×P + 7×Q = 109 and both P and Q are prime",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": [
+        "prime-numbers",
+        "algebra",
+        "divisibility",
+        "number-theory"
+      ],
+      "skillCategoryCode": "MF-PRIME-COMPOSITE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Suppose <em>P</em> and <em>Q</em> both represent prime numbers such that</span></p><p><span class='audio-enabled'>5 × <em>P</em> + 7 × <em>Q</em> = 109</span></p><p><span class='audio-enabled'>Find the value of the prime <em>P</em>.</span></p><p><span class='audio-enabled'>(<em>Definition: a prime number is a counting number with <strong>exactly</strong> two different factors: the number itself and the number 1.</em>)</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "2c01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "19"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Apply the test of divisibility for 5.</em></span></p><p><span class='audio-enabled'>Examine 109 − 5<em>P</em> = 7<em>Q</em>. The product 5<em>P</em> is a multiple of 5 and ends in 0 or 5. If 5<em>P</em> is now subtracted from 109, the difference ends in the digit 4 or 9. Therefore 7<em>Q</em>, a multiple of 7, is 14 or 49 or 84. Subtracting each of these from 109 produces 5<em>P</em> = 95 or 60 or 25. Dividing by 5, we obtain <em>P</em> = 19, 12, or 5. Since both <em>P</em> and <em>Q</em> must be prime, it is necessary to compute the corresponding values of <em>Q</em>. If <em>P</em> = 19, then 7<em>Q</em> = 14 and <em>Q</em> = 2. To be complete, the other two cases should be examined. Eliminate <em>P</em> = 12 since 12 is not prime. If <em>P</em> = 5, then 7<em>Q</em> = 84 and <em>Q</em> = 12 which is not prime. Therefore, <strong>the value of the prime <em>P</em> is 19</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Examine all terms for parity (odd vs. even).</em></span></p><p><span class='audio-enabled'>Since 109 is odd, either 5<em>P</em> or 7<em>Q</em> must be even. Examine each possibility.</span></p><p><span class='audio-enabled'><strong>Case 1:</strong> Suppose 5<em>P</em> is even; then <em>P</em> is even. However the only even prime is 2, making <em>P</em> = 2. Then 5(2) + 7<em>Q</em> = 109 and 7<em>Q</em> = 99, which is impossible.</span></p><p><span class='audio-enabled'><strong>Case 2:</strong> Suppose 7<em>Q</em> is even; then <em>Q</em> = 2. Then 5<em>P</em> + 7(2) = 109 and 5<em>P</em> = 95. Dividing by 5 yields <em>P</em> = 19. Both <em>P</em> = 19 and <em>Q</em> = 2 are prime. <strong><em>P</em> must equal 19</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find greatest remainder when two-digit number is divided by sum of its digits",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": [
+        "division",
+        "remainders",
+        "digit-sum",
+        "number-theory"
+      ],
+      "skillCategoryCode": "DIVMOD-REMAINDER",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A two-digit number is divided by the sum of its digits. What is the greatest remainder obtained?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "2d01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "15"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Use the division algorithm and examine the remainders.</em></span></p><p><span class='audio-enabled'><strong>Fact:</strong> The division algorithm asserts that the remainder in a division of whole numbers is always less than the divisor. In this problem, the greatest remainder could be at most one less than the sum of the digits. To maximize the sum, we choose digits as great as possible. Test each case from the greatest sum of the digits down:</span></p><p><span class='audio-enabled'>sum of digits = 18: 99 ÷ 18 = 5 R 9 ⇒ remainder 17 is not obtained.</span></p><p><span class='audio-enabled'>sum of digits = 17: 98 ÷ 17 = 5 R 13, 89 ÷ 17 = 5 R 4 ⇒ remainder 16 is not obtained.</span></p><p><span class='audio-enabled'>sum of digits = 16: 97 ÷ 16 = 6 R 1, 79 ÷ 16 = 4 R 15, 88 ÷ 16 = 5 R 8 ⇒ <strong>The greatest remainder obtained is 15</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find area of rectangle ABCD given right triangle BEC with sides 6, 8, 10",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": [
+        "geometry",
+        "area",
+        "rectangles",
+        "triangles",
+        "right-triangle"
+      ],
+      "skillCategoryCode": "COMPAREA-TRIANGLE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'><em>ABCD</em> is a rectangle as shown. <em>E</em> lies on side <span style='text-decoration:overline'><em>AD</em></span> and ∠<em>BEC</em> is a right angle of triangle <em>BEC</em>. <em>CE</em> = 6, <em>BE</em> = 8, and <em>BC</em> = 10. Find the area of rectangle <em>ABCD</em>.</span></p><img src='/assets/MOEMS/division-m/MOEMS---division-M---1998-1999---G-06-07-08---actual---002-Q05-001.svg' style='width:150px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "2e01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "48"
+                  ]
+                ]
+              ],
+              "answerUnit": "square units"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Draw a line segment to form two smaller rectangles.</em></span></p><p><span class='audio-enabled'>Drop a perpendicular from <em>E</em> to meet side <span style='text-decoration:overline'><em>BC</em></span> at point <em>F</em>. Now we have three rectangles! <span style='text-decoration:overline'><em>BE</em></span> and <span style='text-decoration:overline'><em>EC</em></span> are two of their diagonals. A diagonal divides a rectangle into two congruent (identical) triangles. △<em>AEB</em> ≅ △<em>FBE</em> and △<em>EDC</em> ≅ △<em>CFE</em>, so △<em>BEC</em> has exactly one-half the area of rectangle <em>ABCD</em>. Since the area of △<em>BEC</em> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/2\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math> × 6 × 8 = 24 sq units, <strong>the area of rectangle <em>ABCD</em> is 48 square units</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Represent the area of triangle BEC two ways and equate.</em></span></p><p><span class='audio-enabled'>Draw <span style='text-decoration:overline'><em>EF</em></span> ⊥ <span style='text-decoration:overline'><em>BC</em></span>. To find the area of △<em>BEC</em> either consider perpendicular segments <span style='text-decoration:overline'><em>BE</em></span> and <span style='text-decoration:overline'><em>EC</em></span> as the base and height, or consider <span style='text-decoration:overline'><em>BC</em></span> and <span style='text-decoration:overline'><em>EF</em></span> as the base and height. Then the area of the triangle equals either <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/2\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math> × <em>BE</em> × <em>EC</em> or <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/2\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math> × <em>BC</em> × <em>EF</em>. Then <em>BE</em> × <em>EC</em> = <em>BC</em> × <em>EF</em>, since both multiplications produce the same area. Because <em>BE</em> × <em>EC</em> = 8 × 6 = 48, then <em>BC</em> × <em>EF</em> = 48. But <span style='text-decoration:overline'><em>BC</em></span> is the length of the rectangle and <span style='text-decoration:overline'><em>EF</em></span> is equal to <span style='text-decoration:overline'><em>DC</em></span>, the width of the rectangle. Therefore, <strong>the area of the rectangle is 48 square units</strong>.</span></p>"
+    }
+  ]
+}

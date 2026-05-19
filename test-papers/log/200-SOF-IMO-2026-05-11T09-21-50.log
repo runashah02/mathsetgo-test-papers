@@ -1,0 +1,26 @@
+[09:21:50] ══════════════════════════════════════════════════════════════════════
+[09:21:50] STARTUP
+[09:21:50] ══════════════════════════════════════════════════════════════════════
+[09:21:50] ✅ Anthropic client initialized (model: claude-opus-4-5-20251101)
+[09:21:50] ✅ General prompt loaded: ./general-prompt.txt
+[09:21:51]   📄 Loaded reference: required-data\question.model.js
+[09:21:51]   📄 Loaded reference: required-data\utility.js
+[09:21:51]   📄 Loaded sample: sample-test-papers\SOF-IMO---class-1---2020-2021---G-1---actual---001.json
+[09:21:51]   📄 Loaded sample: sample-test-papers\SOF-IMO---class-4---2020-2021---G-4---actual---001.json
+[09:21:51] ✅ Extra prompt loaded: .\200-SOF-IMO\prompt\sof-imo-specific-prompt.txt
+[09:21:51] 📂 Found 84 PDF(s) in 200-SOF-IMO\docs
+[09:21:51]   ⏭️  Already processed (skipping): SOF-IMO---class-1---2020-2021---G-1---actual---001.pdf
+[09:21:51] 
+[09:21:51] [1/83] 🔄 PROCESSING: SOF-IMO---class-1---2020-2021---G-1---actual---002.pdf
+[09:21:51]   [1/83] PDF loaded (1427.4 KB base64)
+[09:21:51]     [1/83] API attempt 1/5...
+[09:26:36]     [1/83] ✅ API call successful (285568ms)
+[09:26:36]   [1/83] ✅ Written: 200-SOF-IMO\json-data\SOF-IMO---class-1---2020-2021---G-1---actual---002.json
+[09:26:36]   [1/83] paperTitle: SOF International Mathematics Olympiad 2020-21
+[09:26:36]   [1/83] contestCode: class-1
+[09:26:36]   [1/83] paperYear: 2020
+[09:26:36]   [1/83] questions: 35
+[09:26:41] 
+[09:26:41] [2/83] 🔄 PROCESSING: SOF-IMO---class-1---2021-2022---G-1---actual---001.pdf
+[09:26:41]   [2/83] PDF loaded (1424.9 KB base64)
+[09:26:41]     [2/83] API attempt 1/5...

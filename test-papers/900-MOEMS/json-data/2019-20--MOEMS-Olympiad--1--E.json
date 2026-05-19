@@ -1,0 +1,306 @@
+{
+  "paperTitle": "Olympiad 1 (Div E), November 12, 2019",
+  "contestCode": "division-e",
+  "paperYear": 2019,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Adding numbers with digit patterns: 8883 + 8838 + 8388 + 3888",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 3,
+      "tags": [
+        "addition",
+        "place-value",
+        "digit-patterns",
+        "mental-math"
+      ],
+      "skillCategoryCode": "PATTERN-DIGIT-BASED",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Add: 8883 + 8838 + 8388 + 3888.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "1a01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "29997",
+                    "29,997"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><b>METHOD 1: Strategy: Use patterns found in each place value.</b></span></p><p><span class='audio-enabled'>The ones, tens, hundreds, and thousands place digits each consist of 3, 8, 8, and 8 in some order. Using 3 + 8 + 8 + 8 = 27 in each place value, the problem becomes 27 + 270 + 2700 + 27000, which equals <b>29997</b>.</span></p><p><span class='audio-enabled'><b>METHOD 2: Strategy: Use the fact that 3 = 1 + 1 + 1 to simplify the problem.</b></span></p><p><span class='audio-enabled'>In each place value there are three digits that are 8 and one that is a 3. Split each three into three 1's and add one to each 8. The problem is the same as 9990 + 9909 + 9099 + 999 = <b>29997</b>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Marble guessing contest: who won with closest guess",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "tags": [
+        "logic",
+        "deductive-reasoning",
+        "closest-guess",
+        "absolute-difference"
+      ],
+      "skillCategoryCode": "LOGIC-COMPARE-TRANS",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Five students entered a contest where they guessed how many marbles were in a jar. The person with the closest guess won the contest.</span></p><ul><li><span class='audio-enabled'>Ashley guessed 98 marbles.</span></li><li><span class='audio-enabled'>Beth guessed 105 marbles.</span></li><li><span class='audio-enabled'>Candace guessed 109 marbles.</span></li><li><span class='audio-enabled'>Dennis guessed 113 marbles.</span></li><li><span class='audio-enabled'>Edward guessed 115 marbles.</span></li></ul><p><span class='audio-enabled'>Two of the students were 3 away from the actual number of marbles. Who won the contest?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "1b01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "Dennis"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><b>METHOD 1: Strategy: Use logical reasoning.</b></span></p><p><span class='audio-enabled'>Since two of the students were 3 away from the actual number, find the two guesses that have a difference of 6. The two guesses belong to Candace and Edward, since 115 − 109 = 6, which means there were 112 marbles. The guess of 113 marbles is closest to 112, therefore <b>Dennis</b> won the contest.</span></p><p><span class='audio-enabled'><b>METHOD 2: Strategy: Make an organized list.</b></span></p><p><span class='audio-enabled'>Add 3 and subtract 3 from each guess to find the two students who had the same guess when they were 3 away from the actual number.</span></p><table class='tbl-blue-grid'><tr><td>Student</td><td>Guess</td><td>+3</td><td>−3</td></tr><tr><td>Ashley</td><td>98</td><td>101</td><td>95</td></tr><tr><td>Beth</td><td>105</td><td>108</td><td>102</td></tr><tr><td>Candace</td><td>109</td><td><b>112</b></td><td>106</td></tr><tr><td>Dennis</td><td>113</td><td>116</td><td>110</td></tr><tr><td>Edward</td><td>115</td><td>118</td><td><b>112</b></td></tr></table><p><span class='audio-enabled'>The number 112 is 3 more than Candace's guess and 3 less than Edward's guess. There are 112 marbles in the jar, so Dennis is the winner with his guess of 113.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Cryptarithm: 5A9 + 5A9 + 5A9 = PLAN where no letter can be 5 or 9",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "cryptarithm",
+        "addition",
+        "logic",
+        "digit-substitution"
+      ],
+      "skillCategoryCode": "CRYPT-MIXED-3ADD-SOME-REVEALED",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Each letter in the following addition problem represents a different digit and each of the same letter represents the same digit. No letter can be either 5 or 9. Determine the sum PLAN in this cryptarithm.</span></p><table class='tbl-blue' style='text-align:right;'><tr><td></td><td>5</td><td>A</td><td>9</td></tr><tr><td></td><td>5</td><td>A</td><td>9</td></tr><tr><td>+</td><td>5</td><td>A</td><td>9</td></tr><tr style='border-top: 2px solid black;'><td>P</td><td>L</td><td>A</td><td>N</td></tr></table>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "1c01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "1647"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><b>METHOD 1: Strategy: Use number sense and algebra.</b></span></p><p><span class='audio-enabled'>The ones column adds to 27. The tens digit in the sum so 3A + 2 equals A + 10 or A + 20. It follows that 2A equals 8 or 18 so A equals 4 or 9. Since A ≠ 9, A = 4 and the addends are each 549. The sum is 3 × 549 = <b>1647</b>.</span></p><p><span class='audio-enabled'><b>METHOD 2: Strategy: Use multiplication with trial and error.</b></span></p><p><span class='audio-enabled'>Examine the product of 3 times each addend: 3 × 509 = 1527, 3 × 519 = 1557, 3 × 529 = 1587, 3 × 539 = 1617, 3 × 549 = 1647, etc. Reject the first four possibilities since the tens digit in the product does not equal the tens digit in the addends. The number 1647 satisfies all the conditions.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Finding the 2019th digit of repeating decimal 5/13",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": [
+        "repeating-decimal",
+        "modular-arithmetic",
+        "division",
+        "patterns"
+      ],
+      "skillCategoryCode": "DIVMOD-PATTERN-DIGIT",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The fraction <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"2/3\">\n<mstyle displaystyle=\"true\">\n<mfrac>\n<mn>5</mn>\n<mn>13</mn>\n</mfrac>\n</mstyle>\n</math> can be written as the decimal 0.384615384615... where the digits 384615 keep repeating. What is the 2019th digit to the right of the decimal point?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "1d01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "4"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><b>METHOD 1: Strategy: Use division and find a pattern.</b></span></p><p><span class='audio-enabled'>Since every six digits of the decimal repeats, divide 2019 by 6 to get 336 with a remainder of 3. Use the remainder to find the 2019th digit of the decimal. The third digit to the right of the decimal is 4, therefore the 2019th digit will be <b>4</b>.</span></p><p><span class='audio-enabled'><b>METHOD 2: Strategy: Use the divisibility test for 6.</b></span></p><p><span class='audio-enabled'>Since 384615 repeats, the digit 5 will repeat in every 6th position. Multiples of 6 are divisible by 2 and 3. Numbers divisible by 6 have the sum of their digits as a multiple of 3. Numbers divisible by 6 have that property but must also be even. The number 2019 is divisible by 3 since 2 + 0 + 1 + 9 = 12 but 2019 is not even. If we subtract 3 from 2019, we get 2016 which is even and still divisible by 3. Since we want the digit 3 digits beyond the 2016th position, that digit is <b>4</b>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Five-digit number using 0,1,2,3,4 divisible by 5, 8, and 11",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 7,
+      "tags": [
+        "divisibility",
+        "number-theory",
+        "digit-constraints",
+        "logic"
+      ],
+      "skillCategoryCode": "DIVMOD-2DIGIT-MULTI",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Khadijah is thinking of a 5-digit number using all the digits 0, 1, 2, 3, and 4. The number is divisible by 5, by 8, and by 11. The leftmost digit of the 5-digit number is not 4. What is the number?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "1e01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "31240",
+                    "31,240"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><b>METHOD 1: Strategy: Use divisibility rules.</b></span></p><p><span class='audio-enabled'>If a number is divisible by 5, then the units digit must be a 0 or 5. Since 5 is not one of the usable digits, the 5-digit number must end in a 0. If a number is divisible by 11, then the alternating sum and difference of the digits from left to right must also be divisible by 11 (Example: 95381 is divisible by 11 since 9 − 5 + 3 − 8 + 1 = 0 which is divisible by 11.). Using the digits 1, 2, 3, and 4, the only possible alternating sum that would be divisible by 11 is 0. To get an alternating sum of 0, the digits 1 and 4 should alternate with 2 and 3. This could result in 12430, 21340, and 31240 (42130 cannot be a possible solution because the first digit is 4). To check which of these is divisible by 8, see if the last three digits of the number are divisible by 8. Since 240 is divisible by 8, the 5-digit number is <b>31240</b>.</span></p><p><span class='audio-enabled'><b>METHOD 2: Strategy: Guess and check.</b></span></p><p><span class='audio-enabled'>Make a list of possible 5-digit numbers that fit the parameters. The units digit must be 0 in order to be divisible by 5 and even. Consider the expansion of the 5-digit number abcde: abcde = 10000a + 1000b + 100c + 10d + e. Since the place values 10000 and 1000 are each divisible by 8, the number 10000a + 1000b is divisible by 8. Determine which 3-digit numbers using the given digits are divisible by 8: 120, 240, and 320. For each of these there are at most two possible choices for the digits a and b. Test to see which of the numbers is also divisible by 11: 34120, 13240, 31240, and 14320. The only one divisible by 11 is <b>31240</b>.</span></p>"
+    }
+  ]
+}

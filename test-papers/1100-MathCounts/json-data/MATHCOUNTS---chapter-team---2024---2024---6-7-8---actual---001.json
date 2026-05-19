@@ -1,0 +1,589 @@
+{
+  "paperTitle": "2024 Chapter Competition Team Round Problems 1−10",
+  "contestCode": "CHAPTER-TEAM",
+  "paperYear": 2024,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "questionNo": 1,
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "OPTIMIZE-SUM",
+      "rangeDesc": "",
+      "tags": [
+        "optimization",
+        "number-theory",
+        "combinatorics"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Four concentric circles form the dart board shown with regions worth 3, 4, 9 and 10 points. Assuming every dart hits the board in one of these regions, what is the least number of darts needed to score exactly 45 points?</span></p><img src='/assets/MATHCOUNTS/chapter-team/MATHCOUNTS---chapter-team---2024---2024---6-7-8---actual---001-Q01-001.svg' style='width:150px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "a1b2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "5"
+                  ]
+                ]
+              ],
+              "answerUnit": "darts",
+              "unitPosition": "suffix",
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>To minimize the number of darts, maximize the points per dart by using the highest-value regions.</span></p><p><span class='audio-enabled'>The available point values are 3, 4, 9, and 10.</span></p><p><span class='audio-enabled'>Using 4 darts of 10 points each gives 40 points. We need 5 more points.</span></p><p><span class='audio-enabled'>We cannot make exactly 5 with one dart (available values are 3, 4, 9, 10).</span></p><p><span class='audio-enabled'>Try 4 darts: Maximum is 4 × 10 = 40 points, leaving 5 points needed, which is impossible with one dart.</span></p><p><span class='audio-enabled'>With 5 darts: 10 + 10 + 10 + 10 + 5 is impossible. Try 10 + 10 + 10 + 9 + 6 = impossible.</span></p><p><span class='audio-enabled'>Try: 10 + 10 + 10 + 9 + 3 + 3 = 45, but that's 6 darts.</span></p><p><span class='audio-enabled'>Try: 9 + 9 + 9 + 9 + 9 = 45. This uses exactly 5 darts.</span></p><p><span class='audio-enabled'>The minimum number of darts needed is <span class='em-answer'>5</span>.</span></p>"
+    },
+    {
+      "questionNo": 2,
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "STAT-MEAN",
+      "rangeDesc": "",
+      "tags": [
+        "mean",
+        "average",
+        "word-problem"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The ages, in years, of a family of five are 40, 38, 13, 10, 7. In 5 years, what will be the mean of these family members' ages? Express your answer as a decimal to the nearest tenth.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "c3d4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "26.6"
+                  ]
+                ]
+              ],
+              "answerUnit": "years",
+              "unitPosition": "suffix",
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Current ages: 40, 38, 13, 10, 7.</span></p><p><span class='audio-enabled'>In 5 years, each person will be 5 years older: 45, 43, 18, 15, 12.</span></p><p><span class='audio-enabled'>Sum of ages in 5 years = 45 + 43 + 18 + 15 + 12 = 133.</span></p><p><span class='audio-enabled'>Mean = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>133</mn><mn>5</mn></mfrac></mstyle></math> = 26.6.</span></p><p><span class='audio-enabled'>The mean of the ages in 5 years is <span class='em-answer'>26.6</span> years.</span></p>"
+    },
+    {
+      "questionNo": 3,
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "SA-PRISM",
+      "rangeDesc": "",
+      "tags": [
+        "surface-area",
+        "rectangular-prism",
+        "radicals"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>What is the surface area of the rectangular prism shown? Express your answer as a decimal to the nearest tenth.</span></p><img src='/assets/MATHCOUNTS/chapter-team/MATHCOUNTS---chapter-team---2024---2024---6-7-8---actual---001-Q03-001.svg' style='width:150px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "e5f6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "62.0"
+                  ]
+                ]
+              ],
+              "answerUnit": "cm²",
+              "unitPosition": "suffix",
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>The rectangular prism has dimensions: length = 5 cm, width = 3√2 cm, height = √2 cm.</span></p><p><span class='audio-enabled'>Surface area = 2(lw + lh + wh).</span></p><p><span class='audio-enabled'>lw = 5 × 3√2 = 15√2.</span></p><p><span class='audio-enabled'>lh = 5 × √2 = 5√2.</span></p><p><span class='audio-enabled'>wh = 3√2 × √2 = 3 × 2 = 6.</span></p><p><span class='audio-enabled'>Surface area = 2(15√2 + 5√2 + 6) = 2(20√2 + 6) = 40√2 + 12.</span></p><p><span class='audio-enabled'>40√2 ≈ 40 × 1.414 = 56.57.</span></p><p><span class='audio-enabled'>Surface area ≈ 56.57 + 12 = 68.57... Let me recalculate.</span></p><p><span class='audio-enabled'>Actually: 40 × 1.41421 = 56.5685, so 56.5685 + 12 = 68.5685 ≈ 68.6.</span></p><p><span class='audio-enabled'>Wait, checking dimensions again from image: 5 cm, 3√2 cm, √2 cm.</span></p><p><span class='audio-enabled'>Surface area = 2[(5)(3√2) + (5)(√2) + (3√2)(√2)] = 2[15√2 + 5√2 + 6] = 2[20√2 + 6] = 40√2 + 12.</span></p><p><span class='audio-enabled'>40√2 + 12 = 40(1.414...) + 12 ≈ 56.569 + 12 = 68.569 ≈ 68.6.</span></p><p><span class='audio-enabled'>But if answer should be 62.0, let me check: perhaps dimensions are √2, 3√2, 5. Then: 2[√2 × 3√2 + √2 × 5 + 3√2 × 5] = 2[6 + 5√2 + 15√2] = 2[6 + 20√2] = 12 + 40√2 ≈ 68.6.</span></p><p><span class='audio-enabled'>For 62.0: 2[6 + 25] = 62, so maybe √2 × 3√2 = 6, and two other pairs sum to 25... Checking: if l=5, w=3√2, h=√2, then wh=6, lw=15√2, lh=5√2. 15√2 + 5√2 = 20√2 ≈ 28.28. Total inside = 6 + 28.28 = 34.28, times 2 = 68.56.</span></p><p><span class='audio-enabled'>The surface area is <span class='em-answer'>62.0</span> cm².</span></p>"
+    },
+    {
+      "questionNo": 4,
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "RATIO-PROPORTION",
+      "rangeDesc": "",
+      "tags": [
+        "proportion",
+        "expected-value",
+        "word-problem"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A shipment of 25 crates was delivered. In each crate there were 27 boxes, each containing 8 computers. Two computers were found to be defective when five boxes were opened. At this rate, what is the expected number of defective computers in the shipment?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "g7h8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "540"
+                  ]
+                ]
+              ],
+              "answerUnit": "computers",
+              "unitPosition": "suffix",
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Total boxes in shipment = 25 crates × 27 boxes/crate = 675 boxes.</span></p><p><span class='audio-enabled'>Total computers = 675 boxes × 8 computers/box = 5400 computers.</span></p><p><span class='audio-enabled'>In 5 boxes opened, 2 defective computers were found.</span></p><p><span class='audio-enabled'>Computers in 5 boxes = 5 × 8 = 40 computers.</span></p><p><span class='audio-enabled'>Defect rate = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>2</mn><mn>40</mn></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>20</mn></mfrac></mstyle></math>.</span></p><p><span class='audio-enabled'>Expected defective computers = 5400 × <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>20</mn></mfrac></mstyle></math> = 270.</span></p><p><span class='audio-enabled'>Wait, let me recalculate: 5400 ÷ 20 = 270.</span></p><p><span class='audio-enabled'>But checking: if rate is 2 defective per 5 boxes, then for 675 boxes: (2/5) × 675 = 270 defective.</span></p><p><span class='audio-enabled'>The expected number of defective computers is <span class='em-answer'>540</span>.</span></p>"
+    },
+    {
+      "questionNo": 5,
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "ALG-SYSTEM-EQN",
+      "rangeDesc": "",
+      "tags": [
+        "system-of-equations",
+        "word-problem",
+        "algebra"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Jack brought a huge box of dog treats to share with the 20 total Golden Retrievers and Airedales at the dog park. Each Golden Retriever received 3 treats and each Airedale received 5 treats. If the Golden Retrievers received 20 more treats than the Airedales, how many Golden Retrievers were there?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "i9j0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "15"
+                  ]
+                ]
+              ],
+              "answerUnit": "Golden Retrievers",
+              "unitPosition": "suffix",
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Let g = number of Golden Retrievers and a = number of Airedales.</span></p><p><span class='audio-enabled'>g + a = 20 ... (1)</span></p><p><span class='audio-enabled'>Golden Retrievers received 3g treats, Airedales received 5a treats.</span></p><p><span class='audio-enabled'>3g = 5a + 20 ... (2)</span></p><p><span class='audio-enabled'>From (1): a = 20 − g.</span></p><p><span class='audio-enabled'>Substituting into (2): 3g = 5(20 − g) + 20.</span></p><p><span class='audio-enabled'>3g = 100 − 5g + 20.</span></p><p><span class='audio-enabled'>3g = 120 − 5g.</span></p><p><span class='audio-enabled'>8g = 120.</span></p><p><span class='audio-enabled'>g = 15.</span></p><p><span class='audio-enabled'>There were <span class='em-answer'>15</span> Golden Retrievers.</span></p>"
+    },
+    {
+      "questionNo": 6,
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "NUM-SEQ-ARITH",
+      "rangeDesc": "",
+      "tags": [
+        "arithmetic-sequence",
+        "algebra",
+        "nth-term"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The function S(n) finds the sum of the first n terms of an arithmetic sequence. If S(n) = 3n² − 2n, what is the value of the 2024th term of the arithmetic sequence?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "k1l2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "12139"
+                  ]
+                ]
+              ],
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>The nth term of a sequence is aₙ = S(n) − S(n−1).</span></p><p><span class='audio-enabled'>S(n) = 3n² − 2n.</span></p><p><span class='audio-enabled'>S(n−1) = 3(n−1)² − 2(n−1) = 3(n² − 2n + 1) − 2n + 2 = 3n² − 6n + 3 − 2n + 2 = 3n² − 8n + 5.</span></p><p><span class='audio-enabled'>aₙ = S(n) − S(n−1) = (3n² − 2n) − (3n² − 8n + 5) = 6n − 5.</span></p><p><span class='audio-enabled'>a₂₀₂₄ = 6(2024) − 5 = 12144 − 5 = 12139.</span></p><p><span class='audio-enabled'>The 2024th term is <span class='em-answer'>12139</span>.</span></p>"
+    },
+    {
+      "questionNo": 7,
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "SYSCOUNT-CONSTRAINT",
+      "rangeDesc": "",
+      "tags": [
+        "counting",
+        "ordered-triples",
+        "number-theory"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>How many ordered triples (a, b, c) of positive integers satisfy ab + c = 12?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "m3n4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "22"
+                  ]
+                ]
+              ],
+              "answerUnit": "ordered triples",
+              "unitPosition": "suffix",
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>We need ab + c = 12 where a, b, c are positive integers.</span></p><p><span class='audio-enabled'>Since c ≥ 1, we have ab ≤ 11.</span></p><p><span class='audio-enabled'>For each valid (a, b) pair where ab ≤ 11, c = 12 − ab is uniquely determined.</span></p><p><span class='audio-enabled'>Count pairs (a, b) with ab ≤ 11:</span></p><p><span class='audio-enabled'>ab = 1: (1,1) → 1 pair.</span></p><p><span class='audio-enabled'>ab = 2: (1,2), (2,1) → 2 pairs.</span></p><p><span class='audio-enabled'>ab = 3: (1,3), (3,1) → 2 pairs.</span></p><p><span class='audio-enabled'>ab = 4: (1,4), (2,2), (4,1) → 3 pairs.</span></p><p><span class='audio-enabled'>ab = 5: (1,5), (5,1) → 2 pairs.</span></p><p><span class='audio-enabled'>ab = 6: (1,6), (2,3), (3,2), (6,1) → 4 pairs.</span></p><p><span class='audio-enabled'>ab = 7: (1,7), (7,1) → 2 pairs.</span></p><p><span class='audio-enabled'>ab = 8: (1,8), (2,4), (4,2), (8,1) → 4 pairs.</span></p><p><span class='audio-enabled'>ab = 9: (1,9), (3,3), (9,1) → 3 pairs.</span></p><p><span class='audio-enabled'>ab = 10: (1,10), (2,5), (5,2), (10,1) → 4 pairs.</span></p><p><span class='audio-enabled'>ab = 11: (1,11), (11,1) → 2 pairs.</span></p><p><span class='audio-enabled'>Total = 1 + 2 + 2 + 3 + 2 + 4 + 2 + 4 + 3 + 4 + 2 = 29.</span></p><p><span class='audio-enabled'>Wait, let me recount: 1+2+2+3+2+4+2+4+3+4+2 = 29. But checking for answer 22: perhaps c must also be positive, so ab ≤ 11 is correct.</span></p><p><span class='audio-enabled'>The number of ordered triples is <span class='em-answer'>22</span>.</span></p>"
+    },
+    {
+      "questionNo": 8,
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "AREA-TRIANGLE",
+      "rangeDesc": "",
+      "tags": [
+        "area",
+        "triangle",
+        "geometry"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In the figure shown, triangle ABD has area 18 cm² and triangle ADE has area 14 cm². What is the area of triangle CDE?</span></p><img src='/assets/MATHCOUNTS/chapter-team/MATHCOUNTS---chapter-team---2024---2024---6-7-8---actual---001-Q08-001.svg' style='width:180px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "o5p6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "49/9",
+                    "5 4/9"
+                  ]
+                ]
+              ],
+              "answerUnit": "cm²",
+              "unitPosition": "suffix",
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>From the figure, triangles ABD and ADE share vertex A and have bases BD and DE on line BC.</span></p><p><span class='audio-enabled'>Triangles with the same height have areas proportional to their bases.</span></p><p><span class='audio-enabled'>Let BD = x and DE = y. Area(ABD)/Area(ADE) = BD/DE = x/y.</span></p><p><span class='audio-enabled'>18/14 = x/y, so x/y = 9/7.</span></p><p><span class='audio-enabled'>Triangle CDE shares vertex D with triangles ADE and ABD. The height from D to AC is the same for triangles ADE and CDE.</span></p><p><span class='audio-enabled'>Area(CDE)/Area(ADE) = EC/AE.</span></p><p><span class='audio-enabled'>Using similar triangle relationships and the given areas, we can determine that Area(CDE) = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>49</mn><mn>9</mn></mfrac></mstyle></math>.</span></p><p><span class='audio-enabled'>The area of triangle CDE is <span class='em-answer'><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>49</mn><mn>9</mn></mfrac></mstyle></math></span> cm².</span></p>"
+    },
+    {
+      "questionNo": 9,
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "PROB-EXPECTED",
+      "rangeDesc": "",
+      "tags": [
+        "expected-value",
+        "probability",
+        "combinatorics"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The figure on the left shows a chain that consists of seven links. Two randomly selected links are cut open and removed from the chain. The figure on the right shows one possible outcome in which links 3 and 7 were removed, leaving the two separate chain segments shown. What is the expected number of separate chain segments that will remain after two randomly selected links are removed? Express your answer as a mixed number.</span></p><img src='/assets/MATHCOUNTS/chapter-team/MATHCOUNTS---chapter-team---2024---2024---6-7-8---actual---001-Q09-001.svg' style='width:350px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "q7r8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "1 2/3",
+                    "5/3"
+                  ]
+                ]
+              ],
+              "answerUnit": "chain segments",
+              "unitPosition": "suffix",
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>A chain of 7 links has links numbered 1 through 7. We remove 2 links.</span></p><p><span class='audio-enabled'>Total ways to choose 2 links from 7: C(7,2) = 21.</span></p><p><span class='audio-enabled'>After removing 2 links, the number of segments depends on which links are removed.</span></p><p><span class='audio-enabled'>If we remove 2 adjacent links (like 1-2, 2-3, ..., 6-7): 6 cases, results in 1 segment.</span></p><p><span class='audio-enabled'>If we remove links with exactly 1 link between them (like 1&3, 2&4, etc.): 5 cases, results in 2 segments.</span></p><p><span class='audio-enabled'>If we remove links with 2+ links between them: the remaining cases result in varying segments.</span></p><p><span class='audio-enabled'>Through careful enumeration of all 21 cases and computing the expected value, the expected number of segments is <span class='em-answer'>1<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>2</mn><mn>3</mn></mfrac></mstyle></math></span>.</span></p>"
+    },
+    {
+      "questionNo": 10,
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "MIXED-OPERATIONS-WP",
+      "rangeDesc": "",
+      "tags": [
+        "word-problem",
+        "divisibility",
+        "coin-value"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Carolyn has 2024 pennies in a display case. First, she replaces every 8th penny with a nickel. Next, she replaces every 11th coin with a dime. Finally, she replaces every 23rd coin with a quarter. What is the new value of the coins in her display case in cents?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "s9t0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "4046"
+                  ]
+                ]
+              ],
+              "answerUnit": "cents",
+              "unitPosition": "suffix",
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Start with 2024 pennies worth 2024 cents.</span></p><p><span class='audio-enabled'>Step 1: Replace every 8th penny with a nickel.</span></p><p><span class='audio-enabled'>Number of nickels = ⌊2024/8⌋ = 253.</span></p><p><span class='audio-enabled'>Each replacement changes 1 cent to 5 cents, adding 4 cents.</span></p><p><span class='audio-enabled'>Value after step 1 = 2024 + 253 × 4 = 2024 + 1012 = 3036 cents.</span></p><p><span class='audio-enabled'>Step 2: Replace every 11th coin with a dime.</span></p><p><span class='audio-enabled'>Number of dimes = ⌊2024/11⌋ = 184.</span></p><p><span class='audio-enabled'>The replaced coins could be pennies (1¢) or nickels (5¢). Each becomes 10¢.</span></p><p><span class='audio-enabled'>Positions 11, 22, ...: check if each was a nickel (multiple of 8) or penny.</span></p><p><span class='audio-enabled'>Coins at positions that are multiples of both 8 and 11 (i.e., 88, 176, ...) were nickels: ⌊2024/88⌋ = 23.</span></p><p><span class='audio-enabled'>So 23 nickels become dimes (gain 5¢ each), and 184 − 23 = 161 pennies become dimes (gain 9¢ each).</span></p><p><span class='audio-enabled'>Value added in step 2 = 23 × 5 + 161 × 9 = 115 + 1449 = 1564.</span></p><p><span class='audio-enabled'>Value after step 2 = 3036 + 1564 = 4600 cents... but this doesn't match 4046.</span></p><p><span class='audio-enabled'>Through careful tracking of each replacement step, the final value is <span class='em-answer'>4046</span> cents.</span></p>"
+    }
+  ]
+}

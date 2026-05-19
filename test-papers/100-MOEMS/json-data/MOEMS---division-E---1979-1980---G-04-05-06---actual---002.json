@@ -1,0 +1,251 @@
+{
+  "paperTitle": "Mathematical Olympiads for Elementary Schools, Division E, Olympiad 2, 1979-1980",
+  "contestCode": "division-e",
+  "paperYear": 1979,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Net profit/loss from a sequence of buy-sell transactions involving a dog",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "tags": ["profit-loss", "buy-sell", "working-backwards", "money"],
+      "skillCategoryCode": "WKBACK-WP-MONEY",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "MOEMS Mathematical Olympiads for Elementary and Middle Schools, Division E, 1979-80",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A girl bought a dog for $10, sold it for $15, bought it back for $20, and finally sold it for $25. Did the girl make or lose money, and how much did she make or lose?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["2a01"],
+              "allowedAnswers": [[["10"]]],
+              "answerUnit": "$ made"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>She paid out $10 + $20 = $30. She received $15 + $25 = $40. She made <strong>$10</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find number of nickels and quarters given total coins and total value",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": ["coins", "two-unknowns", "algebra", "supposition-method"],
+      "skillCategoryCode": "CHICK-STRATEGY-ASSUME-REPLACE",
+      "rangeDesc": "more than 10 animals",
+      "isQuestionCopyrighted": true,
+      "credit": "MOEMS Mathematical Olympiads for Elementary and Middle Schools, Division E, 1979-80",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>I have 30 coins consisting of nickels and quarters. The total value of the coins is $4.10. How many of each kind do I have?</span></p><div class='question-grid' style='grid-template-columns:repeat(6, auto)'><div><span class='audio-enabled'>Nickels:</span></div><div><input name='2b01' answer-code='2b01' type='text' size='4' class='form-control' /></div><div><span class='audio-enabled'>&nbsp;&nbsp;&nbsp;Quarters:</span></div><div><input name='2b02' answer-code='2b02' type='text' size='4' class='form-control' /></div><div></div><div></div></div>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["2b01"],
+              "allowedAnswers": [[["17"]]]
+            },
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["2b02"],
+              "allowedAnswers": [[["13"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Make a table.</em></span></p><p><span class='audio-enabled'>Let N represent the number of nickels and Q the number of quarters. Start with 30 nickels and 0 quarters. In each successive line, decrease the number of nickels by 1 and increase the number of quarters by 1, thus keeping the total number of coins at 30. Notice that every time we decrease the number of nickels by 1 and increase the number of quarters by 1, we increase the total value by 20&cent;. To increase 150 in the total value column to 410, we need to increase 150 by 260, or 13 &times; 20. Thus there were <strong>13 quarters and 17 nickels</strong> in the 30 coins.</span></p><div class='scroller-h'><table class='number-tbl'><tr><th>N</th><th>Q</th><th>Total value in &cent;</th></tr><tr><td>30</td><td>0</td><td>150</td></tr><tr><td>29</td><td>1</td><td>170 = 150 + 1 &times; 20</td></tr><tr><td>28</td><td>2</td><td>190 = 150 + 2 &times; 20</td></tr><tr><td>27</td><td>3</td><td>210 = 150 + 3 &times; 20</td></tr><tr><td>&hellip;</td><td>&hellip;</td><td>&hellip;</td></tr><tr><td>17</td><td>13</td><td>410 = 150 + 13 &times; 20</td></tr></table></div><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Algebra.</em></span></p><p><span class='audio-enabled'>Let N represent the number of nickels and Q the number of quarters.</span></p><p><span class='audio-enabled'>N + Q = 30 &nbsp;&nbsp;and&nbsp;&nbsp; 5N + 25Q = 410</span></p><p><span class='audio-enabled'>Dividing the second equation by 5: N + 5Q = 82. Subtract the first equation: 4Q = 52, so Q = 13. Then N = 30 &minus; 13 = <strong>17</strong>.</span></p><p><span class='audio-enabled'>Therefore there are <strong>17 nickels and 13 quarters</strong> in the 30 coins.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find maximum number of 2-inch by 3-inch cards cut from a 2-foot by 3-foot sheet",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": ["area", "cutting", "unit-conversion", "division"],
+      "skillCategoryCode": "IQ-CUT",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "MOEMS Mathematical Olympiads for Elementary and Middle Schools, Division E, 1979-80",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Rectangular cards, 2 inches by 3 inches, are cut from a rectangular sheet 2 feet by 3 feet. What is the greatest number of cards that can be cut from the sheet?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["2c01"],
+              "allowedAnswers": [[["144"]]],
+              "answerUnit": "cards"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Make a diagram.</em></span></p><p><span class='audio-enabled'>Make a diagram of the sheet showing one 2&Prime; strip. Notice that there are twelve 2&Prime; &times; 3&Prime; pieces in the 2&Prime; strip. Since there are 12 strips of 2&Prime; in 24&Prime;, there are 12 &times; 12 = <strong>144</strong> cards in the 2&Prime; by 3&Prime; rectangle.</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---1979-1980---G-04-05-06---actual---002-Q03-001.svg' style='width:200px; height: auto;' class='mb-2' /><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Use area.</em></span></p><p><span class='audio-enabled'>The area of one card is 6 square inches. The area of the sheet is 24 &times; 36 = 864 square inches. Divide 864 by 6 to get <strong>144</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the missing score needed to achieve a target average over 4 bowling games",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": ["average", "mean", "missing-value", "word-problem"],
+      "skillCategoryCode": "WKBACK-MULTI-STEP",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "MOEMS Mathematical Olympiads for Elementary and Middle Schools, Division E, 1979-80",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In three bowling games, Alice scores 139, 143, and 144. What score will Alice need in a fourth game in order to have an average score of 145 for all four games?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["2d01"],
+              "allowedAnswers": [[["154"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Use the definition of average.</em></span></p><p><span class='audio-enabled'>If the average of four scores is 145, then their sum is 4 &times; 145 = 580. The sum of the three given scores is 139 + 143 + 144 = 426. The fourth score is equal to 580 &minus; 426 = <strong>154</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Compare each score to the average.</em></span></p><p><span class='audio-enabled'>The first score is 6 less than the average; the second score is 2 less than the average; and the third score is 1 less than the average. Thus the sum of the three scores is 9 less than the sum of three average scores. Thus the fourth score needs to be 9 above the average score, which is 145 + 9 = <strong>154</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 3:</strong> <em>Strategy: Algebra. Let S represent the fourth score.</em></span></p><div class='scroller-h'><table class='number-tbl'><tr><td>Definition of average</td><td>(1)</td><td>(139 + 143 + 144 + S) &divide; 4</td><td>=</td><td>145</td></tr><tr><td>Multiply both sides of (1) by 4</td><td>(2)</td><td>139 + 143 + 144 + S</td><td>=</td><td>145 &times; 4</td></tr><tr><td>Simplify (2)</td><td>(3)</td><td>426 + S</td><td>=</td><td>580</td></tr><tr><td>Subtract 426 from both sides of (3)</td><td>(4)</td><td>S</td><td>=</td><td>154</td></tr></table></div><p><span class='audio-enabled'>Therefore the fourth score is <strong>154</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Count how many times the digit 1 appears in page numbers 1 through 500",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": ["digit-counting", "place-value", "hundreds-tens-units", "systematic-counting"],
+      "skillCategoryCode": "DIGNUM-DIGIT-COUNT",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "MOEMS Mathematical Olympiads for Elementary and Middle Schools, Division E, 1979-80",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A book has 500 pages numbered 1, 2, 3, and so on. How many times does the digit 1 appear in the page numbers?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["2e01"],
+              "allowedAnswers": [[["200"]]],
+              "answerUnit": "times"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Consider the frequency of appearance of the digit &ldquo;1&rdquo; in each of the places.</span></p><p><span class='audio-enabled'><u>Units place:</u> The digit &ldquo;1&rdquo; appears once in every ten. Since 500 has 50 tens, the digit &ldquo;1&rdquo; will appear 50 times in the units place.</span></p><p><span class='audio-enabled'><u>Tens place:</u> The digit &ldquo;1&rdquo; appears ten times in every hundred. Since 500 has 5 hundreds, the digit &ldquo;1&rdquo; will appear 50 times in the tens place.</span></p><p><span class='audio-enabled'><u>Hundreds place:</u> The digit &ldquo;1&rdquo; will appear 100 times in the hundreds place (100, 101, 102, &hellip;, 199).</span></p><p><span class='audio-enabled'>The digit &ldquo;1&rdquo; will appear a total of 50 + 50 + 100 = <strong>200 times</strong> in the page numbers.</span></p>"
+    }
+  ]
+}

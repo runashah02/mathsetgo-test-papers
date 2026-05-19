@@ -1,0 +1,250 @@
+{
+  "paperTitle": "Olympiad 37",
+  "contestCode": "division-e",
+  "paperYear": 1986,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Count all boxes of all sizes in nested box structure",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["counting", "multiplication", "word-problem"],
+      "skillCategoryCode": "IQ-DISTRIBUTE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>There are 4 separate large boxes, and inside each large box there are 3 separate small boxes, and inside each of these small boxes there are 2 separate smaller boxes. How many boxes, counting all sizes, are there altogether?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["2a01"],
+              "allowedAnswers": [[["40"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>4 large boxes + (4 &times; 3) small boxes + (4 &times; 3 &times; 2) smaller boxes = 4 + 12 + 24 = <span class='em-answer'>40</span> boxes.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find least number of gold coins using divisibility conditions",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["number-theory", "LCM", "remainder", "divisibility"],
+      "skillCategoryCode": "DIVMOD-CRT-INTRO",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>When asked how many gold coins he had, the collector said:</span></p><p><span class='audio-enabled'>If I arrange them in stacks of five, none are left over. If I arrange them in stacks of six, none are left over. If I arrange them in stacks of seven, one is left over.</span></p><p><span class='audio-enabled'>What is the least number of coins he could have?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["2b01"],
+              "allowedAnswers": [[["120"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>The number of coins must be a multiple of 30 (the LCM of 5 and 6). The multiples of 30 are 30, 60, 90, 120, 150, and so on.</span></p><p><span class='audio-enabled'>The smallest of these multiples that leaves a remainder of 1 when divided by 7 is <span class='em-answer'>120</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Count different 3-edge shortest trips from A to B on a cube",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["counting", "geometry", "cube", "paths"],
+      "skillCategoryCode": "IQ-GRID-PATH",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The length of the shortest trip from A to B along the edges of the cube shown is the length of 3 edges. How many different 3-edge trips are there from A to B?</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---1986-1987---G-04-05-06---actual---002-Q03-001.svg' style='width:120px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["2c01"],
+              "allowedAnswers": [[["6"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>There are 3 choices for the first move starting from A. Having made the first move, there are 2 choices for the second move. Then there is just 1 choice for the third move.</span></p><p><span class='audio-enabled'>Thus, there are 3 &times; 2 &times; 1 = <span class='em-answer'>6</span> paths from A to B.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Count two-digit numbers where tens digit is greater than ones digit",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["counting", "digits", "two-digit-numbers"],
+      "skillCategoryCode": "SYSCOUNT-CONSTRAINT",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>How many two-digit numbers are there in which the tens digit is greater than the ones digit?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["2d01"],
+              "allowedAnswers": [[["45"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Consider the numbers 01, 02, 03, &hellip;, 99. Of these 99 numbers, 9 have repeated digits, namely: 11, 22, 33, &hellip;, and 99. Thus there are 90 two-digit numbers whose digits are not repeated.</span></p><p><span class='audio-enabled'>Among these, 45 have a tens digit greater than the units digit. (The other 45 have a tens digit smaller than the units digit.)</span></p><p><span class='audio-enabled'>The required answer is <span class='em-answer'>45</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Alice wins 50m race by 10m — find winning margin in 60m race",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["speed", "ratio", "proportional-reasoning", "word-problem"],
+      "skillCategoryCode": "SPEED-DIRECT-PROP",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Alice and Betty run a 50-meter race and Alice wins by 10 meters. They then run a 60-meter race, and each girl runs at the same speed she ran in the first race. By how many meters will Alice win?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["2e01"],
+              "allowedAnswers": [[["12"]]],
+              "answerUnit": "meters"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>Method 1:</strong> Alice runs 50 m in the same time that Betty runs 40 m. Thus Alice runs 5 m for every 4 m Betty runs. Therefore in the 60 m race, Alice will run 12 &times; 5 m or 60 m, and Betty will run 12 &times; 4 m or 48 m. So Alice wins by <span class='em-answer'>12 meters</span>.</span></p><p><span class='audio-enabled'><strong>Method 2:</strong> Since Alice wins the 50 m race by 10 m, Alice must gain 2 m over Betty for every 10 m that Alice runs. Therefore, in a 60 m race, Alice will gain 6 &times; 2 m or 12 m.</span></p>"
+    }
+  ]
+}

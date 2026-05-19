@@ -1,0 +1,164 @@
+{
+  "paperTitle": "Olympiad 61",
+  "contestCode": "division-e",
+  "paperYear": 1991,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": { "points": 1, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find starting floor of elevator given movements up 6, down 4, up 3, ending at floor 7",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["work-backwards", "arithmetic", "word-problem"],
+      "skillCategoryCode": "WKBACK-MULTI-STEP",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Suppose you enter an elevator at a certain floor. Then the elevator moves up 6 floors, down 4 floors, and up 3 floors. You are then at floor 7. At which floor did you initially enter the elevator?</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Pa01"], "allowedAnswers": [[["2"]]] }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>The elevator moved a total of 6 + 3 = 9 floors up and 4 floors down. The overall change was 5 floors up. Since you ended at floor 7, you must have started at floor 7 &minus; 5 = <span class='em-answer'>floor 2</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 2, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Count boards in cube structure made of congruent boards in layers",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["3D-geometry", "counting", "visualization"],
+      "skillCategoryCode": "VIS3D-CUBE-COUNT",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The cube at the right is constructed of congruent boards, each being of the same size and shape. How many boards does the cube contain?</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---1991-1992---G-04-05-06---actual---001-Q02-001.svg' style='width:130px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Pb01"], "allowedAnswers": [[["18"]]] }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>Method 1:</strong> The bottom layer contains 3 complete boards. Since the cube has 6 layers, all the boards can be arranged into 6 layers with 3 boards in each layer. The total number of boards is <span class='em-answer'>18</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 3, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find number of wrong answers in 12-question exam: +10 correct, −5 wrong, score 75",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["algebra", "scoring", "word-problem"],
+      "skillCategoryCode": "CHICK-STRATEGY-ASSUME-REPLACE",
+      "rangeDesc": "more than 10 animals",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A certain examination of 12 questions was graded by giving 10 points for each correct answer and by then deducting 5 points for each incorrect answer. David attempted all 12 questions, leaving no question unanswered and scored a total of 75 points. How many wrong answers did he have?</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Pc01"], "allowedAnswers": [[["3"]]] }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>If all questions were answered correctly, David&rsquo;s score would be 120 points. For each incorrect answer, David loses 10 points for the answer plus a deduction of 5 points; that is, he loses a total of 15 points for each incorrect answer. Since his score was 75, he lost 120 &minus; 75 = 45 points. 45 / 15 = 3. David had <span class='em-answer'>3 incorrect answers</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 4, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find how many ways 10 coins can total 59¢ using pennies, nickels, dimes, quarters, half-dollars",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["coins", "counting", "systematic-listing"],
+      "skillCategoryCode": "SYSCOUNT-LIST-ALL",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A set of 10 coins may contain any combination of pennies, nickels, dimes, quarters, or half-dollars. In how many different ways can the set of 10 coins have a total value of 59&cent;?</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Pd01"], "allowedAnswers": [[["3"]]] }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Clearly there must be either 4 or 9 pennies. There can&rsquo;t be 14 pennies since the total number of coins is 10. If there are 4 pennies, the remaining 6 coins must have a value of 55&cent;. If there are 9 pennies, the remaining 1 coin must have a value of 50&cent;.</span></p><div class='scroller-h'><table class='number-tbl'><tr><th>P</th><th>N</th><th>D</th><th>Q</th><th>H</th></tr><tr><td>4</td><td>1</td><td>5</td><td>0</td><td>0</td></tr><tr><td>4</td><td>4</td><td>1</td><td>1</td><td>0</td></tr><tr><td>9</td><td>0</td><td>0</td><td>0</td><td>1</td></tr></table></div><p><span class='audio-enabled'>There are <span class='em-answer'>3</span> different ways for 10 coins to have a value of 59&cent;.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 5, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find how many numbers are in the set of consecutive odd numbers 1,3,5,...,N with sum 400",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 7,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["consecutive-odd-numbers", "perfect-squares", "pattern"],
+      "skillCategoryCode": "GAUSS-PAIRING-METHOD",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The set of the consecutive odd numbers 1, 3, 5, 7, &hellip;, N has a sum of 400. How many numbers are in the set?</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Pe01"], "allowedAnswers": [[["20"]]] }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Notice that each of the partial sums can be represented as a perfect square: 1 = 1<sup>2</sup>, 1+3 = 4 = 2<sup>2</sup>, 1+3+5 = 9 = 3<sup>2</sup>, and so forth. Since 400 = 20<sup>2</sup>, the partial sum must have <span class='em-answer'>20</span> terms.</span></p>"
+    }
+  ]
+}

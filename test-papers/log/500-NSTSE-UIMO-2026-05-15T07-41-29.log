@@ -1,0 +1,92 @@
+[07:41:29] ══════════════════════════════════════════════════════════════════════
+[07:41:29] STARTUP
+[07:41:29] ══════════════════════════════════════════════════════════════════════
+[07:41:29] ✅ Anthropic client initialized (model: claude-opus-4-5-20251101)
+[07:41:29] ✅ General prompt loaded: ./general-prompt.txt
+[07:41:29]   📄 Loaded reference: required-data\question.model.js
+[07:41:29]   📄 Loaded reference: required-data\utility.js
+[07:41:29]   📄 Loaded sample: sample-test-papers\2014-15--MOEMS-Olympiad--1--E.json
+[07:41:29]   📄 Loaded sample: sample-test-papers\MATH-KANGAROO---benjamin---2009---2009---G-5-6---actual---001.json
+[07:41:29]   📄 Loaded sample: sample-test-papers\MATH-KANGAROO---benjamin---2010---2010---G-5-6---actual---001.json
+[07:41:29]   📄 Loaded sample: sample-test-papers\MATHCOUNTS---chapter-countdown---2015---2015---6-7-8---actual---001.json
+[07:41:29] ✅ Extra prompt loaded: .\500-NSTSE-UIMO\prompts\extra-prompt.txt
+[07:41:29] 📂 Found 64 PDF(s) in 500-NSTSE-UIMO\docs
+[07:41:29]   ⏭️  Already processed (skipping): UNIMO---class-1---2014-2015---G-1---actual---001.pdf
+[07:41:29]   ⏭️  Already processed (skipping): UNIMO---class-1---2015-2016---G-1---actual---001.pdf
+[07:41:29]   ⏭️  Already processed (skipping): UNIMO---class-1---2016-2017---G-1---actual---001.pdf
+[07:41:29] 
+[07:41:29] [1/61] 🔄 PROCESSING: UNIMO---class-1---2017-2018---G-1---actual---001.pdf
+[07:41:29]   [1/61] PDF loaded (2786.7 KB base64)
+[07:41:29]     [1/61] API attempt 1/5...
+[07:45:46]     [1/61] ✅ API call successful (257315ms)
+[07:45:46]   [1/61] ✅ Written: 500-NSTSE-UIMO\json-data\UNIMO---class-1---2017-2018---G-1---actual---001.json
+[07:45:46]   [1/61] paperTitle: Unified International Mathematics Olympiad Class 1
+[07:45:46]   [1/61] contestCode: class-1
+[07:45:46]   [1/61] paperYear: 2017
+[07:45:46]   [1/61] questions: 40
+[07:45:51] 
+[07:45:51] [2/61] 🔄 PROCESSING: UNIMO---class-1---2018-2019---G-1---actual---001.pdf
+[07:45:51]   [2/61] PDF loaded (7556.1 KB base64)
+[07:45:51]     [2/61] API attempt 1/5...
+[07:49:08]     [2/61] ✅ API call successful (196915ms)
+[07:49:08]     [2/61] ⚠️  Direct parse failed, trying brace extraction...
+[07:49:08] ❌ [2/61] FAILED: UNIMO---class-1---2018-2019---G-1---actual---001.pdf
+[07:49:08]    Error: Could not extract valid JSON from response
+[07:49:14] 
+[07:49:14] [3/61] 🔄 PROCESSING: UNIMO---class-1---2019-2020---G-1---actual---001.pdf
+[07:49:14]   [3/61] PDF loaded (5464.6 KB base64)
+[07:49:14]     [3/61] API attempt 1/5...
+[07:53:08]     [3/61] ✅ API call successful (233910ms)
+[07:53:08]     [3/61] ⚠️  Direct parse failed, trying brace extraction...
+[07:53:08] ❌ [3/61] FAILED: UNIMO---class-1---2019-2020---G-1---actual---001.pdf
+[07:53:08]    Error: Could not extract valid JSON from response
+[07:53:08] 
+[07:53:08] ⏸️  BATCH PAUSE — processed 3 PDFs
+[07:53:08]    Waiting 60s...
+[07:54:08] 
+[07:54:08] [4/61] 🔄 PROCESSING: UNIMO---class-1---2020-2021---G-1---actual---001.pdf
+[07:54:08]   [4/61] PDF loaded (4153.2 KB base64)
+[07:54:08]     [4/61] API attempt 1/5...
+[07:58:11]     [4/61] ✅ API call successful (242769ms)
+[07:58:11]     [4/61] ⚠️  Direct parse failed, trying brace extraction...
+[07:58:11] ❌ [4/61] FAILED: UNIMO---class-1---2020-2021---G-1---actual---001.pdf
+[07:58:11]    Error: Could not extract valid JSON from response
+[07:58:16] 
+[07:58:16] [5/61] 🔄 PROCESSING: UNIMO---class-1---2020-2021---G-1---sample---001.pdf
+[07:58:16]   [5/61] PDF loaded (2417.2 KB base64)
+[07:58:16]     [5/61] API attempt 1/5...
+[08:01:57]     [5/61] ✅ API call successful (220537ms)
+[08:01:57]     [5/61] ⚠️  Direct parse failed, trying brace extraction...
+[08:01:57] ❌ [5/61] FAILED: UNIMO---class-1---2020-2021---G-1---sample---001.pdf
+[08:01:57]    Error: Could not extract valid JSON from response
+[08:02:02] 
+[08:02:02] [6/61] 🔄 PROCESSING: UNIMO---class-2---2014-2015---G-2---actual---001.pdf
+[08:02:02]   [6/61] PDF loaded (1542.2 KB base64)
+[08:02:02]     [6/61] API attempt 1/5...
+[08:05:37]     [6/61] ✅ API call successful (214998ms)
+[08:05:37]     [6/61] ⚠️  Direct parse failed, trying brace extraction...
+[08:05:37] ❌ [6/61] FAILED: UNIMO---class-2---2014-2015---G-2---actual---001.pdf
+[08:05:37]    Error: Could not extract valid JSON from response
+[08:05:37] 
+[08:05:37] ⏸️  BATCH PAUSE — processed 3 PDFs
+[08:05:37]    Waiting 60s...
+[08:06:37] 
+[08:06:37] [7/61] 🔄 PROCESSING: UNIMO---class-2---2015-2016---G-2---actual---001.pdf
+[08:06:37]   [7/61] PDF loaded (3818.7 KB base64)
+[08:06:37]     [7/61] API attempt 1/5...
+[08:10:18]     [7/61] ✅ API call successful (220545ms)
+[08:10:18]     [7/61] ⚠️  Direct parse failed, trying brace extraction...
+[08:10:18] ❌ [7/61] FAILED: UNIMO---class-2---2015-2016---G-2---actual---001.pdf
+[08:10:18]    Error: Could not extract valid JSON from response
+[08:10:23] 
+[08:10:23] [8/61] 🔄 PROCESSING: UNIMO---class-2---2016-2017---G-2---actual---001.pdf
+[08:10:23]   [8/61] PDF loaded (1989.5 KB base64)
+[08:10:23]     [8/61] API attempt 1/5...
+[08:14:40]     [8/61] ✅ API call successful (257079ms)
+[08:14:40]     [8/61] ⚠️  Direct parse failed, trying brace extraction...
+[08:14:40] ❌ [8/61] FAILED: UNIMO---class-2---2016-2017---G-2---actual---001.pdf
+[08:14:40]    Error: Could not extract valid JSON from response
+[08:14:45] 
+[08:14:45] [9/61] 🔄 PROCESSING: UNIMO---class-2---2017-2018---G-2---actual---001.pdf
+[08:14:45]   [9/61] PDF loaded (2436.8 KB base64)
+[08:14:45]     [9/61] API attempt 1/5...

@@ -1,0 +1,305 @@
+{
+  "paperTitle": "Olympiad 1 (Div M), November, 2002",
+  "contestCode": "division-m",
+  "paperYear": 2002,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "First year in the 21st century (2001–2100) divisible by 11",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "tags": [
+        "divisibility-by-11",
+        "number-theory",
+        "centuries",
+        "multiples"
+      ],
+      "skillCategoryCode": "DIVMOD-PATTERN-DIGIT",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>What is the first year in the 21<sup>st</sup> century (2001 through 2100) that is divisible by 11?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "1a01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "2002"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Count up from 2001 to produce a multiple of 11.</em></span></p><p><span class='audio-enabled'>If 2001 is divided by 11, the remainder is 10 (and the quotient is 181). If 1 is added to 2001, 2002 will be a multiple of 11. <strong>The first year in the 21<sup>st</sup> century that is divisible by 11 is 2002.</strong></span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Use a test for divisibility by 11.</em></span></p><div class='scroller-h'><table class='tbl-blue-grid' style='text-align:center;'><tr><td><strong>Number</strong></td><td><strong>Sum of digits in odd numbered places</strong></td><td><strong>Sum of digits in even numbered places</strong></td><td><strong>Difference</strong></td><td><strong>Multiple of 11?</strong></td></tr><tr><td>2001</td><td>2 + 0 = 2</td><td>0 + 1 = 1</td><td>1</td><td>No</td></tr><tr><td>2002</td><td>2 + 0 = 2</td><td>0 + 2 = 2</td><td>0</td><td>Yes (0 &times; 11)</td></tr></table></div><p><span class='audio-enabled'>Find the sum of the digits in the odd numbered places, and then the sum of the digits in the even numbered positions. The original number is a multiple of 11 if and only if the difference in these sums is a multiple of 11. The first year in the 21<sup>st</sup> century that is divisible by 11 is 2002.</span></p><p><span class='audio-enabled'><strong>METHOD 3:</strong> <em>Strategy: Do the division.</em></span></p><p><span class='audio-enabled'>Exactly one of any 11 consecutive integers is divisible by 11. Try dividing 2001, 2002, 2003, &hellip;, 2011 in turn by 11, starting with 2001. 2002 is divisible by 11, so the first year in the 21<sup>st</sup> century that is divisible by 11 is 2002.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Next larger palindrome after 20902",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "tags": [
+        "palindrome",
+        "digits",
+        "number-patterns",
+        "number-theory"
+      ],
+      "skillCategoryCode": "DIGNUM-REVERSE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>20902 is a palindrome. What is the next larger palindrome?</span></p><p><span class='audio-enabled'><em>(Note: A palindrome is any whole number that reads the same forwards and backwards.)</em></span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "1b01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "21012"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Work from the outside in.</em></span></p><p><span class='audio-enabled'>The next palindrome after 20902 is greater than 21000. If the first two digits are 21, the last two digits are 12. The least middle digit is 0. <strong>The next palindrome is 21012.</strong></span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Work from the inside out.</em></span></p><p><span class='audio-enabled'>Consider the number formed by the middle 3 digits, 090. The next greater 3-digit palindrome is 101. The outer digits need not change. The next greater 5-digit palindrome is 21012.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Figure formed by seven line segments – total number of triangles",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "counting-triangles",
+        "composite-figure",
+        "geometry",
+        "systematic-counting"
+      ],
+      "skillCategoryCode": "CSHAPE-COMPOSITE-SMALL",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The figure shown is formed by seven line segments. What is the total number of triangles in this figure?</span></p><img src='/assets/MOEMS/O1-2-3-Q3.svg' style='width:120px; height:auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "1c01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "18"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Count triangles horizontally in an organized way.</em></span></p><img src='/assets/MOEMS/O1-2-3-Q3-M-EXPLANATION.svg' style='width:100px; height: auto;' class='mb-2' /><p><span class='audio-enabled'>Every triangle in the figure has one vertex at <em>A</em>. Each horizontal segment serves as the base of a triangle. Segment <em style='text-decoration:overline;'>DE</em> contains 3 segments of &ldquo;length&rdquo; 1, 2 segments of &ldquo;length&rdquo; 2, and one segment of &ldquo;length&rdquo; 3, giving a total of 6 different triangles. Similarly, <em style='text-decoration:overline;'>FG</em> and <em style='text-decoration:overline;'>BC</em> each contain the bases of 6 different triangles. <strong>The total number of triangles in the figure is 3 &times; 6 = 18.</strong></span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Count triangles vertically.</em></span></p><img src='/assets/MOEMS/O1-2-3-Q3-M-EXPLANATION.svg' style='width:100px; height: auto;' class='mb-2' /><p><span class='audio-enabled'>The triangular region <em>ABH</em> contains 3 different triangles of &ldquo;width&rdquo; 1. The same is true for triangular regions <em>AHJ</em> and <em>AJC</em>. A total of 9 triangles are therefore 1 &ldquo;unit wide&rdquo;. The triangular region <em>ABJ</em> contains 3 different triangles of &ldquo;width&rdquo; 2. The same is true for triangular region <em>AHC</em>. A total of 6 triangles are therefore 2 &ldquo;units wide&rdquo;. The triangular region <em>ABC</em> contains 3 different triangles of &ldquo;width&rdquo; 3. A total of 3 triangles are therefore 3 &ldquo;units wide&rdquo;. The total number of triangles in the figure is 9 + 6 + 3, or 18.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Amanda 5 below average, Barb 8 above, Colin 82 – average of three equals class average",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": [
+        "average",
+        "deviations",
+        "algebra",
+        "word-problem"
+      ],
+      "skillCategoryCode": "TWOQ-WP",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>On a recent Geography test, Amanda scored 5 points <em>below</em> the class average. Barb scored 8 points <em>above</em> the class average, and Colin scored 82. The average of the scores of Amanda, Barb, and Colin was equal to the class average. What was the class average?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "1d01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "85"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Consider the deviations from the average.</em></span></p><p><span class='audio-enabled'>Suppose the only students in the class are Amanda, Barb, and Colin. The sum of Amanda&rsquo;s and Barb&rsquo;s scores is 3 points more than the sum would be if each earned the average score. Colin&rsquo;s score, 82, is therefore 3 points less than the average score. <strong>The class average is 85.</strong></span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Consider the points scored.</em></span></p><p><span class='audio-enabled'>Let &#9633; be the class average. </span></p><p><span class='audio-enabled'>(&square; &minus; 5) + (&square; + 8) + 82 = &square; + &square; + &square;</span></p><p><span class='audio-enabled'> &square; + &square; + 85 = &square; + &square; + &square;</span></p><p><span class='audio-enabled'> 85 = &square;.</span></p><p><span class='audio-enabled'>The class average is 85.</span></p><p><span class='audio-enabled'><strong>METHOD 3:</strong> <em>Strategy: Use algebra (for more advanced students).</em></span></p><p><span class='audio-enabled'>Let <em>A</em> be the class average. Then <em>A</em> &minus; 5 = Amanda&rsquo;s score and <em>A</em> + 8 = Barb&rsquo;s score. <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mrow><mo>(</mo><mi>A</mi><mo>&#x2212;</mo><mn>5</mn><mo>)</mo><mo>+</mo><mo>(</mo><mi>A</mi><mo>+</mo><mn>8</mn><mo>)</mo><mo>+</mo><mn>82</mn></mrow><mn>3</mn></mfrac><mo>=</mo><mi>A</mi></mstyle></math>. </span></p><p><span class='audio-enabled'>Solving, <em>A</em> = 85. The class average is 85.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Joshua numbers pages consecutively from 1, uses 228 digits total – how many pages",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": [
+        "digit-count",
+        "pages",
+        "number-system",
+        "organized-counting"
+      ],
+      "skillCategoryCode": "DIGNUM-DIGIT-COUNT",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In his diary Joshua numbers all the pages consecutively, beginning with 1. This requires a total of 228 digits. How many pages are in his diary?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "1e01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "112"
+                  ]
+                ]
+              ],
+              "answerUnit": "pages"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Organize according to the number of digits.</em></span></p><p><span class='audio-enabled'>The first 9 pages require nine digits. Pages 10&ndash;99 contain two digits each and there are 90 of these pages, hence 180 additional digits. There are 228 &minus; 9 &minus; 180 = 39 digits left to number the pages following page 99. Every page from 100 through 999 inclusive requires three digits, so the diary has 39 &divide; 3 = 13 more pages. Then, 99 + 13 = <strong>112 pages are in Joshua&rsquo;s diary.</strong></span></p>"
+    }
+  ]
+}

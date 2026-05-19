@@ -1,0 +1,31 @@
+[09:10:26] ══════════════════════════════════════════════════════════════════════
+[09:10:26] STARTUP
+[09:10:26] ══════════════════════════════════════════════════════════════════════
+[09:10:26] ✅ Anthropic client initialized (model: claude-opus-4-5-20251101)
+[09:10:26] ✅ General prompt loaded: ./general-prompt.txt
+[09:10:26]   📄 Loaded reference: required-data\question.model.js
+[09:10:26]   📄 Loaded reference: required-data\utility.js
+[09:10:26]   📄 Loaded sample: sample-test-papers\2014-15--MOEMS-Olympiad--1--E.json
+[09:10:26]   📄 Loaded sample: sample-test-papers\2014-15--MOEMS-Olympiad--2--E.json
+[09:10:26]   📄 Loaded sample: sample-test-papers\2014-15--MOEMS-Olympiad--3--E.json
+[09:10:26]   📄 Loaded sample: sample-test-papers\2019-20--MOEMS-Olympiad--1--E.json
+[09:10:26]   📄 Loaded sample: sample-test-papers\2019-20--MOEMS-Olympiad--2--E.json
+[09:10:26]   📄 Loaded sample: sample-test-papers\SOF-IMO---class-1---2020-2021---G-1---actual---001.json
+[09:10:26]   📄 Loaded sample: sample-test-papers\SOF-IMO---class-4---2020-2021---G-4---actual---001.json
+[09:10:26] ✅ Extra prompt loaded: .\200-SOF-IMO\prompt\sof-imo-specific-prompt.txt
+[09:10:26] 📂 Found 84 PDF(s) in 200-SOF-IMO\docs
+[09:10:26]   ⏭️  Already processed (skipping): SOF-IMO---class-1---2020-2021---G-1---actual---001.pdf
+[09:10:26] 
+[09:10:26] [1/83] 🔄 PROCESSING: SOF-IMO---class-1---2020-2021---G-1---actual---002.pdf
+[09:10:26]   [1/83] PDF loaded (1427.4 KB base64)
+[09:10:26]     [1/83] API attempt 1/5...
+[09:15:14]     [1/83] ✅ API call successful (288139ms)
+[09:15:14]   [1/83] ✅ Written: 200-SOF-IMO\json-data\SOF-IMO---class-1---2020-2021---G-1---actual---002.json
+[09:15:14]   [1/83] paperTitle: SOF International Mathematics Olympiad 2020-21
+[09:15:14]   [1/83] contestCode: class-1
+[09:15:14]   [1/83] paperYear: 2020
+[09:15:14]   [1/83] questions: 35
+[09:15:20] 
+[09:15:20] [2/83] 🔄 PROCESSING: SOF-IMO---class-1---2021-2022---G-1---actual---001.pdf
+[09:15:20]   [2/83] PDF loaded (1424.9 KB base64)
+[09:15:20]     [2/83] API attempt 1/5...

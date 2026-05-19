@@ -1,0 +1,251 @@
+{
+  "paperTitle": "Olympiad 42",
+  "contestCode": "division-e",
+  "paperYear": 1987,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find least cost of a book given total cost constraints for 6 and 7 copies",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["money", "inequality", "division", "word-problem"],
+      "skillCategoryCode": "IQ-MONEY",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The cost of a book is $1 and a whole number of cents. The total cost of six copies of the book is less than $8. However, the total cost of seven copies of the same book at the same price per book is more than $8. What is the least a single copy of the book could cost?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["7a01"],
+              "allowedAnswers": [[["$1.15", "1.15"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Since $8.00 &divide; 6 = $1.33+, the most a book could cost is $1.33. Since $8.00 &divide; 7 = $1.14+, the least a book could cost is $1.15.</span></p><p><span class='audio-enabled'>Notice that the first condition is not needed for the answer. The least a book could cost is <span class='em-answer'>$1.15</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find sum of all digits in the first twenty-five counting numbers",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["digit-sum", "counting", "pattern"],
+      "skillCategoryCode": "DIGNUM-DIGIT-COUNT",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The sum of all digits in the numbers 34, 35, and 36 is 24 because (3+4) + (3+5) + (3+6) = 24. Find the sum of all digits in the first twenty-five counting numbers: 1, 2, 3, 4, 5, &hellip;, 23, 24, 25.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["7b01"],
+              "allowedAnswers": [[["127"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>The sum of all digits is 127.</span></p><div class='scroller-h'><table class='number-tbl'><tr><th>Numbers</th><th>Digit-sum</th></tr><tr><td>1&ndash;9: 1, 2, 3, 4, &hellip;, 9</td><td>45</td></tr><tr><td>10&ndash;19: 10, 11, 12, 13, &hellip;, 19</td><td>45 (sum of units digits) + 10 (sum of tens digits) = 55</td></tr><tr><td>20&ndash;25: 20, 21, 22, 23, 24, 25</td><td>15 (sum of units digits) + 12 (sum of tens digits) = 27</td></tr></table></div><p><span class='audio-enabled'>Total = 45 + 55 + 27 = <span class='em-answer'>127</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find Alice's earnings on the first day given total earnings over 5 days with $2 daily increase",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["arithmetic-sequence", "average", "word-problem"],
+      "skillCategoryCode": "GAUSS-WP",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Alice earned a total of $65 for working five days after school. Each day after the first day, she earned $2 more than she earned the day before. How much did she earn on the first day?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["7c01"],
+              "allowedAnswers": [[["$9", "9"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>Method 1:</strong> The average amount earned was $65 / 5 = $13, which is the amount earned for the third (or middle) day. (Note: the third number of any five consecutive (also even or odd) numbers is the average of the five numbers.) Therefore she earned <span class='em-answer'>$9</span> the first day.</span></p><p><span class='audio-enabled'><strong>Method 2:</strong> Let F represent how much she earned the first day. Alice&rsquo;s total earnings was 5F + 20 or five times what she earned the first day plus $20. If we subtract $20 from the total earned, the remainder $45 represents five times what she earned the first day. Then she earned $45 / 5 = <span class='em-answer'>$9</span> the first day.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find outer perimeter of L-shaped figure of small squares with area 52 square units",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["perimeter", "composite-figures", "area", "geometry"],
+      "skillCategoryCode": "COMPPERIM-L-SHAPE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Each of the small boxes in the figure at the right is a square and the area of the figure is 52 square units. How many units are there in the outer perimeter of the figure?</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---1987-1988---G-04-05-06---actual---002-Q04-001.svg' style='width:150px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["7d01"],
+              "allowedAnswers": [[["40"]]],
+              "answerUnit": "units"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>There are 13 small squares in the figure, each with an area of 52 / 13 or 4 square units. Therefore each side of a small square has a length of 2 units. Since there are 20 sides in the perimeter, the perimeter is 20 &times; 2 units or <span class='em-answer'>40 units</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find days for 10-person team to complete remaining half of job that 4 people took 15 days to half-complete",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["work-rate", "proportional-reasoning", "word-problem"],
+      "skillCategoryCode": "BAR-WORK-RATE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A work team of four people completes half of a job in 15 days. How many days will it take a team of ten people to complete the remaining half of the job? (Assume that each person of both teams works at the same rate as each of the other people.)</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["7e01"],
+              "allowedAnswers": [[["6"]]],
+              "answerUnit": "days"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Four people working 15 days is equivalent to one person working 60 days. To complete the other half of the job, ten people would have to work 6 days, which is also equivalent to one person working 60 days.</span></p><p><span class='audio-enabled'>Therefore it will take <span class='em-answer'>6 days</span>.</span></p>"
+    }
+  ]
+}

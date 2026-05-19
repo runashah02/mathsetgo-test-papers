@@ -1,0 +1,712 @@
+{
+  "paperTitle": "SOF International Mathematics Olympiad 2020-21",
+  "contestCode": "class-3",
+  "paperYear": 2020,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {"points": 1, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Letters - find arrangement to form meaningful word from ICRHA",
+      "focusFirstInput": true, "totalPoints": 1, "allowPartialScoring": false, "twistiness": 2, "variation": 1,
+      "questionStatus": "PENDING_REVIEW", "skillCategoryCode": "PAT-COMPLETE-SEQ", "rangeDesc": "",
+      "tags": ["letters", "word-formation"], "explanation": "STATIC",
+      "parts": [
+        {"autoContent": false, "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": [],
+         "content": "<p><span class='audio-enabled'>Select the combination of numbers, so that letters are arranged accordingly to form a meaningful English word.</span></p><p><span class='audio-enabled'>I C R H A</span></p><p><span class='audio-enabled'>1 2 3 4 5</span></p>"},
+        {"autoContent": true, "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+         "answerKeys": [
+           {"content": "2, 4, 5, 1, 3", "answerCodes": ["aA1x"], "allowedAnswers": [[[1]]],
+            "answerExplanation": "<p><span class='audio-enabled'>This is the correct option.</span></p><p><span class='audio-enabled'>A. 24513 = CHAIR</span></p><p><span class='audio-enabled'>B. 24531 = CHARI</span></p><p><span class='audio-enabled'>C. 52431 = ACHRI</span></p><p><span class='audio-enabled'>D. 51342 = AIRHC</span></p>"},
+           {"content": "2, 4, 5, 3, 1", "answerCodes": ["bB2y"], "allowedAnswers": [[[0]]]},
+           {"content": "5, 2, 4, 3, 1", "answerCodes": ["cC3z"], "allowedAnswers": [[[0]]]},
+           {"content": "5, 1, 3, 4, 2", "answerCodes": ["dD4A"], "allowedAnswers": [[[0]]]}
+         ], "answerKeysPerRow": 4}
+      ]
+    },
+    {
+      "scoringPolicy": {"points": 1, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Pattern - find number of cups in pattern 10",
+      "focusFirstInput": true, "totalPoints": 1, "allowPartialScoring": false, "twistiness": 2, "variation": 1,
+      "questionStatus": "PENDING_REVIEW", "skillCategoryCode": "PAT-COMPLETE-SEQ", "rangeDesc": "",
+      "tags": ["pattern", "sequence"], "explanation": "STATIC",
+      "parts": [
+        {"autoContent": false, "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": [],
+         "content": "<p><span class='audio-enabled'>Study the given pattern and tell the number of cups in Pattern 10.</span></p><img src='/assets/SOF-IMO/class-3/SOF-IMO---class-3---2020-2021---G-3---actual---002-Q02-001.svg' style='width:450px; height: auto;' class='mb-2' />"},
+        {"autoContent": true, "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+         "answerKeys": [
+           {"content": "19", "answerCodes": ["eE5B"], "allowedAnswers": [[[0]]]},
+           {"content": "21", "answerCodes": ["fF6C"], "allowedAnswers": [[[1]]],
+            "answerExplanation": "<p><span class='audio-enabled'>This is the correct option.</span></p><p><span class='audio-enabled'>Number of cups in pattern 1 = 3</span></p><p><span class='audio-enabled'>Number of cups in pattern 2 = 5</span></p><p><span class='audio-enabled'>Number of cups in pattern 3 = 7</span></p><p><span class='audio-enabled'>3 +2→ 5 +2→ 7 +2→ 9 +2→ 11 +2→ 13 +2→ 15 +2→ 17 +2→ 19 +2→ 21</span></p><p><span class='audio-enabled'>So, number of cups in pattern 10 = 21</span></p>"},
+           {"content": "23", "answerCodes": ["gG7D"], "allowedAnswers": [[[0]]]},
+           {"content": "25", "answerCodes": ["hH8E"], "allowedAnswers": [[[0]]]}
+         ], "answerKeysPerRow": 4}
+      ]
+    },
+    {
+      "scoringPolicy": {"points": 1, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Geometry - find missing shape in given figure",
+      "focusFirstInput": true, "totalPoints": 1, "allowPartialScoring": false, "twistiness": 1, "variation": 1,
+      "questionStatus": "PENDING_REVIEW", "skillCategoryCode": "GEOM-RECOGNIZE-3D", "rangeDesc": "",
+      "tags": ["shapes", "geometry"], "explanation": "STATIC",
+      "parts": [
+        {"autoContent": false, "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": [],
+         "content": "<p><span class='audio-enabled'>Which of the following shapes is missing in the given figure?</span></p><img src='/assets/SOF-IMO/class-3/SOF-IMO---class-3---2020-2021---G-3---actual---002-Q03-001.svg' style='width:400px; height: auto;' class='mb-2' />"},
+        {"autoContent": true, "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+         "answerKeys": [
+           {"content": "Square", "answerCodes": ["iI9F"], "allowedAnswers": [[[0]]]},
+           {"content": "Cone", "answerCodes": ["jJ0G"], "allowedAnswers": [[[0]]]},
+           {"content": "Circle", "answerCodes": ["kK1H"], "allowedAnswers": [[[0]]]},
+           {"content": "Cylinder", "answerCodes": ["lL2I"], "allowedAnswers": [[[1]]],
+            "answerExplanation": "<p><span class='audio-enabled'>This is the correct option.</span></p><img src='/assets/SOF-IMO/class-3/SOF-IMO---class-3---2020-2021---G-3---actual---002-Q03-002.svg' style='width:400px; height: auto;' class='mb-2' /><p><span class='audio-enabled'>So, cylinder is missing in the given figure.</span></p>"}
+         ], "answerKeysPerRow": 4}
+      ]
+    },
+    {
+      "scoringPolicy": {"points": 1, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Mirror image - find mirror image of bird figure",
+      "focusFirstInput": true, "totalPoints": 1, "allowPartialScoring": false, "twistiness": 2, "variation": 1,
+      "questionStatus": "PENDING_REVIEW", "skillCategoryCode": "GEOM-RECOGNIZE-2D", "rangeDesc": "",
+      "tags": ["mirror-image", "reflection"], "explanation": "STATIC",
+      "parts": [
+        {"autoContent": false, "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": [],
+         "content": "<p><span class='audio-enabled'>Find the mirror image of the given figure.</span></p><img src='/assets/SOF-IMO/class-3/SOF-IMO---class-3---2020-2021---G-3---actual---002-Q04-001.svg' style='width:200px; height: auto;' class='mb-2' />"},
+        {"autoContent": true, "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+         "answerKeys": [
+           {"content": "<div style='height:100%; display:flex; align-items:center;'><img src='/assets/SOF-IMO/class-3/SOF-IMO---class-3---2020-2021---G-3---actual---002-Q04-002.svg' style='width:80px; height:auto;' /></div>", "answerCodes": ["mM3J"], "allowedAnswers": [[[1]]],
+            "answerExplanation": "<p><span class='audio-enabled'>This is the correct option.</span></p><img src='/assets/SOF-IMO/class-3/SOF-IMO---class-3---2020-2021---G-3---actual---002-Q04-006.svg' style='width:250px; height: auto;' class='mb-2' />"},
+           {"content": "<div style='height:100%; display:flex; align-items:center;'><img src='/assets/SOF-IMO/class-3/SOF-IMO---class-3---2020-2021---G-3---actual---002-Q04-003.svg' style='width:80px; height:auto;' /></div>", "answerCodes": ["nN4K"], "allowedAnswers": [[[0]]]},
+           {"content": "<div style='height:100%; display:flex; align-items:center;'><img src='/assets/SOF-IMO/class-3/SOF-IMO---class-3---2020-2021---G-3---actual---002-Q04-004.svg' style='width:80px; height:auto;' /></div>", "answerCodes": ["oO5L"], "allowedAnswers": [[[0]]]},
+           {"content": "<div style='height:100%; display:flex; align-items:center;'><img src='/assets/SOF-IMO/class-3/SOF-IMO---class-3---2020-2021---G-3---actual---002-Q04-005.svg' style='width:80px; height:auto;' /></div>", "answerCodes": ["pP6M"], "allowedAnswers": [[[0]]]}
+         ], "answerKeysPerRow": 4}
+      ]
+    },
+    {
+      "scoringPolicy": {"points": 1, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Days - find day after tomorrow given day before yesterday was Sunday",
+      "focusFirstInput": true, "totalPoints": 1, "allowPartialScoring": false, "twistiness": 2, "variation": 1,
+      "questionStatus": "PENDING_REVIEW", "skillCategoryCode": "TIME-CALENDAR", "rangeDesc": "",
+      "tags": ["days", "calendar"], "explanation": "STATIC",
+      "parts": [
+        {"autoContent": false, "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": [],
+         "content": "<p><span class='audio-enabled'>If day before yesterday was Sunday, then day after tomorrow will be _____.</span></p>"},
+        {"autoContent": true, "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+         "answerKeys": [
+           {"content": "Tuesday", "answerCodes": ["qQ7N"], "allowedAnswers": [[[0]]]},
+           {"content": "Friday", "answerCodes": ["rR8O"], "allowedAnswers": [[[0]]]},
+           {"content": "Wednesday", "answerCodes": ["sS9P"], "allowedAnswers": [[[0]]]},
+           {"content": "Thursday", "answerCodes": ["tT0Q"], "allowedAnswers": [[[1]]],
+            "answerExplanation": "<p><span class='audio-enabled'>This is the correct option.</span></p><p><span class='audio-enabled'>Day before yesterday = Sunday</span></p><p><span class='audio-enabled'>Yesterday = Monday</span></p><p><span class='audio-enabled'>Today = Tuesday</span></p><p><span class='audio-enabled'>Tomorrow = Wednesday</span></p><p><span class='audio-enabled'>Day after tomorrow = Thursday</span></p>"}
+         ], "answerKeysPerRow": 4}
+      ]
+    },
+    {
+      "scoringPolicy": {"points": 1, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Position - find boy third to right of sixth from right",
+      "focusFirstInput": true, "totalPoints": 1, "allowPartialScoring": false, "twistiness": 2, "variation": 1,
+      "questionStatus": "PENDING_REVIEW", "skillCategoryCode": "QUEUE-SIMPLE-POS", "rangeDesc": "",
+      "tags": ["position", "ranking"], "explanation": "STATIC",
+      "parts": [
+        {"autoContent": false, "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": [],
+         "content": "<p><span class='audio-enabled'>_____ is third to the right of sixth boy from the right end.</span></p><img src='/assets/SOF-IMO/class-3/SOF-IMO---class-3---2020-2021---G-3---actual---002-Q06-001.svg' style='width:450px; height: auto;' class='mb-2' />"},
+        {"autoContent": true, "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+         "answerKeys": [
+           {"content": "P", "answerCodes": ["uU1R"], "allowedAnswers": [[[0]]]},
+           {"content": "R", "answerCodes": ["vV2S"], "allowedAnswers": [[[0]]]},
+           {"content": "S", "answerCodes": ["wW3T"], "allowedAnswers": [[[0]]]},
+           {"content": "U", "answerCodes": ["xX4U"], "allowedAnswers": [[[1]]],
+            "answerExplanation": "<p><span class='audio-enabled'>This is the correct option.</span></p><p><span class='audio-enabled'>Sixth boy from the right end is R and third to right of R is U.</span></p>"}
+         ], "answerKeysPerRow": 4}
+      ]
+    },
+    {
+      "scoringPolicy": {"points": 1, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Coding - find animal that loves cheese after substitution",
+      "focusFirstInput": true, "totalPoints": 1, "allowPartialScoring": false, "twistiness": 2, "variation": 1,
+      "questionStatus": "PENDING_REVIEW", "skillCategoryCode": "PAT-ANALOGY", "rangeDesc": "",
+      "tags": ["coding-decoding", "substitution"], "explanation": "STATIC",
+      "parts": [
+        {"autoContent": false, "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": [],
+         "content": "<p><span class='audio-enabled'>If <img src='/assets/SOF-IMO/class-3/SOF-IMO---class-3---2020-2021---G-3---actual---002-Q07-001.svg' style='width:40px; height: auto;' class='mb-2' /> is called <img src='/assets/SOF-IMO/class-3/SOF-IMO---class-3---2020-2021---G-3---actual---002-Q07-002.svg' style='width:40px; height: auto;' class='mb-2' />, <img src='/assets/SOF-IMO/class-3/SOF-IMO---class-3---2020-2021---G-3---actual---002-Q07-002.svg' style='width:40px; height: auto;' class='mb-2' /> is called <img src='/assets/SOF-IMO/class-3/SOF-IMO---class-3---2020-2021---G-3---actual---002-Q07-003.svg' style='width:40px; height: auto;' class='mb-2' />, <img src='/assets/SOF-IMO/class-3/SOF-IMO---class-3---2020-2021---G-3---actual---002-Q07-003.svg' style='width:40px; height: auto;' class='mb-2' /> is called <img src='/assets/SOF-IMO/class-3/SOF-IMO---class-3---2020-2021---G-3---actual---002-Q07-004.svg' style='width:40px; height: auto;' class='mb-2' />, then which of the following animal loves cheese the most?</span></p>"},
+        {"autoContent": true, "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+         "answerKeys": [
+           {"content": "<div style='height:100%; display:flex; align-items:center;'><img src='/assets/SOF-IMO/class-3/SOF-IMO---class-3---2020-2021---G-3---actual---002-Q07-005.svg' style='width:60px; height:auto;' /></div>", "answerCodes": ["yY5V"], "allowedAnswers": [[[1]]],
+            "answerExplanation": "<p><span class='audio-enabled'>This is the correct option.</span></p><p><span class='audio-enabled'><img src='/assets/SOF-IMO/class-3/SOF-IMO---class-3---2020-2021---G-3---actual---002-Q07-003.svg' style='width:40px; height: auto;' class='mb-2' /> loves cheese the most, but <img src='/assets/SOF-IMO/class-3/SOF-IMO---class-3---2020-2021---G-3---actual---002-Q07-003.svg' style='width:40px; height: auto;' class='mb-2' /> is called <img src='/assets/SOF-IMO/class-3/SOF-IMO---class-3---2020-2021---G-3---actual---002-Q07-002.svg' style='width:40px; height: auto;' class='mb-2' />.</span></p>"},
+           {"content": "<div style='height:100%; display:flex; align-items:center;'><img src='/assets/SOF-IMO/class-3/SOF-IMO---class-3---2020-2021---G-3---actual---002-Q07-006.svg' style='width:60px; height:auto;' /></div>", "answerCodes": ["zZ6W"], "allowedAnswers": [[[0]]]},
+           {"content": "<div style='height:100%; display:flex; align-items:center;'><img src='/assets/SOF-IMO/class-3/SOF-IMO---class-3---2020-2021---G-3---actual---002-Q07-007.svg' style='width:60px; height:auto;' /></div>", "answerCodes": ["AA7X"], "allowedAnswers": [[[0]]]},
+           {"content": "<div style='height:100%; display:flex; align-items:center;'><img src='/assets/SOF-IMO/class-3/SOF-IMO---class-3---2020-2021---G-3---actual---002-Q07-008.svg' style='width:60px; height:auto;' /></div>", "answerCodes": ["BB8Y"], "allowedAnswers": [[[0]]]}
+         ], "answerKeysPerRow": 4}
+      ]
+    },
+    {
+      "scoringPolicy": {"points": 1, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Embedded figures - find figure where given figure is embedded",
+      "focusFirstInput": true, "totalPoints": 1, "allowPartialScoring": false, "twistiness": 2, "variation": 1,
+      "questionStatus": "PENDING_REVIEW", "skillCategoryCode": "GEOM-RECOGNIZE-2D", "rangeDesc": "",
+      "tags": ["embedded", "shapes"], "explanation": "STATIC",
+      "parts": [
+        {"autoContent": false, "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": [],
+         "content": "<p><span class='audio-enabled'>In which of the following figures, the given figure is exactly embedded as one of its parts?</span></p><img src='/assets/SOF-IMO/class-3/SOF-IMO---class-3---2020-2021---G-3---actual---002-Q08-001.svg' style='width:100px; height: auto;' class='mb-2' />"},
+        {"autoContent": true, "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+         "answerKeys": [
+           {"content": "<div style='height:100%; display:flex; align-items:center;'><img src='/assets/SOF-IMO/class-3/SOF-IMO---class-3---2020-2021---G-3---actual---002-Q08-002.svg' style='width:80px; height:auto;' /></div>", "answerCodes": ["CC9Z"], "allowedAnswers": [[[0]]]},
+           {"content": "<div style='height:100%; display:flex; align-items:center;'><img src='/assets/SOF-IMO/class-3/SOF-IMO---class-3---2020-2021---G-3---actual---002-Q08-003.svg' style='width:80px; height:auto;' /></div>", "answerCodes": ["DD0a"], "allowedAnswers": [[[0]]]},
+           {"content": "<div style='height:100%; display:flex; align-items:center;'><img src='/assets/SOF-IMO/class-3/SOF-IMO---class-3---2020-2021---G-3---actual---002-Q08-004.svg' style='width:80px; height:auto;' /></div>", "answerCodes": ["EE1b"], "allowedAnswers": [[[0]]]},
+           {"content": "<div style='height:100%; display:flex; align-items:center;'><img src='/assets/SOF-IMO/class-3/SOF-IMO---class-3---2020-2021---G-3---actual---002-Q08-005.svg' style='width:80px; height:auto;' /></div>", "answerCodes": ["FF2c"], "allowedAnswers": [[[1]]],
+            "answerExplanation": "<p><span class='audio-enabled'>This is the correct option.</span></p><img src='/assets/SOF-IMO/class-3/SOF-IMO---class-3---2020-2021---G-3---actual---002-Q08-006.svg' style='width:100px; height: auto;' class='mb-2' />"}
+         ], "answerKeysPerRow": 4}
+      ]
+    },
+    {
+      "scoringPolicy": {"points": 1, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Grouping - find parrots per group from 5 groups of given parrots",
+      "focusFirstInput": true, "totalPoints": 1, "allowPartialScoring": false, "twistiness": 1, "variation": 1,
+      "questionStatus": "PENDING_REVIEW", "skillCategoryCode": "DIV-EQUAL-GROUPS", "rangeDesc": "Dividend upto 100",
+      "tags": ["grouping", "division"], "explanation": "STATIC",
+      "parts": [
+        {"autoContent": false, "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": [],
+         "content": "<p><span class='audio-enabled'>5 groups of _____ parrots each can be formed from the given parrots.</span></p><img src='/assets/SOF-IMO/class-3/SOF-IMO---class-3---2020-2021---G-3---actual---002-Q09-001.svg' style='width:450px; height: auto;' class='mb-2' />"},
+        {"autoContent": true, "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+         "answerKeys": [
+           {"content": "5", "answerCodes": ["GG3d"], "allowedAnswers": [[[0]]]},
+           {"content": "6", "answerCodes": ["HH4e"], "allowedAnswers": [[[0]]]},
+           {"content": "3", "answerCodes": ["II5f"], "allowedAnswers": [[[0]]]},
+           {"content": "4", "answerCodes": ["JJ6g"], "allowedAnswers": [[[1]]],
+            "answerExplanation": "<p><span class='audio-enabled'>This is the correct option.</span></p><img src='/assets/SOF-IMO/class-3/SOF-IMO---class-3---2020-2021---G-3---actual---002-Q09-002.svg' style='width:450px; height: auto;' class='mb-2' /><p><span class='audio-enabled'>So, 5 groups of 4 parrots each can be formed.</span></p>"}
+         ], "answerKeysPerRow": 4}
+      ]
+    },
+    {
+      "scoringPolicy": {"points": 1, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Analogy - find number based on difference of sides relationship",
+      "focusFirstInput": true, "totalPoints": 1, "allowPartialScoring": false, "twistiness": 2, "variation": 1,
+      "questionStatus": "PENDING_REVIEW", "skillCategoryCode": "PAT-ANALOGY", "rangeDesc": "",
+      "tags": ["analogy", "shapes", "sides"], "explanation": "STATIC",
+      "parts": [
+        {"autoContent": false, "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": [],
+         "content": "<p><span class='audio-enabled'>There is a certain relationship between the pair of figures on the either side of :: . Identify the relationship between the given pair and find the missing figure.</span></p><img src='/assets/SOF-IMO/class-3/SOF-IMO---class-3---2020-2021---G-3---actual---002-Q10-001.svg' style='width:300px; height: auto;' class='mb-2' />"},
+        {"autoContent": true, "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+         "answerKeys": [
+           {"content": "4", "answerCodes": ["KK7h"], "allowedAnswers": [[[0]]]},
+           {"content": "5", "answerCodes": ["LL8i"], "allowedAnswers": [[[1]]],
+            "answerExplanation": "<p><span class='audio-enabled'>This is the correct option.</span></p><p><span class='audio-enabled'>In the left pair, number is equal to the difference of number of sides of both figures.</span></p>"},
+           {"content": "6", "answerCodes": ["MM9j"], "allowedAnswers": [[[0]]]},
+           {"content": "7", "answerCodes": ["NN0k"], "allowedAnswers": [[[0]]]}
+         ], "answerKeysPerRow": 4}
+      ]
+    },
+    {
+      "scoringPolicy": {"points": 1, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Weight - find weight of square given triangle is 250g",
+      "focusFirstInput": true, "totalPoints": 1, "allowPartialScoring": false, "twistiness": 2, "variation": 1,
+      "questionStatus": "PENDING_REVIEW", "skillCategoryCode": "WEI-OBSERVE-COMPARE-WEIGHT", "rangeDesc": "",
+      "tags": ["weight", "balance"], "explanation": "STATIC",
+      "parts": [
+        {"autoContent": false, "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": [],
+         "content": "<p><span class='audio-enabled'>The weight of one <img src='/assets/SOF-IMO/class-3/SOF-IMO---class-3---2020-2021---G-3---actual---002-Q11-001.svg' style='width:25px; height: auto;' class='mb-2' /> is 250 g. What is the weight of one <img src='/assets/SOF-IMO/class-3/SOF-IMO---class-3---2020-2021---G-3---actual---002-Q11-002.svg' style='width:25px; height: auto;' class='mb-2' />?</span></p><img src='/assets/SOF-IMO/class-3/SOF-IMO---class-3---2020-2021---G-3---actual---002-Q11-003.svg' style='width:250px; height: auto;' class='mb-2' />"},
+        {"autoContent": true, "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+         "answerKeys": [
+           {"content": "375 g", "answerCodes": ["OO1l"], "allowedAnswers": [[[1]]],
+            "answerExplanation": "<p><span class='audio-enabled'>This is the correct option.</span></p><p><span class='audio-enabled'>Weight of one <img src='/assets/SOF-IMO/class-3/SOF-IMO---class-3---2020-2021---G-3---actual---002-Q11-001.svg' style='width:20px; height: auto;' class='mb-2' /> = 250 g</span></p><p><span class='audio-enabled'>So, weight of 6 <img src='/assets/SOF-IMO/class-3/SOF-IMO---class-3---2020-2021---G-3---actual---002-Q11-001.svg' style='width:20px; height: auto;' class='mb-2' /> = 250 g × 6 = 1500 g</span></p><p><span class='audio-enabled'>As, weight of 4 <img src='/assets/SOF-IMO/class-3/SOF-IMO---class-3---2020-2021---G-3---actual---002-Q11-002.svg' style='width:20px; height: auto;' class='mb-2' /> = Weight of 6 <img src='/assets/SOF-IMO/class-3/SOF-IMO---class-3---2020-2021---G-3---actual---002-Q11-001.svg' style='width:20px; height: auto;' class='mb-2' /></span></p><p><span class='audio-enabled'>⇒ Weight of 4 <img src='/assets/SOF-IMO/class-3/SOF-IMO---class-3---2020-2021---G-3---actual---002-Q11-002.svg' style='width:20px; height: auto;' class='mb-2' /> = 1500 g</span></p><p><span class='audio-enabled'>⇒ Weight of one <img src='/assets/SOF-IMO/class-3/SOF-IMO---class-3---2020-2021---G-3---actual---002-Q11-002.svg' style='width:20px; height: auto;' class='mb-2' /> = 1500 g ÷ 4 = 375 g</span></p>"},
+           {"content": "500 g", "answerCodes": ["PP2m"], "allowedAnswers": [[[0]]]},
+           {"content": "390 g", "answerCodes": ["QQ3n"], "allowedAnswers": [[[0]]]},
+           {"content": "425 g", "answerCodes": ["RR4o"], "allowedAnswers": [[[0]]]}
+         ], "answerKeysPerRow": 4}
+      ]
+    },
+    {
+      "scoringPolicy": {"points": 1, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Money - find items Mohan cannot buy with 100 rupees",
+      "focusFirstInput": true, "totalPoints": 1, "allowPartialScoring": false, "twistiness": 2, "variation": 1,
+      "questionStatus": "PENDING_REVIEW", "skillCategoryCode": "ADD-MULTIPLE-NUMBERS", "rangeDesc": "money",
+      "tags": ["money", "addition"], "explanation": "STATIC",
+      "parts": [
+        {"autoContent": false, "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": [],
+         "content": "<p><span class='audio-enabled'>Mohan has a ₹ 100 note with him. Which of the following items he cannot buy?</span></p>"},
+        {"autoContent": true, "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+         "answerKeys": [
+           {"content": "<div style='height:100%; display:flex; align-items:center;'><img src='/assets/SOF-IMO/class-3/SOF-IMO---class-3---2020-2021---G-3---actual---002-Q12-001.svg' style='width:180px; height:auto;' /></div>", "answerCodes": ["SS5p"], "allowedAnswers": [[[0]]]},
+           {"content": "<div style='height:100%; display:flex; align-items:center;'><img src='/assets/SOF-IMO/class-3/SOF-IMO---class-3---2020-2021---G-3---actual---002-Q12-002.svg' style='width:180px; height:auto;' /></div>", "answerCodes": ["TT6q"], "allowedAnswers": [[[0]]]},
+           {"content": "<div style='height:100%; display:flex; align-items:center;'><img src='/assets/SOF-IMO/class-3/SOF-IMO---class-3---2020-2021---G-3---actual---002-Q12-003.svg' style='width:180px; height:auto;' /></div>", "answerCodes": ["UU7r"], "allowedAnswers": [[[1]]],
+            "answerExplanation": "<p><span class='audio-enabled'>This is the correct option.</span></p><p><span class='audio-enabled'>Since Mohan has ₹ 100, he can buy only those things which are of cost less than or equal to ₹ 100.</span></p><p><span class='audio-enabled'>Cost of teddy = ₹ 70</span></p><p><span class='audio-enabled'>Cost of ball = ₹ 35</span></p><p><span class='audio-enabled'>Total cost = ₹(70 + 35) = ₹ 105, which is more than ₹ 100.</span></p><p><span class='audio-enabled'>So, Mohan cannot buy the items given in option (C).</span></p>"},
+           {"content": "<div style='height:100%; display:flex; align-items:center;'><img src='/assets/SOF-IMO/class-3/SOF-IMO---class-3---2020-2021---G-3---actual---002-Q12-004.svg' style='width:180px; height:auto;' /></div>", "answerCodes": ["VV8s"], "allowedAnswers": [[[0]]]}
+         ], "answerKeysPerRow": 2}
+      ]
+    },
+    {
+      "scoringPolicy": {"points": 1, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Bar graph - more cupcakes Anuj and Ram together sold than Payal",
+      "focusFirstInput": true, "totalPoints": 1, "allowPartialScoring": false, "twistiness": 2, "variation": 1,
+      "questionStatus": "PENDING_REVIEW", "skillCategoryCode": "DATA-PICTOGRAPH", "rangeDesc": "",
+      "tags": ["bar-graph", "addition", "subtraction"], "explanation": "STATIC",
+      "parts": [
+        {"autoContent": false, "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": [],
+         "content": "<p><span class='audio-enabled'>Direction (13-14): The given graph shows the number of cupcakes sold by five friends.</span></p><img src='/assets/SOF-IMO/class-3/SOF-IMO---class-3---2020-2021---G-3---actual---002-Q13-001.svg' style='width:400px; height: auto;' class='mb-2' /><p><span class='audio-enabled'>How many more cupcakes Anuj and Ram together sold than Payal?</span></p>"},
+        {"autoContent": true, "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+         "answerKeys": [
+           {"content": "7", "answerCodes": ["WW9t"], "allowedAnswers": [[[0]]]},
+           {"content": "10", "answerCodes": ["XX0u"], "allowedAnswers": [[[0]]]},
+           {"content": "9", "answerCodes": ["YY1v"], "allowedAnswers": [[[1]]],
+            "answerExplanation": "<p><span class='audio-enabled'>This is the correct option.</span></p><p><span class='audio-enabled'>Number of cupcakes sold by Anuj and Ram together = 12 + 15 = 27</span></p><p><span class='audio-enabled'>Number of cupcakes sold by Payal = 18</span></p><p><span class='audio-enabled'>So, number of more cupcakes Anuj and Ram together sold than Payal = 27 − 18 = 9</span></p>"},
+           {"content": "12", "answerCodes": ["ZZ2w"], "allowedAnswers": [[[0]]]}
+         ], "answerKeysPerRow": 4}
+      ]
+    },
+    {
+      "scoringPolicy": {"points": 1, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Bar graph - find who sold dozen more cupcakes than Aakash",
+      "focusFirstInput": true, "totalPoints": 1, "allowPartialScoring": false, "twistiness": 2, "variation": 1,
+      "questionStatus": "PENDING_REVIEW", "skillCategoryCode": "DATA-PICTOGRAPH", "rangeDesc": "",
+      "tags": ["bar-graph", "addition"], "explanation": "STATIC",
+      "parts": [
+        {"autoContent": false, "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": [],
+         "content": "<p><span class='audio-enabled'>Direction (13-14): The given graph shows the number of cupcakes sold by five friends.</span></p><img src='/assets/SOF-IMO/class-3/SOF-IMO---class-3---2020-2021---G-3---actual---002-Q13-001.svg' style='width:400px; height: auto;' class='mb-2' /><p><span class='audio-enabled'>_____ sold one dozen more cupcakes than Aakash.</span></p>"},
+        {"autoContent": true, "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+         "answerKeys": [
+           {"content": "Ram", "answerCodes": ["AB3x"], "allowedAnswers": [[[0]]]},
+           {"content": "Kajal", "answerCodes": ["BC4y"], "allowedAnswers": [[[0]]]},
+           {"content": "Anuj", "answerCodes": ["CD5z"], "allowedAnswers": [[[0]]]},
+           {"content": "Payal", "answerCodes": ["DE6A"], "allowedAnswers": [[[1]]],
+            "answerExplanation": "<p><span class='audio-enabled'>This is the correct option.</span></p><p><span class='audio-enabled'>Number of cupcakes sold by Aakash = 6</span></p><p><span class='audio-enabled'>As, one dozen more than 6 = 6 + 12 = 18</span></p><p><span class='audio-enabled'>Clearly, Payal sold 18 cupcakes.</span></p>"}
+         ], "answerKeysPerRow": 4}
+      ]
+    },
+    {
+      "scoringPolicy": {"points": 1, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Multiplication - number sentence for lamps",
+      "focusFirstInput": true, "totalPoints": 1, "allowPartialScoring": false, "twistiness": 1, "variation": 1,
+      "questionStatus": "PENDING_REVIEW", "skillCategoryCode": "MUL-WP-EQUAL-GROUPS", "rangeDesc": "Product upto 100",
+      "tags": ["multiplication", "number-sentence"], "explanation": "STATIC",
+      "parts": [
+        {"autoContent": false, "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": [],
+         "content": "<p><span class='audio-enabled'>Which number sentence describes the given number of lamps?</span></p><img src='/assets/SOF-IMO/class-3/SOF-IMO---class-3---2020-2021---G-3---actual---002-Q15-001.svg' style='width:450px; height: auto;' class='mb-2' />"},
+        {"autoContent": true, "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+         "answerKeys": [
+           {"content": "6 × 5 = 30", "answerCodes": ["EF7B"], "allowedAnswers": [[[0]]]},
+           {"content": "5 × 5 = 25", "answerCodes": ["FG8C"], "allowedAnswers": [[[0]]]},
+           {"content": "5 × 4 = 20", "answerCodes": ["GH9D"], "allowedAnswers": [[[1]]],
+            "answerExplanation": "<p><span class='audio-enabled'>This is the correct option.</span></p><p><span class='audio-enabled'>Number of lamps in each box = 5</span></p><p><span class='audio-enabled'>Total number of boxes = 4</span></p><p><span class='audio-enabled'>∴ Required number sentence is 5 × 4 = 20</span></p>"},
+           {"content": "2 × 10 = 20", "answerCodes": ["HI0E"], "allowedAnswers": [[[0]]]}
+         ], "answerKeysPerRow": 4}
+      ]
+    },
+    {
+      "scoringPolicy": {"points": 1, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Comparison - compare two arithmetic expressions",
+      "focusFirstInput": true, "totalPoints": 1, "allowPartialScoring": false, "twistiness": 2, "variation": 1,
+      "questionStatus": "PENDING_REVIEW", "skillCategoryCode": "NUMBERS-COMPARE", "rangeDesc": "Numbers upto 10000",
+      "tags": ["comparison", "arithmetic"], "explanation": "STATIC",
+      "parts": [
+        {"autoContent": false, "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": [],
+         "content": "<p><span class='audio-enabled'>Compare and fill in the box.</span></p><p><span class='audio-enabled'>1245 + 879 + 2875 ⃝ 1008 + 7932 − 3941</span></p>"},
+        {"autoContent": true, "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+         "answerKeys": [
+           {"content": ">", "answerCodes": ["IJ1F"], "allowedAnswers": [[[0]]]},
+           {"content": "<", "answerCodes": ["JK2G"], "allowedAnswers": [[[0]]]},
+           {"content": "=", "answerCodes": ["KL3H"], "allowedAnswers": [[[1]]],
+            "answerExplanation": "<p><span class='audio-enabled'>This is the correct option.</span></p><p><span class='audio-enabled'>1245 + 879 + 2875 = 4999</span></p><p><span class='audio-enabled'>And 1008 + 7932 − 3941 = 8940 − 3941 = 4999</span></p><p><span class='audio-enabled'>As, 4999 = 4999</span></p><p><span class='audio-enabled'>So, 1245 + 879 + 2875 = 1008 + 7932 − 3941</span></p>"},
+           {"content": "Can't be determined", "answerCodes": ["LM4I"], "allowedAnswers": [[[0]]]}
+         ], "answerKeysPerRow": 2}
+      ]
+    },
+    {
+      "scoringPolicy": {"points": 1, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Number sense - find set of numbers in ascending order",
+      "focusFirstInput": true, "totalPoints": 1, "allowPartialScoring": false, "twistiness": 1, "variation": 1,
+      "questionStatus": "PENDING_REVIEW", "skillCategoryCode": "NUMBERS-COMPARE", "rangeDesc": "Numbers upto 10000",
+      "tags": ["ordering", "comparison"], "explanation": "STATIC",
+      "parts": [
+        {"autoContent": false, "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": [],
+         "content": "<p><span class='audio-enabled'>Which of the following sets of numbers are arranged in the ascending order?</span></p>"},
+        {"autoContent": true, "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+         "answerKeys": [
+           {"content": "8065, 8472, 8435, 8039", "answerCodes": ["MN5J"], "allowedAnswers": [[[0]]]},
+           {"content": "8065, 8472, 8039, 8435", "answerCodes": ["NO6K"], "allowedAnswers": [[[0]]]},
+           {"content": "8039, 8065, 8472, 8435", "answerCodes": ["OP7L"], "allowedAnswers": [[[0]]]},
+           {"content": "8039, 8065, 8435, 8472", "answerCodes": ["PQ8M"], "allowedAnswers": [[[1]]],
+            "answerExplanation": "<p><span class='audio-enabled'>This is the correct option.</span></p><p><span class='audio-enabled'>8039 < 8065 < 8435 < 8472</span></p>"}
+         ], "answerKeysPerRow": 2}
+      ]
+    },
+    {
+      "scoringPolicy": {"points": 1, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Temperature - find difference between two thermometers",
+      "focusFirstInput": true, "totalPoints": 1, "allowPartialScoring": false, "twistiness": 1, "variation": 1,
+      "questionStatus": "PENDING_REVIEW", "skillCategoryCode": "MEAS-TEMPERATURE", "rangeDesc": "",
+      "tags": ["temperature", "subtraction"], "explanation": "STATIC",
+      "parts": [
+        {"autoContent": false, "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": [],
+         "content": "<p><span class='audio-enabled'>What is the difference between the temperatures shown on thermometers P and Q?</span></p><img src='/assets/SOF-IMO/class-3/SOF-IMO---class-3---2020-2021---G-3---actual---002-Q18-001.svg' style='width:200px; height: auto;' class='mb-2' />"},
+        {"autoContent": true, "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+         "answerKeys": [
+           {"content": "5°C", "answerCodes": ["QR9N"], "allowedAnswers": [[[0]]]},
+           {"content": "4°C", "answerCodes": ["RS0O"], "allowedAnswers": [[[1]]],
+            "answerExplanation": "<p><span class='audio-enabled'>This is the correct option.</span></p><p><span class='audio-enabled'>Temperature shown on thermometer P = 80°C</span></p><p><span class='audio-enabled'>Temperature shown on thermometer Q = 84°C</span></p><p><span class='audio-enabled'>So, required difference = 84°C − 80°C = 4°C</span></p>"},
+           {"content": "6°C", "answerCodes": ["ST1P"], "allowedAnswers": [[[0]]]},
+           {"content": "3°C", "answerCodes": ["TU2Q"], "allowedAnswers": [[[0]]]}
+         ], "answerKeysPerRow": 4}
+      ]
+    },
+    {
+      "scoringPolicy": {"points": 1, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Fractions - find fraction of unshaded figure",
+      "focusFirstInput": true, "totalPoints": 1, "allowPartialScoring": false, "twistiness": 2, "variation": 1,
+      "questionStatus": "PENDING_REVIEW", "skillCategoryCode": "FRAC-IDENTIFY", "rangeDesc": "",
+      "tags": ["fractions", "shaded"], "explanation": "STATIC",
+      "parts": [
+        {"autoContent": false, "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": [],
+         "content": "<p><span class='audio-enabled'>What fraction of the given figure is unshaded?</span></p><img src='/assets/SOF-IMO/class-3/SOF-IMO---class-3---2020-2021---G-3---actual---002-Q19-001.svg' style='width:150px; height: auto;' class='mb-2' />"},
+        {"autoContent": true, "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+         "answerKeys": [
+           {"content": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"9/16\"><mstyle displaystyle=\"true\"><mfrac><mn>9</mn><mn>16</mn></mfrac></mstyle></math>", "answerCodes": ["UV3R"], "allowedAnswers": [[[1]]],
+            "answerExplanation": "<p><span class='audio-enabled'>This is the correct option.</span></p><p><span class='audio-enabled'>Total number of equal parts = 16</span></p><p><span class='audio-enabled'>Number of unshaded parts = 9</span></p><p><span class='audio-enabled'>So, unshaded fraction = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"9/16\"><mstyle displaystyle=\"true\"><mfrac><mn>9</mn><mn>16</mn></mfrac></mstyle></math></span></p>"},
+           {"content": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"8/16\"><mstyle displaystyle=\"true\"><mfrac><mn>8</mn><mn>16</mn></mfrac></mstyle></math>", "answerCodes": ["VW4S"], "allowedAnswers": [[[0]]]},
+           {"content": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"7/16\"><mstyle displaystyle=\"true\"><mfrac><mn>7</mn><mn>16</mn></mfrac></mstyle></math>", "answerCodes": ["WX5T"], "allowedAnswers": [[[0]]]},
+           {"content": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"6/16\"><mstyle displaystyle=\"true\"><mfrac><mn>6</mn><mn>16</mn></mfrac></mstyle></math>", "answerCodes": ["XY6U"], "allowedAnswers": [[[0]]]}
+         ], "answerKeysPerRow": 4}
+      ]
+    },
+    {
+      "scoringPolicy": {"points": 1, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Place value - find number of thousands in 2465",
+      "focusFirstInput": true, "totalPoints": 1, "allowPartialScoring": false, "twistiness": 1, "variation": 1,
+      "questionStatus": "PENDING_REVIEW", "skillCategoryCode": "NUMBERS-PLACE-VALUE", "rangeDesc": "Numbers upto 10000",
+      "tags": ["place-value", "number-sense"], "explanation": "STATIC",
+      "parts": [
+        {"autoContent": false, "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": [],
+         "content": "<p><span class='audio-enabled'>There are _____ thousands in 2465.</span></p>"},
+        {"autoContent": true, "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+         "answerKeys": [
+           {"content": "2", "answerCodes": ["YZ7V"], "allowedAnswers": [[[1]]],
+            "answerExplanation": "<p><span class='audio-enabled'>This is the correct option.</span></p><p><span class='audio-enabled'>As, 2465 = 2000 + 400 + 60 + 5</span></p><p><span class='audio-enabled'>= 2 × 1000 + 4 × 100 + 6 × 10 + 5 × 1</span></p><p><span class='audio-enabled'>So, there are 2 thousands in 2465.</span></p>"},
+           {"content": "4", "answerCodes": ["ZA8W"], "allowedAnswers": [[[0]]]},
+           {"content": "24", "answerCodes": ["AB9X"], "allowedAnswers": [[[0]]]},
+           {"content": "246", "answerCodes": ["BC0Y"], "allowedAnswers": [[[0]]]}
+         ], "answerKeysPerRow": 4}
+      ]
+    },
+    {
+      "scoringPolicy": {"points": 1, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Fractions - find fraction of white balloons out of total",
+      "focusFirstInput": true, "totalPoints": 1, "allowPartialScoring": false, "twistiness": 1, "variation": 1,
+      "questionStatus": "PENDING_REVIEW", "skillCategoryCode": "FRAC-IDENTIFY", "rangeDesc": "",
+      "tags": ["fractions", "counting"], "explanation": "STATIC",
+      "parts": [
+        {"autoContent": false, "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": [],
+         "content": "<p><span class='audio-enabled'>Rama has <img src='/assets/SOF-IMO/class-3/SOF-IMO---class-3---2020-2021---G-3---actual---002-Q21-001.svg' style='width:300px; height: auto;' class='mb-2' />. What fraction of total balloons are white?</span></p>"},
+        {"autoContent": true, "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+         "answerKeys": [
+           {"content": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"5/12\"><mstyle displaystyle=\"true\"><mfrac><mn>5</mn><mn>12</mn></mfrac></mstyle></math>", "answerCodes": ["CD1Z"], "allowedAnswers": [[[1]]],
+            "answerExplanation": "<p><span class='audio-enabled'>This is the correct option.</span></p><p><span class='audio-enabled'>Total number of balloons = 12</span></p><p><span class='audio-enabled'>Number of white balloons = 5</span></p><p><span class='audio-enabled'>So, required fraction = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"5/12\"><mstyle displaystyle=\"true\"><mfrac><mn>5</mn><mn>12</mn></mfrac></mstyle></math></span></p>"},
+           {"content": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"5/7\"><mstyle displaystyle=\"true\"><mfrac><mn>5</mn><mn>7</mn></mfrac></mstyle></math>", "answerCodes": ["DE2a"], "allowedAnswers": [[[0]]]},
+           {"content": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"4/12\"><mstyle displaystyle=\"true\"><mfrac><mn>4</mn><mn>12</mn></mfrac></mstyle></math>", "answerCodes": ["EF3b"], "allowedAnswers": [[[0]]]},
+           {"content": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"5/11\"><mstyle displaystyle=\"true\"><mfrac><mn>5</mn><mn>11</mn></mfrac></mstyle></math>", "answerCodes": ["FG4c"], "allowedAnswers": [[[0]]]}
+         ], "answerKeysPerRow": 4}
+      ]
+    },
+    {
+      "scoringPolicy": {"points": 1, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Geometry - identify cylindrical coffee packings",
+      "focusFirstInput": true, "totalPoints": 1, "allowPartialScoring": false, "twistiness": 1, "variation": 1,
+      "questionStatus": "PENDING_REVIEW", "skillCategoryCode": "GEOM-RECOGNIZE-3D", "rangeDesc": "",
+      "tags": ["3d-shapes", "cylinder"], "explanation": "STATIC",
+      "parts": [
+        {"autoContent": false, "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": [],
+         "content": "<p><span class='audio-enabled'>Three types of coffee packing are available in a shop. If Tanya wants to buy a coffee packing with cylindrical shape, then which of the following packings can she buy?</span></p><img src='/assets/SOF-IMO/class-3/SOF-IMO---class-3---2020-2021---G-3---actual---002-Q22-001.svg' style='width:300px; height: auto;' class='mb-2' />"},
+        {"autoContent": true, "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+         "answerKeys": [
+           {"content": "Y", "answerCodes": ["GH5d"], "allowedAnswers": [[[0]]]},
+           {"content": "Z", "answerCodes": ["HI6e"], "allowedAnswers": [[[0]]]},
+           {"content": "X", "answerCodes": ["IJ7f"], "allowedAnswers": [[[0]]]},
+           {"content": "Both X and Z", "answerCodes": ["JK8g"], "allowedAnswers": [[[1]]],
+            "answerExplanation": "<p><span class='audio-enabled'>This is the correct option.</span></p><p><span class='audio-enabled'>As, packing X and Z are in cylindrical shape.</span></p><p><span class='audio-enabled'>So, Tanya can buy both packings X and Z.</span></p>"}
+         ], "answerKeysPerRow": 2}
+      ]
+    },
+    {
+      "scoringPolicy": {"points": 1, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Money - find money returned after Radhika's shopping",
+      "focusFirstInput": true, "totalPoints": 1, "allowPartialScoring": false, "twistiness": 2, "variation": 1,
+      "questionStatus": "PENDING_REVIEW", "skillCategoryCode": "SUB-WP-DIFFERENCE", "rangeDesc": "money",
+      "tags": ["money", "subtraction"], "explanation": "STATIC",
+      "parts": [
+        {"autoContent": false, "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": [],
+         "content": "<p><span class='audio-enabled'>Radhika bought two shawls and a jeans. She gave two ₹ 2000 notes to the shopkeeper. How much amount will she get back?</span></p><img src='/assets/SOF-IMO/class-3/SOF-IMO---class-3---2020-2021---G-3---actual---002-Q23-001.svg' style='width:300px; height: auto;' class='mb-2' />"},
+        {"autoContent": true, "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+         "answerKeys": [
+           {"content": "₹ 401", "answerCodes": ["KL9h"], "allowedAnswers": [[[0]]]},
+           {"content": "₹ 319", "answerCodes": ["LM0i"], "allowedAnswers": [[[0]]]},
+           {"content": "₹ 411", "answerCodes": ["MN1j"], "allowedAnswers": [[[0]]]},
+           {"content": "₹ 301", "answerCodes": ["NO2k"], "allowedAnswers": [[[1]]],
+            "answerExplanation": "<p><span class='audio-enabled'>This is the correct option.</span></p><p><span class='audio-enabled'>Cost of 1 shawl = ₹ 1450</span></p><p><span class='audio-enabled'>So, cost of 2 shawls = ₹ 1450 × 2 = ₹ 2900</span></p><p><span class='audio-enabled'>Cost of a jeans = ₹ 799</span></p><p><span class='audio-enabled'>So, total cost of all items = ₹ 2900 + ₹ 799 = ₹ 3699</span></p><p><span class='audio-enabled'>Amount of money gave to shopkeeper = ₹ 2000 × 2 = ₹ 4000</span></p><p><span class='audio-enabled'>So, amount of money that Radhika will get back = ₹ 4000 − ₹ 3699 = ₹ 301</span></p>"}
+         ], "answerKeysPerRow": 4}
+      ]
+    },
+    {
+      "scoringPolicy": {"points": 1, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Addition - total fish caught by fisherman",
+      "focusFirstInput": true, "totalPoints": 1, "allowPartialScoring": false, "twistiness": 1, "variation": 1,
+      "questionStatus": "PENDING_REVIEW", "skillCategoryCode": "ADD-TWO-NUMBERS", "rangeDesc": "Numbers upto 10000",
+      "tags": ["addition", "word-problem"], "explanation": "STATIC",
+      "parts": [
+        {"autoContent": false, "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": [],
+         "content": "<p><span class='audio-enabled'>A fisherman caught 3216 <img src='/assets/SOF-IMO/class-3/SOF-IMO---class-3---2020-2021---G-3---actual---002-Q24-001.svg' style='width:30px; height: auto;' class='mb-2' /> in the morning and 1245 <img src='/assets/SOF-IMO/class-3/SOF-IMO---class-3---2020-2021---G-3---actual---002-Q24-001.svg' style='width:30px; height: auto;' class='mb-2' /> in the evening. How many <img src='/assets/SOF-IMO/class-3/SOF-IMO---class-3---2020-2021---G-3---actual---002-Q24-001.svg' style='width:30px; height: auto;' class='mb-2' /> he caught on that day?</span></p>"},
+        {"autoContent": true, "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+         "answerKeys": [
+           {"content": "4251", "answerCodes": ["OP3l"], "allowedAnswers": [[[0]]]},
+           {"content": "3000", "answerCodes": ["PQ4m"], "allowedAnswers": [[[0]]]},
+           {"content": "4461", "answerCodes": ["QR5n"], "allowedAnswers": [[[1]]],
+            "answerExplanation": "<p><span class='audio-enabled'>This is the correct option.</span></p><p><span class='audio-enabled'>Number of <img src='/assets/SOF-IMO/class-3/SOF-IMO---class-3---2020-2021---G-3---actual---002-Q24-001.svg' style='width:25px; height: auto;' class='mb-2' /> caught in the morning = 3216</span></p><p><span class='audio-enabled'>Number of <img src='/assets/SOF-IMO/class-3/SOF-IMO---class-3---2020-2021---G-3---actual---002-Q24-001.svg' style='width:25px; height: auto;' class='mb-2' /> in the evening = 1245</span></p><p><span class='audio-enabled'>So, total number of <img src='/assets/SOF-IMO/class-3/SOF-IMO---class-3---2020-2021---G-3---actual---002-Q24-001.svg' style='width:25px; height: auto;' class='mb-2' /> caught on that day = 3216 + 1245 = 4461</span></p>"},
+           {"content": "4000", "answerCodes": ["RS6o"], "allowedAnswers": [[[0]]]}
+         ], "answerKeysPerRow": 4}
+      ]
+    },
+    {
+      "scoringPolicy": {"points": 1, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Division - pencils each student gets",
+      "focusFirstInput": true, "totalPoints": 1, "allowPartialScoring": false, "twistiness": 1, "variation": 1,
+      "questionStatus": "PENDING_REVIEW", "skillCategoryCode": "DIV-EQUAL-GROUPS", "rangeDesc": "Dividend upto 1000",
+      "tags": ["division", "word-problem"], "explanation": "STATIC",
+      "parts": [
+        {"autoContent": false, "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": [],
+         "content": "<p><span class='audio-enabled'>Mrs Sinha distributed 135 pencils among her 15 students. How many pencils will each student get?</span></p>"},
+        {"autoContent": true, "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+         "answerKeys": [
+           {"content": "8", "answerCodes": ["ST7p"], "allowedAnswers": [[[0]]]},
+           {"content": "7", "answerCodes": ["TU8q"], "allowedAnswers": [[[0]]]},
+           {"content": "11", "answerCodes": ["UV9r"], "allowedAnswers": [[[0]]]},
+           {"content": "9", "answerCodes": ["VW0s"], "allowedAnswers": [[[1]]],
+            "answerExplanation": "<p><span class='audio-enabled'>This is the correct option.</span></p><p><span class='audio-enabled'>Total number of pencils = 135</span></p><p><span class='audio-enabled'>Number of students = 15</span></p><p><span class='audio-enabled'>So, number of pencils each student get = 135 ÷ 15 = 9</span></p>"}
+         ], "answerKeysPerRow": 4}
+      ]
+    },
+    {
+      "scoringPolicy": {"points": 1, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Weight - compare total weight of Veer's and Kirti's bags",
+      "focusFirstInput": true, "totalPoints": 1, "allowPartialScoring": false, "twistiness": 2, "variation": 1,
+      "questionStatus": "PENDING_REVIEW", "skillCategoryCode": "SUB-WP-DIFFERENCE", "rangeDesc": "",
+      "tags": ["weight", "multiplication", "subtraction"], "explanation": "STATIC",
+      "parts": [
+        {"autoContent": false, "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": [],
+         "content": "<p><span class='audio-enabled'>Veer has two bags each weighing 124 kg. Kirti has three bags each weighing 76 kg. Who has more weight and by how much?</span></p>"},
+        {"autoContent": true, "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+         "answerKeys": [
+           {"content": "Veer, 20 kg", "answerCodes": ["WX1t"], "allowedAnswers": [[[1]]],
+            "answerExplanation": "<p><span class='audio-enabled'>This is the correct option.</span></p><p><span class='audio-enabled'>Total weight of bags Veer has = 124 kg × 2 = 248 kg</span></p><p><span class='audio-enabled'>Total weight of bags Kirti has = 76 kg × 3 = 228 kg</span></p><p><span class='audio-enabled'>So, required difference = 248 kg − 228 kg = 20 kg</span></p><p><span class='audio-enabled'>Clearly, Veer has 20 kg more than Kirti.</span></p>"},
+           {"content": "Veer, 30 kg", "answerCodes": ["XY2u"], "allowedAnswers": [[[0]]]},
+           {"content": "Kirti, 20 kg", "answerCodes": ["YZ3v"], "allowedAnswers": [[[0]]]},
+           {"content": "Kirti, 30 kg", "answerCodes": ["ZA4w"], "allowedAnswers": [[[0]]]}
+         ], "answerKeysPerRow": 4}
+      ]
+    },
+    {
+      "scoringPolicy": {"points": 1, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Multiplication - glasses of water in one week",
+      "focusFirstInput": true, "totalPoints": 1, "allowPartialScoring": false, "twistiness": 1, "variation": 1,
+      "questionStatus": "PENDING_REVIEW", "skillCategoryCode": "MUL-WP-EQUAL-GROUPS", "rangeDesc": "Product upto 1000",
+      "tags": ["multiplication", "word-problem"], "explanation": "STATIC",
+      "parts": [
+        {"autoContent": false, "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": [],
+         "content": "<p><span class='audio-enabled'>Amit drinks 16 glasses of water in one day. If he drinks the same amount of water everyday, then how much water does he drink in one week?</span></p>"},
+        {"autoContent": true, "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+         "answerKeys": [
+           {"content": "108 glasses", "answerCodes": ["AB5x"], "allowedAnswers": [[[0]]]},
+           {"content": "124 glasses", "answerCodes": ["BC6y"], "allowedAnswers": [[[0]]]},
+           {"content": "118 glasses", "answerCodes": ["CD7z"], "allowedAnswers": [[[0]]]},
+           {"content": "112 glasses", "answerCodes": ["DE8A"], "allowedAnswers": [[[1]]],
+            "answerExplanation": "<p><span class='audio-enabled'>This is the correct option.</span></p><p><span class='audio-enabled'>Number of glasses of water Amit drinks in one day = 16</span></p><p><span class='audio-enabled'>Number of days in 1 week = 7</span></p><p><span class='audio-enabled'>So, number of glasses of water he drinks in 7 days = 16 × 7 = 112</span></p>"}
+         ], "answerKeysPerRow": 4}
+      ]
+    },
+    {
+      "scoringPolicy": {"points": 1, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Length - find height of plant after growth",
+      "focusFirstInput": true, "totalPoints": 1, "allowPartialScoring": false, "twistiness": 2, "variation": 1,
+      "questionStatus": "PENDING_REVIEW", "skillCategoryCode": "MEAS-LENGTH", "rangeDesc": "",
+      "tags": ["length", "addition"], "explanation": "STATIC",
+      "parts": [
+        {"autoContent": false, "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": [],
+         "content": "<p><span class='audio-enabled'>A plant was 3 m 42 cm tall. It has grown by 13 m 89 cm more. How tall is the plant now?</span></p>"},
+        {"autoContent": true, "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+         "answerKeys": [
+           {"content": "10 m 47 cm", "answerCodes": ["EF9B"], "allowedAnswers": [[[0]]]},
+           {"content": "18 m 51 cm", "answerCodes": ["FG0C"], "allowedAnswers": [[[0]]]},
+           {"content": "16 m 41 cm", "answerCodes": ["GH1D"], "allowedAnswers": [[[0]]]},
+           {"content": "17 m 31 cm", "answerCodes": ["HI2E"], "allowedAnswers": [[[1]]],
+            "answerExplanation": "<p><span class='audio-enabled'>This is the correct option.</span></p><p><span class='audio-enabled'>Height of plant = 3 m 42 cm</span></p><p><span class='audio-enabled'>New height of plant = 3 m 42 cm + 13 m 89 cm</span></p><p><span class='audio-enabled'>= 342 cm + 1389 cm</span></p><p><span class='audio-enabled'>= 1731 cm or 17 m 31 cm</span></p>"}
+         ], "answerKeysPerRow": 4}
+      ]
+    },
+    {
+      "scoringPolicy": {"points": 1, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Time - find duration of cricket match Kunal watched",
+      "focusFirstInput": true, "totalPoints": 1, "allowPartialScoring": false, "twistiness": 1, "variation": 1,
+      "questionStatus": "PENDING_REVIEW", "skillCategoryCode": "TIME-DURATION", "rangeDesc": "",
+      "tags": ["time", "duration"], "explanation": "STATIC",
+      "parts": [
+        {"autoContent": false, "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": [],
+         "content": "<p><span class='audio-enabled'>Kunal watched cricket match from 9:40 p.m. to 11:30 p.m. How long did he watch the match?</span></p>"},
+        {"autoContent": true, "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+         "answerKeys": [
+           {"content": "110 mins", "answerCodes": ["IJ3F"], "allowedAnswers": [[[1]]],
+            "answerExplanation": "<p><span class='audio-enabled'>This is the correct option.</span></p><p><span class='audio-enabled'>Duration of match = (60 + 50) mins = 110 mins</span></p>"},
+           {"content": "100 mins", "answerCodes": ["JK4G"], "allowedAnswers": [[[0]]]},
+           {"content": "90 mins", "answerCodes": ["KL5H"], "allowedAnswers": [[[0]]]},
+           {"content": "115 mins", "answerCodes": ["LM6I"], "allowedAnswers": [[[0]]]}
+         ], "answerKeysPerRow": 4}
+      ]
+    },
+    {
+      "scoringPolicy": {"points": 1, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Multiplication - total mangoes Radha has including leftover",
+      "focusFirstInput": true, "totalPoints": 1, "allowPartialScoring": false, "twistiness": 2, "variation": 1,
+      "questionStatus": "PENDING_REVIEW", "skillCategoryCode": "MUL-WP-EQUAL-GROUPS", "rangeDesc": "Product upto 10000",
+      "tags": ["multiplication", "addition", "word-problem"], "explanation": "STATIC",
+      "parts": [
+        {"autoContent": false, "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": [],
+         "content": "<p><span class='audio-enabled'>Radha has some mangoes. She packed 23 mangoes each in 108 packets. She found that following mangoes are left over. How many mangoes does she have in all?</span></p><img src='/assets/SOF-IMO/class-3/SOF-IMO---class-3---2020-2021---G-3---actual---002-Q30-001.svg' style='width:400px; height: auto;' class='mb-2' />"},
+        {"autoContent": true, "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+         "answerKeys": [
+           {"content": "2484", "answerCodes": ["MN7J"], "allowedAnswers": [[[0]]]},
+           {"content": "2492", "answerCodes": ["NO8K"], "allowedAnswers": [[[1]]],
+            "answerExplanation": "<p><span class='audio-enabled'>This is the correct option.</span></p><p><span class='audio-enabled'>Number of mangoes in 1 packet = 23</span></p><p><span class='audio-enabled'>So, number of mangoes in 108 packets = 108 × 23 = 2484</span></p><p><span class='audio-enabled'>Number of mangoes left over = 8</span></p><p><span class='audio-enabled'>So, total number of mangoes that Radha has in all = 2484 + 8 = 2492</span></p>"},
+           {"content": "2476", "answerCodes": ["OP9L"], "allowedAnswers": [[[0]]]},
+           {"content": "2586", "answerCodes": ["PQ0M"], "allowedAnswers": [[[0]]]}
+         ], "answerKeysPerRow": 4}
+      ]
+    },
+    {
+      "scoringPolicy": {"points": 2, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Achievers - count standing slanting and horizontal lines in figure",
+      "focusFirstInput": true, "totalPoints": 2, "allowPartialScoring": false, "twistiness": 2, "variation": 1,
+      "questionStatus": "PENDING_REVIEW", "skillCategoryCode": "GEOM-RECOGNIZE-2D", "rangeDesc": "",
+      "tags": ["achievers", "lines", "counting"], "explanation": "STATIC",
+      "parts": [
+        {"autoContent": false, "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": [],
+         "content": "<p><span class='audio-enabled'>Study the following figure and fill in the blanks.</span></p><img src='/assets/SOF-IMO/class-3/SOF-IMO---class-3---2020-2021---G-3---actual---002-Q31-001.svg' style='width:200px; height: auto;' class='mb-2' /><p><span class='audio-enabled'>There are _____ standing, _____ slanting and _____ horizontal lines in the given figure.</span></p>"},
+        {"autoContent": true, "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+         "answerKeys": [
+           {"content": "5, 20, 8", "answerCodes": ["QR1N"], "allowedAnswers": [[[0]]]},
+           {"content": "3, 23, 6", "answerCodes": ["RS2O"], "allowedAnswers": [[[0]]]},
+           {"content": "2, 20, 6", "answerCodes": ["ST3P"], "allowedAnswers": [[[0]]]},
+           {"content": "2, 23, 6", "answerCodes": ["TU4Q"], "allowedAnswers": [[[1]]],
+            "answerExplanation": "<p><span class='audio-enabled'>This is the correct option.</span></p><p><span class='audio-enabled'>Standing lines are: S₁, S₂ i.e., 2 in number.</span></p><p><span class='audio-enabled'>Slanting lines are: l₁, l₂, ..., l₂₂, l₂₃ i.e., 23 in number.</span></p><p><span class='audio-enabled'>Horizontal lines are: H₁, H₂, ..., H₆ i.e., 6 in number.</span></p>"}
+         ], "answerKeysPerRow": 4}
+      ]
+    },
+    {
+      "scoringPolicy": {"points": 2, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Achievers - arrange shaded fractions in ascending order",
+      "focusFirstInput": true, "totalPoints": 2, "allowPartialScoring": false, "twistiness": 2, "variation": 1,
+      "questionStatus": "PENDING_REVIEW", "skillCategoryCode": "FRAC-IDENTIFY", "rangeDesc": "",
+      "tags": ["achievers", "fractions", "ordering"], "explanation": "STATIC",
+      "parts": [
+        {"autoContent": false, "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": [],
+         "content": "<p><span class='audio-enabled'>Arrange the shaded fractions of given figures in ascending order.</span></p><img src='/assets/SOF-IMO/class-3/SOF-IMO---class-3---2020-2021---G-3---actual---002-Q32-001.svg' style='width:400px; height: auto;' class='mb-2' />"},
+        {"autoContent": true, "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+         "answerKeys": [
+           {"content": "R, Q, P", "answerCodes": ["UV5R"], "allowedAnswers": [[[0]]]},
+           {"content": "P, Q, R", "answerCodes": ["VW6S"], "allowedAnswers": [[[1]]],
+            "answerExplanation": "<p><span class='audio-enabled'>This is the correct option.</span></p><p><span class='audio-enabled'>Fig. (P): Total number of equal parts = 5</span></p><p><span class='audio-enabled'>Number of shaded parts = 2</span></p><p><span class='audio-enabled'>So, shaded fraction = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"2/5\"><mstyle displaystyle=\"true\"><mfrac><mn>2</mn><mn>5</mn></mfrac></mstyle></math></span></p><p><span class='audio-enabled'>Fig. (Q): Total number of equal parts = 5</span></p><p><span class='audio-enabled'>Number of shaded parts = 3</span></p><p><span class='audio-enabled'>So, shaded fraction = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"3/5\"><mstyle displaystyle=\"true\"><mfrac><mn>3</mn><mn>5</mn></mfrac></mstyle></math></span></p><p><span class='audio-enabled'>Fig. (R): Total number of equal parts = 5</span></p><p><span class='audio-enabled'>Number of shaded parts = 4</span></p><p><span class='audio-enabled'>So, shaded fraction = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"4/5\"><mstyle displaystyle=\"true\"><mfrac><mn>4</mn><mn>5</mn></mfrac></mstyle></math></span></p><p><span class='audio-enabled'>As, <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"2/5 < 3/5 < 4/5\"><mstyle displaystyle=\"true\"><mfrac><mn>2</mn><mn>5</mn></mfrac><mo>&lt;</mo><mfrac><mn>3</mn><mn>5</mn></mfrac><mo>&lt;</mo><mfrac><mn>4</mn><mn>5</mn></mfrac></mstyle></math></span></p><p><span class='audio-enabled'>So, correct ascending order is: P, Q, R.</span></p>"},
+           {"content": "Q, R, P", "answerCodes": ["WX7T"], "allowedAnswers": [[[0]]]},
+           {"content": "P, R, Q", "answerCodes": ["XY8U"], "allowedAnswers": [[[0]]]}
+         ], "answerKeysPerRow": 4}
+      ]
+    },
+    {
+      "scoringPolicy": {"points": 2, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Achievers - find value of necklace plus bracelet plus ring from equations",
+      "focusFirstInput": true, "totalPoints": 2, "allowPartialScoring": false, "twistiness": 2, "variation": 1,
+      "questionStatus": "PENDING_REVIEW", "skillCategoryCode": "ADD-MULTIPLE-NUMBERS", "rangeDesc": "",
+      "tags": ["achievers", "algebra"], "explanation": "STATIC",
+      "parts": [
+        {"autoContent": false, "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": [],
+         "content": "<p><span class='audio-enabled'>If <img src='/assets/SOF-IMO/class-3/SOF-IMO---class-3---2020-2021---G-3---actual---002-Q33-001.svg' style='width:40px; height: auto;' class='mb-2' /> − <img src='/assets/SOF-IMO/class-3/SOF-IMO---class-3---2020-2021---G-3---actual---002-Q33-002.svg' style='width:30px; height: auto;' class='mb-2' /> = 7, <img src='/assets/SOF-IMO/class-3/SOF-IMO---class-3---2020-2021---G-3---actual---002-Q33-003.svg' style='width:40px; height: auto;' class='mb-2' /> + <img src='/assets/SOF-IMO/class-3/SOF-IMO---class-3---2020-2021---G-3---actual---002-Q33-003.svg' style='width:40px; height: auto;' class='mb-2' /> = 18 and <img src='/assets/SOF-IMO/class-3/SOF-IMO---class-3---2020-2021---G-3---actual---002-Q33-003.svg' style='width:40px; height: auto;' class='mb-2' /> × <img src='/assets/SOF-IMO/class-3/SOF-IMO---class-3---2020-2021---G-3---actual---002-Q33-001.svg' style='width:40px; height: auto;' class='mb-2' /> = 108, then find the value of <img src='/assets/SOF-IMO/class-3/SOF-IMO---class-3---2020-2021---G-3---actual---002-Q33-001.svg' style='width:40px; height: auto;' class='mb-2' /> + <img src='/assets/SOF-IMO/class-3/SOF-IMO---class-3---2020-2021---G-3---actual---002-Q33-003.svg' style='width:40px; height: auto;' class='mb-2' /> + <img src='/assets/SOF-IMO/class-3/SOF-IMO---class-3---2020-2021---G-3---actual---002-Q33-002.svg' style='width:30px; height: auto;' class='mb-2' />.</span></p>"},
+        {"autoContent": true, "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+         "answerKeys": [
+           {"content": "17", "answerCodes": ["YZ9V"], "allowedAnswers": [[[0]]]},
+           {"content": "26", "answerCodes": ["ZA0W"], "allowedAnswers": [[[1]]],
+            "answerExplanation": "<p><span class='audio-enabled'>This is the correct option.</span></p><p><span class='audio-enabled'>We have, <img src='/assets/SOF-IMO/class-3/SOF-IMO---class-3---2020-2021---G-3---actual---002-Q33-003.svg' style='width:30px; height: auto;' class='mb-2' /> + <img src='/assets/SOF-IMO/class-3/SOF-IMO---class-3---2020-2021---G-3---actual---002-Q33-003.svg' style='width:30px; height: auto;' class='mb-2' /> = 18</span></p><p><span class='audio-enabled'>So, <img src='/assets/SOF-IMO/class-3/SOF-IMO---class-3---2020-2021---G-3---actual---002-Q33-003.svg' style='width:30px; height: auto;' class='mb-2' /> = 18 ÷ 2 = 9</span></p><p><span class='audio-enabled'>And, <img src='/assets/SOF-IMO/class-3/SOF-IMO---class-3---2020-2021---G-3---actual---002-Q33-003.svg' style='width:30px; height: auto;' class='mb-2' /> × <img src='/assets/SOF-IMO/class-3/SOF-IMO---class-3---2020-2021---G-3---actual---002-Q33-001.svg' style='width:30px; height: auto;' class='mb-2' /> = 108</span></p><p><span class='audio-enabled'>Or, 9 × <img src='/assets/SOF-IMO/class-3/SOF-IMO---class-3---2020-2021---G-3---actual---002-Q33-001.svg' style='width:30px; height: auto;' class='mb-2' /> = 108; Or, <img src='/assets/SOF-IMO/class-3/SOF-IMO---class-3---2020-2021---G-3---actual---002-Q33-001.svg' style='width:30px; height: auto;' class='mb-2' /> = 108 ÷ 9 = 12</span></p><p><span class='audio-enabled'>Also, <img src='/assets/SOF-IMO/class-3/SOF-IMO---class-3---2020-2021---G-3---actual---002-Q33-001.svg' style='width:30px; height: auto;' class='mb-2' /> − <img src='/assets/SOF-IMO/class-3/SOF-IMO---class-3---2020-2021---G-3---actual---002-Q33-002.svg' style='width:25px; height: auto;' class='mb-2' /> = 7; Or, 12 − <img src='/assets/SOF-IMO/class-3/SOF-IMO---class-3---2020-2021---G-3---actual---002-Q33-002.svg' style='width:25px; height: auto;' class='mb-2' /> = 7</span></p><p><span class='audio-enabled'>Or, <img src='/assets/SOF-IMO/class-3/SOF-IMO---class-3---2020-2021---G-3---actual---002-Q33-002.svg' style='width:25px; height: auto;' class='mb-2' /> = 12 − 7 = 5</span></p><p><span class='audio-enabled'>Now, <img src='/assets/SOF-IMO/class-3/SOF-IMO---class-3---2020-2021---G-3---actual---002-Q33-001.svg' style='width:30px; height: auto;' class='mb-2' /> + <img src='/assets/SOF-IMO/class-3/SOF-IMO---class-3---2020-2021---G-3---actual---002-Q33-003.svg' style='width:30px; height: auto;' class='mb-2' /> + <img src='/assets/SOF-IMO/class-3/SOF-IMO---class-3---2020-2021---G-3---actual---002-Q33-002.svg' style='width:25px; height: auto;' class='mb-2' /> = 12 + 9 + 5 = 26</span></p>"},
+           {"content": "28", "answerCodes": ["AB1X"], "allowedAnswers": [[[0]]]},
+           {"content": "30", "answerCodes": ["BC2Y"], "allowedAnswers": [[[0]]]}
+         ], "answerKeysPerRow": 4}
+      ]
+    },
+    {
+      "scoringPolicy": {"points": 2, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Achievers - select INCORRECT option about number sense",
+      "focusFirstInput": true, "totalPoints": 2, "allowPartialScoring": false, "twistiness": 2, "variation": 1,
+      "questionStatus": "PENDING_REVIEW", "skillCategoryCode": "NUMBERS-PLACE-VALUE", "rangeDesc": "Numbers upto 10000",
+      "tags": ["achievers", "place-value", "number-names"], "explanation": "STATIC",
+      "parts": [
+        {"autoContent": false, "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": [],
+         "content": "<p><span class='audio-enabled'>Select the INCORRECT option.</span></p>"},
+        {"autoContent": true, "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+         "answerKeys": [
+           {"content": "Number name for 2309 is Two thousand three hundred and nine.", "answerCodes": ["CD3Z"], "allowedAnswers": [[[0]]],
+            "answerExplanation": "<p><span class='audio-enabled'>Number name for 2309 is two thousand three hundred and nine. (Correct)</span></p>"},
+           {"content": "5078 is written as 5000 + 70 + 8.", "answerCodes": ["DE4a"], "allowedAnswers": [[[0]]],
+            "answerExplanation": "<p><span class='audio-enabled'>5078 = 5000 + 70 + 8. (Correct)</span></p>"},
+           {"content": "Place value of 6 in 5640 is 6.", "answerCodes": ["EF5b"], "allowedAnswers": [[[1]]],
+            "answerExplanation": "<p><span class='audio-enabled'>This is the correct option.</span></p><p><span class='audio-enabled'>Place value of 6 in 5640 is 600. (Incorrect)</span></p>"},
+           {"content": "284 is an even number.", "answerCodes": ["FG6c"], "allowedAnswers": [[[0]]],
+            "answerExplanation": "<p><span class='audio-enabled'>284 is an even number. (Correct)</span></p>"}
+         ], "answerKeysPerRow": 1}
+      ]
+    },
+    {
+      "scoringPolicy": {"points": 2, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Achievers - find time Daksh reached Town P after journey",
+      "focusFirstInput": true, "totalPoints": 2, "allowPartialScoring": false, "twistiness": 2, "variation": 1,
+      "questionStatus": "PENDING_REVIEW", "skillCategoryCode": "TIME-DURATION", "rangeDesc": "",
+      "tags": ["achievers", "time", "duration"], "explanation": "STATIC",
+      "parts": [
+        {"autoContent": false, "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": [],
+         "content": "<p><span class='audio-enabled'>Daksh started his journey for Town P at 13:45 hours. After driving 1 hour 50 mins, he stopped at Town Q for 15 mins to take rest. Again after driving 2 hours 25 mins, he stopped at Town R for 25 minutes. If it takes another 1 hour 15 mins to reach Town P, then at what time he reached Town P?</span></p><img src='/assets/SOF-IMO/class-3/SOF-IMO---class-3---2020-2021---G-3---actual---002-Q35-001.svg' style='width:450px; height: auto;' class='mb-2' />"},
+        {"autoContent": true, "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+         "answerKeys": [
+           {"content": "<div style='height:100%; display:flex; align-items:center;'><img src='/assets/SOF-IMO/class-3/SOF-IMO---class-3---2020-2021---G-3---actual---002-Q35-002.svg' style='width:80px; height:auto;' /></div>", "answerCodes": ["GH7d"], "allowedAnswers": [[[1]]],
+            "answerExplanation": "<p><span class='audio-enabled'>This is the correct option.</span></p><img src='/assets/SOF-IMO/class-3/SOF-IMO---class-3---2020-2021---G-3---actual---002-Q35-006.svg' style='width:450px; height: auto;' class='mb-2' /><p><span class='audio-enabled'>So, time at which he reached town P = 19 : 55 hours which shows in option A.</span></p>"},
+           {"content": "<div style='height:100%; display:flex; align-items:center;'><img src='/assets/SOF-IMO/class-3/SOF-IMO---class-3---2020-2021---G-3---actual---002-Q35-003.svg' style='width:80px; height:auto;' /></div>", "answerCodes": ["HI8e"], "allowedAnswers": [[[0]]]},
+           {"content": "<div style='height:100%; display:flex; align-items:center;'><img src='/assets/SOF-IMO/class-3/SOF-IMO---class-3---2020-2021---G-3---actual---002-Q35-004.svg' style='width:80px; height:auto;' /></div>", "answerCodes": ["IJ9f"], "allowedAnswers": [[[0]]]},
+           {"content": "<div style='height:100%; display:flex; align-items:center;'><img src='/assets/SOF-IMO/class-3/SOF-IMO---class-3---2020-2021---G-3---actual---002-Q35-005.svg' style='width:80px; height:auto;' /></div>", "answerCodes": ["JK0g"], "allowedAnswers": [[[0]]]}
+         ], "answerKeysPerRow": 4}
+      ]
+    }
+  ]
+}

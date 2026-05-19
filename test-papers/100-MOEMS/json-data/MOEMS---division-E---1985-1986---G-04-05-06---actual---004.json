@@ -1,0 +1,307 @@
+{
+  "paperTitle": "Olympiad 34",
+  "contestCode": "division-e",
+  "paperYear": 1985,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the sum 26+27+28+...+50 given that 1+2+...+25=325",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "isQuestionCopyrighted": true,
+      "tags": [
+        "arithmetic-series",
+        "sum",
+        "gauss"
+      ],
+      "skillCategoryCode": "GAUSS-FIND-SEQ-FROM-SUM",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The sum of the first twenty-five counting numbers is 325:</span></p><p><span class='audio-enabled'>1 + 2 + 3 + 4 + &#8943; + 25 = 325.</span></p><p><span class='audio-enabled'>What is the sum of the next twenty-five counting numbers: 26 + 27 + 28 + 29 + &#8943; + 50 = ?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "34a01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "950"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Each of the 25 terms in 26–50 is exactly 25 more than the corresponding term in 1–25.</span></p><p><span class='audio-enabled'>Sum = 325 + 25 × 25 = 325 + 625 = <span class='em-answer'>950</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the total value of 7 coins (nickels<quarters<dimes) in Eric's purse",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "tags": [
+        "coins",
+        "inequalities",
+        "diophantine"
+      ],
+      "skillCategoryCode": "TWOQ-DIOPHANTINE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Eric has just three types of coins in his change-purse: nickels, dimes, and quarters. The purse contains more dimes than quarters, and more quarters than nickels and there are seven coins in all. What is the total value of the seven coins?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "34a02"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "95¢",
+                    "95 cents",
+                    "95"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Let N &lt; Q &lt; D with N + Q + D = 7. If N = 1: Q ≥ 2, D ≥ 3 → min sum = 6 ✓. Try Q = 2, D = 4: sum = 7. ✓</span></p><p><span class='audio-enabled'>Total = 1×5¢ + 2×25¢ + 4×10¢ = 5 + 50 + 40 = <span class='em-answer'>95¢</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find perimeter of rectangle AEFG where square ABCD and AEFG each have area 36 sq m and E is midpoint of AB",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "isQuestionCopyrighted": true,
+      "tags": [
+        "perimeter",
+        "midpoint",
+        "area"
+      ],
+      "skillCategoryCode": "IQ-PERIMETER",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Square ABCD and rectangle AEFG each have an area of 36 square meters. E is the midpoint of AB. What is the perimeter of rectangle AEFG?</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---1985-1986---G-04-05-06---actual---004-Q03-001.svg' style='width:220px; height:auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "34a03"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "30",
+                    "30 meters"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Square side = √36 = 6 m. E is midpoint of AB, so AE = 3 m.</span></p><p><span class='audio-enabled'>Area of AEFG = AE × AF = 3 × AF = 36, so AF = 12 m.</span></p><p><span class='audio-enabled'>Perimeter = 2(3 + 12) = <span class='em-answer'>30 meters</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find a/c given a/b = 3/4 and b/c = 5/6",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "isQuestionCopyrighted": true,
+      "tags": [
+        "fractions",
+        "ratio",
+        "algebra"
+      ],
+      "skillCategoryCode": "AGE-FRACTIONS",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>If <span style='text-decoration:underline;'>a</span> is divided by <span style='text-decoration:underline;'>b</span>, the result is 3/4. If <span style='text-decoration:underline;'>b</span> is divided by <span style='text-decoration:underline;'>c</span>, the result is 5/6. What is the result when <span style='text-decoration:underline;'>a</span> is divided by <span style='text-decoration:underline;'>c</span>?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "34a04"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "5/8"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>a/c = (a/b) × (b/c) = 3/4 × 5/6 = 15/24 = <span class='em-answer'>5/8</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the greatest number that divides 364, 414, and 539 with the same remainder",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "isQuestionCopyrighted": true,
+      "tags": [
+        "GCF",
+        "remainder",
+        "number-theory"
+      ],
+      "skillCategoryCode": "DIVMOD-CRT-SAME-R",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Find the greatest counting number that divides 364, 414, and 539 with the same remainder in each case.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "34a05"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "25"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>If D divides all three with remainder R, then D divides the differences: 414−364=50, 539−414=125, 539−364=175.</span></p><p><span class='audio-enabled'>D = GCF(50, 125, 175) = <span class='em-answer'>25</span>.</span></p>"
+    }
+  ]
+}

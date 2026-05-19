@@ -1,0 +1,304 @@
+{
+  "paperTitle": "Olympiad 4 (Div E), February 11, 2014",
+  "contestCode": "division-e",
+  "paperYear": 2014,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Evaluating expression using distributive property",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 3,
+      "tags": [
+        "distributive-property",
+        "factoring",
+        "mental-math"
+      ],
+      "skillCategoryCode": "IQ-CUSTOM-OP",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Evaluate: 10 × 234 + 10 × 342 + 10 × 423</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "4a01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "9990",
+                    "9,990"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><b>Strategy:</b> Factor first (decomposition).</span></p><p><span class='audio-enabled'>Since the three terms have a common factor of 10, apply the distributive property. This results in the expression 10(234 + 342 + 423) = 10(999) = <span class='em-answer'>9990</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Grid puzzle: placing 1-6 with row and column sum constraints",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "tags": [
+        "logic",
+        "grid-puzzle",
+        "deductive-reasoning",
+        "sum-constraints"
+      ],
+      "skillCategoryCode": "TRAIL-GRID-SUM",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In the grid shown, the numbers 1, 2, 3, 4, 5, and 6 are to be placed, one per square. The sum of the numbers in the row going across is 11. The sum of the numbers in the column going down is also 11. What is the number in the box with the X?</span></p><img src='/assets/MOEMS/O4-13-14-Q2.svg' style='width:200px; height: auto;' class='mt-2 mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "4b01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "1"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><b>METHOD 1: Strategy: Use the sum of all the numbers.</b></span></p><p><span class='audio-enabled'>The sum 1 + 2 + 3 + 4 + 5 + 6 is equal to 21. If we add the numbers in the boxes going across and the numbers in the boxes going down, we obtain 11 + 11 = 22. In doing this, every box is counted once, except for the box labeled X, which is counted twice. It must be filled with the difference of the two results. <b>The number in the box marked X is 22 − 21 = <span class='em-answer'>1</span>.</b></span></p><p><span class='audio-enabled'><b>METHOD 2: Strategy: Find numbers whose sum is 11.</b></span></p><p><span class='audio-enabled'>From the number list given, find 4 numbers whose sum is 11. Since 1 + 2 + 3 + 4 = 10, we need to replace the 4 with a 5. The numbers going across must be 1, 2, 3, and 5. Since 6 and 4 are the only numbers remaining they must go in the vertical column. To make a sum of 11, the number in the box marked X, must be 1.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Finding perimeter of a composite rectangle from sub-rectangle areas",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "area",
+        "perimeter",
+        "factors",
+        "rectangles",
+        "geometry"
+      ],
+      "skillCategoryCode": "COMPPERIM-MISSING",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The areas of three small rectangles are shown in the diagram. The four small rectangles make up a larger, fifth rectangle, ABCD. If every measurement is a whole number, how many centimeters is the perimeter of the rectangle ABCD?</span></p><img src='/assets/MOEMS/O4-13-14-Q3.svg' style='width:200px; height: auto;' class='mb-2 mt-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "4c01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "52"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><b>Strategy:</b> Work with factors.</span></p><p><span class='audio-enabled'>Consider the integer factors of the three given numbers: 21 = 1 × 21 or 3 × 7, 33 = 1 × 33 or 3 × 11, and 35 = 1 × 35 or 5 × 7. Since the dimensions of the upper left rectangle must be the same as one dimension of the rectangles in the upper right and lower left positions, the dimensions of the upper left rectangle must be 3 and 7. Therefore the dimensions of the upper right rectangle are 3 and 11, and the lower left must be 5 × 7. <b>The big rectangle has dimensions 3 + 5 = 8 by 7 + 11 = 18 and the perimeter is 2(8) + 2(18) = <span class='em-answer'>52</span>.</b></span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Counting three-digit numbers of form A5B divisible by 9",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": [
+        "divisibility-by-9",
+        "digit-sum",
+        "counting"
+      ],
+      "skillCategoryCode": "DIGNUM-DIGIT-SUM",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>How many different three-digit numbers of the form A5B are divisible by 9? Note that A and B could be the same digit.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "4d01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "10"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><b>Strategy:</b> Sum the digits to discover if a number is divisible by 9.</span></p><p><span class='audio-enabled'>If the sum of the digits is a multiple of 9 then so is the original number. Therefore when A + 5 + B = 9 or 18, the 3-digit number A5B will be divisible by 9. If A + 5 + B = 9 then A + B = 4. There are four possible numbers that satisfy this condition: 153, 252, 351, and 450. When A + 5 + B = 18, A + B = 13 and there are 6 additional solutions: 954, 855, 756, 657, 558 and 459.</span></p><p><span class='audio-enabled'><b>There are many three-digit numbers that are divisible by 9, but only <span class='em-answer'>10</span> three-digit numbers of the form A5B.</b></span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Surface area of a 3×3×3 cube after removing 7 center blocks",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 7,
+      "tags": [
+        "surface-area",
+        "3D-geometry",
+        "cubes",
+        "spatial-reasoning"
+      ],
+      "skillCategoryCode": "VIS3D-PAINT-CUBE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A 3×3×3 cube is built out of twenty-seven 1×1×1 blocks. Then, seven 1×1×1 blocks are removed. Specifically, the center block from each of the six faces of the cube is removed and the center block of the cube is removed. What is the total surface area of the modified cube?</span></p><img src='/assets/MOEMS/O3-13-14-Q5.svg' style='width:200px; height: auto;' class='mb-2 mt-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "4e01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "72"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><b>METHOD 1: Strategy: Use symmetry to help find the answer.</b></span></p><p><span class='audio-enabled'>The surface area of the front face is 8. The surface area of the space left when the middle cube is removed is 4. Therefore the total surface area of the front face unit is 8 + 4 = 12. <b>Since there are 6 similar faces the total surface area of the block is 6 × 12 = <span class='em-answer'>72</span>.</b></span></p><p><span class='audio-enabled'><b>METHOD 2: Strategy: Work with the missing space.</b></span></p><img src='/assets/MOEMS/O4-13-14-Q5-EXPLAN.svg' style='width:200px; height: auto;' class='mb-2 mt-2' /><p><span class='audio-enabled'>If the original cube was left alone its surface area would be 6(3 × 3) = 54. Consider the surface area of the shape that is removed. This 30-sided figure has 24 faces that are new exposures for the cube's surface and 6 faces, 3 visible and marked with an X, that once were parts of faces of the cube. Therefore the surface area is 54 + 24 − 6 = 72.</span></p><p><span class='audio-enabled'><b>METHOD 3: Strategy: Consider each kind of \"surface\".</b></span></p><p><span class='audio-enabled'>To calculate the number of 1 × 1 squares on the outer surface of the modified cube, recognize that there are 6 faces each having 8 exposed squares. Therefore there are 6 × 8 = 48 square units on the outer surface. To calculate the number of exposed squares inside the modified cube, realize that the center square removed from each face leaves 4 exposed squares. Since there are 6 faces with the center cube removed, there will be 6 × 4 = 24 exposed interior squares. The total number of exposed squares is 48 + 24 = 72, the surface area of the modified cube.</span></p>"
+    }
+  ]
+}

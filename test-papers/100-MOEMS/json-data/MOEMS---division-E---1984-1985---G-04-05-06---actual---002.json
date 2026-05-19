@@ -1,0 +1,306 @@
+{
+  "paperTitle": "Olympiad 27",
+  "contestCode": "division-e",
+  "paperYear": 1984,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find number of 5¢-stamps when Carol spends exactly $1 on 5¢ and 13¢ stamps",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 3,
+      "isQuestionCopyrighted": true,
+      "tags": [
+        "coins",
+        "stamps",
+        "diophantine"
+      ],
+      "skillCategoryCode": "TWOQ-DIOPHANTINE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Carol spent exactly $1 for some 5¢-stamps and some 13¢-stamps. How many 5¢-stamps did she buy?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "27a01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "7"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>The cost of 13¢ stamps must have units digit 0 or 5. The only multiple of 13 less than 100 with units digit 5 is 65 (5 stamps).</span></p><p><span class='audio-enabled'>Remaining: 100 − 65 = 35¢ for 5¢ stamps: 35 ÷ 5 = <span class='em-answer'>7</span> stamps.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find perimeter of one rectangle when a 144 sq-inch square is partitioned into 6 congruent rectangles",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "tags": [
+        "perimeter",
+        "rectangle",
+        "square"
+      ],
+      "skillCategoryCode": "IQ-PERIMETER",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A square has an area of 144 square inches. Suppose the square is partitioned into six congruent rectangles as shown at the right. How many inches are there in the perimeter of one of the six rectangles?</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---1984-1985---G-04-05-06---actual---002-Q02-001.svg' style='width:160px; height:auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "27a02"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "20",
+                    "20 inches"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Area 144 sq in → side = 12 in. Partitioned into 6 congruent rectangles: each is 4 in × 6 in.</span></p><p><span class='audio-enabled'>Perimeter = 2(4 + 6) = <span class='em-answer'>20 inches</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find digits A, B, C in the addition AA + BB + CC = BAC",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "tags": [
+        "cryptarithmetic",
+        "addition",
+        "digit-puzzle"
+      ],
+      "skillCategoryCode": "CRYPT-ALPHA-ADD",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In the addition problem at the right, there are three two-digit numbers in which different letters represent different digits. What digits do A, B, and C represent?</span></p><div class='scroller-h'><table style='border-collapse:collapse; margin:8px auto; font-size:1.1em;'><tr><td style='text-align:right; padding:2px 10px;'>A A</td></tr><tr><td style='text-align:right; padding:2px 10px;'>B B</td></tr><tr><td style='text-align:right; padding:2px 10px; border-top:2px solid #333;'>+ C C</td></tr><tr><td style='text-align:right; padding:2px 10px; border-top:2px solid #333;'>B A C</td></tr></table></div>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "27a03"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "A=9, B=1, C=8",
+                    "9, 1, 8"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>In the units column: A + B + C ends in C, so A + B = 10. Carry 1 to tens.</span></p><p><span class='audio-enabled'>In the tens column: A + B + C + 1 ends in A. Since A + B = 10: C + 11 ≡ A (mod 10). The hundreds digit of BAC is the carry, which must be B. So B = 1.</span></p><p><span class='audio-enabled'>B + C + 1 = 10 → C = 8. A + B = 10 → A = 9. Check: 99 + 11 + 88 = 198 = BAC. ✓</span></p><p><span class='audio-enabled'><span class='em-answer'>A = 9, B = 1, C = 8</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find which year in the 20th century (1901-2000) is a perfect square",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "tags": [
+        "perfect-squares",
+        "20th-century",
+        "number-theory"
+      ],
+      "skillCategoryCode": "PATTERN-DIGIT-BASED",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The result of multiplying a counting number by itself is a square number. For example 1, 4, 9, and 16 are each square numbers because 1×1=1, 2×2=4, 3×3=9, and 4×4=16. What year in the 20th century (the years 1901 through 2000) was a square number?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "27a04"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "1936"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>40² = 1600 and 45² = 2025. The year must be between 41² and 45².</span></p><p><span class='audio-enabled'>41² = 1681, 42² = 1764, 43² = 1849, 44² = 1936, 45² = 2025.</span></p><p><span class='audio-enabled'>The only square year in 1901–2000 is <span class='em-answer'>1936</span> (= 44²).</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the largest two-digit number whose digits when interchanged gives a difference of 45",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "tags": [
+        "digit-reversal",
+        "difference",
+        "optimization"
+      ],
+      "skillCategoryCode": "PATTERN-DIGIT-BASED",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The digits of a two-digit number are interchanged to form a new two-digit number. The difference of the original number and the new number is 45. Find the largest two-digit number which satisfies these conditions.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "27a05"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "94"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Let the number be TU (tens digit T, units digit U) with T > U. TU − UT = 9(T − U) = 45, so T − U = 5.</span></p><p><span class='audio-enabled'>Pairs (T, U): (9,4), (8,3), (7,2), (6,1). The largest number is <span class='em-answer'>94</span>.</span></p>"
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "paperTitle": "Olympiad 54",
+  "contestCode": "division-e",
+  "paperYear": 1989,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": { "points": 1, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find smaller of two numbers with quotient 4 and difference 39",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["algebra", "ratio", "word-problem"],
+      "skillCategoryCode": "TWOQ-DIFF-MULT",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The quotient of two numbers is 4 and their difference is 39. What is the smaller number of the two?</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Ia01"], "allowedAnswers": [[["13"]]] }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>Method 1:</strong> If the quotient of the two numbers is 4, the larger must be 4 times the smaller, and the difference of the two numbers must be 3 times the smaller. Since the difference is 39, 3 times the smaller is 39. The smaller number must be <span class='em-answer'>13</span>. (The larger number will then be 52.)</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 2, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Express continued fraction 1/(3+1/(3+1/3)) as simple fraction",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["fractions", "continued-fraction", "arithmetic"],
+      "skillCategoryCode": "CHAIN-EVALUATE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Express the extended fraction at the right as a simple fraction in lowest terms.</span></p><p><math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/(3+1/(3+1/3))\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mrow><mn>3</mn><mo>+</mo><mfrac><mn>1</mn><mrow><mn>3</mn><mo>+</mo><mfrac><mn>1</mn><mn>3</mn></mfrac></mrow></mfrac></mrow></mfrac></mstyle></math></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Ib01"], "allowedAnswers": [[["10/33"]]] }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>This is an &ldquo;extended unit fraction&rdquo;; work from the bottom up.</span></p><p><span class='audio-enabled'><math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/(3+1/3)\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mrow><mn>3</mn><mo>+</mo><mfrac><mn>1</mn><mn>3</mn></mfrac></mrow></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/(10/3)\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mfrac><mn>10</mn><mn>3</mn></mfrac></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"3/10\"><mstyle displaystyle=\"true\"><mfrac><mn>3</mn><mn>10</mn></mfrac></mstyle></math>. Then <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/(3+3/10)\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mrow><mn>3</mn><mo>+</mo><mfrac><mn>3</mn><mn>10</mn></mfrac></mrow></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/(33/10)\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mfrac><mn>33</mn><mn>10</mn></mfrac></mfrac></mstyle></math> = <span class='em-answer'><math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"10/33\"><mstyle displaystyle=\"true\"><mfrac><mn>10</mn><mn>33</mn></mfrac></mstyle></math></span>.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 3, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Count unit cubes in a staircase-stacked structure",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["3D-geometry", "cube-counting", "visualization"],
+      "skillCategoryCode": "VIS3D-CUBE-COUNT",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The structure at the right is made of unit cubes piled on top of each other. Some cubes are not visible. What is the number of cubes in the structure?</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---1989-1990---G-04-05-06---actual---004-Q03-001.svg' style='width:150px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Ic01"], "allowedAnswers": [[["38"]]] }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>Method 1:</strong> Consider the structure as a collection of vertical columns of cubes. The tallest vertical column contains 6 cubes; the smallest vertical column has just 1 cube.</span></p><div class='scroller-h'><table class='number-tbl'><tr><th>Cubes in Column</th><th>No. of Columns</th><th>Total Cubes</th></tr><tr><td>6</td><td>1</td><td>6</td></tr><tr><td>5</td><td>1</td><td>5</td></tr><tr><td>4</td><td>1</td><td>4</td></tr><tr><td>3</td><td>3</td><td>9</td></tr><tr><td>2</td><td>5</td><td>10</td></tr><tr><td>1</td><td>4</td><td>4</td></tr><tr><td colspan='2'>Total</td><td><span class='em-answer'>38</span></td></tr></table></div>"
+    },
+    {
+      "scoringPolicy": { "points": 4, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find sum of six 3-digit numbers with digits 4, 5, 6 in each",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["permutations", "digit-sum", "systematic-counting"],
+      "skillCategoryCode": "DIGNUM-DIGIT-SUM",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>546 is one of six three-digit numbers each of which is different and has the digits 4, 5, and 6. What is the sum of these six numbers?</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Id01"], "allowedAnswers": [[["3330"]]] }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>List the six three-digit numbers each containing the digits 4, 5, and 6: 456, 465, 546, 564, 645, 654. Notice that each of the digits 4, 5, and 6 appears twice in each column. Therefore the sum of the digits in each column (without carries) is 2 &times; (4 + 5 + 6) = 30. The sum is <span class='em-answer'>3330</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 5, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find area of square ABCD with diagonal AC = 8 units",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["geometry", "area", "diagonal"],
+      "skillCategoryCode": "COMPAREA-SHADED",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>ABCD is a square with diagonal AC 8 units long. How many square units are in the area of the square?</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---1989-1990---G-04-05-06---actual---004-Q05-001.svg' style='width:130px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Ie01"], "allowedAnswers": [[["32"]]],  "answerUnit": "sq units" }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>Method 1:</strong> Draw diagonal BD. Four congruent right triangles are created, each with area (1/2) &times; 4 &times; 4 = 8. Therefore the area of the square is 4 &times; 8 = <span class='em-answer'>32 square units</span>.</span></p><p><span class='audio-enabled'><strong>Method 2:</strong> Regroup the 4 congruent squares as shown to form 2 squares. Each of the two squares has area 16, for a total of 32.</span></p>"
+    }
+  ]
+}

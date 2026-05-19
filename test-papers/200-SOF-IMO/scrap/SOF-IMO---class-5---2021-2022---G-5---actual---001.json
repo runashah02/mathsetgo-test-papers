@@ -1,0 +1,3009 @@
+{
+  "paperTitle": "SOF International Mathematics Olympiad 2021-2022",
+  "contestCode": "class-5",
+  "paperYear": 2022,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Cube counting - count cubes in given 3D figure",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "GEOM-COUNT-CUBES",
+      "rangeDesc": "",
+      "tags": ["cube-counting", "3d-shapes"],
+      "explanation": "STATIC",
+      "parts": [
+        {
+          "autoContent": false,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [],
+          "content": "<p><span class='audio-enabled'>Count the number of cubes in the given figure.</span></p><img src='/assets/SOF-IMO/class-5/SOF-IMO---class-5---2021-2022---G-5---actual---001-Q01-001.svg' style='width:180px; height: auto;' class='mb-2' />"
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "content": "16",
+              "answerCodes": ["aA1x"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "18",
+              "answerCodes": ["bB2y"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'>This is the correct option.</span></p><p><span class='audio-enabled'>Number of cubes in layer 1 = 8.</span></p><p><span class='audio-enabled'>Number of cubes in layer 2 = 6.</span></p><p><span class='audio-enabled'>Number of cubes in layer 3 = 4.</span></p><p><span class='audio-enabled'>So, total number of cubes = 8 + 6 + 4 = 18.</span></p>"
+            },
+            {
+              "content": "15",
+              "answerCodes": ["cC3z"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "14",
+              "answerCodes": ["dD4A"],
+              "allowedAnswers": [[[0]]]
+            }
+          ],
+          "answerKeysPerRow": 4
+        }
+      ]
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Coding-decoding - find the colour of grass based on code language",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "PAT-CODING-DECODING",
+      "rangeDesc": "",
+      "tags": ["coding-decoding", "colour"],
+      "explanation": "STATIC",
+      "parts": [
+        {
+          "autoContent": false,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [],
+          "content": "<p><span class='audio-enabled'>If in a certain code language, 'Red' is called 'Blue', 'Blue' is called 'Green', 'Green' is called 'Yellow' and 'Yellow' is called 'Black', then what is the colour of grass?</span></p>"
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "content": "Green",
+              "answerCodes": ["eE5B"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "Yellow",
+              "answerCodes": ["fF6C"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'>This is the correct option.</span></p><p><span class='audio-enabled'>The colour of grass is green, but green is called yellow.</span></p><p><span class='audio-enabled'>So, the colour of grass is yellow.</span></p>"
+            },
+            {
+              "content": "Blue",
+              "answerCodes": ["gG7D"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "Red",
+              "answerCodes": ["hH8E"],
+              "allowedAnswers": [[[0]]]
+            }
+          ],
+          "answerKeysPerRow": 4
+        }
+      ]
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Direction sense - find facing direction after a sequence of turns",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "PAT-DIRECTION-SENSE",
+      "rangeDesc": "",
+      "tags": ["direction-sense"],
+      "explanation": "STATIC",
+      "parts": [
+        {
+          "autoContent": false,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [],
+          "content": "<p><span class='audio-enabled'>If I go 7 steps towards East, then turns right and go 4 steps, then turns right and go 5 steps. Then, in which direction am I facing now?</span></p>"
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "content": "South",
+              "answerCodes": ["iI9F"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "North",
+              "answerCodes": ["jJ0G"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "West",
+              "answerCodes": ["kK1H"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "East",
+              "answerCodes": ["lL2I"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'>This is the correct option.</span></p><img src='/assets/SOF-IMO/class-5/SOF-IMO---class-5---2021-2022---G-5---actual---001-Q03-001.svg' style='width:200px; height: auto;' class='mb-2' /><p><span class='audio-enabled'>So, I am facing towards the East direction.</span></p>"
+            }
+          ],
+          "answerKeysPerRow": 4
+        }
+      ]
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Pattern completion - find figure that completes the pattern",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "PAT-FIGURE-COMPLETION",
+      "rangeDesc": "",
+      "tags": ["pattern-completion"],
+      "explanation": "STATIC",
+      "parts": [
+        {
+          "autoContent": false,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [],
+          "content": "<p><span class='audio-enabled'>Which of the following options will complete the pattern in the given figure?</span></p><img src='/assets/SOF-IMO/class-5/SOF-IMO---class-5---2021-2022---G-5---actual---001-Q04-001.svg' style='width:150px; height: auto;' class='mb-2' />"
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "content": "<img src='/assets/SOF-IMO/class-5/SOF-IMO---class-5---2021-2022---G-5---actual---001-Q04-002.svg' style='width:80px; height: auto;' class='mb-2' />",
+              "answerCodes": ["mM3J"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "<img src='/assets/SOF-IMO/class-5/SOF-IMO---class-5---2021-2022---G-5---actual---001-Q04-003.svg' style='width:80px; height: auto;' class='mb-2' />",
+              "answerCodes": ["nN4K"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "<img src='/assets/SOF-IMO/class-5/SOF-IMO---class-5---2021-2022---G-5---actual---001-Q04-004.svg' style='width:80px; height: auto;' class='mb-2' />",
+              "answerCodes": ["oO5L"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'>This is the correct option.</span></p>"
+            },
+            {
+              "content": "<img src='/assets/SOF-IMO/class-5/SOF-IMO---class-5---2021-2022---G-5---actual---001-Q04-005.svg' style='width:80px; height: auto;' class='mb-2' />",
+              "answerCodes": ["pP6M"],
+              "allowedAnswers": [[[0]]]
+            }
+          ],
+          "answerKeysPerRow": 4
+        }
+      ]
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Ranking - position of Komal from right end after Komal and Divya interchange positions",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "PAT-RANKING",
+      "rangeDesc": "",
+      "tags": ["ranking", "positions"],
+      "explanation": "STATIC",
+      "parts": [
+        {
+          "autoContent": false,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [],
+          "content": "<p><span class='audio-enabled'>There are 16 girls in a row. Komal is 5<sup>th</sup> from the right end and Divya is 7<sup>th</sup> from the left end. If Komal and Divya interchange their positions, then what is the position of Komal from the right end?</span></p>"
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "content": "10<sup>th</sup>",
+              "answerCodes": ["qQ7N"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'>This is the correct option.</span></p><p><span class='audio-enabled'>After Komal and Divya interchange their positions, Komal takes the 7<sup>th</sup> place from the left end.</span></p><p><span class='audio-enabled'>So, position of Komal from the right end = 16 &minus; 7 + 1 = 10<sup>th</sup>.</span></p>"
+            },
+            {
+              "content": "13<sup>th</sup>",
+              "answerCodes": ["rR8O"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "14<sup>th</sup>",
+              "answerCodes": ["sS9P"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "12<sup>th</sup>",
+              "answerCodes": ["tT0Q"],
+              "allowedAnswers": [[[0]]]
+            }
+          ],
+          "answerKeysPerRow": 4
+        }
+      ]
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Analogy - find the missing figure based on relationship",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "PAT-ANALOGY",
+      "rangeDesc": "",
+      "tags": ["analogy", "figures"],
+      "explanation": "STATIC",
+      "parts": [
+        {
+          "autoContent": false,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [],
+          "content": "<p><span class='audio-enabled'>There is a definite relationship between the figures on the either side of :: . Identify the relationship on the left pair and find the missing figure.</span></p><img src='/assets/SOF-IMO/class-5/SOF-IMO---class-5---2021-2022---G-5---actual---001-Q06-001.svg' style='width:280px; height: auto;' class='mb-2' />"
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "content": "<img src='/assets/SOF-IMO/class-5/SOF-IMO---class-5---2021-2022---G-5---actual---001-Q06-002.svg' style='width:80px; height: auto;' class='mb-2' />",
+              "answerCodes": ["uU1R"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "<img src='/assets/SOF-IMO/class-5/SOF-IMO---class-5---2021-2022---G-5---actual---001-Q06-003.svg' style='width:80px; height: auto;' class='mb-2' />",
+              "answerCodes": ["vV2S"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'>This is the correct option.</span></p><p><span class='audio-enabled'>In the left pair, shaded parts becomes unshaded and unshaded parts becomes shaded.</span></p>"
+            },
+            {
+              "content": "<img src='/assets/SOF-IMO/class-5/SOF-IMO---class-5---2021-2022---G-5---actual---001-Q06-004.svg' style='width:80px; height: auto;' class='mb-2' />",
+              "answerCodes": ["wW3T"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "<img src='/assets/SOF-IMO/class-5/SOF-IMO---class-5---2021-2022---G-5---actual---001-Q06-005.svg' style='width:80px; height: auto;' class='mb-2' />",
+              "answerCodes": ["xX4U"],
+              "allowedAnswers": [[[0]]]
+            }
+          ],
+          "answerKeysPerRow": 4
+        }
+      ]
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Number pattern - find the missing number that follows the same rule",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "PAT-NUMBER-PATTERN",
+      "rangeDesc": "",
+      "tags": ["number-pattern", "missing-number"],
+      "explanation": "STATIC",
+      "parts": [
+        {
+          "autoContent": false,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [],
+          "content": "<p><span class='audio-enabled'>Find the missing number, if same rule is followed in all the three figures.</span></p><img src='/assets/SOF-IMO/class-5/SOF-IMO---class-5---2021-2022---G-5---actual---001-Q07-001.svg' style='width:320px; height: auto;' class='mb-2' />"
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "content": "5",
+              "answerCodes": ["yY5V"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "7",
+              "answerCodes": ["zZ6W"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "3",
+              "answerCodes": ["AA7X"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'>This is the correct option.</span></p><p><span class='audio-enabled'>The rule followed is:</span></p><p><span class='audio-enabled'>(6 &times; 7) &minus; 8 = 42 &minus; 8 = 34.</span></p><p><span class='audio-enabled'>(8 &times; 4) &minus; 5 = 32 &minus; 5 = 27.</span></p><p><span class='audio-enabled'>So, (9 &times; 2) &minus; 3 = 18 &minus; 3 = 15.</span></p>"
+            },
+            {
+              "content": "4",
+              "answerCodes": ["BB8Y"],
+              "allowedAnswers": [[[0]]]
+            }
+          ],
+          "answerKeysPerRow": 4
+        }
+      ]
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Count the number of squares in the given figure",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "GEOM-COUNT-SHAPES",
+      "rangeDesc": "",
+      "tags": ["counting", "squares"],
+      "explanation": "STATIC",
+      "parts": [
+        {
+          "autoContent": false,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [],
+          "content": "<p><span class='audio-enabled'>Count the number of squares in the given figure.</span></p><img src='/assets/SOF-IMO/class-5/SOF-IMO---class-5---2021-2022---G-5---actual---001-Q08-001.svg' style='width:140px; height: auto;' class='mb-2' />"
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "content": "14",
+              "answerCodes": ["CC9Z"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "15",
+              "answerCodes": ["DD0a"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'>This is the correct option.</span></p><p><span class='audio-enabled'>Squares formed are a, b, c, d, ae, bf, cg, dh, ae, bfi, dhi, abcd, aebfgh, ABCD, i.e., 15 in number.</span></p>"
+            },
+            {
+              "content": "16",
+              "answerCodes": ["EE1b"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "17",
+              "answerCodes": ["FF2c"],
+              "allowedAnswers": [[[0]]]
+            }
+          ],
+          "answerKeysPerRow": 4
+        }
+      ]
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Venn diagram - best represents relationship amongst Hockey, Cricket and Sports",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "PAT-VENN-DIAGRAM",
+      "rangeDesc": "",
+      "tags": ["venn-diagram", "logic"],
+      "explanation": "STATIC",
+      "parts": [
+        {
+          "autoContent": false,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [],
+          "content": "<p><span class='audio-enabled'>Which of the following Venn diagrams best represents the relationship amongst, \"Hockey, Cricket and Sports\"?</span></p>"
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "content": "<img src='/assets/SOF-IMO/class-5/SOF-IMO---class-5---2021-2022---G-5---actual---001-Q09-001.svg' style='width:100px; height: auto;' class='mb-2' />",
+              "answerCodes": ["GG3d"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "<img src='/assets/SOF-IMO/class-5/SOF-IMO---class-5---2021-2022---G-5---actual---001-Q09-002.svg' style='width:100px; height: auto;' class='mb-2' />",
+              "answerCodes": ["HH4e"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "<img src='/assets/SOF-IMO/class-5/SOF-IMO---class-5---2021-2022---G-5---actual---001-Q09-003.svg' style='width:100px; height: auto;' class='mb-2' />",
+              "answerCodes": ["II5f"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'>This is the correct option.</span></p><p><span class='audio-enabled'>Hockey and Cricket are both sports.</span></p>"
+            },
+            {
+              "content": "<img src='/assets/SOF-IMO/class-5/SOF-IMO---class-5---2021-2022---G-5---actual---001-Q09-004.svg' style='width:100px; height: auto;' class='mb-2' />",
+              "answerCodes": ["JJ6g"],
+              "allowedAnswers": [[[0]]]
+            }
+          ],
+          "answerKeysPerRow": 4
+        }
+      ]
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Odd one out - select the odd one out from given numbers",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "PAT-ODD-ONE-OUT",
+      "rangeDesc": "",
+      "tags": ["odd-one-out", "numbers"],
+      "explanation": "STATIC",
+      "parts": [
+        {
+          "autoContent": false,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [],
+          "content": "<p><span class='audio-enabled'>Select the odd one out.</span></p>"
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "content": "256",
+              "answerCodes": ["KK7h"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "81",
+              "answerCodes": ["LL8i"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'>This is the correct option.</span></p><p><span class='audio-enabled'>Only number in option B is odd number.</span></p>"
+            },
+            {
+              "content": "144",
+              "answerCodes": ["MM9j"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "196",
+              "answerCodes": ["NN0k"],
+              "allowedAnswers": [[[0]]]
+            }
+          ],
+          "answerKeysPerRow": 4
+        }
+      ]
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Word formation - arrange letters to form meaningful English word",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "PAT-WORD-FORMATION",
+      "rangeDesc": "",
+      "tags": ["word-formation", "letters"],
+      "explanation": "STATIC",
+      "parts": [
+        {
+          "autoContent": false,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [],
+          "content": "<p><span class='audio-enabled'>Some letters are numbered 1, 2, 3, 4, 5 and 6 as given. Arrange the letters to form a meaningful English word and select the correct option.</span></p><p><span class='audio-enabled'>W &nbsp;&nbsp; O &nbsp;&nbsp; R &nbsp;&nbsp; F &nbsp;&nbsp; E &nbsp;&nbsp; L</span></p><p><span class='audio-enabled'>1 &nbsp;&nbsp;&nbsp; 2 &nbsp;&nbsp;&nbsp; 3 &nbsp;&nbsp;&nbsp; 4 &nbsp;&nbsp;&nbsp; 5 &nbsp;&nbsp;&nbsp; 6</span></p>"
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "content": "5, 1, 2, 4, 3, 6",
+              "answerCodes": ["OO1l"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "1, 2, 3, 6, 5, 4",
+              "answerCodes": ["PP2m"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "3, 5, 6, 4, 2, 1",
+              "answerCodes": ["QQ3n"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "4, 6, 2, 1, 5, 3",
+              "answerCodes": ["RR4o"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'>This is the correct option.</span></p><p><span class='audio-enabled'>Word formed is FLOWER, i.e., 4, 6, 2, 1, 5, 3.</span></p>"
+            }
+          ],
+          "answerKeysPerRow": 4
+        }
+      ]
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Embedded figure - select a figure from given options not exactly embedded in given figure",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "PAT-EMBEDDED-FIGURE",
+      "rangeDesc": "",
+      "tags": ["embedded-figure"],
+      "explanation": "STATIC",
+      "parts": [
+        {
+          "autoContent": false,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [],
+          "content": "<p><span class='audio-enabled'>Select a figure from the options which is not exactly embedded in the given figure as one of its parts.</span></p><img src='/assets/SOF-IMO/class-5/SOF-IMO---class-5---2021-2022---G-5---actual---001-Q12-001.svg' style='width:120px; height: auto;' class='mb-2' />"
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "content": "<img src='/assets/SOF-IMO/class-5/SOF-IMO---class-5---2021-2022---G-5---actual---001-Q12-002.svg' style='width:80px; height: auto;' class='mb-2' />",
+              "answerCodes": ["SS5p"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'>This is the correct option.</span></p>"
+            },
+            {
+              "content": "<img src='/assets/SOF-IMO/class-5/SOF-IMO---class-5---2021-2022---G-5---actual---001-Q12-003.svg' style='width:80px; height: auto;' class='mb-2' />",
+              "answerCodes": ["TT6q"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "<img src='/assets/SOF-IMO/class-5/SOF-IMO---class-5---2021-2022---G-5---actual---001-Q12-004.svg' style='width:80px; height: auto;' class='mb-2' />",
+              "answerCodes": ["UU7r"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "<img src='/assets/SOF-IMO/class-5/SOF-IMO---class-5---2021-2022---G-5---actual---001-Q12-005.svg' style='width:80px; height: auto;' class='mb-2' />",
+              "answerCodes": ["VV8s"],
+              "allowedAnswers": [[[0]]]
+            }
+          ],
+          "answerKeysPerRow": 4
+        }
+      ]
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Calendar - find dates when Ashima joins Yoga classes",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "TIME-CALENDAR",
+      "rangeDesc": "",
+      "tags": ["calendar", "dates"],
+      "explanation": "STATIC",
+      "parts": [
+        {
+          "autoContent": false,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [],
+          "content": "<p><span class='audio-enabled'>Ashima remembers that she joins Yoga classes after 24<sup>th</sup> but before 29<sup>th</sup> of April, while her sister remembers that she joins after 26<sup>th</sup> of April. Her father remembers that she joins the Yoga classes before 28<sup>th</sup> of April. On which date, does Ashima join the Yoga classes?</span></p>"
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "content": "27<sup>th</sup> April",
+              "answerCodes": ["WW9t"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'>This is the correct option.</span></p><p><span class='audio-enabled'>According to Ashima, dates are 25<sup>th</sup>, 26<sup>th</sup>, 27<sup>th</sup> or 28<sup>th</sup>.</span></p><p><span class='audio-enabled'>According to her sister and her father, common date is 27<sup>th</sup> April.</span></p><p><span class='audio-enabled'>So, Ashima joins the Yoga classes on 27<sup>th</sup> April.</span></p>"
+            },
+            {
+              "content": "28<sup>th</sup> April",
+              "answerCodes": ["XX0u"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "29<sup>th</sup> April",
+              "answerCodes": ["YY1v"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "26<sup>th</sup> April",
+              "answerCodes": ["ZZ2w"],
+              "allowedAnswers": [[[0]]]
+            }
+          ],
+          "answerKeysPerRow": 4
+        }
+      ]
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Mirror image - select correct mirror image of given letters",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "GEOM-MIRROR-IMAGE",
+      "rangeDesc": "",
+      "tags": ["mirror-image", "letters"],
+      "explanation": "STATIC",
+      "parts": [
+        {
+          "autoContent": false,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [],
+          "content": "<p><span class='audio-enabled'>Select the correct mirror image of the given figure.</span></p><img src='/assets/SOF-IMO/class-5/SOF-IMO---class-5---2021-2022---G-5---actual---001-Q14-001.svg' style='width:80px; height: auto;' class='mb-2' />"
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "content": "<img src='/assets/SOF-IMO/class-5/SOF-IMO---class-5---2021-2022---G-5---actual---001-Q14-002.svg' style='width:80px; height: auto;' class='mb-2' />",
+              "answerCodes": ["aA3x"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "<img src='/assets/SOF-IMO/class-5/SOF-IMO---class-5---2021-2022---G-5---actual---001-Q14-003.svg' style='width:80px; height: auto;' class='mb-2' />",
+              "answerCodes": ["bB4y"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'>This is the correct option.</span></p>"
+            },
+            {
+              "content": "<img src='/assets/SOF-IMO/class-5/SOF-IMO---class-5---2021-2022---G-5---actual---001-Q14-004.svg' style='width:80px; height: auto;' class='mb-2' />",
+              "answerCodes": ["cC5z"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "<img src='/assets/SOF-IMO/class-5/SOF-IMO---class-5---2021-2022---G-5---actual---001-Q14-005.svg' style='width:80px; height: auto;' class='mb-2' />",
+              "answerCodes": ["dD6A"],
+              "allowedAnswers": [[[0]]]
+            }
+          ],
+          "answerKeysPerRow": 4
+        }
+      ]
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Word ordering - arrange given words as they occur in a dictionary",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "PAT-DICTIONARY-ORDER",
+      "rangeDesc": "",
+      "tags": ["dictionary-order", "words"],
+      "explanation": "STATIC",
+      "parts": [
+        {
+          "autoContent": false,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [],
+          "content": "<p><span class='audio-enabled'>Arrange the given words as they occur in the dictionary and select the correct option.</span></p><p><span class='audio-enabled'>1. Special &nbsp;&nbsp; 2. Speed &nbsp;&nbsp; 3. Space &nbsp;&nbsp; 4. Select</span></p>"
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "content": "4, 3, 2, 1",
+              "answerCodes": ["eE7B"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "4, 3, 1, 2",
+              "answerCodes": ["fF8C"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'>This is the correct option.</span></p><p><span class='audio-enabled'>The correct order according to the dictionary is: Select, Space, Special, Speed, i.e., 4, 3, 1, 2.</span></p>"
+            },
+            {
+              "content": "4, 2, 1, 3",
+              "answerCodes": ["gG9D"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "4, 1, 2, 3",
+              "answerCodes": ["hH0E"],
+              "allowedAnswers": [[[0]]]
+            }
+          ],
+          "answerKeysPerRow": 4
+        }
+      ]
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Common multiples - find first three common multiples of 6, 8 and 12",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "NUMBERS-MULTIPLES",
+      "rangeDesc": "",
+      "tags": ["multiples", "lcm"],
+      "explanation": "STATIC",
+      "parts": [
+        {
+          "autoContent": false,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [],
+          "content": "<p><span class='audio-enabled'>First three common multiples of 6, 8 and 12 are _____.</span></p>"
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "content": "18, 36, 72",
+              "answerCodes": ["iI1F"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "12, 24, 36",
+              "answerCodes": ["jJ2G"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "16, 32, 48",
+              "answerCodes": ["kK3H"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "24, 48, 72",
+              "answerCodes": ["lL4I"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'>This is the correct option.</span></p><p><span class='audio-enabled'>Multiples of 6 are 6, 12, 18, 24, 30, 36, 42, 48, 54, 60, 66, 72.</span></p><p><span class='audio-enabled'>Multiples of 8 are 8, 16, 24, 32, 40, 48, 56, 64, 72, 80.</span></p><p><span class='audio-enabled'>Multiples of 12 are 12, 24, 36, 48, 60, 72, 84.</span></p><p><span class='audio-enabled'>So, three common multiples of 6, 8 and 12 are 24, 48 and 72.</span></p>"
+            }
+          ],
+          "answerKeysPerRow": 4
+        }
+      ]
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Place value - find difference between place values of two digits in a number",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "NUMBERS-PLACE-VALUE",
+      "rangeDesc": "",
+      "tags": ["place-value", "numbers"],
+      "explanation": "STATIC",
+      "parts": [
+        {
+          "autoContent": false,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [],
+          "content": "<p><span class='audio-enabled'>What is the difference between the place value of 2 and 7 in the number 9208737?</span></p>"
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "content": "1930",
+              "answerCodes": ["mM5J"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "19630",
+              "answerCodes": ["nN6K"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "19930",
+              "answerCodes": ["oO7L"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'>This is the correct option.</span></p><p><span class='audio-enabled'>Place value of 2 in 9208737 = 200000.</span></p><p><span class='audio-enabled'>Place value of 7 in 9208737 = 700.</span></p><p><span class='audio-enabled'>So, required difference = 200000 &minus; 700 &minus; 70 = 19930.</span></p>"
+            },
+            {
+              "content": "19300",
+              "answerCodes": ["pP8M"],
+              "allowedAnswers": [[[0]]]
+            }
+          ],
+          "answerKeysPerRow": 4
+        }
+      ]
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Symmetry - which square must be shaded so figure has a line of symmetry",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "GEOM-SYMMETRY",
+      "rangeDesc": "",
+      "tags": ["symmetry", "shading"],
+      "explanation": "STATIC",
+      "parts": [
+        {
+          "autoContent": false,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [],
+          "content": "<p><span class='audio-enabled'>Which square must be shaded so that the given figure has a line of symmetry?</span></p><img src='/assets/SOF-IMO/class-5/SOF-IMO---class-5---2021-2022---G-5---actual---001-Q18-001.svg' style='width:150px; height: auto;' class='mb-2' />"
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "content": "P",
+              "answerCodes": ["qQ9N"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'>This is the correct option.</span></p><img src='/assets/SOF-IMO/class-5/SOF-IMO---class-5---2021-2022---G-5---actual---001-Q18-002.svg' style='width:150px; height: auto;' class='mb-2' />"
+            },
+            {
+              "content": "Q",
+              "answerCodes": ["rR0O"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "R",
+              "answerCodes": ["sS1P"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "S",
+              "answerCodes": ["tT2Q"],
+              "allowedAnswers": [[[0]]]
+            }
+          ],
+          "answerKeysPerRow": 4
+        }
+      ]
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Perimeter - find perimeter of given irregular figure",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "MEAS-PERIMETER",
+      "rangeDesc": "",
+      "tags": ["perimeter", "irregular-figure"],
+      "explanation": "STATIC",
+      "parts": [
+        {
+          "autoContent": false,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [],
+          "content": "<p><span class='audio-enabled'>What is the perimeter of the given figure (not drawn to scale)?</span></p><img src='/assets/SOF-IMO/class-5/SOF-IMO---class-5---2021-2022---G-5---actual---001-Q19-001.svg' style='width:240px; height: auto;' class='mb-2' />"
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "content": "42 cm",
+              "answerCodes": ["uU3R"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "38 cm",
+              "answerCodes": ["vV4S"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'>This is the correct option.</span></p><p><span class='audio-enabled'>Perimeter = (6 + 2 + 1 + 4 + 3 + 3 + 4 + 4 + 5 + 4 + 2) cm = 38 cm.</span></p>"
+            },
+            {
+              "content": "35 cm",
+              "answerCodes": ["wW5T"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "40 cm",
+              "answerCodes": ["xX6U"],
+              "allowedAnswers": [[[0]]]
+            }
+          ],
+          "answerKeysPerRow": 4
+        }
+      ]
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Weight - find weight of ball Q given weight of ball P and difference",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "WEI-ADDITION",
+      "rangeDesc": "",
+      "tags": ["weight", "addition"],
+      "explanation": "STATIC",
+      "parts": [
+        {
+          "autoContent": false,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [],
+          "content": "<p><span class='audio-enabled'>Weight of ball P is (8.9 &times; 4) kg. If weight of ball Q is 6.2 kg heavier than the weight of ball P; then what is the weight of ball Q?</span></p>"
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "content": "42.3 kg",
+              "answerCodes": ["yY7V"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "36.1 kg",
+              "answerCodes": ["zZ8W"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "41.8 kg",
+              "answerCodes": ["AB9X"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'>This is the correct option.</span></p><p><span class='audio-enabled'>Weight of ball P = (8.9 &times; 4) kg = 35.6 kg.</span></p><p><span class='audio-enabled'>Weight of Q = Weight of ball P + 6.2 kg = 35.6 + 6.2 = 41.8 kg.</span></p>"
+            },
+            {
+              "content": "54.7 kg",
+              "answerCodes": ["BC0Y"],
+              "allowedAnswers": [[[0]]]
+            }
+          ],
+          "answerKeysPerRow": 4
+        }
+      ]
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Abacus - find the number representing the successor of number shown on abacus",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "NUMBERS-LARGE-NUMBERS",
+      "rangeDesc": "",
+      "tags": ["abacus", "successor"],
+      "explanation": "STATIC",
+      "parts": [
+        {
+          "autoContent": false,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [],
+          "content": "<p><span class='audio-enabled'>Which of the following number will represent the successor of the number shown on the abacus?</span></p><img src='/assets/SOF-IMO/class-5/SOF-IMO---class-5---2021-2022---G-5---actual---001-Q21-001.svg' style='width:240px; height: auto;' class='mb-2' />"
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "content": "7611203",
+              "answerCodes": ["CD1Z"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "7062345",
+              "answerCodes": ["DE2a"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "7062344",
+              "answerCodes": ["EF3b"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "7062346",
+              "answerCodes": ["FG4c"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'>This is the correct option.</span></p><p><span class='audio-enabled'>Number shown on the abacus = 7062345.</span></p><p><span class='audio-enabled'>Successor of 7062345 = 7062345 + 1 = 7062346.</span></p>"
+            }
+          ],
+          "answerKeysPerRow": 4
+        }
+      ]
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Fractions - identify figure whose shaded fraction does NOT represent the given shaded fraction",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "FRA-PART-OF-WHOLE",
+      "rangeDesc": "",
+      "tags": ["fractions", "equivalent-fractions"],
+      "explanation": "STATIC",
+      "parts": [
+        {
+          "autoContent": false,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [],
+          "content": "<p><span class='audio-enabled'>Which of the following figures doesn't represent <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>2</mn><mn>3</mn></mfrac></mstyle></math> as its shaded fraction?</span></p>"
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "content": "<img src='/assets/SOF-IMO/class-5/SOF-IMO---class-5---2021-2022---G-5---actual---001-Q22-001.svg' style='width:100px; height: auto;' class='mb-2' />",
+              "answerCodes": ["GH5d"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'>This is the correct option.</span></p><p><span class='audio-enabled'>Total number of equal parts = 9. Number of shaded parts = 6.</span></p><p><span class='audio-enabled'>So, shaded fraction = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>6</mn><mn>9</mn></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>2</mn><mn>3</mn></mfrac></mstyle></math>.</span></p>"
+            },
+            {
+              "content": "<img src='/assets/SOF-IMO/class-5/SOF-IMO---class-5---2021-2022---G-5---actual---001-Q22-002.svg' style='width:100px; height: auto;' class='mb-2' />",
+              "answerCodes": ["HI6e"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "<img src='/assets/SOF-IMO/class-5/SOF-IMO---class-5---2021-2022---G-5---actual---001-Q22-003.svg' style='width:100px; height: auto;' class='mb-2' />",
+              "answerCodes": ["IJ7f"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "<img src='/assets/SOF-IMO/class-5/SOF-IMO---class-5---2021-2022---G-5---actual---001-Q22-004.svg' style='width:100px; height: auto;' class='mb-2' />",
+              "answerCodes": ["JK8g"],
+              "allowedAnswers": [[[0]]]
+            }
+          ],
+          "answerKeysPerRow": 4
+        }
+      ]
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Rounding decimals - find sum of decimals rounded to nearest tenths place",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "NUMBERS-ROUNDING",
+      "rangeDesc": "",
+      "tags": ["rounding", "decimals", "addition"],
+      "explanation": "STATIC",
+      "parts": [
+        {
+          "autoContent": false,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [],
+          "content": "<p><span class='audio-enabled'>Find the sum of 38.28, 3.14 and 2.02 by rounding each decimal number to the nearest tenths place.</span></p>"
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "content": "43.40",
+              "answerCodes": ["KL9h"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'>This is the correct option.</span></p><p><span class='audio-enabled'>Number 38.28 rounded to nearest tenths place = 38.30.</span></p><p><span class='audio-enabled'>Number 3.14 rounded to nearest tenths place = 3.10.</span></p><p><span class='audio-enabled'>Number 2.02 rounded to nearest tenths place = 2.00.</span></p><p><span class='audio-enabled'>So, required sum = 38.30 + 3.10 + 2.00 = 43.40.</span></p>"
+            },
+            {
+              "content": "43.55",
+              "answerCodes": ["LM0i"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "44.93",
+              "answerCodes": ["MN1j"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "45.46",
+              "answerCodes": ["NO2k"],
+              "allowedAnswers": [[[0]]]
+            }
+          ],
+          "answerKeysPerRow": 4
+        }
+      ]
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Line graph - find difference of scores from graph",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "DATA-LINE-GRAPH",
+      "rangeDesc": "",
+      "tags": ["line-graph", "data"],
+      "explanation": "STATIC",
+      "parts": [
+        {
+          "autoContent": false,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [],
+          "content": "<p><span class='audio-enabled'>The given line graph shows the scores obtained by students in a Maths quiz. Study the graph carefully and answer the following question.</span></p><img src='/assets/SOF-IMO/class-5/SOF-IMO---class-5---2021-2022---G-5---actual---001-Q24-001.svg' style='width:280px; height: auto;' class='mb-2' /><p><span class='audio-enabled'>How much more score did students B and E get together than A and D got together?</span></p>"
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "content": "6",
+              "answerCodes": ["OP3l"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "5",
+              "answerCodes": ["PQ4m"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "8",
+              "answerCodes": ["QR5n"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'>This is the correct option.</span></p><p><span class='audio-enabled'>Score obtained by students B and E together = 8 + 16 = 24.</span></p><p><span class='audio-enabled'>Score obtained by students A and D together = 12 + 4 = 16.</span></p><p><span class='audio-enabled'>So, required difference = 24 &minus; 16 = 8.</span></p>"
+            },
+            {
+              "content": "4",
+              "answerCodes": ["RS6o"],
+              "allowedAnswers": [[[0]]]
+            }
+          ],
+          "answerKeysPerRow": 4
+        }
+      ]
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Angles - find type of angle formed by hands of a clock at given time",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "GEOM-ANGLES",
+      "rangeDesc": "",
+      "tags": ["angles", "clock"],
+      "explanation": "STATIC",
+      "parts": [
+        {
+          "autoContent": false,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [],
+          "content": "<p><span class='audio-enabled'>When it is 8 : 15, what kind of angle is formed by the hands of a clock?</span></p><img src='/assets/SOF-IMO/class-5/SOF-IMO---class-5---2021-2022---G-5---actual---001-Q25-001.svg' style='width:120px; height: auto;' class='mb-2' />"
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "content": "Straight",
+              "answerCodes": ["ST7p"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "Acute",
+              "answerCodes": ["TU8q"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "Right",
+              "answerCodes": ["UV9r"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "Obtuse",
+              "answerCodes": ["VW0s"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'>This is the correct option.</span></p><p><span class='audio-enabled'>At 8 : 15, the angle formed by the hands of a clock is obtuse angle.</span></p>"
+            }
+          ],
+          "answerKeysPerRow": 4
+        }
+      ]
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Factorisation tree - find missing value at the place of (?)",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "NUMBERS-FACTORS",
+      "rangeDesc": "",
+      "tags": ["factorisation", "factor-tree"],
+      "explanation": "STATIC",
+      "parts": [
+        {
+          "autoContent": false,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [],
+          "content": "<p><span class='audio-enabled'>The given figure shows the factorisation of a number. What will be come at the place of (?)?</span></p><img src='/assets/SOF-IMO/class-5/SOF-IMO---class-5---2021-2022---G-5---actual---001-Q26-001.svg' style='width:280px; height: auto;' class='mb-2' />"
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "content": "4",
+              "answerCodes": ["WX1t"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "6",
+              "answerCodes": ["XY2u"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'>This is the correct option.</span></p>"
+            },
+            {
+              "content": "8",
+              "answerCodes": ["YZ3v"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "9",
+              "answerCodes": ["ZA4w"],
+              "allowedAnswers": [[[0]]]
+            }
+          ],
+          "answerKeysPerRow": 4
+        }
+      ]
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Area - find area of shaded figure made up of identical squares",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "MEAS-AREA",
+      "rangeDesc": "",
+      "tags": ["area", "shaded-figure"],
+      "explanation": "STATIC",
+      "parts": [
+        {
+          "autoContent": false,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [],
+          "content": "<p><span class='audio-enabled'>The given figure is made up of identical squares. Find the area of the shaded figure.</span></p><img src='/assets/SOF-IMO/class-5/SOF-IMO---class-5---2021-2022---G-5---actual---001-Q27-001.svg' style='width:220px; height: auto;' class='mb-2' />"
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "content": "8 sq. units",
+              "answerCodes": ["AB5x"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "4 sq. units",
+              "answerCodes": ["BC6y"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "2 sq. units",
+              "answerCodes": ["CD7z"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "6 sq. units",
+              "answerCodes": ["DE8A"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'>This is the correct option.</span></p><p><span class='audio-enabled'>Area of 1 square = 1 sq. unit.</span></p><p><span class='audio-enabled'>Number of full shaded squares = 2.</span></p><p><span class='audio-enabled'>Number of half shaded squares = 8.</span></p><p><span class='audio-enabled'>So, area of shaded figure = (2 + 1 &times; 8) sq. unit = 2 + 4 = 6 sq. unit.</span></p>"
+            }
+          ],
+          "answerKeysPerRow": 4
+        }
+      ]
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Fractions - find sum of product of mixed fractions and a mixed fraction",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "FRA-OPERATIONS",
+      "rangeDesc": "",
+      "tags": ["fractions", "mixed-numbers"],
+      "explanation": "STATIC",
+      "parts": [
+        {
+          "autoContent": false,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [],
+          "content": "<p><span class='audio-enabled'>Find the sum of <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfenced><mrow><mn>3</mn><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>4</mn></mfrac></mstyle><mo>&times;</mo><mn>1</mn><mstyle displaystyle=\"true\"><mfrac><mn>5</mn><mn>8</mn></mfrac></mstyle></mrow></mfenced></math> and <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>3</mn><mstyle displaystyle=\"true\"><mfrac><mn>5</mn><mn>8</mn></mfrac></mstyle></math>.</span></p>"
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "content": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>22</mn><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>4</mn></mfrac></mstyle></math>",
+              "answerCodes": ["EF9B"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>6</mn><mstyle displaystyle=\"true\"><mfrac><mn>11</mn><mn>12</mn></mfrac></mstyle></math>",
+              "answerCodes": ["FG0C"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'>This is the correct option.</span></p><p><span class='audio-enabled'>Sum = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfenced><mrow><mn>3</mn><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>4</mn></mfrac></mstyle><mo>&times;</mo><mn>1</mn><mstyle displaystyle=\"true\"><mfrac><mn>5</mn><mn>8</mn></mfrac></mstyle></mrow></mfenced></math> + <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>3</mn><mstyle displaystyle=\"true\"><mfrac><mn>5</mn><mn>8</mn></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>13</mn><mn>4</mn></mfrac></mstyle><mo>&times;</mo><mstyle displaystyle=\"true\"><mfrac><mn>13</mn><mn>8</mn></mfrac></mstyle></math> + <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>29</mn><mn>8</mn></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>83</mn><mn>12</mn></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>6</mn><mstyle displaystyle=\"true\"><mfrac><mn>11</mn><mn>12</mn></mfrac></mstyle></math>.</span></p>"
+            },
+            {
+              "content": "11",
+              "answerCodes": ["GH1D"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>12</mn><mstyle displaystyle=\"true\"><mfrac><mn>3</mn><mn>11</mn></mfrac></mstyle></math>",
+              "answerCodes": ["HI2E"],
+              "allowedAnswers": [[[0]]]
+            }
+          ],
+          "answerKeysPerRow": 4
+        }
+      ]
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Angles - count number of angles in given figure",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "GEOM-ANGLES",
+      "rangeDesc": "",
+      "tags": ["angles", "counting"],
+      "explanation": "STATIC",
+      "parts": [
+        {
+          "autoContent": false,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [],
+          "content": "<p><span class='audio-enabled'>How many angles are formed inside the given figure?</span></p><img src='/assets/SOF-IMO/class-5/SOF-IMO---class-5---2021-2022---G-5---actual---001-Q29-001.svg' style='width:220px; height: auto;' class='mb-2' />"
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "content": "12",
+              "answerCodes": ["IJ3F"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "8",
+              "answerCodes": ["JK4G"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "13",
+              "answerCodes": ["KL5H"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "14",
+              "answerCodes": ["LM6I"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'>This is the correct option.</span></p><p><span class='audio-enabled'>Number of angles formed inside the given figure = 14.</span></p>"
+            }
+          ],
+          "answerKeysPerRow": 4
+        }
+      ]
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Symmetry - identify figure symmetric along dotted line",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "GEOM-SYMMETRY",
+      "rangeDesc": "",
+      "tags": ["symmetry", "figures"],
+      "explanation": "STATIC",
+      "parts": [
+        {
+          "autoContent": false,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [],
+          "content": "<p><span class='audio-enabled'>Which of the following figures is symmetric along the dotted line?</span></p>"
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "content": "<img src='/assets/SOF-IMO/class-5/SOF-IMO---class-5---2021-2022---G-5---actual---001-Q30-001.svg' style='width:100px; height: auto;' class='mb-2' />",
+              "answerCodes": ["MN7J"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "<img src='/assets/SOF-IMO/class-5/SOF-IMO---class-5---2021-2022---G-5---actual---001-Q30-002.svg' style='width:100px; height: auto;' class='mb-2' />",
+              "answerCodes": ["NO8K"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'>This is the correct option.</span></p><p><span class='audio-enabled'>Figure given in option B is symmetric along the dotted line.</span></p>"
+            },
+            {
+              "content": "<img src='/assets/SOF-IMO/class-5/SOF-IMO---class-5---2021-2022---G-5---actual---001-Q30-003.svg' style='width:100px; height: auto;' class='mb-2' />",
+              "answerCodes": ["OP9L"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "<img src='/assets/SOF-IMO/class-5/SOF-IMO---class-5---2021-2022---G-5---actual---001-Q30-004.svg' style='width:100px; height: auto;' class='mb-2' />",
+              "answerCodes": ["PQ0M"],
+              "allowedAnswers": [[[0]]]
+            }
+          ],
+          "answerKeysPerRow": 4
+        }
+      ]
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "HCF - find highest common factor of given numbers",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "NUMBERS-HCF",
+      "rangeDesc": "",
+      "tags": ["hcf", "factors"],
+      "explanation": "STATIC",
+      "parts": [
+        {
+          "autoContent": false,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [],
+          "content": "<p><span class='audio-enabled'>Find the highest common factor of the given numbers.</span></p><p><span class='audio-enabled'>48 &nbsp;&nbsp; 120 &nbsp;&nbsp; 64</span></p>"
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "content": "12",
+              "answerCodes": ["QR1N"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "4",
+              "answerCodes": ["RS2O"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "8",
+              "answerCodes": ["ST3P"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'>This is the correct option.</span></p><p><span class='audio-enabled'>H.C.F. of 48, 64 and 120 = 2 &times; 2 &times; 2 = 8.</span></p>"
+            },
+            {
+              "content": "6",
+              "answerCodes": ["TU4Q"],
+              "allowedAnswers": [[[0]]]
+            }
+          ],
+          "answerKeysPerRow": 4
+        }
+      ]
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Fraction - fraction of months in a year that have 30 days",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "FRA-PART-OF-WHOLE",
+      "rangeDesc": "",
+      "tags": ["fractions", "months"],
+      "explanation": "STATIC",
+      "parts": [
+        {
+          "autoContent": false,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [],
+          "content": "<p><span class='audio-enabled'>What fraction of months in a year have 30 days?</span></p>"
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "content": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>3</mn></mfrac></mstyle></math>",
+              "answerCodes": ["UV5R"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'>This is the correct option.</span></p><p><span class='audio-enabled'>Total number of months in a year = 12.</span></p><p><span class='audio-enabled'>Months having 30 days are: April, June, September and November, i.e., 4 in number.</span></p><p><span class='audio-enabled'>So, required fraction = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>4</mn><mn>12</mn></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>3</mn></mfrac></mstyle></math>.</span></p>"
+            },
+            {
+              "content": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>4</mn></mfrac></mstyle></math>",
+              "answerCodes": ["VW6S"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math>",
+              "answerCodes": ["WX7T"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>5</mn><mn>12</mn></mfrac></mstyle></math>",
+              "answerCodes": ["XY8U"],
+              "allowedAnswers": [[[0]]]
+            }
+          ],
+          "answerKeysPerRow": 4
+        }
+      ]
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Equilateral triangle - identify which triangle is equilateral",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "GEOM-TRIANGLES",
+      "rangeDesc": "",
+      "tags": ["triangles", "equilateral"],
+      "explanation": "STATIC",
+      "parts": [
+        {
+          "autoContent": false,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [],
+          "content": "<p><span class='audio-enabled'>The measure of the sides of triangles (not drawn to the scale) are given. Identify which of the following is/are equilateral triangles.</span></p><img src='/assets/SOF-IMO/class-5/SOF-IMO---class-5---2021-2022---G-5---actual---001-Q33-001.svg' style='width:380px; height: auto;' class='mb-2' />"
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "content": "Fig. (i) and Fig. (iii) only",
+              "answerCodes": ["YZ9V"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "Fig. (iii) only",
+              "answerCodes": ["ZA0W"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "Fig. (iii) only",
+              "answerCodes": ["AB1X"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'>This is the correct option.</span></p><p><span class='audio-enabled'>The length of all the sides of triangle in fig.(iii) is same.</span></p>"
+            },
+            {
+              "content": "Fig. (i) and Fig. (iv) only",
+              "answerCodes": ["BC2Y"],
+              "allowedAnswers": [[[0]]]
+            }
+          ],
+          "answerKeysPerRow": 4
+        }
+      ]
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Capacity - find capacity of 3 such water tanks",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "MEAS-CAPACITY",
+      "rangeDesc": "",
+      "tags": ["capacity", "litres"],
+      "explanation": "STATIC",
+      "parts": [
+        {
+          "autoContent": false,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [],
+          "content": "<p><span class='audio-enabled'>A water tank can hold <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>45</mn><mstyle displaystyle=\"true\"><mfrac><mn>5</mn><mn>8</mn></mfrac></mstyle></math> litres of water. How much water will be contained in 3 such tanks?</span></p>"
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "content": "78 litres",
+              "answerCodes": ["CD3Z"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>140</mn><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math> litres",
+              "answerCodes": ["DE4a"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "132 litres",
+              "answerCodes": ["EF5b"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>136</mn><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>4</mn></mfrac></mstyle></math> litres",
+              "answerCodes": ["FG6c"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'>This is the correct option.</span></p><p><span class='audio-enabled'>Capacity of 1 water tank = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>45</mn><mstyle displaystyle=\"true\"><mfrac><mn>5</mn><mn>8</mn></mfrac></mstyle></math> litres = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>365</mn><mn>8</mn></mfrac></mstyle></math> litres.</span></p><p><span class='audio-enabled'>So, capacity of 3 such tanks = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>365</mn><mn>8</mn></mfrac></mstyle><mo>&times;</mo><mn>3</mn></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1095</mn><mn>8</mn></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>136</mn><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>4</mn></mfrac></mstyle></math> litres.</span></p>"
+            }
+          ],
+          "answerKeysPerRow": 4
+        }
+      ]
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Missing digit - find missing digit in multiplication",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "MUL-MISSING-DIGIT",
+      "rangeDesc": "",
+      "tags": ["missing-digit", "multiplication"],
+      "explanation": "STATIC",
+      "parts": [
+        {
+          "autoContent": false,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [],
+          "content": "<p><span class='audio-enabled'>Which single digit will replace the &#9711; in multiplication?</span></p><img src='/assets/SOF-IMO/class-5/SOF-IMO---class-5---2021-2022---G-5---actual---001-Q35-001.svg' style='width:180px; height: auto;' class='mb-2' />"
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "content": "3",
+              "answerCodes": ["GH7d"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "4",
+              "answerCodes": ["HI8e"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "2",
+              "answerCodes": ["IJ9f"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "7",
+              "answerCodes": ["JK0g"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'>This is the correct option.</span></p><p><span class='audio-enabled'>So, missing digit = 7.</span></p>"
+            }
+          ],
+          "answerKeysPerRow": 4
+        }
+      ]
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Time - find total study hours given clock times for 5 days",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "TIME-DURATION",
+      "rangeDesc": "",
+      "tags": ["time", "duration"],
+      "explanation": "STATIC",
+      "parts": [
+        {
+          "autoContent": false,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [],
+          "content": "<p><span class='audio-enabled'>Sam studies everyday as per the time shown in the given clocks. How many hours did he study in 5 days?</span></p><img src='/assets/SOF-IMO/class-5/SOF-IMO---class-5---2021-2022---G-5---actual---001-Q36-001.svg' style='width:260px; height: auto;' class='mb-2' />"
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "content": "13 hours 30 mins",
+              "answerCodes": ["KL1h"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "14 hours 30 mins",
+              "answerCodes": ["LM2i"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "12 hours 30 mins",
+              "answerCodes": ["MN3j"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'>This is the correct option.</span></p><p><span class='audio-enabled'>Duration of time Sam studies everyday = Duration from 5:15 to 7:45 = 2 hours 30 minutes or 150 minutes.</span></p><p><span class='audio-enabled'>So, number of hours he study in 5 days = (150 &times; 5) minutes = 750 minutes = 12 hours 30 minutes.</span></p>"
+            },
+            {
+              "content": "15 hours 30 mins",
+              "answerCodes": ["NO4k"],
+              "allowedAnswers": [[[0]]]
+            }
+          ],
+          "answerKeysPerRow": 4
+        }
+      ]
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Weight - find weight of 25 apples given weight of 6 apples",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "WEI-ADDITION",
+      "rangeDesc": "",
+      "tags": ["weight", "ratio"],
+      "explanation": "STATIC",
+      "parts": [
+        {
+          "autoContent": false,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [],
+          "content": "<p><span class='audio-enabled'>The weight of six apples is 480 g. What is the weight of 25 apples?</span></p><img src='/assets/SOF-IMO/class-5/SOF-IMO---class-5---2021-2022---G-5---actual---001-Q37-001.svg' style='width:200px; height: auto;' class='mb-2' />"
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "content": "3 kg",
+              "answerCodes": ["OP5l"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "2 kg",
+              "answerCodes": ["PQ6m"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'>This is the correct option.</span></p><p><span class='audio-enabled'>Weight of 1 apple = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>480</mn><mn>6</mn></mfrac></mstyle></math> g = 80 g.</span></p><p><span class='audio-enabled'>So, weight of 25 apples = (80 &times; 25) g = 2000 g or 2 kg.</span></p>"
+            },
+            {
+              "content": "5 kg",
+              "answerCodes": ["QR7n"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "4 kg",
+              "answerCodes": ["RS8o"],
+              "allowedAnswers": [[[0]]]
+            }
+          ],
+          "answerKeysPerRow": 4
+        }
+      ]
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Temperature - compare body temperatures of Parul and Pari",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "MEAS-TEMPERATURE",
+      "rangeDesc": "",
+      "tags": ["temperature", "comparison"],
+      "explanation": "STATIC",
+      "parts": [
+        {
+          "autoContent": false,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [],
+          "content": "<p><span class='audio-enabled'>The body temperature of Parul and Pari shown by the following thermometers. Whose temperature is more and by how much?</span></p><img src='/assets/SOF-IMO/class-5/SOF-IMO---class-5---2021-2022---G-5---actual---001-Q38-001.svg' style='width:240px; height: auto;' class='mb-2' />"
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "content": "Parul, 2&deg;C",
+              "answerCodes": ["ST9p"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'>This is the correct option.</span></p><p><span class='audio-enabled'>Body temperature of Parul = 38&deg;C.</span></p><p><span class='audio-enabled'>Body temperature of Pari = 36&deg;C.</span></p><p><span class='audio-enabled'>So, Parul's body temperature is (38&deg;C &minus; 36&deg;C) = 2&deg;C more than Pari's body temperature.</span></p>"
+            },
+            {
+              "content": "Pari, 2&deg;C",
+              "answerCodes": ["TU0q"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "Parul, 3&deg;C",
+              "answerCodes": ["UV1r"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "Pari, 3&deg;C",
+              "answerCodes": ["VW2s"],
+              "allowedAnswers": [[[0]]]
+            }
+          ],
+          "answerKeysPerRow": 4
+        }
+      ]
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Roman numerals - compare heights of Karan and Sahil given in CLX cm and CLII cm",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "NUMBERS-ROMAN",
+      "rangeDesc": "",
+      "tags": ["roman-numerals", "comparison"],
+      "explanation": "STATIC",
+      "parts": [
+        {
+          "autoContent": false,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [],
+          "content": "<p><span class='audio-enabled'>The height of Karan is CLX cm and Sahil is CLII cm. Who is taller among the both?</span></p>"
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "content": "Karan",
+              "answerCodes": ["WX3t"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'>This is the correct option.</span></p><p><span class='audio-enabled'>Height of Karan = CLX cm = 160 cm.</span></p><p><span class='audio-enabled'>Height of Sahil = CLII cm = 152 cm.</span></p><p><span class='audio-enabled'>So, Karan is taller.</span></p>"
+            },
+            {
+              "content": "Sahil",
+              "answerCodes": ["XY4u"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "Both have same heights",
+              "answerCodes": ["YZ5v"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "Can't be determined",
+              "answerCodes": ["ZA6w"],
+              "allowedAnswers": [[[0]]]
+            }
+          ],
+          "answerKeysPerRow": 4
+        }
+      ]
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Money - find total amount paid by Ashish's mother to shopkeeper",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "MONEY-ADDITION",
+      "rangeDesc": "",
+      "tags": ["money", "addition", "multiplication"],
+      "explanation": "STATIC",
+      "parts": [
+        {
+          "autoContent": false,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [],
+          "content": "<p><span class='audio-enabled'>Ashish's mother buys some toys as given below. She buys a toy aeroplane, 2 teddy bears and 3 toy cars. What amount will she have to pay to the shopkeeper?</span></p><img src='/assets/SOF-IMO/class-5/SOF-IMO---class-5---2021-2022---G-5---actual---001-Q40-001.svg' style='width:300px; height: auto;' class='mb-2' />"
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "content": "&#8377; 1850",
+              "answerCodes": ["AB7x"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'>This is the correct option.</span></p><p><span class='audio-enabled'>Cost of 1 toy aeroplane = &#8377; 620.</span></p><p><span class='audio-enabled'>Cost of 2 teddy bears = 2 &times; &#8377; 90 = &#8377; 180.</span></p><p><span class='audio-enabled'>Cost of 3 toy cars = 3 &times; &#8377; 350 = &#8377; 1050.</span></p><p><span class='audio-enabled'>So, amount she pays to the shopkeeper = &#8377; (620 + 180 + 1050) = &#8377; 1850.</span></p>"
+            },
+            {
+              "content": "&#8377; 1280",
+              "answerCodes": ["BC8y"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "&#8377; 1350",
+              "answerCodes": ["CD9z"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "&#8377; 1450",
+              "answerCodes": ["DE0A"],
+              "allowedAnswers": [[[0]]]
+            }
+          ],
+          "answerKeysPerRow": 4
+        }
+      ]
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Length - find sum of lengths of notebook and that of a book",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "MEAS-LENGTH",
+      "rangeDesc": "",
+      "tags": ["length", "addition"],
+      "explanation": "STATIC",
+      "parts": [
+        {
+          "autoContent": false,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [],
+          "content": "<p><span class='audio-enabled'>The length of a notebook is 24.8 cm and that of a book is 12.1 cm. What is the sum of lengths of notebook and book?</span></p>"
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "content": "36.9 cm",
+              "answerCodes": ["EF1B"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'>This is the correct option.</span></p><p><span class='audio-enabled'>Length of book = 12.1 cm.</span></p><p><span class='audio-enabled'>Sum = (24.8 + 12.1) cm = 36.9 cm.</span></p>"
+            },
+            {
+              "content": "33.1 cm",
+              "answerCodes": ["FG2C"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "36.5 cm",
+              "answerCodes": ["GH3D"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "37.1 cm",
+              "answerCodes": ["HI4E"],
+              "allowedAnswers": [[[0]]]
+            }
+          ],
+          "answerKeysPerRow": 4
+        }
+      ]
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Roman numerals - find pencils left after subtraction in Roman numerals",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "NUMBERS-ROMAN",
+      "rangeDesc": "",
+      "tags": ["roman-numerals", "subtraction"],
+      "explanation": "STATIC",
+      "parts": [
+        {
+          "autoContent": false,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [],
+          "content": "<p><span class='audio-enabled'>Heena had XXXIV pencils, out of which she used XXVI pencils. How many pencils are left with her?</span></p>"
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "content": "VII",
+              "answerCodes": ["IJ5F"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "VI",
+              "answerCodes": ["JK6G"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "V",
+              "answerCodes": ["KL7H"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "VIII",
+              "answerCodes": ["LM8I"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'>This is the correct option.</span></p><p><span class='audio-enabled'>Number of pencils Heena had = XXXIV = 34.</span></p><p><span class='audio-enabled'>Number of pencils she used = XXVI = 26.</span></p><p><span class='audio-enabled'>So, number of pencils left with her = 34 &minus; 26 = 8 = VIII.</span></p>"
+            }
+          ],
+          "answerKeysPerRow": 4
+        }
+      ]
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Division - find days Mansi practises guitar in a week",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "FRA-OPERATIONS",
+      "rangeDesc": "",
+      "tags": ["fractions", "division", "word-problem"],
+      "explanation": "STATIC",
+      "parts": [
+        {
+          "autoContent": false,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [],
+          "content": "<p><span class='audio-enabled'>Mansi practices on her guitar <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>7</mn><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math> hours a week. If she practices <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>1</mn><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math> hours each day, then how many days does she practice in a week?</span></p>"
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "content": "7",
+              "answerCodes": ["MN9J"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "6",
+              "answerCodes": ["NO0K"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "5",
+              "answerCodes": ["OP1L"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'>This is the correct option.</span></p><p><span class='audio-enabled'>Time spend by Mansi on each day = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>1</mn><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math> hours = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>3</mn><mn>2</mn></mfrac></mstyle></math> hours.</span></p><p><span class='audio-enabled'>Time spend by Mansi in a week = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>7</mn><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math> hours = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>15</mn><mn>2</mn></mfrac></mstyle></math> hours.</span></p><p><span class='audio-enabled'>So, number of days she practises in a week = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>15</mn><mn>2</mn></mfrac></mstyle><mo>&divide;</mo><mstyle displaystyle=\"true\"><mfrac><mn>3</mn><mn>2</mn></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>15</mn><mn>2</mn></mfrac></mstyle><mo>&times;</mo><mstyle displaystyle=\"true\"><mfrac><mn>2</mn><mn>3</mn></mfrac></mstyle></math> = 5.</span></p>"
+            },
+            {
+              "content": "8",
+              "answerCodes": ["PQ2M"],
+              "allowedAnswers": [[[0]]]
+            }
+          ],
+          "answerKeysPerRow": 4
+        }
+      ]
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Subtraction - find number of non-defective computers manufactured",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "SUB-LARGE-NUMBERS",
+      "rangeDesc": "",
+      "tags": ["subtraction", "large-numbers"],
+      "explanation": "STATIC",
+      "parts": [
+        {
+          "autoContent": false,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [],
+          "content": "<p><span class='audio-enabled'>A factory manufactured 1,64,372 computers during last three years. If 12,736 computers were found defective, then how many computers are not defective?</span></p>"
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "content": "15,432",
+              "answerCodes": ["QR3N"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "1,52,731",
+              "answerCodes": ["RS4O"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "1,51,636",
+              "answerCodes": ["ST5P"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'>This is the correct option.</span></p><p><span class='audio-enabled'>Number of computers manufactured = 1,64,372.</span></p><p><span class='audio-enabled'>Number of computers defective = 12,736.</span></p><p><span class='audio-enabled'>So, number of non-defective computers = 1,64,372 &minus; 12,736 = 1,51,636.</span></p>"
+            },
+            {
+              "content": "1,31,636",
+              "answerCodes": ["TU6Q"],
+              "allowedAnswers": [[[0]]]
+            }
+          ],
+          "answerKeysPerRow": 4
+        }
+      ]
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Perimeter - find total distance covered by Vansh going around a rectangle 5 times",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "MEAS-PERIMETER",
+      "rangeDesc": "",
+      "tags": ["perimeter", "rectangle", "distance"],
+      "explanation": "STATIC",
+      "parts": [
+        {
+          "autoContent": false,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [],
+          "content": "<p><span class='audio-enabled'>The length of a rectangular park is 48 cm and breadth is 36 cm. He moves around it 5 times. Find the total distance covered by Vansh.</span></p>"
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "content": "802 cm",
+              "answerCodes": ["UV7R"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "782 cm",
+              "answerCodes": ["VW8S"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "840 cm",
+              "answerCodes": ["WX9T"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'>This is the correct option.</span></p><p><span class='audio-enabled'>Length of rectangular park = 48 cm.</span></p><p><span class='audio-enabled'>Breadth of rectangular park = 36 cm.</span></p><p><span class='audio-enabled'>Perimeter of the park = 2(length + breadth) = 2(48 + 36) = 2 &times; 84 = 168 cm.</span></p><p><span class='audio-enabled'>So, distance covered in 5 rounds of park = 5 &times; 168 = 840 cm.</span></p>"
+            },
+            {
+              "content": "748 cm",
+              "answerCodes": ["XY0U"],
+              "allowedAnswers": [[[0]]]
+            }
+          ],
+          "answerKeysPerRow": 4
+        }
+      ]
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Money - find value of kettle using given image equations",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "MONEY-SUBTRACTION",
+      "rangeDesc": "",
+      "tags": ["money", "equations"],
+      "explanation": "STATIC",
+      "parts": [
+        {
+          "autoContent": false,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [],
+          "content": "<p><span class='audio-enabled'>If the values of objects are as shown below, then find the value of the kettle.</span></p><img src='/assets/SOF-IMO/class-5/SOF-IMO---class-5---2021-2022---G-5---actual---001-Q46-001.svg' style='width:320px; height: auto;' class='mb-2' />"
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "content": "&#8377; 56",
+              "answerCodes": ["YZ1V"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "&#8377; 58",
+              "answerCodes": ["ZA2W"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'>This is the correct option.</span></p><p><span class='audio-enabled'>From the given equations, value of kettle = &#8377; 58.</span></p>"
+            },
+            {
+              "content": "&#8377; 54",
+              "answerCodes": ["AB3X"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "&#8377; 72",
+              "answerCodes": ["BC4Y"],
+              "allowedAnswers": [[[0]]]
+            }
+          ],
+          "answerKeysPerRow": 4
+        }
+      ]
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Statements - read each statement and identify true/false for ascending order, sum, equality",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "NUMBERS-COMPARE",
+      "rangeDesc": "",
+      "tags": ["true-false", "decimals", "comparison"],
+      "explanation": "STATIC",
+      "parts": [
+        {
+          "autoContent": false,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [],
+          "content": "<p><span class='audio-enabled'>Read the statements carefully and state 'T' for true, 'F' for false and select the correct option.</span></p><p><span class='audio-enabled'>(i) The decimal numbers 1.08, 10.01, 10.88, 10.08 are arranged in ascending order.</span></p><p><span class='audio-enabled'>(ii) The sum of 2.068, 3.732, 8.931 is 14.731.</span></p><p><span class='audio-enabled'>(iii) 96.02 + 144.72 = 146.21 + 52.93.</span></p><p><span class='audio-enabled'>(iv) 96.46 &minus; 42.31 = 75.84 &minus; 21.69.</span></p>"
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "content": "<table><tr><td>(i)</td><td>(ii)</td><td>(iii)</td><td>(iv)</td></tr><tr><td>T</td><td>F</td><td>T</td><td>F</td></tr></table>",
+              "answerCodes": ["CD5Z"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "<table><tr><td>(i)</td><td>(ii)</td><td>(iii)</td><td>(iv)</td></tr><tr><td>F</td><td>T</td><td>T</td><td>F</td></tr></table>",
+              "answerCodes": ["DE6a"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'>This is the correct option.</span></p><p><span class='audio-enabled'>(i) The ascending order is 1.08, 10.01, 10.08, 10.88. So, (i) is false.</span></p><p><span class='audio-enabled'>(ii) Sum = 2.068 + 3.732 + 8.931 = 14.731. So, (ii) is true.</span></p><p><span class='audio-enabled'>(iii) 96.02 + 144.72 = 240.74 and 146.21 + 52.93 = 199.14. So, 96.02 + 144.72 &ne; 146.21 + 52.93. So, (iii) is false. (Hmm, see note.)</span></p><p><span class='audio-enabled'>(iv) 96.46 &minus; 42.31 = 54.15, 75.84 &minus; 21.69 = 54.15. So, 96.46 &minus; 42.31 = 75.84 &minus; 21.69. So, (iv) is true.</span></p>"
+            },
+            {
+              "content": "<table><tr><td>(i)</td><td>(ii)</td><td>(iii)</td><td>(iv)</td></tr><tr><td>F</td><td>T</td><td>F</td><td>T</td></tr></table>",
+              "answerCodes": ["EF7b"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "<table><tr><td>(i)</td><td>(ii)</td><td>(iii)</td><td>(iv)</td></tr><tr><td>T</td><td>F</td><td>F</td><td>T</td></tr></table>",
+              "answerCodes": ["FG8c"],
+              "allowedAnswers": [[[0]]]
+            }
+          ],
+          "answerKeysPerRow": 1
+        }
+      ]
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Match column - match concepts in Column-I with values in Column-II",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "NUMBERS-MULTIPLES",
+      "rangeDesc": "",
+      "tags": ["match-column", "lcm", "hcf", "multiples", "factors"],
+      "explanation": "STATIC",
+      "parts": [
+        {
+          "autoContent": false,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [],
+          "content": "<p><span class='audio-enabled'>Match the Column-I with Column-II and select the correct option.</span></p><table class='scroller-h'><tr><td><b>Column-I</b></td><td><b>Column-II</b></td></tr><tr><td>(i) The least common multiple of the numbers 56 and 44 is</td><td>(P) 25</td></tr><tr><td>(ii) The highest common factor of the numbers 196 and 288 is</td><td>(Q) 448</td></tr><tr><td>(iii) The product of second multiple of 9 and fifth multiple of 7 is</td><td>(R) 18</td></tr><tr><td>(iv) The sum of prime factors of 255 is</td><td>(S) 560</td></tr></table>"
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "content": "(i) &rarr; S; (ii) &rarr; P; (iii) &rarr; R; (iv) &rarr; Q",
+              "answerCodes": ["GH9d"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "(i) &rarr; Q; (ii) &rarr; R; (iii) &rarr; S; (iv) &rarr; P",
+              "answerCodes": ["HI0e"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'>This is the correct option.</span></p><p><span class='audio-enabled'>(i) L.C.M. of 56 and 44 = 448. So, (i) &rarr; Q.</span></p><p><span class='audio-enabled'>(ii) H.C.F. of 196 and 288 = 18. So, (ii) &rarr; R.</span></p><p><span class='audio-enabled'>(iii) Second multiple of 9 = 9 &times; 2 = 18. Fifth multiple of 7 = 7 &times; 5 = 35. So, required product = 18 &times; 35 = 560. So, (iii) &rarr; S.</span></p><p><span class='audio-enabled'>(iv) Prime factors of 255 are 3, 5 and 17. So, required sum = 3 + 5 + 17 = 25. So, (iv) &rarr; P.</span></p>"
+            },
+            {
+              "content": "(i) &rarr; Q; (ii) &rarr; P; (iii) &rarr; R; (iv) &rarr; S",
+              "answerCodes": ["IJ1f"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "(i) &rarr; Q; (ii) &rarr; S; (iii) &rarr; R; (iv) &rarr; P",
+              "answerCodes": ["JK2g"],
+              "allowedAnswers": [[[0]]]
+            }
+          ],
+          "answerKeysPerRow": 1
+        }
+      ]
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Geometry - find P, Q, R in given figure for parallel lines, intersecting lines and acute angles",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "GEOM-PARALLEL-PERPENDICULAR",
+      "rangeDesc": "",
+      "tags": ["parallel-lines", "intersecting-lines", "acute-angles"],
+      "explanation": "STATIC",
+      "parts": [
+        {
+          "autoContent": false,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [],
+          "content": "<p><span class='audio-enabled'>Fill in the blanks and select the correct option.</span></p><p><span class='audio-enabled'>(i) The number of pair of parallel lines and intersecting lines in the given figure are _P_ and _Q_ respectively.</span></p><img src='/assets/SOF-IMO/class-5/SOF-IMO---class-5---2021-2022---G-5---actual---001-Q49-001.svg' style='width:120px; height: auto;' class='mb-2' /><p><span class='audio-enabled'>(ii) Number of acute angles in the given figure are _R_.</span></p><img src='/assets/SOF-IMO/class-5/SOF-IMO---class-5---2021-2022---G-5---actual---001-Q49-002.svg' style='width:120px; height: auto;' class='mb-2' />"
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "content": "<table><tr><td>&nbsp;</td><td>P</td><td>Q</td><td>R</td></tr><tr><td>&nbsp;</td><td>2</td><td>4</td><td>4</td></tr></table>",
+              "answerCodes": ["KL3h"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "<table><tr><td>&nbsp;</td><td>P</td><td>Q</td><td>R</td></tr><tr><td>&nbsp;</td><td>4</td><td>3</td><td>3</td></tr></table>",
+              "answerCodes": ["LM4i"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "<table><tr><td>&nbsp;</td><td>P</td><td>Q</td><td>R</td></tr><tr><td>&nbsp;</td><td>2</td><td>5</td><td>4</td></tr></table>",
+              "answerCodes": ["MN5j"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "<table><tr><td>&nbsp;</td><td>P</td><td>Q</td><td>R</td></tr><tr><td>&nbsp;</td><td>4</td><td>6</td><td>3</td></tr></table>",
+              "answerCodes": ["NO6k"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'>This is the correct option.</span></p><p><span class='audio-enabled'>(i) Number of pair of parallel lines = 4. So, P = 4.</span></p><p><span class='audio-enabled'>Number of pair of intersecting lines = 6. So, Q = 6.</span></p><p><span class='audio-enabled'>(ii) Number of acute angles in the given figure = 3. So, R = 3.</span></p>"
+            }
+          ],
+          "answerKeysPerRow": 1
+        }
+      ]
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Area - read statements about area of rectangle and unshaded part and identify correct option",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "MEAS-AREA",
+      "rangeDesc": "",
+      "tags": ["area", "rectangle", "statements"],
+      "explanation": "STATIC",
+      "parts": [
+        {
+          "autoContent": false,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [],
+          "content": "<p><span class='audio-enabled'>The given figure is made by using six identical squares. Study the following statements carefully and select the correct option.</span></p><p><span class='audio-enabled'><b>Statement I :</b> The area of rectangle ABIJ is 128 sq. cm.</span></p><p><span class='audio-enabled'><b>Statement II :</b> The area of the unshaded figure is 384 sq. cm.</span></p><img src='/assets/SOF-IMO/class-5/SOF-IMO---class-5---2021-2022---G-5---actual---001-Q50-001.svg' style='width:280px; height: auto;' class='mb-2' />"
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "content": "Statement-I is true but Statement-II is false.",
+              "answerCodes": ["OP7l"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'>This is the correct option.</span></p><p><span class='audio-enabled'>Statement-I: Area of rectangle ABIJ = AB &times; BI = (8 &times; 16) sq. cm = 128 sq. cm. So, Statement-I is true.</span></p><p><span class='audio-enabled'>Statement-II: Area of rectangle AFGJ = (24 &times; 16) sq. cm = 384 sq. cm. Area of shaded square BEDC = (8 &times; 8) sq. cm = 64 sq. cm. So, area of unshaded figure = (384 &minus; 64) sq. cm = 320 sq. cm. So, Statement-II is false.</span></p>"
+            },
+            {
+              "content": "Statement-I is false but Statement-II is true.",
+              "answerCodes": ["PQ8m"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "Both Statement-I and Statement-II are true.",
+              "answerCodes": ["QR9n"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "Both Statement-I and Statement-II are false.",
+              "answerCodes": ["RS0o"],
+              "allowedAnswers": [[[0]]]
+            }
+          ],
+          "answerKeysPerRow": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+[09:48:06] ══════════════════════════════════════════════════════════════════════
+[09:48:06] STARTUP
+[09:48:06] ══════════════════════════════════════════════════════════════════════
+[09:48:06] ✅ Anthropic client initialized (model: claude-opus-4-5-20251101)
+[09:48:06] ✅ General prompt loaded: ./general-prompt.txt
+[09:48:07]   📄 Loaded reference: required-data\question.model.js
+[09:48:07]   📄 Loaded reference: required-data\utility.js
+[09:48:07]   📄 Loaded sample: sample-test-papers\MK---2014-pre-ecolier-g1-and-g2-001.json
+[09:48:07]   📄 Loaded sample: sample-test-papers\MK---2015-pre-ecolier-g1-and-g2-001.json
+[09:48:07] ✅ Extra prompt loaded: .\400-Math-Kangaroo\prompt\scoring-point-prompts.txt
+[09:48:07] 📂 Found 2 PDF(s) in 400-Math-Kangaroo\docs
+[09:48:07] 
+[09:48:07] [1/2] 🔄 PROCESSING: 2009_Answers.pdf
+[09:48:07]   [1/2] PDF loaded (116.9 KB base64)
+[09:48:07]     [1/2] API attempt 1/5...
+[09:48:14]     [1/2] ✅ API call successful (6982ms)
+[09:48:14]     [1/2] ⚠️  Direct parse failed, trying brace extraction...
+[09:48:14] ❌ [1/2] FAILED: 2009_Answers.pdf
+[09:48:14]    Error: No JSON object found in response
+[09:48:19] 
+[09:48:19] [2/2] 🔄 PROCESSING: MATH-KANGAROO---benjamin---2009---2009---5-6---actual---001.pdf
+[09:48:19]   [2/2] PDF loaded (652.8 KB base64)
+[09:48:19]     [2/2] API attempt 1/5...
+[09:52:38]     [2/2] ✅ API call successful (259430ms)
+[09:52:38]   [2/2] ✅ Written: 400-Math-Kangaroo\json-data\MATH-KANGAROO---benjamin---2009---2009---5-6---actual---001.json
+[09:52:38]   [2/2] paperTitle: Kangaroo of Mathematics 2009 Level Benjamin (Grades 5. and 6.) Austria - 23.3.2009
+[09:52:38]   [2/2] contestCode: benjamin
+[09:52:38]   [2/2] paperYear: 2009
+[09:52:38]   [2/2] questions: 24

@@ -1,0 +1,307 @@
+{
+  "paperTitle": "Olympiad 2 (Div M), December, 2000",
+  "contestCode": "division-m",
+  "paperYear": 2000,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Jar with 10 each of blue, gray, red, green marbles – fewest picks to guarantee 3 red",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "tags": [
+        "pigeonhole",
+        "worst-case",
+        "probability",
+        "combinatorics"
+      ],
+      "skillCategoryCode": "PIGEON-WORST-CASE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A jar has exactly 10 blue marbles, 10 gray marbles, 10 red marbles, and 10 green marbles. If I cannot see the marbles, what is the fewest number of marbles I must pick without replacement in order to <em>guarantee</em> that three of the marbles I pick are red?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "2a01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "33"
+                  ]
+                ]
+              ],
+              "answerUnit": "marbles"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Try to avoid picking 3 red marbles.</em></span></p><p><span class='audio-enabled'>To guarantee 3 red marbles, I must first try to avoid picking 3 red marbles. Suppose I pick all 30 marbles that are not red. Then the next 3 marbles must be red. Thus, <strong>I must pick 33 marbles in order to guarantee that 3 marbles are red.</strong></span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Jessica beat Emily in 20% of checkers matches; Emily won 12 – how many did Jessica win",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "ratio",
+        "proportion",
+        "percentage",
+        "word-problem"
+      ],
+      "skillCategoryCode": "RATIO-DIRECT-SOLVE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Last week Jessica beat Emily at checkers in 20% of their matches. Emily won 12 matches. How many matches did Jessica win?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "2b01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "3"
+                  ]
+                ]
+              ],
+              "answerUnit": "matches"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Set up a proportion.</em></span></p><p><span class='audio-enabled'>Since Jessica won 20% of the matches, Emily won 80% of the matches. Thus the ratio of Jessica&rsquo;s wins to Emily&rsquo;s wins is 1:4. Then 1:4 = ?:12, so <strong>Jessica won 3 times.</strong></span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Base a table on the 20% figure.</em></span></p><p><span class='audio-enabled'>Since Jessica won 20% of the matches, she won 1 of every 5 matches. Suppose the total number of matches was 5, 10, 15, etc. Then the table shows the number of wins for each girl in each case. Since Emily had 12 wins, Jessica had 3 wins.</span></p><div class='scroller-h'><table class='tbl-blue-grid' style='text-align:center;'><tr><td><strong>Matches Played</strong></td><td><strong>Emily Wins</strong></td><td><strong>Jessica Wins</strong></td></tr><tr><td>5</td><td>4</td><td>1</td></tr><tr><td>10</td><td>8</td><td>2</td></tr><tr><td><strong>15</strong></td><td><strong>12</strong></td><td><strong>3</strong></td></tr></table></div>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Five-digit number 839A2 is divisible by 12 – what digit does A represent",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": [
+        "divisibility",
+        "digits",
+        "divisibility-by-12",
+        "number-theory"
+      ],
+      "skillCategoryCode": "MF-TEST-DIVISIBILITY",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The five-digit number 839<em>A</em>2 is divisible by 12. What digit does <em>A</em> represent?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "2c01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "5"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Use tests of divisibility for factors of 12.</em></span></p><p><span class='audio-enabled'>Any number divisible by 12 is also divisible by all factors of 12. Thus 839<em>A</em>2 is divisible by both 3 and 4. Since 839<em>A</em>2 is divisible by 3, then 8 + 3 + 9 + <em>A</em> + 2 = 22 + <em>A</em> is divisible by 3. Hence <em>A</em> = 2 or 5 or 8. Since 839<em>A</em>2 is divisible by 4, then the number formed by the last two digits, <em>A</em>2, is divisible by 4. Thus 22 or 52 or 82 is divisible by 4. This is true only for 52, so <strong><em>A</em> represents the digit 5.</strong></span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Use Long Division.</em></span></p><p><span class='audio-enabled'>Divide as shown. </span></p><img src='/assets/MOEMS/O2-99-1-Q3-M-EXPLANATION.svg' style='width:100px; height: auto;' class='mb-2' /><p><span class='audio-enabled'>Since the number <em>B</em>2, obtained in the last subtraction, is divisible by 12, <em>B</em>2 represents either 12 or 72. Because 11<em>A</em> is greater than 108 by at least 2, <em>B</em> represents 7. Thus <em>A</em> represents the digit 5.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "In simplest terms find the value of 6/.3 + .3/.06",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "decimals",
+        "fractions",
+        "division",
+        "simplification"
+      ],
+      "skillCategoryCode": "FRAC-SIMPLIFY",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In simplest terms, what is the value of the following?</span></p><p style='text-align:left;'><math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mn>6</mn><mn>.3</mn></mfrac><mo>+</mo><mfrac><mn>.3</mn><mn>.06</mn></mfrac></mstyle></math></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "2d01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "25"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Use the meaning of fraction, as division.</em></span></p><p><span class='audio-enabled'>The meaning of any fraction <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mi>a</mi><mi>b</mi></mfrac></mstyle></math> is <em>a</em> &divide; <em>b</em>. Therefore, <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mn>6</mn><mn>.3</mn></mfrac></mstyle></math> means 6 &divide; 0.3, whose value is 20. Similarly, <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mn>.3</mn><mn>.06</mn></mfrac></mstyle></math> means 0.3 &divide; 0.06, whose value is 5. <strong>The value of the sum is 25.</strong></span></p><p><span class='audio-enabled'>Alternately, <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mn>6</mn><mn>.3</mn></mfrac><mo>=</mo><mfrac><mn>60</mn><mn>3</mn></mfrac><mo>=</mo><mn>20</mn></mstyle></math>, <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mn>.3</mn><mn>.06</mn></mfrac><mo>=</mo><mfrac><mn>30</mn><mn>6</mn></mfrac><mo>=</mo><mn>5</mn></mstyle></math>, so <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mn>6</mn><mn>.3</mn></mfrac><mo>+</mo><mfrac><mn>.3</mn><mn>.06</mn></mfrac><mo>=</mo><mn>20</mn><mo>+</mo><mn>5</mn><mo>=</mo><mn>25</mn></mstyle></math>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Large square contains squares A, B, C with areas 9, 16, 9 sq m – find area of shaded region",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": [
+        "area",
+        "trapezoid",
+        "shaded-region",
+        "composite-figure"
+      ],
+      "skillCategoryCode": "COMPAREA-WP",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The large square shown contains smaller squares <em>A</em>, <em>B</em>, and <em>C</em>. Their areas are 9, 16, and 9 sq m, respectively. How many sq m are in the area of the shaded region?</span></p><img src='/assets/MOEMS/O2-99-1-Q5-M.svg' style='width:120px; height:auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "2e01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "42"
+                  ]
+                ]
+              ],
+              "answerUnit": "sq m"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Work with lengths of segments.</em></span></p><img src='/assets/MOEMS/O1-0-1-Q5-M-EXPLANATION-1.svg' style='width:100px; height: auto;' class='mb-2' /><p><span class='audio-enabled'>The sides of the squares <em>A</em>, <em>B</em>, and <em>C</em> are 3, 4, and 3 m long, respectively. Therefore, each side of the large square is 10 m long. Then the bases of the trapezoid are 4 m and 10 m long. Partition the shaded region into a central rectangle 4 &times; 6 (area = 24) and two right triangles each of whose legs are 3 and 6 (areas = 9 and 9). <strong>The area of the shaded region is 24 + 9 + 9 = 42 sq m.</strong></span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Subtract the unshaded region from the whole figure.</em></span></p><div><img src='/assets/MOEMS/O1-0-1-Q5-M-EXPLANATION-2.svg' style='width:100px; height: auto;' class='mb-2' /><img src='/assets/MOEMS/O1-0-1-Q5-M-EXPLANATION-3.svg' style='width:75px; height: auto;' class='mb-2' /></div><p><span class='audio-enabled'>The area of the large square is 10 &times; 10 = 100 sq m. If unshaded trapezoids <em>A</em> and <em>B</em> are placed together as shown (after flipping trapezoid <em>A</em> over), they form a rectangle of area 3 &times; 8 = 24 sq m. Then the total area of all the unshaded regions is 24 + 9 + 16 + 9 = 58 sq m, and the area of the shaded region is 100 &minus; 58 = 42 sq m.</span></p><p><span class='audio-enabled'><strong>METHOD 3:</strong> <em>Strategy: Use an appropriate formula, if known.</em></span></p><p><span class='audio-enabled'>As in Method 1, the bases of the trapezoid are 4 m and 10 m long. Its altitude is 10 &minus; 4 = 6 m. By formula, the area of the shaded region is <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>(</mo><mn>6</mn><mo>)</mo><mo>(</mo><mn>4</mn><mo>+</mo><mn>10</mn><mo>)</mo><mo>=</mo><mn>42</mn></mstyle></math> sq m.</span></p>"
+    }
+  ]
+}

@@ -1,0 +1,251 @@
+{
+  "paperTitle": "Mathematical Olympiads for Elementary Schools, Division E, Olympiad 1, 1979-1980",
+  "contestCode": "division-e",
+  "paperYear": 1979,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Day of the week 100 days from Tuesday using modular arithmetic",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "tags": ["calendar", "days-of-week", "modular-arithmetic", "remainder"],
+      "skillCategoryCode": "DIVMOD-CALENDAR",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "MOEMS Mathematical Olympiads for Elementary and Middle Schools, Division E, 1979-80",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Suppose today is Tuesday. What day of the week will it be 100 days from now?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["1a01"],
+              "allowedAnswers": [[["Thursday"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Every 7 days from today will be Tuesday. Since 98 is a multiple of 7, the 98th day from today will be Tuesday. Then the 100th day from today will be <strong>Thursday</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Count distinct postage amounts using 3¢ and 5¢ stamps",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": ["combinatorics", "stamps", "counting", "systematic-listing"],
+      "skillCategoryCode": "SYSCOUNT-CONSTRAINT",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "MOEMS Mathematical Olympiads for Elementary and Middle Schools, Division E, 1979-80",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>I have four 3&cent;-stamps and three 5&cent;-stamps. Using one or more of these stamps, how many different amounts of postage can I make?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["1b01"],
+              "allowedAnswers": [[["19"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: List the amounts in an organized manner.</em></span></p><div class='scroller-h'><table class='number-tbl'><tr><th></th><th>Amounts</th><th>Number</th></tr><tr><td>Amounts from 3&cent;-stamps:</td><td>3, 6, 9, 12</td><td>4</td></tr><tr><td>Amounts from 5&cent;-stamps:</td><td>5, 10, 15</td><td>3</td></tr><tr><td>Amounts from combining 3&cent;-stamps and 5&cent;-stamps:</td><td>3+5, 3+10, 3+15</td><td>3</td></tr><tr><td></td><td>6+5, 6+10, 6+15</td><td>3</td></tr><tr><td></td><td>9+5, 9+10, 9+15</td><td>3</td></tr><tr><td></td><td>12+5, 12+10, 12+15</td><td>3</td></tr><tr><td></td><td></td><td>Total <strong>19</strong></td></tr></table></div><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Use the multiplication principle.</em></span></p><p><span class='audio-enabled'>The number of choices when using 3&cent;-stamps is 5: we can use either 0, 1, 2, 3, or 4 of the 3&cent;-stamps. Similarly, we have 4 choices with respect to the 5&cent;-stamps: we can use either 0, 1, 2, or 3 of the 5&cent;-stamps. Each of the 5 choices for the 3&cent;-stamps can be combined with one of the four choices for the 5&cent;-stamps. This gives a total of 20 combinations. However, this total includes the combination of 0 3&cent;-stamps and 0 5&cent;-stamps. Since 1 or more of the stamps must be used, we exclude the combination of none of each. Therefore <strong>19</strong> different amounts of postage can be made.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the sum of counting numbers from 1 to 25 using the Gauss pairing method",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": ["gauss-sum", "arithmetic-series", "consecutive-numbers", "pairing"],
+      "skillCategoryCode": "GAUSS-PAIRING-METHOD",
+      "rangeDesc": "1...n, step size = 1",
+      "isQuestionCopyrighted": true,
+      "credit": "MOEMS Mathematical Olympiads for Elementary and Middle Schools, Division E, 1979-80",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Find the sum of the counting numbers from 1 to 25 inclusive. In other words, if S = 1 + 2 + 3 + &hellip; + 24 + 25, find the value of S.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["1c01"],
+              "allowedAnswers": [[["325"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Use the Gauss pairing method.</em></span></p><p><span class='audio-enabled'>Given: S = 1 + 2 + 3 + &hellip; + 23 + 24 + 25</span></p><p><span class='audio-enabled'>Reverse the order of the right side: S = 25 + 24 + 23 + &hellip; + 3 + 2 + 1</span></p><p><span class='audio-enabled'>Add the two equations: 2S = 26 + 26 + 26 + &hellip; + 26 + 26 + 26</span></p><p><span class='audio-enabled'>Simplify the right side: 2S = 26 &times; 25</span></p><p><span class='audio-enabled'>Divide both sides by 2: S = 13 &times; 25 = <strong>325</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Arrange the numbers in a square array.</em></span></p><p><span class='audio-enabled'>Arrange the numbers in a 5&times;5 array as shown. The sum of the numbers in the left column (or bottom row) is 55. Each of the other columns (or rows) sums to 5 more than the preceding column. The sum of the 5 columns (or rows) is <strong>325</strong>.</span></p><div class='scroller-h'><table class='number-tbl'><tr><td>21</td><td>22</td><td>23</td><td>24</td><td>25</td><td><strong>115</strong></td></tr><tr><td>16</td><td>17</td><td>18</td><td>19</td><td>20</td><td><strong>90</strong></td></tr><tr><td>11</td><td>12</td><td>13</td><td>14</td><td>15</td><td><strong>65</strong></td></tr><tr><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td><td><strong>40</strong></td></tr><tr><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td><strong>15</strong></td></tr><tr><td><strong>55</strong></td><td><strong>60</strong></td><td><strong>65</strong></td><td><strong>70</strong></td><td><strong>75</strong></td><td><strong>325</strong></td></tr></table></div><p><span class='audio-enabled'><strong>METHOD 3:</strong> <em>Strategy: Use the average.</em></span></p><p><span class='audio-enabled'>The sum of the numbers in the third column (or in the third row) is 65. This is the average of the sums of the five columns (or rows). Multiply 65 by 5 to get the complete sum: 65 &times; 5 = 325.</span></p><p><span class='audio-enabled'><strong>METHOD 4:</strong> <em>Strategy: Use the middle number.</em></span></p><p><span class='audio-enabled'>Examine the array of numbers shown in Method 2. Observe that the average of all numbers is 13, the number in the middle of the array. Then the sum must be 13 &times; 25 = <strong>325</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the cost of one pencil given two simultaneous purchase conditions",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": ["simultaneous-equations", "two-unknowns", "pencils-pens", "algebra"],
+      "skillCategoryCode": "TWOQ-SUM-DIFF",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "MOEMS Mathematical Olympiads for Elementary and Middle Schools, Division E, 1979-80",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In a stationery store, pencils have one price and pens have another price. Two pencils and three pens cost 78&cent;. But three pencils and two pens cost 72&cent;. How much does one pencil cost?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["1d01"],
+              "allowedAnswers": [[["12"]]],
+              "answerUnit": "¢"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Combine purchases to eliminate one unknown.</em></span></p><p><span class='audio-enabled'>By combining both purchases we find that 5 pencils and 5 pens cost 150&cent;. Then 1 pencil and 1 pen cost 30&cent;, or 2 pencils and 2 pens cost 60&cent;. Since 3 pencils and 2 pens cost 72&cent;, 1 pencil costs 12&cent;.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Compare the difference in purchases.</em></span></p><p><span class='audio-enabled'>The difference in the prices of the two purchases is equivalent to the difference in the costs of a pen and a pencil. Therefore, a pen costs 6&cent; more than a pencil, or 3 pens cost 18&cent; more than 3 pencils. Thus, the first purchase of 2 pencils and 3 pens is equivalent to the purchase of 2 pencils and 3 pencils plus 18&cent;, or 5 pencils plus 18&cent;. Since the cost of this purchase was 78&cent;, 5 pencils alone cost 60&cent;. Therefore 1 pencil had a cost of <strong>12&cent;</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 3:</strong> <em>Strategy: Algebra. Let C represent the cost of one pencil and N the cost of one pen.</em></span></p><div class='scroller-h'><table class='number-tbl'><tr><td>Given</td><td>(1)</td><td>2C + 3N</td><td>=</td><td>78</td></tr><tr><td>Given</td><td>(2)</td><td>3C + 2N</td><td>=</td><td>72</td></tr><tr><td>Multiply both sides of (2) by 3</td><td>(3)</td><td>9C + 6N</td><td>=</td><td>216</td></tr><tr><td>Multiply both sides of (1) by 2</td><td>(4)</td><td>4C + 6N</td><td>=</td><td>156</td></tr><tr><td>Subtract (4) from (3)</td><td>(5)</td><td>5C</td><td>=</td><td>60</td></tr><tr><td>Divide both sides of (5) by 5</td><td>(6)</td><td>C</td><td>=</td><td>12</td></tr></table></div><p><span class='audio-enabled'>Answer: A pencil costs <strong>12&cent;</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find days for a 4-person crew given 3-person crew work rate (person-days method)",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": ["work-rate", "inverse-proportion", "person-days", "word-problem"],
+      "skillCategoryCode": "IQ-DISTRIBUTE",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "MOEMS Mathematical Olympiads for Elementary and Middle Schools, Division E, 1979-80",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A work crew of 3 people requires 3 weeks and 2 days to do a certain job. How long would it take a work crew of 4 people to do the same job if each person of both crews works at the same rate as each of the others? Note: each week contains six work days.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["1e01"],
+              "allowedAnswers": [[["15"]]],
+              "answerUnit": "days"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>3 weeks and 2 days = 3 &times; 6 + 2 = 20 days.</span></p><p><span class='audio-enabled'>Each person of the work crew of three people worked 20 days. Thus the number of individual work-days needed to do the job was 3 &times; 20 = 60.</span></p><p><span class='audio-enabled'>Then each member of the work crew of four people must work 60 &divide; 4 = <strong>15 days</strong> in order to provide a total of 60 individual work-days.</span></p>"
+    }
+  ]
+}

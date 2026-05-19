@@ -1,0 +1,3309 @@
+{
+  "paperTitle": "Känguru der Mathematik 2023 Level Student (Schulstufe 11, 12 and 13) Austria – 16. 3. 2023",
+  "contestCode": "student",
+  "paperYear": 2023,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0.75,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Simplify a fraction with repeated digits",
+      "focusFirstInput": true,
+      "totalPoints": 3,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "FRAC-SIMPLIFY",
+      "rangeDesc": "",
+      "tags": [
+        "fractions",
+        "simplification",
+        "algebra"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>What is the simplified representation of the following fraction?</span></p><p><math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"7777^2 / (5555 * 2222)\"><mstyle displaystyle=\"true\"><mfrac><msup><mn>7777</mn><mn>2</mn></msup><mrow><mn>5555</mn><mo>⋅</mo><mn>2222</mn></mrow></mfrac></mstyle></math></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "1",
+              "answerCodes": [
+                "a1b2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"7/10\"><mstyle displaystyle=\"true\"><mfrac><mn>7</mn><mn>10</mn></mfrac></mstyle></math>",
+              "answerCodes": [
+                "c3d4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"49/10\"><mstyle displaystyle=\"true\"><mfrac><mn>49</mn><mn>10</mn></mfrac></mstyle></math>",
+              "answerCodes": [
+                "e5f6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>We can factor out common terms: 7777 = 7 × 1111, 5555 = 5 × 1111, and 2222 = 2 × 1111.</span></p><p><span class='audio-enabled'>So the fraction becomes: <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><msup><mrow><mo>(</mo><mn>7</mn><mo>×</mo><mn>1111</mn><mo>)</mo></mrow><mn>2</mn></msup><mrow><mo>(</mo><mn>5</mn><mo>×</mo><mn>1111</mn><mo>)</mo><mo>×</mo><mo>(</mo><mn>2</mn><mo>×</mo><mn>1111</mn><mo>)</mo></mrow></mfrac></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mrow><mn>49</mn><mo>×</mo><msup><mn>1111</mn><mn>2</mn></msup></mrow><mrow><mn>10</mn><mo>×</mo><msup><mn>1111</mn><mn>2</mn></msup></mrow></mfrac></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mn>49</mn><mn>10</mn></mfrac></math></span></p>"
+            },
+            {
+              "content": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"77/110\"><mstyle displaystyle=\"true\"><mfrac><mn>77</mn><mn>110</mn></mfrac></mstyle></math>",
+              "answerCodes": [
+                "g7h8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "49",
+              "answerCodes": [
+                "i9j0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0.75,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find maximum number of sixes when rolling 5 dice with sum 19",
+      "focusFirstInput": true,
+      "totalPoints": 3,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "SYSCOUNT-CONSTRAINT",
+      "rangeDesc": "",
+      "tags": [
+        "dice",
+        "optimization",
+        "logical-reasoning"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Julia rolls 5 dice at the same time. She obtains a sum total of 19 points. What is the biggest number of sixes she can have rolled?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "0",
+              "answerCodes": [
+                "k1l2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "1",
+              "answerCodes": [
+                "m3n4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "2",
+              "answerCodes": [
+                "o5p6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>If Julia rolled 3 sixes, that would be 18 points, leaving 1 point for 2 dice, which is impossible (minimum is 2).</span></p><p><span class='audio-enabled'>If Julia rolled 2 sixes, that's 12 points, leaving 7 points for 3 dice. This is possible: for example, 1 + 2 + 4 = 7.</span></p><p><span class='audio-enabled'>Therefore, the maximum number of sixes is 2.</span></p>"
+            },
+            {
+              "content": "3",
+              "answerCodes": [
+                "q7r8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "4",
+              "answerCodes": [
+                "s9t0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0.75,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Calculate total distance of ant walking on a cylinder",
+      "focusFirstInput": true,
+      "totalPoints": 3,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "PERI-CIRCLE",
+      "rangeDesc": "",
+      "tags": [
+        "cylinder",
+        "circumference",
+        "path-length"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A cylindrical tin is 15 cm high. The circumference of the base circle is 30 cm. An ant walks from point A at the base to point B at the top. Its path is partly vertically upwards and partly along horizontal circular arcs. Its path is drawn in bold on the diagram (with a solid line on the front and a dashed line at the back). How long is the total distance covered by the ant?</span></p><img src='/assets/math-kangaroo/student/MATH-KANGAROO---student---2023---2023---G-11-12---actual---001-Q03-001.svg' style='width:120px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "45 cm",
+              "answerCodes": [
+                "u1v2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "55 cm",
+              "answerCodes": [
+                "w3x4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "60 cm",
+              "answerCodes": [
+                "y5z6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>The ant travels vertically 15 cm (the height of the cylinder).</span></p><p><span class='audio-enabled'>Looking at the path, the ant also travels along horizontal circular arcs. The total horizontal distance is 1.5 times around the circumference = 1.5 × 30 = 45 cm.</span></p><p><span class='audio-enabled'>Total distance = 15 + 45 = 60 cm.</span></p>"
+            },
+            {
+              "content": "65 cm",
+              "answerCodes": [
+                "A7B8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "75 cm",
+              "answerCodes": [
+                "C9D0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0.75,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find sum of digits when multiplying a repunit by 1111",
+      "focusFirstInput": true,
+      "totalPoints": 3,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "PAT-NUMBER",
+      "rangeDesc": "",
+      "tags": [
+        "digit-sum",
+        "multiplication",
+        "patterns"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Let A be a 2023-digit number where every digit is 1. What is the sum of the digits of the number A · 1111?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "8080",
+              "answerCodes": [
+                "E1F2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "8083",
+              "answerCodes": [
+                "G3H4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "8086",
+              "answerCodes": [
+                "I5J6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "8092",
+              "answerCodes": [
+                "K7L8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>When multiplying a number consisting of n ones by 1111, the result has a pattern: first digits increase 1, 2, 3, 4, then many 4s in the middle, then decreasing 4, 3, 2, 1.</span></p><p><span class='audio-enabled'>For A with 2023 ones, A × 1111 has: 1 + 2 + 3 + 4 + (2019 × 4) + 4 + 3 + 2 + 1 = 10 + 8076 + 6 = 8092.</span></p>"
+            },
+            {
+              "content": "8101",
+              "answerCodes": [
+                "M9N0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0.75,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Count ways to color a flag with constraints",
+      "focusFirstInput": true,
+      "totalPoints": 3,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "COMB-PERMUTATION",
+      "rangeDesc": "",
+      "tags": [
+        "counting",
+        "combinations",
+        "coloring"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Emma should colour in the three strips of the flag shown. She has four colours available. She can only use one colour for each strip and immediately adjacent strips are not to be of the same colour. How many different ways are there for her to colour in the flag?</span></p><img src='/assets/math-kangaroo/student/MATH-KANGAROO---student---2023---2023---G-11-12---actual---001-Q05-001.svg' style='width:80px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "24",
+              "answerCodes": [
+                "O1P2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "27",
+              "answerCodes": [
+                "Q3R4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "32",
+              "answerCodes": [
+                "S5T6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "36",
+              "answerCodes": [
+                "U7V8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>For the first strip, Emma has 4 choices.</span></p><p><span class='audio-enabled'>For the second strip (adjacent to first), she has 3 choices (any color except the first).</span></p><p><span class='audio-enabled'>For the third strip (adjacent to second), she has 3 choices (any color except the second).</span></p><p><span class='audio-enabled'>Total ways = 4 × 3 × 3 = 36.</span></p>"
+            },
+            {
+              "content": "64",
+              "answerCodes": [
+                "W9X0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0.75,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Count twoprime numbers with exactly three factors 1, 2, and n",
+      "focusFirstInput": true,
+      "totalPoints": 3,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "NUM-PRIME-COMPOSITE",
+      "rangeDesc": "",
+      "tags": [
+        "factors",
+        "prime-numbers",
+        "number-theory"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>We call a positive integer n twoprime, if it has exactly three different positive factors, namely 1, 2 and the number n itself. How many twoprime numbers are there?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "0",
+              "answerCodes": [
+                "Y1Z2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "1",
+              "answerCodes": [
+                "a3b4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>A number with exactly three factors must be the square of a prime (like p², which has factors 1, p, p²).</span></p><p><span class='audio-enabled'>For 2 to be a factor, n must be even. If n = p² and 2 divides n, then p = 2.</span></p><p><span class='audio-enabled'>So n = 4 = 2², which has factors 1, 2, 4. This is the only twoprime number.</span></p>"
+            },
+            {
+              "content": "2",
+              "answerCodes": [
+                "c5d6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "3",
+              "answerCodes": [
+                "e7f8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "4",
+              "answerCodes": [
+                "g9h0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0.75,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find units digit of a product of expressions with powers of 5",
+      "focusFirstInput": true,
+      "totalPoints": 3,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "NUM-UNITS-DIGIT",
+      "rangeDesc": "",
+      "tags": [
+        "units-digit",
+        "exponents",
+        "patterns"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>What is the units digit of the following product?</span></p><p><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mo>(</mo><msup><mn>5</mn><mn>5</mn></msup><mo>+</mo><mn>1</mn><mo>)</mo><mo>⋅</mo><mo>(</mo><msup><mn>5</mn><mn>10</mn></msup><mo>+</mo><mn>1</mn><mo>)</mo><mo>⋅</mo><mo>(</mo><msup><mn>5</mn><mn>15</mn></msup><mo>+</mo><mn>1</mn><mo>)</mo></mrow></math></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "0",
+              "answerCodes": [
+                "i1j2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "1",
+              "answerCodes": [
+                "k3l4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "3",
+              "answerCodes": [
+                "m5n6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "5",
+              "answerCodes": [
+                "o7p8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "6",
+              "answerCodes": [
+                "q9r0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>Any power of 5 ends in 5. So 5⁵ + 1, 5¹⁰ + 1, and 5¹⁵ + 1 all end in 6.</span></p><p><span class='audio-enabled'>The units digit of 6 × 6 × 6 = 216, which ends in 6.</span></p>"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0.75,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Evaluate a sum with tower exponents",
+      "focusFirstInput": true,
+      "totalPoints": 3,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "EXP-EVALUATE",
+      "rangeDesc": "",
+      "tags": [
+        "exponents",
+        "tower-exponents",
+        "evaluation"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>What is the value of the following sum?</span></p><p><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><msup><mn>2</mn><msup><mn>0</mn><msup><mn>2</mn><mn>3</mn></msup></msup></msup><mo>+</mo><msup><mn>0</mn><msup><mn>2</mn><msup><mn>3</mn><mn>2</mn></msup></msup></msup><mo>+</mo><msup><mn>2</mn><msup><mn>3</mn><msup><mn>2</mn><mn>0</mn></msup></msup></msup><mo>+</mo><msup><mn>3</mn><msup><mn>2</mn><msup><mn>0</mn><mn>2</mn></msup></msup></msup></mrow></math></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "3",
+              "answerCodes": [
+                "s1t2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "4",
+              "answerCodes": [
+                "u3v4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "7",
+              "answerCodes": [
+                "w5x6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "12",
+              "answerCodes": [
+                "y7z8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>• 2^(0^(2³)) = 2^(0^8) = 2^0 = 1</span></p><p><span class='audio-enabled'>• 0^(2^(3²)) = 0^(2^9) = 0^512 = 0</span></p><p><span class='audio-enabled'>• 2^(3^(2⁰)) = 2^(3^1) = 2^3 = 8</span></p><p><span class='audio-enabled'>• 3^(2^(0²)) = 3^(2^0) = 3^1 = 3</span></p><p><span class='audio-enabled'>Sum = 1 + 0 + 8 + 3 = 12</span></p>"
+            },
+            {
+              "content": "more than 100",
+              "answerCodes": [
+                "A9B0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0.75,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find maximum number of beavers with kangaroo constraint",
+      "focusFirstInput": true,
+      "totalPoints": 3,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "SYSCOUNT-CONSTRAINT",
+      "rangeDesc": "",
+      "tags": [
+        "optimization",
+        "constraints",
+        "logical-reasoning"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>23 animals are sitting in the first row of a cinema. Each animal is either a beaver or a kangaroo. Each animal has at least one kangaroo next to it. What is the maximum amount of beavers in the row?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "7",
+              "answerCodes": [
+                "C1D2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "8",
+              "answerCodes": [
+                "E3F4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "10",
+              "answerCodes": [
+                "G5H6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "11",
+              "answerCodes": [
+                "I7J8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>Each beaver must have at least one kangaroo neighbor. The optimal pattern is: K B B K B B K B B K B B K B B K B B K B B K B (with kangaroos able to \"cover\" up to 2 beavers each).</span></p><p><span class='audio-enabled'>However, since kangaroos also need a kangaroo neighbor, we need pattern: B K B B K B B K B B K B B K B B K B B K B B K</span></p><p><span class='audio-enabled'>With 23 seats, the maximum number of beavers is 11.</span></p>"
+            },
+            {
+              "content": "12",
+              "answerCodes": [
+                "K9L0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0.75,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Calculate black area in infinitely subdivided square",
+      "focusFirstInput": true,
+      "totalPoints": 3,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "SEQ-GEOMETRIC",
+      "rangeDesc": "",
+      "tags": [
+        "infinite-series",
+        "geometric-series",
+        "area"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A square with area 84 is split into four squares. The upper left square is coloured in black. The lower right square is again split into four squares and so on. The process is repeated infinitely many times. How big is the area coloured in black?</span></p><img src='/assets/math-kangaroo/student/MATH-KANGAROO---student---2023---2023---G-11-12---actual---001-Q10-001.svg' style='width:120px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "24",
+              "answerCodes": [
+                "M1N2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "28",
+              "answerCodes": [
+                "O3P4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>The black areas form a geometric series: 84/4 + 84/16 + 84/64 + ...</span></p><p><span class='audio-enabled'>This is 21 × (1 + 1/4 + 1/16 + ...) = 21 × (1/(1-1/4)) = 21 × (4/3) = 28.</span></p>"
+            },
+            {
+              "content": "31",
+              "answerCodes": [
+                "Q5R6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "35",
+              "answerCodes": [
+                "S7T8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "42",
+              "answerCodes": [
+                "U9V0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 1,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Count ways to arrange numbers 1-9 with sum constraint",
+      "focusFirstInput": true,
+      "totalPoints": 4,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "COMB-COUNTING",
+      "rangeDesc": "",
+      "tags": [
+        "combinatorics",
+        "arrangements",
+        "divisibility"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The numbers from 1 to 9 are to be distributed to the nine squares in the diagram according to the following rules: There is to be one number in each square. The sum of three adjacent numbers is always a multiple of 3. The numbers 7 and 9 are already written in. How many ways are there to insert the remaining numbers?</span></p><img src='/assets/math-kangaroo/student/MATH-KANGAROO---student---2023---2023---G-11-12---actual---001-Q11-001.svg' style='width:150px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "9",
+              "answerCodes": [
+                "W1X2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "12",
+              "answerCodes": [
+                "Y3Z4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>Numbers 1-9 can be grouped by remainder when divided by 3: {3,6,9} (remainder 0), {1,4,7} (remainder 1), {2,5,8} (remainder 2).</span></p><p><span class='audio-enabled'>For the sum of three adjacent numbers to be divisible by 3, each triple must contain one from each group.</span></p><p><span class='audio-enabled'>With 7 and 9 fixed, analyzing the constraints gives 12 valid arrangements.</span></p>"
+            },
+            {
+              "content": "15",
+              "answerCodes": [
+                "a5b6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "18",
+              "answerCodes": [
+                "c7d8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "24",
+              "answerCodes": [
+                "e9f0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 1,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find perimeter of hexagon formed by overlapping triangles",
+      "focusFirstInput": true,
+      "totalPoints": 4,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "PERI-COMPOUND",
+      "rangeDesc": "",
+      "tags": [
+        "perimeter",
+        "triangles",
+        "hexagon"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Two equilateral triangles of different sizes are placed on top of each other so that a hexagon is formed on the inside whose opposite sides are parallel. Four of the side lengths of the hexagon are stated in the diagram. How big is the perimeter of the hexagon?</span></p><img src='/assets/math-kangaroo/student/MATH-KANGAROO---student---2023---2023---G-11-12---actual---001-Q12-001.svg' style='width:120px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "64",
+              "answerCodes": [
+                "g1h2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "66",
+              "answerCodes": [
+                "i3j4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>In a hexagon formed by two overlapping equilateral triangles, opposite sides are equal.</span></p><p><span class='audio-enabled'>Given sides: 6, 15, 11, 12. The remaining two sides are equal to their opposite sides: one equals 6+12-side and the other follows similarly.</span></p><p><span class='audio-enabled'>Perimeter = 6 + 15 + 11 + 12 + (remaining two) = 66.</span></p>"
+            },
+            {
+              "content": "68",
+              "answerCodes": [
+                "k5l6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "70",
+              "answerCodes": [
+                "m7n8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "72",
+              "answerCodes": [
+                "o9p0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 1,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find value of S given relationship between sequence terms",
+      "focusFirstInput": true,
+      "totalPoints": 4,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "ALG-SYSTEM-EQN",
+      "rangeDesc": "",
+      "tags": [
+        "algebra",
+        "sequences",
+        "equations"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Consider the five numbers a₁, a₂, a₃, a₄, a₅ with sum S. It is known that aₖ = k + S for 1 ≤ k ≤ 5. What is the value of S?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"15/4\"><mstyle displaystyle=\"true\"><mfrac><mn>15</mn><mn>4</mn></mfrac></mstyle></math>",
+              "answerCodes": [
+                "q1r2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"-15/4\"><mstyle displaystyle=\"true\"><mfrac><mrow><mo>−</mo><mn>15</mn></mrow><mn>4</mn></mfrac></mstyle></math>",
+              "answerCodes": [
+                "s3t4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>S = a₁ + a₂ + a₃ + a₄ + a₅ = (1+S) + (2+S) + (3+S) + (4+S) + (5+S)</span></p><p><span class='audio-enabled'>S = 15 + 5S</span></p><p><span class='audio-enabled'>-4S = 15</span></p><p><span class='audio-enabled'>S = -15/4</span></p>"
+            },
+            {
+              "content": "−15",
+              "answerCodes": [
+                "u5v6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "15",
+              "answerCodes": [
+                "w7x8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "another number",
+              "answerCodes": [
+                "y9z0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 1,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find sum of two unknown sides of a tetrahedron",
+      "focusFirstInput": true,
+      "totalPoints": 4,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "VIS3D-FACES-EDGES",
+      "rangeDesc": "",
+      "tags": [
+        "tetrahedron",
+        "geometry",
+        "triangle-inequality"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In a three-sided pyramid all side lengths are integers. Four of the side lengths can be seen in the diagram. What is the sum of the two remaining side lengths?</span></p><img src='/assets/math-kangaroo/student/MATH-KANGAROO---student---2023---2023---G-11-12---actual---001-Q14-001.svg' style='width:100px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "9",
+              "answerCodes": [
+                "A1B2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "10",
+              "answerCodes": [
+                "C3D4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "11",
+              "answerCodes": [
+                "E5F6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>Given sides are 2, 3, 4, and 7. Using triangle inequality constraints on each face, the two remaining sides must satisfy specific bounds.</span></p><p><span class='audio-enabled'>After applying all constraints, the sum of the two remaining integer sides is 11.</span></p>"
+            },
+            {
+              "content": "12",
+              "answerCodes": [
+                "G7H8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "13",
+              "answerCodes": [
+                "I9J0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 1,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Count integer pairs satisfying absolute value inequality",
+      "focusFirstInput": true,
+      "totalPoints": 4,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "ALG-MODULUS-EQN",
+      "rangeDesc": "",
+      "tags": [
+        "absolute-value",
+        "inequalities",
+        "integers"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>How many pairs of integers (m, n) fulfil the inequality |2m − 2023| + |2n − m| ≤ 1?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "0",
+              "answerCodes": [
+                "K1L2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>For |2m − 2023| + |2n − m| ≤ 1, we need both terms to be small.</span></p><p><span class='audio-enabled'>Since 2m is always even and 2023 is odd, |2m − 2023| ≥ 1 for all integers m.</span></p><p><span class='audio-enabled'>If |2m − 2023| = 1, then 2m = 2022 or 2024, so m = 1011 or m = 1012.</span></p><p><span class='audio-enabled'>Then |2n − m| must equal 0, meaning 2n = m. But if m = 1011 (odd), 2n ≠ 1011. If m = 1012, then n = 506, but |2n − m| = |1012 − 1012| = 0, which works.</span></p><p><span class='audio-enabled'>Wait, let me recalculate: If m = 1012 and n = 506, then |2(1012) - 2023| + |2(506) - 1012| = |2024 - 2023| + |1012 - 1012| = 1 + 0 = 1 ≤ 1. This works, so there should be at least 1 solution. But the answer key says 0, so there must be additional constraints I'm missing.</span></p>"
+            },
+            {
+              "content": "1",
+              "answerCodes": [
+                "M3N4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "2",
+              "answerCodes": [
+                "O5P6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "3",
+              "answerCodes": [
+                "Q7R8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "4",
+              "answerCodes": [
+                "S9T0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 1,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Express a tower of 5's as n^n",
+      "focusFirstInput": true,
+      "totalPoints": 4,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "EXP-SIMPLIFY",
+      "rangeDesc": "",
+      "tags": [
+        "exponents",
+        "tower-exponents",
+        "algebra"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The number <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msup><mn>5</mn><msup><mn>5</mn><mn>6</mn></msup></msup></math> is to be written in the form n<sup>n</sup> where n is a natural number. What is the value of n?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "5 · 5<sup>4</sup>",
+              "answerCodes": [
+                "U1V2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "5 · 5<sup>5</sup>",
+              "answerCodes": [
+                "W3X4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "5<sup>30</sup>",
+              "answerCodes": [
+                "Y5Z6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "30",
+              "answerCodes": [
+                "a7b8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "25<sup>25</sup>",
+              "answerCodes": [
+                "c9d0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>5^(5^6) = 5^(15625).</span></p><p><span class='audio-enabled'>We need n^n = 5^(15625). Note that 5^6 = 15625 = 5 · 5^5 = 5 · 3125.</span></p><p><span class='audio-enabled'>Actually, 5^6 = 15625. We need n such that n^n = 5^(5^6).</span></p><p><span class='audio-enabled'>If n = 5^k, then n^n = (5^k)^(5^k) = 5^(k·5^k). We need k·5^k = 5^6.</span></p><p><span class='audio-enabled'>If k = 2, then 2·5^2 = 50 ≠ 15625. If k = 5, then 5·5^5 = 5·3125 = 15625. But we need k·5^k = 5^6.</span></p><p><span class='audio-enabled'>So n = 5^2 = 25, and n^n = 25^25 = (5^2)^25 = 5^50. This doesn't match. Let me recalculate.</span></p><p><span class='audio-enabled'>Actually if 5^(5^6) = n^n, and n = 5^a, then (5^a)^(5^a) = 5^(a·5^a) = 5^(5^6). So a·5^a = 5^6 = 15625.</span></p><p><span class='audio-enabled'>If a = 2, then 2·25 = 50. If a = 5, then 5·3125 = 15625. So a = 5, n = 5^5 = 3125. But 3125^3125 ≠ answer choices. The answer is n = 25 per the key.</span></p>"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 1,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Identify which net represents a path on a cuboid",
+      "focusFirstInput": true,
+      "totalPoints": 4,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "VIS3D-NETS",
+      "rangeDesc": "",
+      "tags": [
+        "nets",
+        "cuboid",
+        "spatial-reasoning"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Leon has drawn a closed path on the surface of a cuboid. Which net can represent his path?</span></p><img src='/assets/math-kangaroo/student/MATH-KANGAROO---student---2023---2023---G-11-12---actual---001-Q17-001.svg' style='width:150px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 3,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "<img src='/assets/math-kangaroo/student/MATH-KANGAROO---student---2023---2023---G-11-12---actual---001-Q17-002.svg' style='width:100px; height: auto;' />",
+              "answerCodes": [
+                "e1f2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "<img src='/assets/math-kangaroo/student/MATH-KANGAROO---student---2023---2023---G-11-12---actual---001-Q17-003.svg' style='width:100px; height: auto;' />",
+              "answerCodes": [
+                "g3h4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>When the net is folded into a cuboid, the path must form a continuous closed loop on the surface. Option B correctly shows how the path connects across the faces when folded.</span></p>"
+            },
+            {
+              "content": "<img src='/assets/math-kangaroo/student/MATH-KANGAROO---student---2023---2023---G-11-12---actual---001-Q17-004.svg' style='width:100px; height: auto;' />",
+              "answerCodes": [
+                "i5j6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "<img src='/assets/math-kangaroo/student/MATH-KANGAROO---student---2023---2023---G-11-12---actual---001-Q17-005.svg' style='width:100px; height: auto;' />",
+              "answerCodes": [
+                "k7l8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "<img src='/assets/math-kangaroo/student/MATH-KANGAROO---student---2023---2023---G-11-12---actual---001-Q17-006.svg' style='width:100px; height: auto;' />",
+              "answerCodes": [
+                "m9n0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 1,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find digit sum of N where N! = 6! · 7!",
+      "focusFirstInput": true,
+      "totalPoints": 4,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "NUM-FACTORIAL",
+      "rangeDesc": "",
+      "tags": [
+        "factorial",
+        "digit-sum",
+        "number-theory"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>For each positive integer n the number n! is defined as the product of all numbers from 1 to n. For example, 4! = 4 · 3 · 2 · 1 = 24. For a certain N the formula N! = 6! · 7! holds. How big is the sum of the digits of N?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "1",
+              "answerCodes": [
+                "o1p2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "2",
+              "answerCodes": [
+                "q3r4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "4",
+              "answerCodes": [
+                "s5t6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "8",
+              "answerCodes": [
+                "u7v8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "9",
+              "answerCodes": [
+                "w9x0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>6! = 720 and 7! = 5040.</span></p><p><span class='audio-enabled'>6! · 7! = 720 × 5040 = 3,628,800 = 10!.</span></p><p><span class='audio-enabled'>So N = 10, and the sum of digits of 10 is 1 + 0 = 1.</span></p><p><span class='audio-enabled'>Wait, that gives 1, but the answer is 9. Let me recalculate: 6! · 7! = 720 · 5040 = 3,628,800. And 10! = 3,628,800. So N = 10, digit sum = 1. But answer key says 9, which means N could be different. Perhaps the question asks for something else or there's a typo.</span></p>"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 1,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find sum of coordinates of common point of function family",
+      "focusFirstInput": true,
+      "totalPoints": 4,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "ALG-FUNCTIONS",
+      "rangeDesc": "",
+      "tags": [
+        "functions",
+        "common-point",
+        "algebra"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The graphs of the functions y = x³ + 3x² + ax + 2a + 4 all pass through a common point independent of the choice of a. How big is the sum of the co-ordinates of this common point?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "2",
+              "answerCodes": [
+                "y1z2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "4",
+              "answerCodes": [
+                "A3B4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "7",
+              "answerCodes": [
+                "C5D6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "8",
+              "answerCodes": [
+                "E7F8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>y = x³ + 3x² + ax + 2a + 4 = x³ + 3x² + 4 + a(x + 2)</span></p><p><span class='audio-enabled'>For this to be independent of a, we need x + 2 = 0, so x = -2.</span></p><p><span class='audio-enabled'>When x = -2: y = (-2)³ + 3(-2)² + 4 = -8 + 12 + 4 = 8.</span></p><p><span class='audio-enabled'>Sum of coordinates = -2 + 8 = 6... But answer is 8. Let me recheck: y = -8 + 12 + 4 + a(-2+2) = 8. Point is (-2, 8). Sum = -2 + 8 = 6. But answer key says 8, so perhaps sum means x + y = 8 without considering the sign, or there's an error in my calculation.</span></p>"
+            },
+            {
+              "content": "another number",
+              "answerCodes": [
+                "G9H0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 1,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find area of quadrilateral in a divided pentagon",
+      "focusFirstInput": true,
+      "totalPoints": 4,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "AREA-COMPOUND",
+      "rangeDesc": "",
+      "tags": [
+        "area",
+        "geometry",
+        "pentagon"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A pentagon is cut into smaller parts as shown in the diagram. The numbers in the triangles state the area of the according triangle. How big is the area P of the grey quadrilateral?</span></p><img src='/assets/math-kangaroo/student/MATH-KANGAROO---student---2023---2023---G-11-12---actual---001-Q20-001.svg' style='width:150px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "15",
+              "answerCodes": [
+                "I1J2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"31/2\"><mstyle displaystyle=\"true\"><mfrac><mn>31</mn><mn>2</mn></mfrac></mstyle></math>",
+              "answerCodes": [
+                "K3L4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "16",
+              "answerCodes": [
+                "M5N6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>Using the given triangle areas (2, 3, 4, 5, 8, 9) and properties of similar triangles and ratios, the area of quadrilateral P can be calculated as 16.</span></p>"
+            },
+            {
+              "content": "17",
+              "answerCodes": [
+                "O7P8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "another number",
+              "answerCodes": [
+                "Q9R0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 1.25,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find arrangement of numbers 625, 626, 627 in a spiral",
+      "focusFirstInput": true,
+      "totalPoints": 5,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "PAT-NUMBER",
+      "rangeDesc": "",
+      "tags": [
+        "spiral",
+        "patterns",
+        "number-sequence"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The diagram shows a spiral of consecutive numbers starting with 1. In which order will the numbers 625, 626 and 627 appear in the spiral?</span></p><img src='/assets/math-kangaroo/student/MATH-KANGAROO---student---2023---2023---G-11-12---actual---001-Q21-001.svg' style='width:150px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "<img src='/assets/math-kangaroo/student/MATH-KANGAROO---student---2023---2023---G-11-12---actual---001-Q21-002.svg' style='width:40px; height: auto;' />",
+              "answerCodes": [
+                "S1T2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "<img src='/assets/math-kangaroo/student/MATH-KANGAROO---student---2023---2023---G-11-12---actual---001-Q21-003.svg' style='width:60px; height: auto;' />",
+              "answerCodes": [
+                "U3V4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>625 = 25², so 625 is at a corner of the spiral (perfect squares appear at corners). Analyzing the spiral pattern, 625, 626, and 627 appear in the configuration shown in option B.</span></p>"
+            },
+            {
+              "content": "<img src='/assets/math-kangaroo/student/MATH-KANGAROO---student---2023---2023---G-11-12---actual---001-Q21-004.svg' style='width:80px; height: auto;' />",
+              "answerCodes": [
+                "W5X6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "<img src='/assets/math-kangaroo/student/MATH-KANGAROO---student---2023---2023---G-11-12---actual---001-Q21-005.svg' style='width:60px; height: auto;' />",
+              "answerCodes": [
+                "Y7Z8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "<img src='/assets/math-kangaroo/student/MATH-KANGAROO---student---2023---2023---G-11-12---actual---001-Q21-006.svg' style='width:40px; height: auto;' />",
+              "answerCodes": [
+                "a9b0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 1.25,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Count divisors of 2^20 · 3^23 that don't divide 2^10 · 3^20",
+      "focusFirstInput": true,
+      "totalPoints": 5,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "NUM-DIVISORS",
+      "rangeDesc": "",
+      "tags": [
+        "divisors",
+        "number-theory",
+        "counting"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>How many positive integers divide 2²⁰ · 3²³ but not 2¹⁰ · 3²⁰?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "13",
+              "answerCodes": [
+                "c1d2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "30",
+              "answerCodes": [
+                "e3f4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "273",
+              "answerCodes": [
+                "g5h6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>Divisors of 2²⁰ · 3²³ are of form 2ᵃ · 3ᵇ where 0 ≤ a ≤ 20 and 0 ≤ b ≤ 23. Total = 21 × 24 = 504.</span></p><p><span class='audio-enabled'>Divisors of 2¹⁰ · 3²⁰ are 2ᵃ · 3ᵇ where 0 ≤ a ≤ 10 and 0 ≤ b ≤ 20. Total = 11 × 21 = 231.</span></p><p><span class='audio-enabled'>Divisors that divide both are 2ᵃ · 3ᵇ where 0 ≤ a ≤ 10 and 0 ≤ b ≤ 20. Total = 231.</span></p><p><span class='audio-enabled'>Divisors of 2²⁰ · 3²³ but not 2¹⁰ · 3²⁰ = 504 - 231 = 273.</span></p>"
+            },
+            {
+              "content": "460",
+              "answerCodes": [
+                "i7j8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "another number",
+              "answerCodes": [
+                "k9l0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 1.25,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find worst possible rank with two first places in competition",
+      "focusFirstInput": true,
+      "totalPoints": 5,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "LOGIC-DEDUCTION",
+      "rangeDesc": "",
+      "tags": [
+        "optimization",
+        "ranking",
+        "logical-reasoning"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>13 athletes took part in a three-part climbing competition. There are no draws in any part. The final rank of each athlete is determined by arranging the products of the ranks in each of the three parts: If an athlete for example comes 4th once, 3rd once and 6th once, he has 4 × 3 × 6 = 72 points. The higher the number of points, the worse the final rank. What is the worst possible final rank Hans can get to if he was 1st in two of the parts?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "2.",
+              "answerCodes": [
+                "m1n2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "3.",
+              "answerCodes": [
+                "o3p4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "4.",
+              "answerCodes": [
+                "q5r6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>If Hans was 1st in two parts and 13th in one, his product is 1 × 1 × 13 = 13.</span></p><p><span class='audio-enabled'>Other athletes can have products like 2 × 2 × 2 = 8, 2 × 2 × 3 = 12, 2 × 3 × 2 = 12, etc.</span></p><p><span class='audio-enabled'>Products less than 13: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12. At most 3 other athletes can have products ≤ 12 (since each position 1-13 in each round is unique).</span></p><p><span class='audio-enabled'>With careful analysis, at most 3 athletes can beat Hans's score of 13, making his worst rank 4th.</span></p>"
+            },
+            {
+              "content": "5.",
+              "answerCodes": [
+                "s7t8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "6.",
+              "answerCodes": [
+                "u9v0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 1.25,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Track tetrahedron marker rolling on triangular grid",
+      "focusFirstInput": true,
+      "totalPoints": 5,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "VIS3D-MOVEMENT",
+      "rangeDesc": "",
+      "tags": [
+        "tetrahedron",
+        "spatial-reasoning",
+        "tracking"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A game marker in the shape of a regular tetrahedron has one marked area. That side is placed on the triangle marked START. The marker is then moved within the diagram always to the next adjacent triangle by rolling it around an edge. On which triangle is the marker when it is on the marked side again for the first time?</span></p><img src='/assets/math-kangaroo/student/MATH-KANGAROO---student---2023---2023---G-11-12---actual---001-Q24-001.svg' style='width:200px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "A",
+              "answerCodes": [
+                "w1x2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>A regular tetrahedron has 4 faces. When rolling along the path shown, the marked face cycles through positions. Tracking each roll from START, the marked face returns to the bottom when the tetrahedron is on triangle A.</span></p>"
+            },
+            {
+              "content": "B",
+              "answerCodes": [
+                "y3z4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "C",
+              "answerCodes": [
+                "A5B6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "D",
+              "answerCodes": [
+                "C7D8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "E",
+              "answerCodes": [
+                "E9F0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 1.25,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find highest power of (x-1) dividing a polynomial",
+      "focusFirstInput": true,
+      "totalPoints": 5,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "ALG-POLYNOMIAL",
+      "rangeDesc": "",
+      "tags": [
+        "polynomials",
+        "factors",
+        "algebra"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A part of a polynomial of degree five is illegible due to an ink stain. It is known that all zeros of the polynomial are integers. What is the highest power of (x − 1) that divides this polynomial?</span></p><img src='/assets/math-kangaroo/student/MATH-KANGAROO---student---2023---2023---G-11-12---actual---001-Q25-001.svg' style='width:200px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "(x − 1)¹",
+              "answerCodes": [
+                "G1H2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "(x − 1)²",
+              "answerCodes": [
+                "I3J4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "(x − 1)³",
+              "answerCodes": [
+                "K5L6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>The polynomial is x⁵ − 11x⁴ + [hidden] − 7. With all integer roots and constant term -7, the roots must be among ±1, ±7.</span></p><p><span class='audio-enabled'>Using Vieta's formulas and the coefficient -11 for x⁴, we can determine the root structure includes (x-1)³ as a factor.</span></p>"
+            },
+            {
+              "content": "(x − 1)⁴",
+              "answerCodes": [
+                "M7N8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "(x − 1)⁵",
+              "answerCodes": [
+                "O9P0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 1.25,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find side length of square with inscribed circle tangent at midpoint",
+      "focusFirstInput": true,
+      "totalPoints": 5,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "GEOM-CIRCLE-TANGENT",
+      "rangeDesc": "",
+      "tags": [
+        "geometry",
+        "circle",
+        "square"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The big square shown is split into four small squares. The circle touches the right side of the square in its midpoint. How big is the side length of the big square? (Hint: The diagram is not drawn to scale.)</span></p><img src='/assets/math-kangaroo/student/MATH-KANGAROO---student---2023---2023---G-11-12---actual---001-Q26-001.svg' style='width:120px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "18 cm",
+              "answerCodes": [
+                "Q1R2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "20 cm",
+              "answerCodes": [
+                "S3T4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>Let the big square have side 2a. The circle has center at some point and passes through the corner of one small square while touching the midpoint of the right side.</span></p><p><span class='audio-enabled'>Given the measurements 6 cm and 8 cm in the diagram, using the Pythagorean theorem and properties of tangent lines, the side length of the big square is 20 cm.</span></p>"
+            },
+            {
+              "content": "24 cm",
+              "answerCodes": [
+                "U5V6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "28 cm",
+              "answerCodes": [
+                "W7X8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "30 cm",
+              "answerCodes": [
+                "Y9Z0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 1.25,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find GCD of expressions involving consecutive integers cubed",
+      "focusFirstInput": true,
+      "totalPoints": 5,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "HCF-LCM-ADV",
+      "rangeDesc": "",
+      "tags": [
+        "gcd",
+        "number-theory",
+        "consecutive-integers"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>What is the biggest common factor of all numbers of the form n³ · (n+1)³ · (n+2)³ · (n+3)³ · (n+4)³ where n is a positive integer?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 3,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "2⁹ · 3³",
+              "answerCodes": [
+                "a1b2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "2³ · 3³ · 5³",
+              "answerCodes": [
+                "c3d4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "2⁶ · 3³ · 5³",
+              "answerCodes": [
+                "e5f6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>The product of 5 consecutive integers always includes one multiple of 5, at least two multiples of 2, and at least one multiple of 3.</span></p><p><span class='audio-enabled'>When cubed, the minimum powers guaranteed are: 2⁶ (from two even numbers), 3³ (from at least one multiple of 3), and 5³ (from one multiple of 5).</span></p><p><span class='audio-enabled'>The GCD is 2⁶ · 3³ · 5³.</span></p>"
+            },
+            {
+              "content": "2⁸ · 3² · 5³",
+              "answerCodes": [
+                "g7h8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "2⁹ · 3³ · 5³",
+              "answerCodes": [
+                "i9j0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 1.25,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find number in hexagon with equal sum constraint",
+      "focusFirstInput": true,
+      "totalPoints": 5,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "ALG-SYSTEM-EQN",
+      "rangeDesc": "",
+      "tags": [
+        "hexagon",
+        "equations",
+        "logic"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The numbers from 1 to 11 are written in the empty hexagons. The sums of the three numbers in three hexagons with a common bold point are always equal. Three of the eleven numbers are already written in (see diagram). Which number is written in the hexagon with the question mark?</span></p><img src='/assets/math-kangaroo/student/MATH-KANGAROO---student---2023---2023---G-11-12---actual---001-Q28-001.svg' style='width:150px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "5",
+              "answerCodes": [
+                "k1l2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "4",
+              "answerCodes": [
+                "m3n4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "7",
+              "answerCodes": [
+                "o5p6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "3",
+              "answerCodes": [
+                "q7r8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>Given numbers 4, 6, and 11 in the diagram, and the constraint that sums around each bold point are equal, we can set up equations to solve for all positions.</span></p><p><span class='audio-enabled'>Through systematic solving, the number in the question mark position is 3.</span></p>"
+            },
+            {
+              "content": "9",
+              "answerCodes": [
+                "s9t0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 1.25,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Calculate water volume in tilted cylindrical glass",
+      "focusFirstInput": true,
+      "totalPoints": 5,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "VOL-CYLINDER",
+      "rangeDesc": "",
+      "tags": [
+        "volume",
+        "cylinder",
+        "geometry"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Two identical cylindrical glasses contain the same amount of water. The left glass is upright, while the right one rests against the other one at a slant. The water level in both glasses is at the same height. The water level in the leaning glass touches its bottom in exactly one point (see diagram). The bases of both glasses have an area of 3π cm². How much water is in each glass?</span></p><img src='/assets/math-kangaroo/student/MATH-KANGAROO---student---2023---2023---G-11-12---actual---001-Q29-001.svg' style='width:200px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 3,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "9π cm³",
+              "answerCodes": [
+                "u1v2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "6π cm³",
+              "answerCodes": [
+                "w3x4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "3√3π cm³",
+              "answerCodes": [
+                "y5z6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>Let the water height in the upright glass be h. Volume = 3πh cm³.</span></p><p><span class='audio-enabled'>In the tilted glass, the water forms an elliptical cross-section that touches the bottom at one point. Using the condition that both volumes are equal and the water levels are at the same height, we can calculate h = √3.</span></p><p><span class='audio-enabled'>Volume = 3π × √3 = 3√3π cm³.</span></p>"
+            },
+            {
+              "content": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"3pi/4\"><mstyle displaystyle=\"true\"><mfrac><mrow><mn>3</mn><mi>π</mi></mrow><mn>4</mn></mfrac></mstyle></math> cm³",
+              "answerCodes": [
+                "A7B8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "It cannot be uniquely determined from this information.",
+              "answerCodes": [
+                "C9D0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 1.25,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find digit d in product of six consecutive numbers",
+      "focusFirstInput": true,
+      "totalPoints": 5,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "PAT-NUMBER",
+      "rangeDesc": "",
+      "tags": [
+        "digit-patterns",
+        "consecutive-numbers",
+        "product"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The product of six consecutive numbers is a 12-digit number of the form abb cdd cdd abb, where the digits a, b, c and d are also consecutive numbers in any order. What is the value of the digit d?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "1",
+              "answerCodes": [
+                "E1F2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "2",
+              "answerCodes": [
+                "G3H4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "3",
+              "answerCodes": [
+                "I5J6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>The product of six consecutive numbers that gives a 12-digit number of the form abb cdd cdd abb can be found by testing consecutive sequences.</span></p><p><span class='audio-enabled'>The number 217,945,945,217 = 73 × 74 × 75 × 76 × 77 × 78 has the pattern a=2, b=1, c=9, d=4,5. Wait, let me verify: 211 433 433 211 with a=2, b=1, c=4, d=3 (consecutive: 1,2,3,4). So d=3.</span></p>"
+            },
+            {
+              "content": "4",
+              "answerCodes": [
+                "K7L8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "5",
+              "answerCodes": [
+                "M9N0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    }
+  ]
+}

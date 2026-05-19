@@ -1,0 +1,301 @@
+{
+  "paperTitle": "SET 11, OLYMPIAD 3",
+  "contestCode": "division-m",
+  "paperYear": 1998,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the least whole number N greater than 40 satisfying two remainder conditions",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "remainders",
+        "divisibility",
+        "number-theory",
+        "modular-arithmetic"
+      ],
+      "skillCategoryCode": "DIVMOD-REMAINDER",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Find the <em>least</em> whole number <em>N</em> greater than 40 for which:</span></p><p><span class='audio-enabled'>(1) <em>N</em> divided by 4 leaves a remainder of 1, and</span></p><p><span class='audio-enabled'>(2) <em>N</em> divided by 5 leaves a remainder of 3.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "3a01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "53"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Examine the nature of each of the two sets of numbers.</em></span></p><p><span class='audio-enabled'>From fact (2), <em>N</em> is 3 more than a multiple of 5 and therefore ends in 3 or 8. From fact (1), <em>N</em> is 1 more than a multiple of 4, and is therefore odd. <em>N</em> ends in 3. List numbers greater than 40 that end in 3 and test them against both facts: 43, 53, 63, ... <strong>The least value of <em>N</em> is 53.</strong></span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: List both sets and compare.</em></span></p><p><span class='audio-enabled'>Fact (1) produces the set 41, 45, 49, 53, 57, 61, 65, 69, 73, 77, 81, ...</span></p><p><span class='audio-enabled'>Fact (2) produces the set 43, 48, 53, 58, 63, 68, 73, ...</span></p><p><span class='audio-enabled'>The first entry to appear in both sets is 53. The smallest value of <em>N</em> is <strong>53</strong>.</span></p><p><span class='audio-enabled'><em>Follow-Up: List the next 3 whole numbers that satisfy the conditions of the problem. [73, 93, 113] Why do they differ by 20?</em></span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the least number of 16-cent stamps purchased given total cost",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": [
+        "algebra",
+        "word-problem",
+        "divisibility",
+        "money"
+      ],
+      "skillCategoryCode": "TWOQ-SUM-DIFF",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Josephine purchased some 25-cent stamps and some 16-cent stamps for a total of $3.62. What is the least number of 16-cent stamps Josephine purchased?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "3b01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "7"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Eliminate the impossible numbers of 25¢ stamps.</em></span></p><p><span class='audio-enabled'>Any multiple of 16 is even and 362 is even, so the multiple of 25 is even. Then the 25¢ stamps cost Josephine an amount ending in 50¢ or 00¢. As a result, the 16¢ stamps cost her an amount ending in 12 or 62¢. The least such multiple of 16¢ is $1.12, the cost of 7 stamps. <strong>Josephine purchased 7 of the 16¢ stamps.</strong></span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Make an organized chart.</em></span></p><p><span class='audio-enabled'>Since 3.62 ÷ 25 = 14, start with the maximum number of 25¢ stamps, 14, and count downwards. Organize results in a table as shown. Since $1.12 ÷ 16¢ = 7, there are <strong>7</strong> of the 16¢ stamps.</span></p><div class='scroller-h'><table class='tbl-blue-grid'><tr><td>Number of 25¢ stamps</td><td>Total Cost</td><td>Change From $3.62</td><td>Divisible by 16?</td></tr><tr><td>14</td><td>3.50</td><td>.12</td><td>No</td></tr><tr><td>13</td><td>3.25</td><td>.37</td><td>No</td></tr><tr><td>12</td><td>3.00</td><td>.62</td><td>No</td></tr><tr><td>11</td><td>2.75</td><td>.87</td><td>No</td></tr><tr><td>10</td><td>2.50</td><td>1.12</td><td>YES</td></tr></table></div>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the number of teachers in a school given student and class information",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "word-problem",
+        "arithmetic",
+        "ratios"
+      ],
+      "skillCategoryCode": "MIXED-OPERATIONS-WP",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The Euclid City School has 1600 students. Each student takes five classes per day, and each teacher teaches four classes per day. Each class contains one teacher and 25 students. How many teachers does the Euclid City School employ?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "3c01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "80"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Determine the number of \"student-classes\" required.</em></span></p><p><span class='audio-enabled'>There are 1600 students × 5 classes each = 8000 \"student-classes\" daily. There are 8000 student-classes ÷ 25 students per class = 320 classes daily. Finally, 320 classes ÷ 4 classes per teacher = <strong>80 teachers in Euclid City School.</strong></span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Determine the number of students for each teacher.</em></span></p><p><span class='audio-enabled'>For each teacher, 4 classes at 25 students each is 100 student-classes per teacher. 1600 students at 5 classes each is a total of 8000 student-classes. The number of teachers in Euclid City School is 8000 ÷ 100 = <strong>80</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the sum of all digits used in numbering pages 1 to 100",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": [
+        "digit-sum",
+        "patterns",
+        "counting"
+      ],
+      "skillCategoryCode": "PATTERN-DIGIT-BASED",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The pages of a book are numbered consecutively from 1 to 100. What is the sum of all the digits used in numbering the pages of the entire book?</span></p><p><span class='audio-enabled'>(<em>Note: each digit such as 3 is to be added every time it appears in the numbering.</em>)</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "3d01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "901"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Add the tens digits and units digits separately.</em></span></p><p><span class='audio-enabled'>After noting that 0 + 1 + 2 + 3 + ... + 8 + 9 = 45, observe that the sum of the units digits across each row is 0 + 1 + 2 + 3 + ... + 8 + 9 = 45. There are 10 such lines; hence, the sum of the units digits is 10 × 45 = 450.</span></p><div class='scroller-h'><table class='tbl-blue-grid'><tr><td>00</td><td>01</td><td>02</td><td>...</td><td>09</td></tr><tr><td>10</td><td>11</td><td>12</td><td>...</td><td>19</td></tr><tr><td>20</td><td>21</td><td>22</td><td>...</td><td>29</td></tr><tr><td>⋮</td><td>⋮</td><td>⋮</td><td>⋱</td><td>⋮</td></tr><tr><td>90</td><td>91</td><td>92</td><td>...</td><td>99</td></tr><tr><td colspan='5'>100</td></tr></table></div><p><span class='audio-enabled'>Next, observe that the sum of all the tens digits down each column is also 45. There are 10 such columns; therefore the sum of the tens digits is also 10 × 45 = 450.</span></p><p><span class='audio-enabled'>The total sum of all the digits is 450 + 450 + 1 = <strong>901</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Add all the digits in each decade.</em></span></p><p><span class='audio-enabled'>In each decade, the tens digit appears 10 times and the units digits are 0 through 9 inclusive. The sum of the digits for that decade, then, is 10 × (tens digit) plus 45, where 45 is the sum of the units digits are 0 through 9 inclusive. There are 10 such decades.</span></p><div class='scroller-h'><table class='tbl-blue-grid'><tr><td>NUMBERS</td><td>DIGIT SUM</td></tr><tr><td>0 - 9</td><td>10 × 0 + 45 = 45</td></tr><tr><td>10 - 19</td><td>10 × 1 + 45 = 55</td></tr><tr><td>20 - 29</td><td>10 × 2 + 45 = 65</td></tr><tr><td>30 - 39</td><td>10 × 3 + 45 = 75</td></tr><tr><td>⋮</td><td>⋮</td></tr><tr><td>90 - 99</td><td>10 × 9 + 45 = 135</td></tr><tr><td colspan='2'><em>A pattern has appeared!</em></td></tr><tr><td>100</td><td>1 + 0 + 0 = 1</td></tr></table></div><p><span class='audio-enabled'>The table at the right indicates the sum for each decade. Thus the sum of all the digits is 45 + 55 + 65 + ... + 135 + 1.</span></p><p><span class='audio-enabled'>Adding, (45 + 135) + (55 + 125) + (65 + 115) + (75 + 105) + (85 + 95) + 1 = <strong>901</strong>.</span></p><p><span class='audio-enabled'><em>Follow-Ups: For the integers from 1 to 100 inclusive: (1) How many digits are there? [192] (2) How many times does the digit 5 appear? [20]</em></span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Express a continued fraction as a simple fraction in lowest terms",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": [
+        "fractions",
+        "continued-fractions",
+        "simplification"
+      ],
+      "skillCategoryCode": "FRAC-SIMPLIFY",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Express the extended fraction shown at the right as a simple fraction in lowest terms.</span></p><img src='/assets/MOEMS/division-m/MOEMS---division-M---1998-1999---G-06-07-08---actual---003-Q05-001.svg' style='width:120px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "3e01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "57/88"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Perform each division from the bottom up.</em></span></p><p><span class='audio-enabled'>One definition for <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"3/4\"><mstyle displaystyle=\"true\"><mfrac><mn>3</mn><mn>4</mn></mfrac></mstyle></math> is 3 ÷ 4. The rule for division of fractions is \"invert and multiply.\"</span></p><p><span class='audio-enabled'>To start: 4 + <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"3/4\"><mstyle displaystyle=\"true\"><mfrac><mn>3</mn><mn>4</mn></mfrac></mstyle></math> becomes <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"19/4\"><mstyle displaystyle=\"true\"><mfrac><mn>19</mn><mn>4</mn></mfrac></mstyle></math>, and then <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"3/19/4\"><mstyle displaystyle=\"true\"><mfrac><mn>3</mn><mfrac><mn>19</mn><mn>4</mn></mfrac></mfrac></mstyle></math> = 3 + <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"19/4\"><mstyle displaystyle=\"true\"><mfrac><mn>19</mn><mn>4</mn></mfrac></mstyle></math> = 3 × <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"4/19\"><mstyle displaystyle=\"true\"><mfrac><mn>4</mn><mn>19</mn></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"12/19\"><mstyle displaystyle=\"true\"><mfrac><mn>12</mn><mn>19</mn></mfrac></mstyle></math>.</span></p><p><span class='audio-enabled'>Continuing the process yields the completed result:</span></p><p><span class='audio-enabled'><math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"3/(4+3/(4+3/4))\"><mstyle displaystyle=\"true\"><mfrac><mn>3</mn><mrow><mn>4</mn><mo>+</mo><mfrac><mn>3</mn><mrow><mn>4</mn><mo>+</mo><mfrac><mn>3</mn><mn>4</mn></mfrac></mrow></mfrac></mrow></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"3/(4+12/19)\"><mstyle displaystyle=\"true\"><mfrac><mn>3</mn><mrow><mn>4</mn><mo>+</mo><mfrac><mn>12</mn><mn>19</mn></mfrac></mrow></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"3/88/19\"><mstyle displaystyle=\"true\"><mfrac><mn>3</mn><mfrac><mn>88</mn><mn>19</mn></mfrac></mfrac></mstyle></math> = 3 × <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"19/88\"><mstyle displaystyle=\"true\"><mfrac><mn>19</mn><mn>88</mn></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"57/88\"><mstyle displaystyle=\"true\"><mfrac><mn>57</mn><mn>88</mn></mfrac></mstyle></math></span></p><p><span class='audio-enabled'><strong>The fraction in lowest terms equals <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"57/88\"><mstyle displaystyle=\"true\"><mfrac><mn>57</mn><mn>88</mn></mfrac></mstyle></math>.</strong></span></p>"
+    }
+  ]
+}

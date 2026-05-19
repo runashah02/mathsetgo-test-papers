@@ -1,0 +1,164 @@
+{
+  "paperTitle": "Olympiad 53",
+  "contestCode": "division-e",
+  "paperYear": 1989,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": { "points": 1, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find least disks to guarantee 3 of same color from 10 red, 10 white, 10 blue",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["pigeonhole", "combinatorics", "worst-case"],
+      "skillCategoryCode": "PIGEON-DRAW-K-MATCH",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A container has 10 red disks, 10 white disks, and 10 blue disks, all of the same size. Suppose I am blindfolded when I pick disks from the container. What is the least number of disks I must pick in order to be absolutely certain that there are three disks of the same color among those I have picked?</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Ha01"], "allowedAnswers": [[["7"]]] }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>If I pick 6 disks blindfolded, there could be 3 disks of the same color among them. However, it is possible that I picked 2 disks of each color. Therefore I cannot be absolutely certain there are at least 3 disks of the same color among the 6 disks I picked.</span></p><p><span class='audio-enabled'>If I now pick a 7th disk, it must result in having 3 disks of the same color. The least number of disks to pick is <span class='em-answer'>7</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 2, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find sum of point values A+B+C from three pairwise sums in target rings",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["algebra", "simultaneous-equations", "word-problem"],
+      "skillCategoryCode": "CHAIN-THREE-VAR",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In the target at the right, ring A, ring B, and circle C have different point values. The sum of the point values of A and B is 23, of B and C is 33, and of A and C is 30. What is the sum of the point values of A, B, and C?</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---1989-1990---G-04-05-06---actual---003-Q02-001.svg' style='width:120px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Hb01"], "allowedAnswers": [[["43"]]] }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>Method 1 (Algebra):</strong> Let a, b, c represent the point values of A, B, and C. Given: a + b = 23, b + c = 33, a + c = 30. Adding all three equations: 2a + 2b + 2c = 86. Dividing both sides by 2: a + b + c = <span class='em-answer'>43</span>.</span></p><p><span class='audio-enabled'><strong>Method 2:</strong> Since a + b = 23 and b + c = 33, c is 10 more than a. Since a + c = 30, a = 10 and c = 20. Then from either of the first two conditions, b = 13. So a + b + c = 10 + 13 + 20 = 43.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 3, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find digit T in T37V divisible by 88",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["divisibility", "number-theory", "digit-finding"],
+      "skillCategoryCode": "DIVMOD-RULE-COMBINE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>T and V in the four-digit number T37V represent different digits, and T37V is divisible by 88 without remainder. What digit is represented by T? (Hint: find the value of V first)</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Hc01"], "allowedAnswers": [[["2"]]] }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Since the four-digit number is divisible by 88, it is also divisible by 8 and by 11. When a number is divisible by 8 = 2<sup>3</sup>, the number formed by its last three digits &mdash; in this case 37V &mdash; must be divisible by 8. Therefore V must be 6.</span></p><p><span class='audio-enabled'>The number T376 is also divisible by 11. If a number is divisible by 11, the sum of the digits in the odd places (3 + 6) and the sum of the digits in the even places (T + 7) must be equal or differ by a multiple of 11. Then T + 7 = 3 + 6 = 9, or T = <span class='em-answer'>2</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 4, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Count different shortest paths from A to C in 3×2 rectangle grid",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["combinatorics", "grid-paths", "shortest-path"],
+      "skillCategoryCode": "COMB-GRID",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>ABCD is a rectangle whose sides are 3 units and 2 units long. The length of the shortest path from A to C following the lines of the diagram is 5 units. How many different shortest paths are there from A to C?</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---1989-1990---G-04-05-06---actual---003-Q04-001.svg' style='width:150px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Hd01"], "allowedAnswers": [[["10"]]] }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Make a diagram for each path. It will be easier if you use a rule like &ldquo;make the path go to the right as far as possible without repeating a previous path.&rdquo; There are <span class='em-answer'>10</span> different paths.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 5, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find original liters in smaller container when twice-as-large ratio becomes three-times after removing 8 liters each",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["algebra", "simultaneous-equations", "word-problem"],
+      "skillCategoryCode": "TWOQ-CANDLE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>There are twice as many liters of water in one container as in another. If 8 liters of water are removed from each of the two containers, there will be three times as many liters of water in one container as in the other. How many liters of water did the smaller container have to begin with?</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["He01"], "allowedAnswers": [[["16"]]],  "answerUnit": "liters" }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>Method 1 (Work backward):</strong> At the end, the larger container has three times as many liters as the smaller. Working back: put 8 liters back in each. Since there were twice as many liters in the larger container at the start, the condition is satisfied if X = 8 liters. Therefore the containers had 16 liters and 32 liters to begin with. The smaller container had <span class='em-answer'>16 liters</span> of water.</span></p><p><span class='audio-enabled'><strong>Method 2 (Algebra):</strong> Let the smaller container have X liters and the larger 2X liters. After removing 8 from each: 2X &minus; 8 = 3(X &minus; 8) → 2X &minus; 8 = 3X &minus; 24 → X = 16.</span></p>"
+    }
+  ]
+}

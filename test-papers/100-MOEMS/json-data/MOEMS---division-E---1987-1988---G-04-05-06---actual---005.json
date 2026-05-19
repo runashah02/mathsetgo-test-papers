@@ -1,0 +1,250 @@
+{
+  "paperTitle": "Olympiad 45",
+  "contestCode": "division-e",
+  "paperYear": 1987,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find number of sticks in an OCTILLA using powers of 8",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["powers", "geometric-sequence", "multiplication"],
+      "skillCategoryCode": "PATTERN-GEOM",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In Nogatco, a primitive country, &ldquo;OC&rdquo; means a bundle of 8 sticks, &ldquo;OCTA&rdquo; means a bundle of 8 OCs, &ldquo;OCTIL&rdquo; means a bundle of 8 OCTAs, and &ldquo;OCTILLA&rdquo; means a bundle of 8 OCTILs. How many sticks are in an OCTILLA?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["0a01"],
+              "allowedAnswers": [[["4096"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Since OC = 8, OCTA = 8 &times; 8 = 64, and OCTIL = 8 &times; 64 = 512, then OCTILLA = 8 &times; 512 = <span class='em-answer'>4096</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find center number in partially filled 3×3 magic square",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["magic-square", "logic", "arithmetic"],
+      "skillCategoryCode": "MAGICSQ-FILL-MULTI",
+      "rangeDesc": "3x3, numbers 1-9",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>When certain numbers are placed in the empty boxes, the sum of the three numbers in each of the three rows, three columns, and two diagonals is the same. What number should be in the center box?</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---1987-1988---G-04-05-06---actual---005-Q02-001.svg' style='width:130px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["0b01"],
+              "allowedAnswers": [[["11"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Since the sum of the three numbers in each diagonal is the same, and since they have the same middle number, the sum of each pair of numbers in opposite corners must be the same: 9 + 13 = 5 + ?. Clearly ? = 17. The bottom row now has a sum of 33. The middle number must be <span class='em-answer'>11</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find number of foul shots made in hoopball given points and field goal surplus",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["simultaneous-equations", "word-problem", "scoring"],
+      "skillCategoryCode": "CHICK-STRATEGY-ASSUME-REPLACE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In hoopball, a field goal is worth 2 points and a foul shot is worth 1 point. Suppose a team scored 72 points and made 6 more field goals than foul shots. How many foul shots did the team make?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["0c01"],
+              "allowedAnswers": [[["20"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>Method 1:</strong> Since the number of FGs (Field Goals) is 6 more than the number of FSs (Foul Shots), subtract 12 points for 6 FGs from the total points, producing 72 &minus; 12 = 60. Then 60 points represent the total points for equal numbers of FGs and FSs. One FG and one FS have a total point value of 3. Twenty FGs and twenty FSs have a total point value of 60. Therefore, there must be twenty FSs and twenty-six FGs.</span></p><p><span class='audio-enabled'>The team made <span class='em-answer'>20 foul shots</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find perimeter of square when four congruent rectangles each have perimeter of 25",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["perimeter", "rectangles", "geometry", "algebra"],
+      "skillCategoryCode": "COMPPERIM-MISSING",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The square at the right is divided into four congruent rectangles. The perimeter of each of the four congruent rectangles is 25 units. How many units are there in the perimeter of the square?</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---1987-1988---G-04-05-06---actual---005-Q04-001.svg' style='width:120px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["0d01"],
+              "allowedAnswers": [[["40"]]],
+              "answerUnit": "units"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Each of the four congruent rectangles has a perimeter equivalent to 2&frac12; sides of the square. Since the length of 2&frac12; sides = 25 units, then, by doubling, we get the length of 5 sides = 50 units. Clearly, the length of one side is 10 units. Therefore the perimeter of the square is <span class='em-answer'>40 units</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find N = 2² + 4² + 6² + … + 50² given 1² + 2² + … + 25² = 5525",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["sum-of-squares", "pattern", "algebra", "sequences"],
+      "skillCategoryCode": "PATTERN-QUADRATIC",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>1<sup>2</sup> means 1 &times; 1, 2<sup>2</sup> means 2 &times; 2, 3<sup>2</sup> means 3 &times; 3, and so forth.</span></p><p><span class='audio-enabled'>1<sup>2</sup> + 2<sup>2</sup> + 3<sup>2</sup> + 4<sup>2</sup> + &middot;&middot;&middot; + 25<sup>2</sup> = 5525, and</span></p><p><span class='audio-enabled'>2<sup>2</sup> + 4<sup>2</sup> + 6<sup>2</sup> + 8<sup>2</sup> + &middot;&middot;&middot; + 50<sup>2</sup> = N.</span></p><p><span class='audio-enabled'>Find the value of N.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["0e01"],
+              "allowedAnswers": [[["22100"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Notice that each term of the second series is 4 times as large as the corresponding term of the first series.</span></p><p><span class='audio-enabled'>Then 4 + 16 + 36 + &middot;&middot;&middot; + 2500 = 4 &times; (1 + 4 + 9 + &middot;&middot;&middot; + 625) = 4 &times; 5525 = <span class='em-answer'>22,100</span>.</span></p>"
+    }
+  ]
+}

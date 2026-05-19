@@ -1,0 +1,309 @@
+{
+  "paperTitle": "Olympiad 24",
+  "contestCode": "division-e",
+  "paperYear": 1983,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the year when person A (born 1948) was twice as old as person B (born 1962)",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "isQuestionCopyrighted": true,
+      "tags": [
+        "age",
+        "algebra",
+        "year"
+      ],
+      "skillCategoryCode": "AGE-FRACTIONS",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Person A was born on January 15, 1948. Person B was born on January 15, 1962. If both are alive now, in what year was person A twice as old as person B?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "24a01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "1976"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Person A is 14 years older than Person B. When A is twice B&#39;s age: A = 2B, and A = B + 14.</span></p><p><span class='audio-enabled'>So B + 14 = 2B, giving B = 14 and A = 28. Person B was 14 in 1962 + 14 = <span class='em-answer'>1976</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the perimeter of a square given that cutting it in half produces rectangles with perimeter 18 inches",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "tags": [
+        "perimeter",
+        "square",
+        "rectangle"
+      ],
+      "skillCategoryCode": "IQ-PERIMETER",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A square piece of paper is folded in half as shown and then cut into two rectangles along the fold. The perimeter of each of the two rectangles is 18 inches. What is the perimeter of the original square?</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---1983-1984---G-04-05-06---actual---004-Q02-001.svg' style='width:180px; height:auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "24a02"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "24",
+                    "24 inches"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Let s = side of the square. Folding in half creates a rectangle with dimensions s × s/2.</span></p><p><span class='audio-enabled'>Perimeter of each rectangle = 2(s + s/2) = 3s = 18, so s = 6 inches.</span></p><p><span class='audio-enabled'>Perimeter of original square = 4s = 4 × 6 = <span class='em-answer'>24 inches</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find A+B in a long division BA÷AB=quotient with remainder zero where A,B are different digits",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "tags": [
+        "cryptarithmetic",
+        "division",
+        "digit-puzzle"
+      ],
+      "skillCategoryCode": "DIVMOD-LONG-DIV-FILL",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In the division example at the right, A and B represent different digits. What is the sum of A and B if the remainder is zero?</span></p><div class='scroller-h'><table style='border-collapse:collapse; margin:8px auto; font-size:1.1em;'><tr><td style='padding:2px 8px;'></td><td style='text-align:right; border-bottom:2px solid #333; padding:2px 12px;'>B A</td></tr><tr><td style='text-align:right; border-right:2px solid #333; padding:2px 8px;'>A B</td><td style='padding:2px 12px;'>&#8213; &#8213; &#8213; &#8213;</td></tr><tr><td></td><td style='padding:2px 12px;'>&#8213; &#8213; &#8213; &#8213;</td></tr><tr><td></td><td style='text-align:right; padding:2px 12px;'>1</td></tr><tr><td></td><td style='padding:2px 12px;'>&#8213; &#8213; &#8213;</td></tr></table></div>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "24a03"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "10"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Since the remainder is zero, the second partial product (spp) must end in 1.</span></p><p><span class='audio-enabled'>The only two distinct digits whose product ends in 1 are 3 and 7 (3 × 7 = 21).</span></p><p><span class='audio-enabled'>A + B = 3 + 7 = <span class='em-answer'>10</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find two whole numbers with product 10000 where neither contains a zero digit",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "tags": [
+        "factorization",
+        "prime-factors",
+        "number-theory"
+      ],
+      "skillCategoryCode": "TWOQ-DIFF-MULT",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The product of two whole numbers is 10,000. If neither number contains a zero digit, what are the two numbers?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "24a04"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "16 and 625",
+                    "625 and 16",
+                    "16, 625"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>10,000 = 10⁴ = (2 × 5)⁴ = 2⁴ × 5⁴ = 16 × 625.</span></p><p><span class='audio-enabled'>Neither 16 nor 625 contains a zero digit.</span></p><p><span class='audio-enabled'>The two numbers are <span class='em-answer'>16 and 625</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the length of a train that clears a tunnel 9 times its length in 2 minutes at 30 mph",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 7,
+      "isQuestionCopyrighted": true,
+      "tags": [
+        "speed",
+        "distance",
+        "algebra",
+        "train"
+      ],
+      "skillCategoryCode": "SPEED-RATE-TIME",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A train traveling at 30 miles per hour reaches a tunnel which is 9 times as long as the train. If the train takes 2 minutes to completely clear the tunnel, how long is the train? (1 mile = 5,280 feet)</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "24a05"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "528",
+                    "528 feet"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>To completely clear the tunnel, the train travels a distance equal to the tunnel length plus its own length = 9T + T = 10T (where T is train length).</span></p><p><span class='audio-enabled'>30 mph = 30 × 5,280 ÷ 60 = 2,640 feet per minute. In 2 minutes: 2,640 × 2 = 5,280 feet.</span></p><p><span class='audio-enabled'>10T = 5,280, so T = <span class='em-answer'>528 feet</span>.</span></p>"
+    }
+  ]
+}

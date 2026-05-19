@@ -1,0 +1,164 @@
+{
+  "paperTitle": "Olympiad 62",
+  "contestCode": "division-e",
+  "paperYear": 1991,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": { "points": 1, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find smallest N with factors 6, 14, and 15",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 3,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["LCM", "factors", "prime-factorization"],
+      "skillCategoryCode": "DIVMOD-LCM-WP",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>6, 14, and 15 are factors of the counting number N. What is the smallest value that N can have?</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Qa01"], "allowedAnswers": [[["210"]]] }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>The LCM of a set of numbers is the smallest number N which each number of the set will divide exactly. LCM(6, 14, 15) = <span class='em-answer'>210</span>.</span></p><p><span class='audio-enabled'>Checking: 6 = 2&times;3; 14 = 2&times;7; 15 = 3&times;5. N must have 2, 3, 5, and 7 as factors. Then N = 2&times;3&times;5&times;7 = 210.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 2, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find day of week for tomorrow given five days after day before yesterday is Friday",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["calendar", "days-of-week", "logic"],
+      "skillCategoryCode": "DIVMOD-CALENDAR",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Suppose five days after the day before yesterday is Friday. What day of the week will tomorrow then be?</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Qb01"], "allowedAnswers": [[["Wednesday"]]] }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>The day before yesterday (YY) is 2 days before today (TY). Five days after YY is Friday. Then today (TY) is five days after YY minus 2, which is three days before Friday, i.e., Tuesday. Tomorrow (TW) will be <span class='em-answer'>Wednesday</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 3, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find number of big fish sold at $4 each when twice as many small fish at $1 total $72",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["ratio", "algebra", "word-problem"],
+      "skillCategoryCode": "CHAIN-MULT-REL",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A fisherman sold some big fish at $4 each and twice as many small fish at $1 each. He received a total of $72 for the big and small fish. How many big fish did he sell?</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Qc01"], "allowedAnswers": [[["12"]]] }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>For each big fish sold for $4, two small fish were sold for $1 each. One big fish and two small fish were sold for a total of $6. Since the total received for big and little fish was $72, there were 72 / 6 = 12 sets of 1 big fish and 2 little fish sold. Therefore <span class='em-answer'>12 big fish</span> were sold.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 4, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find center value of 3×3 magic square with given entries including 9, 17, 19, 3, 15",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["magic-square", "algebra", "puzzle"],
+      "skillCategoryCode": "MAGICSQ-FILL-MULTI",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A &ldquo;Magic Square&rdquo; has the property that the sum of the three numbers in each and every row, column, and diagonal is the same. What number should be in the center box of the Magic Square shown at the right?</span></p><div class='scroller-h'><table class='number-tbl'><tr><td>9</td><td>&nbsp;</td><td>17</td></tr><tr><td>19</td><td>?</td><td>3</td></tr><tr><td>&nbsp;</td><td>15</td><td>&nbsp;</td></tr></table></div>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Qd01"], "allowedAnswers": [[["11"]]] }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>Method 1:</strong> The sum of the entries in the top row is 9 + N + 17; the sum of entries in the 2nd column is 15 + ? + N. Since the sum of the three entries in each row, column, and diagonal are equal, 15 + ? + N and 9 + N + 17 are equal. Then 15 + ? = 9 + 17 = 26, so the value of ? is <span class='em-answer'>11</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 5, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find least seconds before two dogs (15 ft/s and 12 ft/s) meet again at start of 300 ft track",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["LCM", "speed", "circular-track"],
+      "skillCategoryCode": "DIVMOD-LCM-WP",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Two dogs run around a circular track 300 feet long. One dog runs at a steady rate of 15 feet per second, the other at a steady rate of 12 feet per second. Suppose they start at the same point and time. What is the least number of seconds that will elapse before they are again together at the starting point?</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Qe01"], "allowedAnswers": [[["100"]]],  "answerUnit": "seconds" }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Since dog 1 and dog 2 are at the starting point every 20 and 25 seconds after starting (300/15 = 20 and 300/12 = 25), the smallest amount of time needed for them to be together again is LCM(20, 25), which is <span class='em-answer'>100 seconds</span>.</span></p>"
+    }
+  ]
+}

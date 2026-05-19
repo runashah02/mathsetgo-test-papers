@@ -1,0 +1,257 @@
+{
+  "paperTitle": "Olympiad 6",
+  "contestCode": "division-e",
+  "paperYear": 1980,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Maximize (X+Y)/(X-Y) given X and Y from first 50 counting numbers",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 3,
+      "isQuestionCopyrighted": true,
+      "tags": ["fractions", "optimization", "number-sense"],
+      "skillCategoryCode": "TWOQ-OPTIMIZATION",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>X and Y are two different numbers selected from the first fifty counting numbers from 1 to 50 inclusive.</span></p><p><span class='audio-enabled'>What is the largest value that <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"(X+Y)/(X-Y)\"><mstyle displaystyle=\"true\"><mfrac><mrow><mi>X</mi><mo>+</mo><mi>Y</mi></mrow><mrow><mi>X</mi><mo>-</mo><mi>Y</mi></mrow></mfrac></mstyle></math> can have?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["6a01"],
+              "allowedAnswers": [[["99"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>The largest value will occur when the denominator is as small as possible and the numerator is as large as possible.</span></p><p><span class='audio-enabled'>This occurs when X is 50 and Y is 49.</span></p><p><span class='audio-enabled'>The largest value is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"(50+49)/(50-49)\"><mstyle displaystyle=\"true\"><mfrac><mrow><mn>50</mn><mo>+</mo><mn>49</mn></mrow><mrow><mn>50</mn><mo>-</mo><mn>49</mn></mrow></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"99/1\"><mstyle displaystyle=\"true\"><mfrac><mn>99</mn><mn>1</mn></mfrac></mstyle></math> = <span class='em-answer'>99</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Total chimes a clock strikes in 12-hour period",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "tags": ["arithmetic", "sequences", "sum"],
+      "skillCategoryCode": "CLOCK-CHIME-TOTAL",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A chime clock strikes 1 chime at one o'clock, 2 chimes at two o'clock, 3 chimes at three o'clock, and so forth. What is the total number of chimes the clock will strike in a twelve-hour period?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["6b01"],
+              "allowedAnswers": [[["78"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>T, the total number of chimes, equals 1 + 2 + 3 + 4 + ⋯ + 10 + 11 + 12.</span></p><p><span class='audio-enabled'>Write the series twice — the second time in reverse order — and add term by term:</span></p><p><span class='audio-enabled'>T = 1 + 2 + 3 + 4 + ⋯ + 10 + 11 + 12</span></p><p><span class='audio-enabled'>T = 12 + 11 + 10 + 9 + ⋯ + 3 + 2 + 1</span></p><p><span class='audio-enabled'>2T = 13 + 13 + 13 + 13 + ⋯ + 13 + 13 + 13</span></p><p><span class='audio-enabled'>Each pair sums to 13. There are 12 pairs, so 2T = 12 × 13 = 156. Therefore T = <span class='em-answer'>78</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Average of six weights after adding a new weight to a set of five",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "isQuestionCopyrighted": true,
+      "tags": ["averages", "mean", "word-problem"],
+      "skillCategoryCode": "TWOQ-WEIGHTED-AVG",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The average of five weights is 13 grams. This set of five weights is then increased by another weight of 7 grams. What is the average of the six weights?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["6c01"],
+              "allowedAnswers": [[["12"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>The average of the five weights is 13 gm, so the total weight of the five weights is 5 × 13 = 65 gm.</span></p><p><span class='audio-enabled'>The sixth weight increases the total to 65 + 7 = 72 gm.</span></p><p><span class='audio-enabled'>The average of the six weights is 72 ÷ 6 = <span class='em-answer'>12</span> gm.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Select 21 coins (pennies, nickels, dimes) totaling $1.00 using at least one of each",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "isQuestionCopyrighted": true,
+      "tags": ["coin-problems", "systems-of-equations", "logic"],
+      "skillCategoryCode": "TWOQ-DIOPHANTINE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>From a pile of 100 pennies(P), 100 nickels(N), and 100 dimes(D), select 21 coins which have a total value of exactly $1.00. In your selection you must also use at least one coin of each type. How many coins of each of the three types(P,N,D) should be selected?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Pennies (P):</span> <div class='question-grid'><span>P = </span><input/></div></p><p><span class='audio-enabled'>Nickels (N):</span> <div class='question-grid'><span>N = </span><input/></div></p><p><span class='audio-enabled'>Dimes (D):</span> <div class='question-grid'><span>D = </span><input/></div></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["6d01"],
+              "allowedAnswers": [[["5", "10"]]]
+            },
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["6d02"],
+              "allowedAnswers": [[["13", "4"]]]
+            },
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["6d03"],
+              "allowedAnswers": [[["3", "7"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Since pennies must be used in the selection, the number of pennies must be a multiple of 5.</span></p><p><span class='audio-enabled'><b>Case 1:</b> Suppose 5 pennies are selected. The remaining 16 coins must have a value of 95¢. If the 16 coins are nickels, their total value is 80¢, which is 15¢ short of the desired 95¢. Exchange 3 of the 16 nickels for 3 dimes to add 15¢. Then we will have 13 nickels and 3 dimes which have a total value of 95¢. Therefore <span class='em-answer'>5 pennies, 13 nickels, and 3 dimes</span> is one possible answer.</span></p><p><span class='audio-enabled'><b>Case 2:</b> Suppose 10 pennies are selected. The remaining 11 coins must have a value of 90¢. Exchange 7 nickels for 7 dimes, giving 4 nickels and 7 dimes. This produces another possible answer: <span class='em-answer'>10 pennies, 4 nickels, and 7 dimes</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Venn diagram: students taking neither French nor Spanish",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "tags": ["sets", "venn-diagram", "logic"],
+      "skillCategoryCode": "LOGIC-VENN-COUNT",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In a group of 30 high school students, 8 take French, 12 take Spanish and 3 take both languages. How many students of the group take neither French nor Spanish?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["6e01"],
+              "allowedAnswers": [[["13"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Using a Venn diagram: place 3 students in the overlap region (taking both French and Spanish).</span></p><p><span class='audio-enabled'>Region A (French only) = 8 − 3 = 5 students.</span></p><p><span class='audio-enabled'>Region C (Spanish only) = 12 − 3 = 9 students.</span></p><p><span class='audio-enabled'>The total number of students in regions A, B, and C is 5 + 3 + 9 = 17.</span></p><p><span class='audio-enabled'>Therefore, students taking neither language = 30 − 17 = <span class='em-answer'>13</span>.</span></p>"
+    }
+  ]
+}

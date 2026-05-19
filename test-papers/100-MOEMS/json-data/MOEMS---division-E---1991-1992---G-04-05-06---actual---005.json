@@ -1,0 +1,164 @@
+{
+  "paperTitle": "Olympiad 65",
+  "contestCode": "division-e",
+  "paperYear": 1991,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": { "points": 1, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find number multiplied by itself that equals product of 32 and 162",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["perfect-squares", "prime-factorization", "arithmetic"],
+      "skillCategoryCode": "DIVMOD-PERFECT-SQUARE-FACTORS",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>What number multiplied by itself is equal to the product of 32 and 162?</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Ta01"], "allowedAnswers": [[["72"]]] }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>Method 1:</strong> Rearrange the product of factors: 32&times;162 = 32&times;2&times;81 = 64&times;81 = 8&times;8&times;9&times;9 = (8&times;9)&times;(8&times;9) = 72&times;72. The number <span class='em-answer'>72</span> when multiplied by itself is equal to 32&times;162.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 2, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find area of square ABCD inscribed in circle with diameter 10 units",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["geometry", "area", "inscribed-square"],
+      "skillCategoryCode": "COMPAREA-SHADED",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Square ABCD has all four of its vertices on a circle with diameter 10 units in length. Segments AC and BD are diameters. How many square units of area does square ABCD have?</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---1991-1992---G-04-05-06---actual---005-Q02-001.svg' style='width:130px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Tb01"], "allowedAnswers": [[["50"]]],  "answerUnit": "sq units" }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>Method 1:</strong> Find the area of one triangle. The four triangular regions I, II, III, IV are congruent and have equal areas. Area of &Delta;I = (5&times;5)/2 = 25/2. Then the area of square ABCD is 4 &times; 25/2 = <span class='em-answer'>50 square units</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 3, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find digit A in addition AA + AA = CAB",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["cryptarithm", "addition", "digit-substitution"],
+      "skillCategoryCode": "CRYPT-ALPHA-ADD-3-PLUS-DIGIT",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In the addition example at the right, different letters represent different digits. What digit does A represent?</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---1991-1992---G-04-05-06---actual---005-Q03-001.svg' style='width:100px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Tc01"], "allowedAnswers": [[["9"]]] }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>Method 1:</strong> A has to be 5 or more. Otherwise the sum will not be a three-digit number. In the second column, A + A + 1 ends in A. Then A is odd, so A = 5, 7, or 9. The only value that checks is 9. Therefore <span class='em-answer'>A = 9</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 4, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Express extended fraction 1/(1+1/(2+1/3)) as simple fraction",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["continued-fraction", "fractions", "arithmetic"],
+      "skillCategoryCode": "CHAIN-EVALUATE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The fraction F at the right is an extended fraction. What simple fraction in lowest terms is equal to F?</span></p><p><math xmlns='http://www.w3.org/1998/Math/MathML' alttext='F = 1/(1+1/(2+1/3))'><mstyle displaystyle='true'><mi>F</mi><mo>=</mo><mfrac><mn>1</mn><mrow><mn>1</mn><mo>+</mo><mfrac><mn>1</mn><mrow><mn>2</mn><mo>+</mo><mfrac><mn>1</mn><mn>3</mn></mfrac></mrow></mfrac></mrow></mfrac></mstyle></math></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Td01"], "allowedAnswers": [[["7/10"]]] }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Work from the bottom up: <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mn>2</mn><mo>+</mo><mfrac><mn>1</mn><mn>3</mn></mfrac><mo>=</mo><mfrac><mn>7</mn><mn>3</mn></mfrac></mstyle></math>, so <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mn>1</mn><mfrac><mn>7</mn><mn>3</mn></mfrac></mfrac><mo>=</mo><mfrac><mn>3</mn><mn>7</mn></mfrac></mstyle></math>. Then <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mn>1</mn><mo>+</mo><mfrac><mn>3</mn><mn>7</mn></mfrac><mo>=</mo><mfrac><mn>10</mn><mn>7</mn></mfrac></mstyle></math>, so F = <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mn>1</mn><mfrac><mn>10</mn><mn>7</mn></mfrac></mfrac><mo>=</mo></mstyle></math> <span class='em-answer'><math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mn>7</mn><mn>10</mn></mfrac></mstyle></math></span>.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 5, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find difference between sum of first 25 multiples of 4 and sum of first 25 multiples of 3",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["arithmetic-series", "Gauss-sum", "distributive-property"],
+      "skillCategoryCode": "GAUSS-PAIRING-METHOD",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The sum of the first 25 multiples of 4 is: 4 + 8 + 12 + &hellip; + 100. The sum of the first 25 multiples of 3 is: 3 + 6 + 9 + &hellip; + 75. What number is equal to the difference of the two sums?</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Te01"], "allowedAnswers": [[["325"]]] }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Look for a pattern when corresponding terms of both sets of multiples are subtracted. A &minus; B = (4&minus;3) + (8&minus;6) + (12&minus;9) + &hellip; + (100&minus;75) = 1 + 2 + 3 + &hellip; + 25.</span></p><p><span class='audio-enabled'>The average of A &minus; B is the 13th addend, which is the middle number 13. Then A &minus; B = 13 &times; 25 = <span class='em-answer'>325</span>.</span></p>"
+    }
+  ]
+}

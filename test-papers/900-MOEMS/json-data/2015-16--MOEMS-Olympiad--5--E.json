@@ -1,0 +1,305 @@
+{
+  "paperTitle": "Olympiad 5 (Div E), March 8, 2016",
+  "contestCode": "division-e",
+  "paperYear": 2016,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find N where product of four numbers equals 40×N",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 3,
+      "tags": [
+        "multiplication",
+        "algebra",
+        "inverse-operations",
+        "equation"
+      ],
+      "skillCategoryCode": "IQ-DIVISION",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>What is the value of <em>N</em> that makes the following statement true?</span></p><p><span class='audio-enabled'>4 &times; 6 &times; 8 &times; 10 = 40 &times; <em>N</em></span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "5a01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "48"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Apply inverse operations.</em></span></p><p><span class='audio-enabled'>To undo the multiplication of N by 40, divide by 40. Remember to divide each side of the equation. </span></p><p><span class='audio-enabled'><math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"(4 &times; 6 &times; 8 &times; 10)/40\">\n<mstyle displaystyle=\"true\">\n<mfrac>\n<mn>(4 &times; 6 &times; 8 &times; 10)</mn>\n<mn>40</mn>\n</mfrac>\n</mstyle>\n</math>= 6 &times; 8 = 48 = <em>N</em>. Therefore <strong><em>N</em> = 48</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Use mental math.</em></span></p><p><span class='audio-enabled'>Since 4 &times; 10 = 40 and 6 &times; 8 = 48, so <strong><em>N</em> = 48</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Election with 20 votes – least number of votes Samantha could have to win",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "tags": [
+        "optimization",
+        "minimum-votes",
+        "worst-case",
+        "word-problem"
+      ],
+      "skillCategoryCode": "EXCESS-DIFF",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Three students are in an election. Twenty votes are cast. Samantha has more votes than anyone else. What is the <strong>least</strong> number of votes she could have?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "5b01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "8"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Begin with a close vote total and adjust Samantha&rsquo;s upward.</em></span></p><p><span class='audio-enabled'>Since a total of 20 votes were cast among 3 candidates, begin by assigning Samantha 6 votes [6 is close to 20 divided by 3]. Since Samantha won, each of the other candidates must have received at most 5 votes, but 6 + 5 + 5 only sums to 16. Next try 7 votes for Samantha. If Samantha had 7, each of the other two candidates could have received at most 6 votes each. Since 7 + 6 + 6 sums to only 19, we need to try 8 votes for Samantha. If Samantha had 8 votes, each of the other two candidates could have received 6 and 8 + 6 + 6 = the required 20 votes. Therefore, Samantha had at least <strong>8 votes</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Begin with the greatest possible vote total for Samantha and work down.</em></span></p><p><span class='audio-enabled'>Assume each candidate had at least one vote. Then a possible outcome would be 18 + 1 + 1 = 20. Continue decreasing the number of votes for Samantha, then distribute the remaining votes between the other two candidates. Here are some possible outcomes: 17 + 1 + 2 = 20, 16 + 2 + 2 = 20, 13 + 2 + 5 = 20, &hellip;, 8 + 6 + 6 = 20. Notice that if Samantha has 7 votes then one of the other candidates must have at least 7 votes and that violates one of the conditions in the problem. Samantha had at least <strong>8 votes</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Funny Book pages – count actual pages numbered 1 through 20 but not 21",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": [
+        "triangular-numbers",
+        "Gauss-sum",
+        "counting",
+        "pattern"
+      ],
+      "skillCategoryCode": "GAUSS-WP",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The <em>Funny Book</em> has its pages numbered in the following way: 1, 2, 2, 3, 3, 3, 4, 4, 4, 4, 5, &hellip;. That is, there is one 1, two 2s, three 3s, four 4s, five 5s, and so on. How many actual pages (including front and back) will the <em>Funny Book</em> have if it contains all possible pages that are numbered &ldquo;1&rdquo; through &ldquo;20&rdquo; but not any that are numbered &ldquo;21&rdquo;?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "5c01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "210"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Pair the numbers that have the same sum.</em></span></p><img src='/assets/MOEMS/O5-15-16-Q3-EXPLANATION.svg' style='width:200px; height: auto;' class='mb-2' /><p><span class='audio-enabled'>There are ten pairs which sum to 21 and 10 &times; 21 = <strong>210</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Use Gauss&rsquo;s formula to sum the numbers.</em></span></p><p><span class='audio-enabled'>Gauss&rsquo;s formula states that 1 + 2 + 3 + &hellip; + n = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"n(n + 1) / 2\">\n<mstyle displaystyle=\"true\">\n<mfrac>\n<mn>n(n + 1)</mn>\n<mn>2</mn>\n</mfrac>\n</mstyle>\n</math>. </span></p><img src='/assets/MOEMS/O5-15-16-Q3-EXPLANATION-2.svg' style='width:200px; height: auto;' class='mb-2' /><p><span class='audio-enabled'>Since n = 20, the sum of the twenty numbers is 20(20 + 1) / 2 = <strong>210</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Least perimeter of 8-sided shape from two overlapping 6×10 rectangles",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": [
+        "perimeter",
+        "overlap",
+        "rectangles",
+        "optimization"
+      ],
+      "skillCategoryCode": "COMPPPERRIM-OVERLAP",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Two rectangles, each 6 cm &times; 10 cm, overlap to form the 8-sided shape in the diagram. The overlap is a rectangle with counting numbers for its length and width. What is the <strong>least</strong> perimeter, in centimeters, that the 8-sided shape can have?</span></p><img src='/assets/MOEMS/O5-15-16-Q4.svg' style='width:200px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "5d01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "36"
+                  ]
+                ]
+              ],
+              "answerUnit": "cm"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Minimize the perimeter by creating the greatest overlap.</em></span></p><p><span class='audio-enabled'>From the diagram, let each of the four unlabeled solid line lengths equal 1 cm. The total perimeter is then equal to 6 + 10 + 1 + 1 + 6 + 10 + 1 + 1 = <strong>36 cm</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Subtract the overlap to find the least perimeter for the octagon.</em></span></p><p><span class='audio-enabled'>Find the perimeter for each rectangle 6 + 10 + 6 + 10 = 32 and then add the two results: 32 + 32 = 64. In order to obtain the least perimeter, the sides of the overlapping rectangle must be as great as possible. Let the length be 9 and the width be 5. The perimeter of the overlap is 2 &times; 9 + 2 &times; 5 = 28. Subtract this from the total perimeter of the two rectangles to get 64 &minus; 28 = <strong>36 cm</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Box pattern – center equals product of sum of top pair and sum of bottom pair",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 7,
+      "tags": [
+        "pattern",
+        "arithmetic-rule",
+        "product",
+        "logical-reasoning"
+      ],
+      "skillCategoryCode": "PATTERN-3-RELATED",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The number in the center of each box is the result of operations that use the four numbers in the corners of the same box. Each of the four corner numbers in a box must be used exactly once. The same set of operations is used for each box. What number should replace the <em>N</em>?</span></p><table style='border: 1px solid black;display:inline-table;padding:4px;border-radius:6px;margin-right:6px;margin-top: 4px;'><tr><td style='background:white;padding:6px 10px;font-weight:bold;font-size:13px;'>2</td><td style='background:white;padding:6px 10px;'></td><td style='background:white;padding:6px 10px;font-weight:bold;font-size:13px;'>1</td></tr><tr><td style='background:white;padding:6px 10px;'></td><td style='background:white;padding:6px 14px;font-weight:bold;font-size:15px;text-align:center;'>24</td><td style='background:white;padding:6px 10px;'></td></tr><tr><td style='background:white;padding:6px 10px;font-weight:bold;font-size:13px;'>4</td><td style='background:white;padding:6px 10px;'></td><td style='background:white;padding:6px 10px;font-weight:bold;font-size:13px;'>4</td></tr></table><table style='border: 1px solid black;display:inline-table;padding:4px;border-radius:6px;margin-right:6px;margin-top: 4px;'><tr><td style='background:white;padding:6px 10px;font-weight:bold;font-size:13px;'>3</td><td style='background:white;padding:6px 10px;'></td><td style='background:white;padding:6px 10px;font-weight:bold;font-size:13px;'>2</td></tr><tr><td style='background:white;padding:6px 10px;'></td><td style='background:white;padding:6px 14px;font-weight:bold;font-size:15px;text-align:center;'>50</td><td style='background:white;padding:6px 10px;'></td></tr><tr><td style='background:white;padding:6px 10px;font-weight:bold;font-size:13px;'>6</td><td style='background:white;padding:6px 10px;'></td><td style='background:white;padding:6px 10px;font-weight:bold;font-size:13px;'>4</td></tr></table><table style='border: 1px solid black;display:inline-table;padding:4px;border-radius:6px;margin-right:6px;margin-top: 4px;'><tr><td style='background:white;padding:6px 10px;font-weight:bold;font-size:13px;'>4</td><td style='background:white;padding:6px 10px;'></td><td style='background:white;padding:6px 10px;font-weight:bold;font-size:13px;'>5</td></tr><tr><td style='background:white;padding:6px 10px;'></td><td style='background:white;padding:6px 14px;font-weight:bold;font-size:15px;text-align:center;'>9</td><td style='background:white;padding:6px 10px;'></td></tr><tr><td style='background:white;padding:6px 10px;font-weight:bold;font-size:13px;'>1</td><td style='background:white;padding:6px 10px;'></td><td style='background:white;padding:6px 10px;font-weight:bold;font-size:13px;'>0</td></tr></table><table style='border: 1px solid black;display:inline-table;padding:4px;border-radius:6px;margin-top: 4px;;'><tr><td style='background:white;padding:6px 10px;font-weight:bold;font-size:13px;'>6</td><td style='background:white;padding:6px 10px;'></td><td style='background:white;padding:6px 10px;font-weight:bold;font-size:13px;'>2</td></tr><tr><td style='background:white;padding:6px 10px;'></td><td style='background:white;padding:6px 14px;font-weight:bold;font-size:15px;text-align:center;'>N</td><td style='background:white;padding:6px 10px;'></td></tr><tr><td style='background:white;padding:6px 10px;font-weight:bold;font-size:13px;'>3</td><td style='background:white;padding:6px 10px;'></td><td style='background:white;padding:6px 10px;font-weight:bold;font-size:13px;'>1</td></tr></table>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "5e01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "32"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Use trial and success with observation to find the relationship that connects the four corner numbers with the center number.</em></span></p><p><span class='audio-enabled'>In the leftmost box, the sum of the two top numbers multiplied by the sum of the two bottom numbers results in the middle number. That is (1 + 2) &times; (4 + 4) = 24. Verify that this works in the middle two boxes: (3 + 2) &times; (6 + 4) = 50 and (4 + 5) &times; (1 + 0) = 9. In the last box, use the same rule: (6 + 2) &times; (3 + 1) = N, so N = 8 &times; 4 = <strong>32</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Consider the greatest number in the boxes.</em></span></p><p><span class='audio-enabled'>Since 50 is the result of arithmetic with much smaller numbers, consider the factors of 50. Some of these are 2, 5, 10, and 25. Notice that 5 = 3 + 2 and 10 = 6 + 4, the four corner numbers in that box. Use this as a start and verify that the same set of operations can be used in the remaining boxes.</span></p>"
+    }
+  ]
+}

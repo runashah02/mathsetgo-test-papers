@@ -1,0 +1,164 @@
+{
+  "paperTitle": "Olympiad 80",
+  "contestCode": "division-e",
+  "paperYear": 1994,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": { "points": 1, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find fewest socks to guarantee 2 of same color from 4-color drawer (12 tan, 9 brown, 11 gray, 8 blue)",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 3,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["pigeonhole", "worst-case", "combinatorics"],
+      "skillCategoryCode": "PIGEON-DRAW-K-MATCH",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>I have a drawer which contains 40 socks in the following numbers and colors: 12 tan, 9 brown, 11 gray, and 8 blue. Suppose I am blindfolded. What is the fewest number of socks I must pick from the drawer to be absolutely certain that I have two socks of the same color among those I have picked?</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Ya01"], "allowedAnswers": [[["5"]]] }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>The first four socks I pick could each have a different color. But the 5th sock I pick must have the same color as one of the first four socks I picked. Therefore <span class='em-answer'>5 socks</span> must be picked so that I can be absolutely certain that I have two socks of the same color among those picked.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 2, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find counting numbers A and B satisfying A/3 + B/4 = 11/12",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["fractions", "algebra", "counting-numbers"],
+      "skillCategoryCode": "CHAIN-BALANCE-SYSTEM",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In the equation at the right, A and B represent counting numbers. What values of A and B will make the equation true? (List the value of A first, and then the value of B.)</span></p><p><math xmlns='http://www.w3.org/1998/Math/MathML' alttext='A/3 + B/4 = 11/12'><mstyle displaystyle='true'><mfrac><mi>A</mi><mn>3</mn></mfrac><mo>+</mo><mfrac><mi>B</mi><mn>4</mn></mfrac><mo>=</mo><mfrac><mn>11</mn><mn>12</mn></mfrac></mstyle></math></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Yb01"], "allowedAnswers": [[["A=2, B=1", "2, 1", "2 and 1"]]] }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Convert to the same denominator: <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mn>4A</mn><mn>12</mn></mfrac><mo>+</mo><mfrac><mn>3B</mn><mn>12</mn></mfrac><mo>=</mo><mfrac><mn>11</mn><mn>12</mn></mfrac></mstyle></math>, so 4A + 3B = 11. If A = 1, B is not a counting number. If A = 2 and B = 1, then the condition 4A + 3B = 8 + 3 = 11 is satisfied. Answer: <span class='em-answer'>A = 2 and B = 1</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 3, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Count different 3-letter code words using letters A, B, and C",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["counting", "permutations", "combinations"],
+      "skillCategoryCode": "COMB-GRID",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Using the letters A and B, the following two-letter code words can be formed: AA, AB, BB, BA. Using the letters A, B, and C, how many different three-letter code words can be formed?</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Yc01"], "allowedAnswers": [[["27"]]] }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>There are 3 choices for the first letter of the code word. Similarly there are 3 choices for each of the 2nd and 3rd letters. Therefore there are 3 &times; 3 &times; 3 = <span class='em-answer'>27</span> three-letter code words.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 4, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find largest remainder when DEF subtracted from ABC (different digits, non-zero leading digits)",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["optimization", "digit-substitution", "subtraction"],
+      "skillCategoryCode": "SYSCOUNT-CASES",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>At the right, different letters represent different digits, ABC and DEF are three-digit numbers, and neither of the lead digits A and D is zero. If DEF is subtracted from ABC, what is the largest remainder that can occur?</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Yd01"], "allowedAnswers": [[["885"]]] }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>The largest result occurs when ABC is as large as possible and DEF is as small as possible. The largest value of ABC is 987 and the smallest value of DEF is 102. The result of subtracting DEF from ABC in this instance is 987 &minus; 102 = <span class='em-answer'>885</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 5, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find area of triangle ABC with vertices on sides of 4×5 rectangle",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["geometry", "area", "triangle"],
+      "skillCategoryCode": "COMPAREA-SUBTRACT",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Triangle ABC has its vertices A, B, and C on the sides of a rectangle 4 units by 5 units as shown. What is the area of triangle ABC in square units?</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---1994-1995---G-04-05-06---actual---005-Q05-001.svg' style='width:130px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Ye01"], "allowedAnswers": [[["9"]]],  "answerUnit": "sq units" }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Let I, II, and III denote the areas of the triangles as shown on the diagram. The area of &Delta;ABC can be obtained by subtracting I + II + III from the area of the rectangle. I = 4 &times; 2/2 = 4. II = 5 &times; 2/2 = 5. III = 1 &times; 4/2 = 2. I + II + III = 4 + 5 + 2 = 11.</span></p><p><span class='audio-enabled'>Area &Delta;ABC = Area of rectangle &minus; (I + II + III) = 4 &times; 5 &minus; 11 = <span class='em-answer'>9 square units</span>.</span></p>"
+    }
+  ]
+}

@@ -1,0 +1,314 @@
+{
+  "paperTitle": "Olympiad 3 (Div M), January, 2005",
+  "contestCode": "division-m",
+  "paperYear": 2005,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Cube with numbers 1–6, opposite faces sum to 7 – find least A+B for two visible faces",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "tags": [
+        "cube",
+        "opposite-faces",
+        "elimination",
+        "number-placement"
+      ],
+      "skillCategoryCode": "VIS3D-DICE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The cube shown has a different whole number from 1 through 6 written on each of its faces. The sum of the numbers on each pair of opposite faces equals 7. Find the least possible value of <em>A</em> + <em>B</em>.</span></p><img src='/assets/MOEMS/O3-4-5-Q1-M.svg' style='width:100px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "3a01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "5"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Use the process of elimination.</em></span></p><p><span class='audio-enabled'>Neither A nor B can be 1 because the 1 is on the (hidden) face opposite the 6. This leaves 2, 3, 4, and 5 as possibilities for A and B. <strong>The least possible value of A + B is 2 + 3, or 5.</strong></span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Curt mistakenly multiplied by 10 instead of dividing – find original number",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "multiply-divide-mistake",
+        "algebra",
+        "inverse-operations",
+        "decimals"
+      ],
+      "skillCategoryCode": "WKBACK-WP-COMPLEX",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Curt mistakenly multiplied a positive number by 10, when he should have divided the original positive number by 10. The answer he found was 33.66 more than the answer he should have found. Find the original positive number.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "3b01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "3.4"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Change Curt&rsquo;s result to the correct result.</em></span></p><p><span class='audio-enabled'>Multiplying Curt&rsquo;s result by 0.1 produces the original number and then multiplying the original number by 0.1 produces the correct result. Equivalently, multiplying Curt&rsquo;s result by .01 produces the correct result, and it has two decimal places. Since their difference is 33.66, the Curt&rsquo;s result is an integer, 34, the correct result is 0.34, and 34 &minus; 0.34 = 33.66. Thus, <strong>the original positive number is 3.4.</strong></span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Use algebra.</em></span></p><p><span class='audio-enabled'>Let N represent the original number. </span></p><p><span class='audio-enabled'>10N &minus; .1N = 33.66. </span></p><p><span class='audio-enabled'>9.9N = 33.66. Divide both sides of the equation by 9.9 to get N = 3.4, the original number. <strong>The original positive number is 3.4.</strong></span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Probability a random integer from 11 to 50 is divisible by 3 or by 5",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": [
+        "probability",
+        "divisibility",
+        "Venn-diagram",
+        "inclusion-exclusion"
+      ],
+      "skillCategoryCode": "SET-CARDINAL-FORMULA-TWO",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A whole number is chosen at random from the integers 11, 12, 13, &hellip;, 49, 50. What is the probability that the number is divisible by 3 or by 5?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "3c01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "9/20"
+                  ],
+                  [
+                    "18/40"
+                  ],
+                  [
+                    "0.45"
+                  ],
+                  [
+                    "45%"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Count the number of multiples of 3, 5, and 15 in the given interval.</em></span></p><p><span class='audio-enabled'>The interval from 1 through 50 contains 16 multiples of three, of which 3 are in the interval from 1 through 10. Then there are 13 multiples of three in the given set. The interval from 1 through 50 contains 10 multiples of five, of which 2 are in the interval from 1 through 10. Then there are 8 multiples of five in the given set.</p><p><span class='audio-enabled'>However, any number which is a multiple of both 3 and 5 is also a multiple of 15. There are 3 multiples of 15 in the given set, each of which has been counted twice. The total number of values divisible by 3 or 5 is then 13 + 8 &minus; 3 = 18. <strong>The probability that a number chosen from the interval is divisible by 3 or 5 is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"18/40\">\n<mstyle displaystyle=\"true\">\n<mfrac>\n<mn>18</mn>\n<mn>40</mn>\n</mfrac>\n</mstyle>\n</math> or <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"9/20\">\n<mstyle displaystyle=\"true\">\n<mfrac>\n<mn>9</mn>\n<mn>20</mn>\n</mfrac>\n</mstyle>\n</math> or .45 or 45%.</strong></span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: List the numbers in a Venn Diagram.</em></span></p><img src='/assets/MOEMS/O3-4-5-Q3-M-EXPLANATION.svg' style='width:200px; height: auto;' class='mb-2' /><p><span class='audio-enabled'>There are 18 different numbers listed. Then the probability is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"18/40\">\n<mstyle displaystyle=\"true\">\n<mfrac>\n<mn>18</mn>\n<mn>40</mn>\n</mfrac>\n</mstyle>\n</math> or <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"9/20\">\n<mstyle displaystyle=\"true\">\n<mfrac>\n<mn>9</mn>\n<mn>20</mn>\n</mfrac>\n</mstyle>\n</math> or .45 or 45%.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Tower of small square atop large square – find perimeter of small square",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": [
+        "perimeter",
+        "composite-figures",
+        "squares",
+        "geometry"
+      ],
+      "skillCategoryCode": "COMPPERIM-COMPOSITE-SMALL",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A &ldquo;tower&rdquo; is formed as shown by placing a small square atop a large square. The perimeter of the tower is 52 cm and the perimeter of the large square is 40 cm. Find the perimeter of the small square, in cm.</span></p><img src='/assets/MOEMS/O3-4-5-Q4-M.svg' style='width:100px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "3d01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "24"
+                  ]
+                ]
+              ],
+              "answerUnit": "cm"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Examine the difference in the perimeters of the tower and the large square.</em></span></p><img src='/assets/MOEMS/O3-4-5-Q4-M-EXPLANATION.svg' style='width:100px; height: auto;' class='mb-2' /><p><span class='audio-enabled'>Since AB = DC, the difference in the two given perimeters, 52 cm &minus; 40 cm = 12 cm, is the sum of AD and BC. However, AD = BC, so AD = 6. Then <strong>the perimeter of the small square is 4 &times; 6 cm = 24 cm.</strong></span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find whole number value of n satisfying 3/80 < 1/n < 4/101",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": [
+        "fractions",
+        "inequalities",
+        "reciprocals",
+        "number-sense"
+      ],
+      "skillCategoryCode": "FRAC-COMPARE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Find the whole number value of <em>n</em>:</span></p><p style='text-align:left;font-size:1.2em;'><math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"3/80\">\n<mstyle displaystyle=\"true\">\n<mfrac>\n<mn>3</mn>\n<mn>80</mn>\n</mfrac>\n</mstyle>\n</math> &lt; <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/n\">\n<mstyle displaystyle=\"true\">\n<mfrac>\n<mn>1</mn>\n<mn>n</mn>\n</mfrac>\n</mstyle>\n</math> &lt; <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"4/101\">\n<mstyle displaystyle=\"true\">\n<mfrac>\n<mn>4</mn>\n<mn>101</mn>\n</mfrac>\n</mstyle>\n</math></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "3e01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "26"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Write the fractions with a common numerator.</em></span></p><p><span class='audio-enabled'>The least common multiple of the numerators is 12. Write each fraction with a numerator of 12: <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"12/320\">\n<mstyle displaystyle=\"true\">\n<mfrac>\n<mn>12</mn>\n<mn>320</mn>\n</mfrac>\n</mstyle>\n</math> &lt; <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"12/12\">\n<mstyle displaystyle=\"true\">\n<mfrac>\n<mn>12</mn>\n<mn>12n</mn>\n</mfrac>\n</mstyle>\n</math> &lt; <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"12/303\">\n<mstyle displaystyle=\"true\">\n<mfrac>\n<mn>12</mn>\n<mn>303</mn>\n</mfrac>\n</mstyle>\n</math>. The only multiple of 12 between 303 and 320 is 312, which is 12 &times; 26. <strong>The whole number value of n is 26.</strong></span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Find the multiplicative inverses.</em></span></p><p><span class='audio-enabled'>If a and b are two positive numbers and a &lt; b, then <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/a\">\n<mstyle displaystyle=\"true\">\n<mfrac>\n<mn>1</mn>\n<mn>a</mn>\n</mfrac>\n</mstyle>\n</math> &gt; <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/b\">\n<mstyle displaystyle=\"true\">\n<mfrac>\n<mn>1</mn>\n<mn>b</mn>\n</mfrac>\n</mstyle>\n</math>. That is, reciprocals of unequal positive numbers are unequal in the opposite order. In this case, since <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"3/80\">\n<mstyle displaystyle=\"true\">\n<mfrac>\n<mn>3</mn>\n<mn>80</mn>\n</mfrac>\n</mstyle>\n</math> &lt; <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/n\">\n<mstyle displaystyle=\"true\">\n<mfrac>\n<mn>1</mn>\n<mn>n</mn>\n</mfrac>\n</mstyle>\n</math> &lt; <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"4/101\">\n<mstyle displaystyle=\"true\">\n<mfrac>\n<mn>4</mn>\n<mn>101</mn>\n</mfrac>\n</mstyle>\n</math>, then <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"80/3\">\n<mstyle displaystyle=\"true\">\n<mfrac>\n<mn>80</mn>\n<mn>3</mn>\n</mfrac>\n</mstyle>\n</math> &gt; n &gt; <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"101/4\">\n<mstyle displaystyle=\"true\">\n<mfrac>\n<mn>101</mn>\n<mn>4</mn>\n</mfrac>\n</mstyle>\n</math>. Since n is a whole number between 26.67 and 25.25, the value of n is <strong>26</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 3:</strong> <em>Strategy: Estimate the given fractions using simpler fractions.</em></span></p><p><span class='audio-enabled'><math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"3/81\">\n<mstyle displaystyle=\"true\">\n<mfrac>\n<mn>3</mn>\n<mn>81</mn>\n</mfrac>\n</mstyle>\n</math>, which equals <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/27\">\n<mstyle displaystyle=\"true\">\n<mfrac>\n<mn>1</mn>\n<mn>27</mn>\n</mfrac>\n</mstyle>\n</math>, is less than <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"3/80\">\n<mstyle displaystyle=\"true\">\n<mfrac>\n<mn>3</mn>\n<mn>80</mn>\n</mfrac>\n</mstyle>\n</math>. And <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"4/101\">\n<mstyle displaystyle=\"true\">\n<mfrac>\n<mn>4</mn>\n<mn>101</mn>\n</mfrac>\n</mstyle>\n</math> is less than <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"4/100\">\n<mstyle displaystyle=\"true\">\n<mfrac>\n<mn>4</mn>\n<mn>100</mn>\n</mfrac>\n</mstyle>\n</math>, which equals <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/25\">\n<mstyle displaystyle=\"true\">\n<mfrac>\n<mn>1</mn>\n<mn>25</mn>\n</mfrac>\n</mstyle>\n</math>. Thus, <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/n\">\n<mstyle displaystyle=\"true\">\n<mfrac>\n<mn>1</mn>\n<mn>n</mn>\n</mfrac>\n</mstyle>\n</math> is between <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/25\">\n<mstyle displaystyle=\"true\">\n<mfrac>\n<mn>1</mn>\n<mn>25</mn>\n</mfrac>\n</mstyle>\n</math> and <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/27\">\n<mstyle displaystyle=\"true\">\n<mfrac>\n<mn>1</mn>\n<mn>27</mn>\n</mfrac>\n</mstyle>\n</math>, and the value of n is <strong>26</strong>.</span></p>"
+    }
+  ]
+}

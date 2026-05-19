@@ -1,0 +1,306 @@
+{
+  "paperTitle": "SET 11 OLYMPIAD 4",
+  "contestCode": "division-m",
+  "paperYear": 1998,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Siblings logic problem - find how many more brothers than sisters Sari has",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "logic",
+        "algebra",
+        "siblings",
+        "word-problem"
+      ],
+      "skillCategoryCode": "LOGIC-DEDUCTION",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Jakob has 3 more brothers than sisters. How many more brothers than sisters does his sister Sari have?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "4a01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "5"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Consider the total number of brothers.</em></span></p><p><span class='audio-enabled'>The total number of brothers is: Jakob + 3 + number of sisters. Then the family has four more brothers than sisters. Sari has 1 less sister than the total number of sisters, because Sari was already counted as one sister. Therefore, <strong>Sari has 4 + 1 = 5 more brothers than sisters</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Assume Jakob has various numbers of sisters, then find a pattern.</em></span></p><p><span class='audio-enabled'>Suppose Jakob has 2, 3, 4, or 5 sisters. Then he has 5, 6, 7, or 8 brothers. Sari therefore has 1, 2, 3, or 4 sisters and 6, 7, 8, or 9 brothers. In all cases, Sari has 5 more brothers than sisters. It seems reasonable that this last statement would be true regardless of the number of sisters assigned to Jakob.</span></p><p><span class='audio-enabled'><strong>METHOD 3:</strong> <em>Strategy: Use algebra.</em></span></p><p><span class='audio-enabled'>Let M = number of brothers and let F = number of sisters. There are 4 + F males, and Sari has F − 1 sisters. We subtract 4 + F − (F − 1) = 5. <strong>Sari has 5 more brothers than sisters</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Working backwards problem - find initial amount of money",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "algebra",
+        "working-backwards",
+        "money",
+        "word-problem"
+      ],
+      "skillCategoryCode": "CHAIN-REVERSE-WORK",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Ryan made a deal with Noelle so that he could borrow her calculator. Each time Ryan borrowed Noelle's calculator, Noelle would first triple Ryan's money, and then Ryan would give Noelle twenty-seven cents. Ryan was broke after borrowing Noelle's calculator three times. How many cents did Ryan have at the start?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "4b01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "13"
+                  ]
+                ]
+              ],
+              "answerUnit": "cents"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Work backwards.</em></span></p><p><span class='audio-enabled'>Each time Ryan borrows Noelle's calculator, Noelle triples his money and then takes back 27 cents. In a \"backwards\" approach, we must \"undo\" this process. To find the number of cents Ryan had at the start of each borrowing, we must first <strong>add back</strong> the 27 cents and then <strong>divide</strong> this amount by 3. He had 0 cents after the third borrow, so:</span></p><p><span class='audio-enabled'>Ryan had (0 + 27) ÷ 3 = 9 cents after the second borrow.</span></p><p><span class='audio-enabled'>Ryan had (9 + 27) ÷ 3 = 12 cents after the first borrow, and therefore</span></p><p><span class='audio-enabled'>Ryan had (12 + 27) ÷ 3 = 13 cents originally. <strong>Ryan started with 13 cents</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Work forwards using algebra.</em></span></p><p><span class='audio-enabled'>Suppose Ryan had N cents originally. He borrows the calculator for the first time, leaving 3N − 27 cents. The second borrowing leaves 3(3N − 27) − 27 = 9N − 108 cents. Finally, the third borrowing leaves 3(9N − 108) − 27 = 27N − 351 cents. Then 27N − 351 = 0 because he is now broke. Solving 27N − 351 = 0 yields N = 13. <strong>He started with 13 cents</strong>.</span></p><p><span class='audio-enabled'><em>FOLLOW-UP: Solve 5{4[3(2x − 3) − 4] − 5} − 6 = 69. [3]</em></span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Venn diagram problem - students playing chess but not tennis",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "tags": [
+        "Venn-diagram",
+        "sets",
+        "counting",
+        "word-problem"
+      ],
+      "skillCategoryCode": "SET-WORD-VENN",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>There are 25 students on the Geoville Math Team. 11 play chess, 15 play tennis, while 3 play neither chess nor tennis. How many students play chess, but not tennis?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "4c01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "7"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Use reasoning.</em></span></p><p><span class='audio-enabled'>22 students play either chess or tennis, since 3 play neither. Because 11 + 15 = 26, then 4 students were counted twice. This could only happen if these 4 students play both chess and tennis. Thus, 4 of the 11 students who play chess also play tennis. Therefore, 11 − 4 = <strong>7 students play chess, but not tennis</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Draw a Venn diagram.</em></span></p><p><span class='audio-enabled'>Same reasoning as above, but with \"pictures.\"</span></p><p><span class='audio-enabled'>Seven students play chess, but not tennis.</span></p><img src='/assets/MOEMS/division-m/MOEMS---division-M---1998-1999---G-06-07-08---actual---004-Q03-001.svg' style='width:200px; height: auto;' class='mb-2' />"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Number theory - count whole numbers with exactly three factors",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "factors",
+        "perfect-squares",
+        "prime-numbers",
+        "number-theory"
+      ],
+      "skillCategoryCode": "MF-FACTORS-MEANING",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>How many whole numbers between 1 and 150 have <em>exactly</em> three different factors? (<em>Note: For example, 10 has 4 factors: 1, 2, 5, and 10.</em>)</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "4d01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "5"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Consider the type of number that has an odd number of factors.</em></span></p><p><span class='audio-enabled'>The three factors are: the number itself (call it N), the number 1, and some third number X. Factors usually exist in pairs of different numbers: for example, the factor pairs of 12 are 1 and 12, 2 and 6, 3 and 4. A number can only have an odd number of factors if it is a perfect square: for example, the factors of 16 are 1 and 16, 2 and 8, 4 and 4 (which only counts once). Thus, N is a perfect square integer less than or equal to 150 and X is its square root.</span></p><p><span class='audio-enabled'>Further, since there is no fourth factor, the only factors of X are 1 and X. Therefore, X is prime and less than 13. This yields the list: 2² = 4, 3² = 9, 5² = 25, 7² = 49, and 11² = 121. <strong>There are 5 whole numbers less than 150 with exactly three factors</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Investigate factors of some test numbers. Look for a pattern.</em></span></p><p><span class='audio-enabled'>Consider the number of factors of the first several integers. The number 1 has one factor. The numbers 2 and 3 each have two factors. The number 4 has 3 factors, and is one solution. 5 and 7 each have two factors, and 6 and 8 each have four factors. However, 9 has three factors and is another solution.</span></p><p><span class='audio-enabled'>Apparently, it is perfect squares that have three factors. Test each remaining square less than 150 for the number of factors. Only 25, 49 and 121 are solutions. While this method gives us the five solutions, it does not guarantee that these are the only solutions.</span></p><p><span class='audio-enabled'><em>FOLLOW-UP: How many whole numbers less than 25 have exactly four factors? [7]</em></span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Circle rolling around square - find distance traveled by center",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": [
+        "geometry",
+        "circles",
+        "perimeter",
+        "pi"
+      ],
+      "skillCategoryCode": "GEOM-CIRCUMFERENCE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A circle rolls once, without slipping, along the outside of a square with sides of length 4 inches, and returns to its starting point at A. The radius of the circle is 1 inch. To the nearest hundredth of an inch, how far does the center of the circle travel? (Use 3.14 for π)</span></p><img src='/assets/MOEMS/division-m/MOEMS---division-M---1998-1999---G-06-07-08---actual---004-Q05-001.svg' style='width:100px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "4e01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "22.28"
+                  ]
+                ]
+              ],
+              "answerUnit": "inches"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Sketch the path of the center of the rolling circle, then break it down into its parts.</em></span></p><p><span class='audio-enabled'>The path is composed of 4 straight line segments plus 4 rounded \"corners\".</span></p><p><span class='audio-enabled'>Each straight line segment has length 4. Hence 4 × 4 = 16. The corners of the path are composed of 4 quarter-circle arcs, each of radius 1, with a total length of 4 × <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/4\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>4</mn></mfrac></mstyle></math> × 2π(1) = 2π. Since π = 3.14, the total path length is 16 + 2π = 16 + 2 × 3.14 = 22.28 inches. <strong>The center of the circle travels 22.28 inches</strong>.</span></p><img src='/assets/MOEMS/division-m/MOEMS---division-M---1998-1999---G-06-07-08---actual---004-Q05-002.svg' style='width:150px; height: auto;' class='mb-2' />"
+    }
+  ]
+}

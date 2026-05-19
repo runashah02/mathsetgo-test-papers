@@ -1,0 +1,305 @@
+{
+  "paperTitle": "Olympiad 4 (Div M), February, 2004",
+  "contestCode": "division-m",
+  "paperYear": 2004,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Two 2-digit numbers HA and AH, HA − AH = 18 – find H − A",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 3,
+      "tags": [
+        "digit-reversal",
+        "two-digit-numbers",
+        "algebra",
+        "digits"
+      ],
+      "skillCategoryCode": "DIGNUM-REVERSE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'><em>HA</em> and <em>AH</em> represent two 2-digit numbers. If <em>HA</em> &minus; <em>AH</em> = 18, what is the value of the expression <em>H</em> &minus; <em>A</em>?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "4a01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "2"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Build a table starting with the simplest numbers.</em></span></p><div class='scroller-h'><table class='tbl-blue-grid' style='text-align:center;'><tr><td><strong>Suppose:</strong></td><td><strong>HA &minus; AH</strong></td><td><strong>Difference</strong></td><td><strong>H &minus; A</strong></td></tr><tr><td>H = 2, A = 1</td><td>21 &minus; 12</td><td>9</td><td>1</td></tr><tr><td><strong>H = 3, A = 1</strong></td><td><strong>31 &minus; 13</strong></td><td><strong>18</strong></td><td><strong>2</strong></td></tr><tr><td>H = 4, A = 1</td><td>41 &minus; 14</td><td>27</td><td>3</td></tr><tr><td>H = 3, A = 2</td><td>32 &minus; 23</td><td>9</td><td>1</td></tr><tr><td><strong>H = 4, A = 2</strong></td><td><strong>42 &minus; 24</strong></td><td><strong>18</strong></td><td><strong>2</strong></td></tr><tr><td>H = 5, A = 2</td><td>52 &minus; 25</td><td>27</td><td>3</td></tr></table></div><p><span class='audio-enabled'>The last two columns indicate that <em>HA</em> &minus; <em>AH</em> is 9 times as large as <em>H</em> &minus; <em>A</em>. Since <em>HA</em> &minus; <em>AH</em> = 18, <strong>the value of <em>H</em> &minus; <em>A</em> is 2.</strong></span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Use algebra.</em></span></p><p><span class='audio-enabled'>A two-digit number can be represented by the sum of the ones digit and 10 times the tens digit. Therefore, the numbers <em>HA</em> and <em>AH</em> can be represented by 10<em>H</em> + <em>A</em> and 10<em>A</em> + <em>H</em>, respectively. Their difference is (10<em>H</em> + <em>A</em>) &minus; (10<em>A</em> + <em>H</em>). This simplifies to 9<em>H</em> &minus; 9<em>A</em> or 9(<em>H</em> &minus; <em>A</em>). Thus, the difference between any two-digit number and its reversal is always a multiple of 9. In this case, since 9(<em>H</em> &minus; <em>A</em>) = 18, then <em>H</em> &minus; <em>A</em> = 2.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Six darts each score 2, 5, or 8 – which of the given total scores is possible",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": [
+        "darts",
+        "possible-scores",
+        "multiples",
+        "modular-arithmetic"
+      ],
+      "skillCategoryCode": "SYSCOUNT-CONSTRAINT",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Six darts land on a dartboard. Each dart scores 2 or 5 or 8 points. Which of the following total scores is possible?</span></p><p style='text-align:center;'><span class='audio-enabled'><strong>11, &nbsp; 16, &nbsp; 25, &nbsp; 36, &nbsp; 44, &nbsp; 51</strong></span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "4b01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "36"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Start with an extreme case.</em></span></p><p><span class='audio-enabled'>If each dart scores 2 points, the minimum total score is 12. If each dart scores 8 points, the maximum total score is 48. Every 2 that is replaced by 5 or 8 increases the total score by 3 or 6 points. Therefore, the total score is any multiple of 3 between 12 and 48, inclusive. <strong>Of the given scores only 36 is possible.</strong> (It can be achieved, among other ways, by four 8s and two 2s.)</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Counting numbers written in four columns A, B, C, D – which column contains 100",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "columns",
+        "patterns",
+        "modular-arithmetic",
+        "counting-numbers"
+      ],
+      "skillCategoryCode": "IQ-REPEAT-PATTERN",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Ashley writes the counting numbers in four columns A, B, C, and D, as shown. If she continues in the same manner, the number 100 will appear in the column headed by which letter?</span></p><div class='scroller-h'><table class='tbl-blue-grid' style='text-align:center;'><tr><td><strong>A</strong></td><td><strong>B</strong></td><td><strong>C</strong></td><td><strong>D</strong></td></tr><tr><td>1</td><td>2</td><td>3</td><td>4</td></tr><tr><td>8</td><td>7</td><td>6</td><td>5</td></tr><tr><td>9</td><td>10</td><td>11</td><td>12</td></tr><tr><td>16</td><td>15</td><td>14</td><td>13</td></tr><tr><td colspan='4'><em>and so on &hellip;</em></td></tr></table></div>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "4c01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "D"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Find a pattern.</em></span></p><p><span class='audio-enabled'>The multiples of 4 occur in either column A or D. However, the multiples of 4 in column A are also multiples of 8. Since 100 is a multiple of 4, but not of 8, <strong>100 will appear in column D.</strong></span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Unfold the columns so that they appear as shown.</em></span></p><div class='scroller-h'><div style='display:flex;gap:20px'><table class='number-tbl'><tr><td>A1</td><td>B1</td><td>C1</td><td>D1</td></tr><tr><td>1</td><td>2</td><td>3</td><td>4</td></tr><tr><td>9</td><td>10</td><td>11</td><td>12</td></tr><tr><td>⋮</td><td>⋮</td><td>⋮</td><td>⋮</td></tr></table><table class='number-tbl'><tr><td>D2</td><td>C2</td><td>B2</td><td>A2</td></tr><tr><td>5</td><td>6</td><td>7</td><td>8</td></tr><tr><td>13</td><td>14</td><td>15</td><td>16</td></tr><tr><td>⋮</td><td>⋮</td><td>⋮</td><td>⋮</td></tr></table></div></div><p><span class='audio-enabled'>Split the table, odd-numbered rows on the left and even-numbered rows, reversed, on the right. The multiples of 8 will appear in column A2.</span></p><p><span class='audio-enabled'>Therefore, 96 appears in A2 and 100 appears in D1. <strong>100 appears in column D.</strong></span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "75% of 76 is the same as 95% of what whole number",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": [
+        "percentage",
+        "find-whole",
+        "proportions",
+        "algebra"
+      ],
+      "skillCategoryCode": "PERCENT-FIND-WHOLE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>75% of 76 is the same as 95% of what whole number?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "4d01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "60"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Represent percents as fractions.</em></span></p><p><span class='audio-enabled'>75% = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"3/4\">\n<mstyle displaystyle=\"true\">\n<mfrac>\n<mn>3</mn>\n<mn>4</mn>\n</mfrac>\n</mstyle>\n</math> and <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"3/4\">\n<mstyle displaystyle=\"true\">\n<mfrac>\n<mn>3</mn>\n<mn>4</mn>\n</mfrac>\n</mstyle>\n</math> of 76 is 57. 95% = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"19/20\">\n<mstyle displaystyle=\"true\">\n<mfrac>\n<mn>19</mn>\n<mn>20</mn>\n</mfrac>\n</mstyle>\n</math> and if <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"19/20\">\n<mstyle displaystyle=\"true\">\n<mfrac>\n<mn>19</mn>\n<mn>20</mn>\n</mfrac>\n</mstyle>\n</math> of a number is 57, then <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/20\">\n<mstyle displaystyle=\"true\">\n<mfrac>\n<mn>1</mn>\n<mn>20</mn>\n</mfrac>\n</mstyle>\n</math> of the number is 3, and <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"20/20\">\n<mstyle displaystyle=\"true\">\n<mfrac>\n<mn>20</mn>\n<mn>20</mn>\n</mfrac>\n</mstyle>\n</math> of the number is 60. <strong>The whole number is 60.</strong></span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Use algebra and decimals.</em></span></p><p><span class='audio-enabled'>If <em>N</em> is the number to be found, then 75% of 76 is 95% of <em>N</em>. </span></p><p><span class='audio-enabled'>0.75 &times; 76 = 0.95<em>N</em> </span></p><p><span class='audio-enabled'>57 = 0.95<em>N</em> </span></p><p><span class='audio-enabled'><em>N</em> = 57 &divide; 0.95</span></p><p><span class='audio-enabled'><em>N</em> = 60. The whole number is 60.</span></p><p><span class='audio-enabled'><b>METHOD 3:</b> <i>Strategy: Use algebra and proportions.</i></span></p><p><span class='audio-enabled'>Let N be the number to be found and x be 75% of 76.</span></p><p><span class='audio-enabled'>(1) <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mn>75</mn><mn>100</mn></mfrac></mstyle></math> = <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mn>x</mn><mn>76</mn></mfrac></mstyle></math> (Reduce <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mn>75</mn><mn>100</mn></mfrac></mstyle></math>)</span></p><p><span class='audio-enabled'><math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mn>3</mn><mn>4</mn></mfrac></mstyle></math> = <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mn>x</mn><mn>76</mn></mfrac></mstyle></math> (Clear fractions)</span></p><p><span class='audio-enabled'>4x = 228 (Divide by 4)</span></p><p><span class='audio-enabled'>x = 57 (Substitute into 2nd proportion)</span></p><p><span class='audio-enabled'>(2) <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mn>95</mn><mn>100</mn></mfrac></mstyle></math> = <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mn>57</mn><mn>N</mn></mfrac></mstyle></math> (Reduce <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mn>95</mn><mn>100</mn></mfrac></mstyle></math>)</span></p><p><span class='audio-enabled'><math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mn>19</mn><mn>20</mn></mfrac></mstyle></math> = <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mn>57</mn><mn>N</mn></mfrac></mstyle></math> (Clear fractions)</span></p><p><span class='audio-enabled'>19N = 1140 (Divide by 19)</span></p><p><span class='audio-enabled'>N = 60. The whole number is 60.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Rectangular floor 9 ft × 11 ft covered by 2×3 or 1×1 tiles – least total number of tiles",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": [
+        "tiling",
+        "area",
+        "optimization",
+        "geometry"
+      ],
+      "skillCategoryCode": "COMPAREA-WP",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A rectangular floor, 9 ft by 11 ft, is covered completely by tiles. Each tile is either a 2 ft by 3 ft rectangle or a square 1 ft on a side. No tiles overlap. What is the least total number of tiles that could have been used to cover the floor?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "4e01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "19"
+                  ]
+                ]
+              ],
+              "answerUnit": "tiles"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Maximize the number of large tiles.</em></span></p><p><span class='audio-enabled'>For a fixed area, maximize the number of large tiles to minimize the total number of tiles. The area of the floor is 99 sq ft and the area of each 2 &times; 3 ft tile is 6 sq ft. Then the floor is covered by 16 large tiles with 3 sq ft left over, because 99 &divide; 6 = 16 R3. Thus, 3 small tiles are needed. It is also necessary to prove that 19 tiles <em>can</em> cover the floor; the diagram shows one way to do this. <strong>The least total number of tiles is 19.</strong></span></p><img src='/assets/MOEMS/O4-3-4-Q5-M-EXPLANATION.svg' style='width:100px; height: auto;' class='mb-2' />"
+    }
+  ]
+}

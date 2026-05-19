@@ -1,0 +1,306 @@
+{
+  "paperTitle": "Olympiad 33",
+  "contestCode": "division-e",
+  "paperYear": 1985,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the weight of a bowl given bowl+marbles=50 oz and bowl+double marbles=92 oz",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "isQuestionCopyrighted": true,
+      "tags": [
+        "algebra",
+        "weight",
+        "sum-difference"
+      ],
+      "skillCategoryCode": "TWOQ-SUM-DIFF",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The weight of a glass bowl and the marbles it contains is 50 ounces. If the number of marbles in the bowl is doubled, the total weight of the bowl and marbles is 92 ounces. What is the weight of the bowl? (Assume that each of the marbles has the same weight.)</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "33a01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "8",
+                    "8 ounces"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Weight of 2 bowls + twice the marbles = 100 oz. Weight of 1 bowl + twice the marbles = 92 oz. Difference = 1 bowl = 100 − 92 = <span class='em-answer'>8 ounces</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the smallest odd number greater than 10 that leaves remainder 1 when divided by 5 or 7",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "tags": [
+        "remainder",
+        "LCM",
+        "CRT"
+      ],
+      "skillCategoryCode": "DIVMOD-CRT-SAME-R",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A number is greater than 10 and has the property that, when divided either by 5 or by 7, the remainder is 1. What is the smallest odd counting number that has this property?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "33a02"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "71"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>The number is 1 more than a multiple of both 5 and 7, so 1 more than a multiple of 35. Numbers: 36, 71, 106, 141, ...</span></p><p><span class='audio-enabled'>The smallest odd number in this series is <span class='em-answer'>71</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Count the total number of cubes in a 5-layer tower (pyramid shape)",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "isQuestionCopyrighted": true,
+      "tags": [
+        "3d-counting",
+        "pyramid",
+        "triangular-numbers"
+      ],
+      "skillCategoryCode": "VIS3D-IDENTIFY-NET",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The tower at the right is made up of five horizontal layers of cubes with no gaps. How many individual cubes are in the tower?</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---1985-1986---G-04-05-06---actual---003-Q03-001.svg' style='width:200px; height:auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "33a03"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "35"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Count cubes in each horizontal layer from top: 1 + 3 + 6 + 10 + 15 = <span class='em-answer'>35</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the correct time when a slow clock (loses 15 min/hr) first shows 10 AM after being set at 9 AM",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "isQuestionCopyrighted": true,
+      "tags": [
+        "clock",
+        "slow-clock",
+        "rate"
+      ],
+      "skillCategoryCode": "CLOCK-CHIME-TOTAL",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A certain slow clock loses 15 minutes every hour. Suppose the clock is set to the correct time at 9 AM. What will the correct time be when the slow clock first shows 10 AM?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "33a04"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "10:20 AM",
+                    "10:20"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>45 minutes on the slow clock = 60 minutes on the normal clock.</span></p><p><span class='audio-enabled'>60 minutes on the slow clock = 80 minutes on the normal clock.</span></p><p><span class='audio-enabled'>When the slow clock shows 10 AM (60 slow-minutes later), the correct time is 9 AM + 80 minutes = <span class='em-answer'>10:20 AM</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find how many marbles Anne had given two marble-exchange conditions between Anne and Betty",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "isQuestionCopyrighted": true,
+      "tags": [
+        "algebra",
+        "marbles",
+        "system-of-equations"
+      ],
+      "skillCategoryCode": "TWOQ-SUM-DIFF",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Said Anne to Betty: &#34;If you give me one marble, we will each have the same number of marbles.&#34; Said Betty to Anne: &#34;If you give me one marble, I will have twice as many marbles as you will then have.&#34; How many marbles did Anne have before any exchange was made?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "33a05"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "5"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>From Anne&#39;s statement: A + 1 = B − 1, so B = A + 2.</span></p><p><span class='audio-enabled'>From Betty&#39;s statement: B + 1 = 2(A − 1) → (A+2)+1 = 2A−2 → A+3 = 2A−2 → A = 5.</span></p><p><span class='audio-enabled'>Anne had <span class='em-answer'>5</span> marbles.</span></p>"
+    }
+  ]
+}

@@ -1,0 +1,269 @@
+{
+    "paperTitle": "Division E Olympiads – Set 1, Olympiad 5",
+    "contestCode": "division-e",
+    "paperYear": 1995,
+    "actualPaper": true,
+    "paperByConductingBody": true,
+    "questions": [
+        {
+            "scoringPolicy": {
+                "points": 1,
+                "negativePoints": 0,
+                "unansweredPenalty": 0,
+                "allowPartialScoring": 0
+            },
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Count the terminal zeroes in the product 30 × 40 × 50 × 60 × 70",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 3,
+            "tags": [
+                "terminal-zeroes",
+                "prime-factorization",
+                "multiplication",
+                "factors-of-5-and-2"
+            ],
+            "skillCategoryCode": "DIVMOD-PATTERN-DIGIT",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>In the number 203,500, the last two zeroes are called <em>terminal zeroes</em>. If the multiplication 30 &times; 40 &times; 50 &times; 60 &times; 70 is done, how many terminal zeroes will the product have?</span></p>",
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": [
+                        {
+                            "caseSensitive": false,
+                            "ignoreSpaces": true,
+                            "answerCodes": ["5a01"],
+                            "allowedAnswers": [[["6"]]]
+                        }
+                    ]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Multiples of 10 are also multiples of 5.</em></span></p><p><span class='audio-enabled'>The number of terminal zeroes equals the number of factor pairs of 5 and 2. 10 appears as a factor 5 times to yield 5 terminal zeroes plus those created by multiplying 3 &times; 4 &times; 5 &times; 6 &times; 7. The product of the only 5 and any even number will end in zero, adding on one more terminal zero. Since there is only one five in 3 &times; 4 &times; 5 &times; 6 &times; 7, <strong>the product has 6 terminal zeroes.</strong></span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Multiply out.</em></span></p><p><span class='audio-enabled'>30 &times; 40 &times; 50 &times; 60 &times; 70 = 252,000,000. This product has <strong>6 terminal zeroes</strong>.</span></p>"
+        },
+        {
+            "scoringPolicy": {
+                "points": 2,
+                "negativePoints": 0,
+                "unansweredPenalty": 0,
+                "allowPartialScoring": 0
+            },
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Count squares of all sizes in square ACEG with midpoints B, D, F, H connected",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 6,
+            "tags": [
+                "counting-shapes",
+                "squares",
+                "all-sizes",
+                "geometry",
+                "midpoints"
+            ],
+            "skillCategoryCode": "CSHAPE-COMPOSITE-LARGE",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>Square <em>ACEG</em> is drawn at the right. Points <em>B</em>, <em>D</em>, <em>F</em>, and <em>H</em> are the midpoints of the sides of the square. What is the total number of squares of all sizes which can be traced using only the line segments shown?</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---1995-1996---G-04-05-06---actual---005-Q02-001.svg' style='width:160px; height: auto;' class='mb-2' />",
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": [
+                        {
+                            "caseSensitive": false,
+                            "ignoreSpaces": true,
+                            "answerCodes": ["5b01"],
+                            "allowedAnswers": [[["10"]]]
+                        }
+                    ]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Separate the squares.</em></span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---1995-1996---G-04-05-06---actual---005-Q02-EXPLANATION-001.svg' style='width:280px; height: auto;' class='mb-2' /><p><span class='audio-enabled'>The diagram is the result of combining these two figures. Each has 4 small squares and 1 large square for a total of 5 squares. 5 + 5 = 10. <strong>There is a total of 10 squares of all sizes.</strong></span></p>"
+        },
+        {
+            "scoringPolicy": {
+                "points": 3,
+                "negativePoints": 0,
+                "unansweredPenalty": 0,
+                "allowPartialScoring": 0
+            },
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Find how many different values of A (quarters) are possible when A quarters and B dimes total $1.95",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 5,
+            "tags": [
+                "money",
+                "quarters",
+                "dimes",
+                "counting",
+                "constraint-satisfaction"
+            ],
+            "skillCategoryCode": "EXCESS-MONEY",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>Megan has <em>A</em> quarters and <em>B</em> dimes with a total value of $1.95, where <em>A</em> and <em>B</em> are both counting numbers. How many different values of <em>A</em> can Megan have?</span></p>",
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": [
+                        {
+                            "caseSensitive": false,
+                            "ignoreSpaces": true,
+                            "answerCodes": ["5c01"],
+                            "allowedAnswers": [[["4"]]]
+                        }
+                    ]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Consider the larger denomination (quarters) first.</em></span></p><p><span class='audio-enabled'>In order to make $1.95, there must be fewer than 8 quarters. There cannot be 2, 4, or 6 quarters because the balances of $1.45, $.95, and $.45 cannot be made using only dimes. So 1, 3, 5, and 7 quarters are possible, calling for 17, 12, 7, and 2 dimes, respectively. <strong>Megan can have 4 different values of <em>A</em>.</strong></span></p>"
+        },
+        {
+            "scoringPolicy": {
+                "points": 4,
+                "negativePoints": 0,
+                "unansweredPenalty": 0,
+                "allowPartialScoring": 0
+            },
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Bajorian 10-hour circular clock – find the pair of opposite numerals whose sum is 11",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 6,
+            "tags": [
+                "clock",
+                "circular",
+                "opposite-numbers",
+                "alien-clock",
+                "sum"
+            ],
+            "skillCategoryCode": "CLOCK-OPPOSITE",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>On a standard circular 12-hour clock, the numerals 12 and 6 are opposite each other. On the planet Bajor, they use a circular ten-hour clock with the numerals 1 to 10 equally spaced. What pair of opposite numerals on a Bajorian clock has a sum of 11?</span></p>",
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": [
+                        {
+                            "caseSensitive": false,
+                            "ignoreSpaces": true,
+                            "answerCodes": ["5d01"],
+                            "allowedAnswers": [[["3 and 8", "3, 8", "8 and 3", "8, 3"]]]
+                        }
+                    ]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Draw the clock and construct a table.</em></span></p><div class='scroller-h'><table class='number-tbl'><tr><td>Number</td><td>1</td><td>2</td><td><strong>3</strong></td><td>4</td><td>5</td></tr><tr><td>Opposite</td><td>6</td><td>7</td><td><strong>8</strong></td><td>9</td><td>10</td></tr><tr><td>Sum</td><td>7</td><td>9</td><td><strong>11</strong></td><td>13</td><td>15</td></tr></table></div><p><span class='audio-enabled'><strong>3 and 8 have a sum of 11.</strong></span></p>"
+        },
+        {
+            "scoringPolicy": {
+                "points": 5,
+                "negativePoints": 0,
+                "unansweredPenalty": 0,
+                "allowPartialScoring": 0
+            },
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Shopping trip spending fractions in 3 stores, last store $12 – find starting amount",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 2,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 6,
+            "tags": [
+                "fractions",
+                "work-backwards",
+                "word-problem",
+                "money",
+                "multi-step"
+            ],
+            "skillCategoryCode": "WKBACK-WP-COMPLEX",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>On a shopping trip, Gil spends <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/3\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>3</mn></mfrac></mstyle></math> of his money in store <em>A</em>. Then he spends <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/3\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>3</mn></mfrac></mstyle></math> of the money he has left in store <em>B</em>. Finally, he spends his remaining $12 in store <em>C</em>. How many dollars did he have at the start?</span></p>",
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": [
+                        {
+                            "caseSensitive": false,
+                            "ignoreSpaces": true,
+                            "answerCodes": ["5e01"],
+                            "allowedAnswers": [[["27"]]],
+                            "answerUnit": "dollars"
+                        }
+                    ]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Make the approach visual.</em></span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---1995-1996---G-04-05-06---actual---005-Q05-EXPLANATION-001.svg' style='width:360px; height: auto;' class='mb-2' /><p><span class='audio-enabled'><strong>Gil had $27 at the start.</strong></span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Work backwards.</em></span></p><p><span class='audio-enabled'>Gil has $12 left from store <em>B</em>. This is 1 &minus; <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/3\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>3</mn></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"2/3\"><mstyle displaystyle=\"true\"><mfrac><mn>2</mn><mn>3</mn></mfrac></mstyle></math> of the money left from store <em>A</em>. Thus he left store <em>A</em> and entered store <em>B</em> with $12 &divide; <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"2/3\"><mstyle displaystyle=\"true\"><mfrac><mn>2</mn><mn>3</mn></mfrac></mstyle></math> = $18.</span></p><p><span class='audio-enabled'>Similarly, the $18 he had when he left store <em>A</em> was <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"2/3\"><mstyle displaystyle=\"true\"><mfrac><mn>2</mn><mn>3</mn></mfrac></mstyle></math> of the money he started with. He entered store <em>A</em> with $18 &divide; <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"2/3\"><mstyle displaystyle=\"true\"><mfrac><mn>2</mn><mn>3</mn></mfrac></mstyle></math> = $27. <strong>Gil started with $27.</strong></span></p>"
+        }
+    ]
+}

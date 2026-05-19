@@ -1,0 +1,251 @@
+{
+  "paperTitle": "Olympiad 39",
+  "contestCode": "division-e",
+  "paperYear": 1986,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the 4-digit camera serial number using digit placement conditions",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["logic", "digit-arrangement", "deduction"],
+      "skillCategoryCode": "LOGIC-DEDUCTION",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The serial number of my camera is a four-digit number less than 5,000 and contains the digits 2, 3, 5, and 8 but not necessarily in that order. The &ldquo;3&rdquo; is next to the &ldquo;8&rdquo;, the &ldquo;2&rdquo; is not next to the &ldquo;3&rdquo;, and the &ldquo;5&rdquo; is not next to the &ldquo;2&rdquo;. What is the serial number?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["4a01"],
+              "allowedAnswers": [[["2835"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>We build up the conditions using a table:</span></p><div class='scroller-h'><table class='number-tbl'><tr><th>Statement</th><th>Possible order of digits</th></tr><tr><td>&ldquo;3&rdquo; is next to &ldquo;8&rdquo;</td><td>38 or 83</td></tr><tr><td>&ldquo;2&rdquo; is not next to &ldquo;3&rdquo;</td><td>382, 283, 38*2, or 2*83</td></tr><tr><td>&ldquo;5&rdquo; is not next to &ldquo;2&rdquo;</td><td>5382 or 2835</td></tr></table></div><p><span class='audio-enabled'>Since the number is less than 5000, the answer is <span class='em-answer'>2835</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find number of apples sold to make $1 profit buying at 3 for 25¢ and selling at 2 for 25¢",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["profit-loss", "word-problem", "commercial-math"],
+      "skillCategoryCode": "IQ-MONEY",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>One day, Carol bought apples at 3 for 25&cent; and sold all of them at 2 for 25&cent;. If she made a profit of $1 that day, how many apples did she sell?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["4b01"],
+              "allowedAnswers": [[["24"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>Method 1:</strong> Consider the case of six apples. Six apples cost 50&cent; and sell for 75&cent;. Thus a profit of 25&cent; is made on a sale of 6 apples. If four such sales are made, a profit of 4 &times; 25&cent; or $1 will result. So she sold <span class='em-answer'>24 apples</span>.</span></p><p><span class='audio-enabled'><strong>Method 2:</strong> The profit on one apple in cents is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"25/2 - 25/3\"><mstyle displaystyle=\"true\"><mfrac><mn>25</mn><mn>2</mn></mfrac></mstyle></math> &minus; <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"25/3\"><mstyle displaystyle=\"true\"><mfrac><mn>25</mn><mn>3</mn></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"25/6\"><mstyle displaystyle=\"true\"><mfrac><mn>25</mn><mn>6</mn></mfrac></mstyle></math> &cent;. Total profit &divide; profit per apple = 100 &divide; <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"25/6\"><mstyle displaystyle=\"true\"><mfrac><mn>25</mn><mn>6</mn></mfrac></mstyle></math> = 24 apples.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find area of shaded region formed by two squares with quarter-circle arcs",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["area", "circles", "composite-figures", "geometry"],
+      "skillCategoryCode": "COMPAREA-SHADED",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>As shown, ABCD and AFED are squares with a common side AD of length 10 cm. Arc BD and arc DF are quarter-circles. How many square cm. are in the area of the shaded region?</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---1986-1987---G-04-05-06---actual---004-Q03-001.svg' style='width:150px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["4c01"],
+              "allowedAnswers": [[["100"]]],
+              "answerUnit": "sq cm"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Rotate region I about point D until it falls in place as shown in figure 2. Area I + Area II = Area of square ADEF = <span class='em-answer'>100 sq cm</span>.</span></p><p><span class='audio-enabled'><em>Note:</em> This &ldquo;neat&rdquo; method was found in the notebooks of Leonardo Da Vinci.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find whole number added to numerator and denominator of 2/5 to get 2/3",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["fractions", "algebra", "equation-solving"],
+      "skillCategoryCode": "CHAIN-SUBSTITUTE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>When the same whole number is added to both the numerator and denominator of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"2/5\"><mstyle displaystyle=\"true\"><mfrac><mn>2</mn><mn>5</mn></mfrac></mstyle></math>, the value of the new fraction is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"2/3\"><mstyle displaystyle=\"true\"><mfrac><mn>2</mn><mn>3</mn></mfrac></mstyle></math>. What number was added to both the numerator and denominator?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["4d01"],
+              "allowedAnswers": [[["4"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>Method 1:</strong> Consider fractions equivalent to <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"2/3\"><mstyle displaystyle=\"true\"><mfrac><mn>2</mn><mn>3</mn></mfrac></mstyle></math>: <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"2/3\"><mstyle displaystyle=\"true\"><mfrac><mn>2</mn><mn>3</mn></mfrac></mstyle></math>, <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"4/6\"><mstyle displaystyle=\"true\"><mfrac><mn>4</mn><mn>6</mn></mfrac></mstyle></math>, <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"6/9\"><mstyle displaystyle=\"true\"><mfrac><mn>6</mn><mn>9</mn></mfrac></mstyle></math>, <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"8/12\"><mstyle displaystyle=\"true\"><mfrac><mn>8</mn><mn>12</mn></mfrac></mstyle></math>, <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"10/15\"><mstyle displaystyle=\"true\"><mfrac><mn>10</mn><mn>15</mn></mfrac></mstyle></math>, &hellip;. Of these, <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"6/9\"><mstyle displaystyle=\"true\"><mfrac><mn>6</mn><mn>9</mn></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"2+4/5+4\"><mstyle displaystyle=\"true\"><mfrac><mn>2+4</mn><mn>5+4</mn></mfrac></mstyle></math>. Therefore 4 was the number added to 2 and 5.</span></p><p><span class='audio-enabled'><strong>Method 2 (Algebra):</strong> Let N represent the number that is added to the numerator and to the denominator. <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"(2+N)/(5+N) = 2/3\"><mstyle displaystyle=\"true\"><mfrac><mrow><mn>2</mn><mo>+</mo><mi>N</mi></mrow><mrow><mn>5</mn><mo>+</mo><mi>N</mi></mrow></mfrac></mstyle></math>. Cross-multiplying: 3(2 + N) = 2(5 + N), so 6 + 3N = 10 + 2N, thus N = <span class='em-answer'>4</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find age of youngest child given sum and relationship between three children's ages",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["age-problems", "algebra", "word-problem"],
+      "skillCategoryCode": "AGE-THREE-PLUS",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The sum of the ages of three children is 32. The age of the oldest is twice the age of the youngest. The ages of the two older children differ by three years. What is the age of the youngest child?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["4e01"],
+              "allowedAnswers": [[["7"]]],
+              "answerUnit": "years"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>Method 1:</strong> Make a table of ages for the three children beginning with the youngest and then the oldest. The third line of the table satisfies the condition that the sum of the three ages is 32. Therefore, the age of the youngest child is 7.</span></p><div class='scroller-h'><table class='number-tbl'><tr><th>Youngest</th><th>Oldest</th><th>Middle</th><th>Sum of the ages</th></tr><tr><td>5</td><td>10</td><td>7</td><td>22</td></tr><tr><td>6</td><td>12</td><td>9</td><td>27</td></tr><tr><td>7</td><td>14</td><td>11</td><td>32</td></tr></table></div><p><span class='audio-enabled'><strong>Method 2 (Algebra):</strong> Let Y represent the age of the youngest. Then the age of the oldest is 2Y and the age of the middle child is 2Y &minus; 3. Y + 2Y + (2Y &minus; 3) = 32, so 5Y &minus; 3 = 32, thus 5Y = 35, and <span class='em-answer'>Y = 7</span>.</span></p>"
+    }
+  ]
+}

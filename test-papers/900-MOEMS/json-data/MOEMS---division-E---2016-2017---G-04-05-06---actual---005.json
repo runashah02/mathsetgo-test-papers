@@ -1,0 +1,306 @@
+{
+  "paperTitle": "Olympiad 5 (Div E), March 7, 2017",
+  "contestCode": "division-e",
+  "paperYear": 2017,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Evaluate expression with multiplication and mixed operations",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 3,
+      "tags": [
+        "arithmetic",
+        "multiplication",
+        "pattern-recognition",
+        "mental-math"
+      ],
+      "skillCategoryCode": "GAUSS-PAIRING-METHOD",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>What is the value of:</span></p><p><span class='audio-enabled'>80 × 3 − 70 × 4 + 60 × 5 − 50 × 6 + 40 × 7 − 30 × 8 + 20 × 9?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "5a01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "180"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Look for patterns.</em></span></p><p><span class='audio-enabled'>Notice that 80 × 3 = 30 × 8, 70 × 4 = 40 × 7, and 60 × 5 = 50 × 6. Thus the first six products have a sum of 0. Then 20 × 9 = 180 and 0 + 180 = <strong>180</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Apply the order of operations and simplify.</em></span></p><p><span class='audio-enabled'>First multiply to find all of the products and then add and subtract: 240 − 280 + 300 − 300 + 280 − 240 + 180 = <strong>180</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 3:</strong> <em>Strategy: Factor out a 10 from each of the products.</em></span></p><p><span class='audio-enabled'>This simplifies to: 10(8 × 3 − 7 × 4 + 6 × 5 − 5 × 6 + 4 × 7 − 3 × 8 + 2 × 9) = 10(24 − 28 + 30 − 30 + 28 − 24 + 18) = 10(18) = <strong>180</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find total cost of pencils and markers using system of equations",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "systems-of-equations",
+        "word-problem",
+        "algebra"
+      ],
+      "skillCategoryCode": "TWOQ-SUM-DIFF",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The cost of 3 pencils and 2 markers is $1.30.</span></p><p><span class='audio-enabled'>The cost of 2 pencils and 3 markers is $1.20.</span></p><p><span class='audio-enabled'>What is the total cost of 7 pencils and 7 markers?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "5b01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "3.50",
+                    "$3.50"
+                  ]
+                ]
+              ],
+              "answerUnit": "$"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Write a set of equations to find the cost.</em></span></p><p><span class='audio-enabled'>Let P = cost of a pencil and let M = cost of a marker. Then 3P + 2M = 1.30 and 2P + 3M = 1.20. Add these two equations together to get 5P + 5M = 2.50. Divide by 5 to get P + M = 0.50. Finally 7P + 7M = <strong>$3.50</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Use pictures.</em></span></p><p><span class='audio-enabled'>3 pencils + 2 markers = 1.30 and 2 pencils + 3 markers = 1.20 so 5 pencils + 5 markers = 2.50.</span></p><p><span class='audio-enabled'>It follows that 1 pencil + 1 marker = 0.50, so 7 pencils + 7 markers = 7 × 0.50 = <strong>$3.50</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find next greatest number divisible by both 32 and 36 after 2016",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 7,
+      "tags": [
+        "LCM",
+        "divisibility",
+        "number-theory"
+      ],
+      "skillCategoryCode": "MF-LCM-WP",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The number 2016 is divisible both by 32 and by 36. What's the next greatest number that is divisible by both 32 and 36?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "5c01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "2304",
+                    "2,304"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Use the least common multiple (LCM) of 32 and 36.</em></span></p><p><span class='audio-enabled'>Factor 32 and 36 to find the LCM: 32 = 2<sup>5</sup> and 36 = 2<sup>2</sup> × 3<sup>2</sup> so the LCM is 2<sup>5</sup> × 3<sup>2</sup> = 288. Add this to 2016 to get the next multiple of 288: 2016 + 288 = <strong>2304</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Cryptarithm: ADD + ADD + ADD + ADD = SUM, find greatest SUM",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 7,
+      "tags": [
+        "cryptarithm",
+        "addition",
+        "logic",
+        "maximize"
+      ],
+      "skillCategoryCode": "CRYPT-ALPHA-ADD-3-PLUS-DIGIT",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In the cryptarithm shown, each letter represents a different digit. What is the greatest 3-digit value that can equal SUM? <em>A</em> cannot equal 0.</span></p><table class='tbl-blue' style='text-align:right;'><tr><td></td><td>A</td><td>D</td><td>D</td></tr><tr><td></td><td>A</td><td>D</td><td>D</td></tr><tr><td></td><td>A</td><td>D</td><td>D</td></tr><tr><td>+</td><td>A</td><td>D</td><td>D</td></tr><tr style='border-top: 2px solid black;'><td></td><td>S</td><td>U</td><td>M</td></tr></table>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "5d01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "976"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Find multiples of 4 that are \"large\" 3-digit numbers and work backwards.</em></span></p><p><span class='audio-enabled'>The word SUM is a 3-digit multiple of 4 since it is the result of adding 4 of the same number. The only possible value for A is 1 or 2. Let A = 1. If ADD = 199, then 4 × 199 = 796 which means U = 9. But U ≠ D, so ADD ≠ 199. If ADD = 188, then 4 × 188 = 752. This is a possible solution for SUM. Let A = 2. If ADD = 244, then 4 × 244 = 976. This is also a possible solution. Since we want the greatest solution SUM = <strong>976</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Reason using number sense.</em></span></p><p><span class='audio-enabled'>A has to be 1 or 2 in order for S to be in the hundreds place. Since we are looking for the greatest value, start with A = 2.</span></p><p><span class='audio-enabled'>If A = 2 and D = 3, then 233 + 233 + 233 + 233 = 932 (U = D).</span></p><p><span class='audio-enabled'>If A = 2 and D = 4, then 244 + 244 + 244 + 244 = 976 (this is the answer).</span></p><p><span class='audio-enabled'>If A = 2 and D = 5, then 255 + 255 + 255 + 255 = 1020 (too big).</span></p><p><span class='audio-enabled'>Therefore 976 is the greatest number for SUM.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find area of one blue face on a brick formed by 80 unit cubes with minimum surface area",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 8,
+      "tags": [
+        "3D-geometry",
+        "surface-area",
+        "cubes",
+        "optimization"
+      ],
+      "skillCategoryCode": "VIS3D-PAINT-CUBE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A solid brick is formed by gluing together eighty 1 × 1 × 1 cubes. The brick has as little surface area as possible. The two faces with the least area are painted blue. What is the number of square units in the area of one blue face?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "5e01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "16"
+                  ]
+                ]
+              ],
+              "answerUnit": "sq units"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Factor 80 and apply the principle that the least surface area occurs when the brick is most regular [that is, most cube-like].</em></span></p><p><span class='audio-enabled'>The least surface area occurs when the brick is most like a cube. The prime factors of 80 are 2<sup>4</sup> × 5. Therefore, the dimensions of the most cube-like solid will be 4 × 4 × 5. The faces with the smallest area will have dimensions 4 × 4 and their areas will each be <strong>16</strong> square units.</span></p><p><span class='audio-enabled'>[Note: The surface area of the brick will be 2(4 × 4 + 4 × 5 + 4 × 5) = 112 square units.]</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Examine the surface areas of different bricks with volume = 80.</em></span></p><div class='scroller-h'><table class='tbl-blue-grid'><tr><td>Dimension</td><td>1×1×80</td><td>1×2×40</td><td>1×4×20</td><td>1×5×16</td><td>1×8×10</td><td>2×2×20</td><td>2×4×10</td><td>2×5×8</td><td>4×4×5</td></tr><tr><td>Surface Area</td><td>322</td><td>244</td><td>208</td><td>202</td><td>200</td><td>168</td><td>136</td><td>132</td><td>112</td></tr></table></div><p><span class='audio-enabled'>The smallest surface area is 112 sq units and is the result of a brick with dimensions 4 × 4 × 5. The area of the blue face is 4 × 4 = <strong>16</strong> sq units.</span></p>"
+    }
+  ]
+}

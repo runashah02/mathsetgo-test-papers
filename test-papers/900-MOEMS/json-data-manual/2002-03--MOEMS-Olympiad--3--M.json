@@ -1,0 +1,307 @@
+{
+  "paperTitle": "Olympiad 3 (Div M), January, 2003",
+  "contestCode": "division-m",
+  "paperYear": 2003,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Product of facing page numbers is 420 – find the lesser page number",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "tags": [
+        "consecutive-integers",
+        "product",
+        "page-numbers",
+        "factoring"
+      ],
+      "skillCategoryCode": "IQ-DISTRIBUTE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>When Jenna opens her favorite book, the product of the page numbers on the pages facing her is 420. What is the <em>lesser</em> of the two page numbers facing Jenna?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "3a01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "20"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Find 2 consecutive numbers whose product ends in zero.</em></span></p><p><span class='audio-enabled'>The page numbers differ by 1. The product ends in 0, so the units digits of the page numbers will be either 0 and 1, 4 and 5, 5 and 6, or 9 and 0. They must be close to 20 because 20 &times; 20 = 400 and 20 &times; 21 = 420. <strong>The lesser of the two page numbers facing Jenna is 20.</strong></span></p><p><span class='audio-enabled'><em>(Note: Some advanced students may create and solve x(x + 1) = 420 instead.)</em></span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Ral, Sal, Tal, Val each have $1.85 in quarters and dimes, no two have same coin count – total quarters",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "coins",
+        "quarters",
+        "dimes",
+        "systematic-counting"
+      ],
+      "skillCategoryCode": "SYSCOUNT-CONSTRAINT",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Ral, Sal, Tal, and Val each have $1.85 in quarters and dimes. No two have the same number of coins. Together, how many quarters do they have?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "3b01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "16"
+                  ]
+                ]
+              ],
+              "answerUnit": "quarters"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Find the largest number of quarters for one person.</em></span></p><p><span class='audio-enabled'>No one has more than 7 quarters since 8 quarters are worth $2.00. Since $1.85 ends in a 5 and the value of dimes ends in a 0, each person has an odd number of quarters. Each person has a different number of coins, so each has a different number of quarters. Then one of them has 1 quarter, one has 3 quarters, one has 5 quarters, and one has 7 quarters. 1 + 3 + 5 + 7 = 16. <strong>Together, they have 16 quarters.</strong></span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Least whole number expressible as sum of 2, 3, and 5 consecutive whole numbers",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "consecutive-numbers",
+        "LCM",
+        "sum",
+        "number-theory"
+      ],
+      "skillCategoryCode": "MF-LCM-MEANING",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Find the <em>least</em> whole number which can be expressed as</span></p><p style='margin-left:2em;'><span class='audio-enabled'>the sum of 2 consecutive whole numbers, AND ALSO</span></p><p style='margin-left:2em;'><span class='audio-enabled'>the sum of 3 consecutive whole numbers, AND ALSO</span></p><p style='margin-left:2em;'><span class='audio-enabled'>the sum of 5 consecutive whole numbers.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "3c01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "15"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Examine the sum of any 2, 3, or 5 consecutive numbers.</em></span></p><p><span class='audio-enabled'>The sum of any two consecutive whole numbers is odd. The sum of any three consecutive whole numbers is a multiple of 3<sup>&dagger;</sup>. The sum of any five consecutive whole numbers is a multiple of 5<sup>&dagger;</sup>. Thus, the sum is an odd multiple of 15, the LCM(3, 5). The least such multiple is 15. Check that 15 = 7 + 8, and also that 15 = 4 + 5 + 6, and also 15 = 1 + 2 + 3 + 4 + 5. <strong>The least whole number that can be expressed as the sum of 2, 3, and 5 whole numbers is 15.</strong></span></p><p><span class='audio-enabled'><sup>&dagger;</sup><em>Justification</em>: Start with the middle number, <em>M</em>. The sum of three consecutive whole numbers can be written as (<em>M</em> &minus; 1) + (<em>M</em>) + (<em>M</em> + 1). This simplifies to 3 times the middle number <em>M</em>, which means the sum is a multiple of 3. Similarly, the sum of five consecutive whole numbers can be shown to be 5 times their middle number, which makes that sum a multiple of 5.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Examine the simplest cases using one condition first.</em></span></p><div class='scroller-h'><table class='tbl-blue-grid' style='text-align:center;'><tr><td><strong>Sum of 5 consecutive numbers</strong></td><td><strong>Sum of 2 consecutive numbers?</strong></td><td><strong>Sum of 3 consecutive numbers?</strong></td></tr><tr><td>0 + 1 + 2 + 3 + 4 = 10</td><td>No</td><td>No</td></tr><tr><td>1 + 2 + 3 + 4 + 5 = 15</td><td><strong>Yes:</strong> 7 + 8</td><td><strong>Yes:</strong> 4 + 5 + 6</td></tr></table></div><p><span class='audio-enabled'>The least number that satisfies all 3 conditions is 15.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Boris and Natasha run opposite directions on 200m circular track (5 m/s and 3 m/s) – when do they first meet",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": [
+        "circular-track",
+        "opposite-directions",
+        "speed",
+        "meeting-time"
+      ],
+      "skillCategoryCode": "SPEED-OPPOSITE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Boris and Natasha start at the same place and at the same time on a 200 meter circular track and run in <em>opposite</em> directions. Boris runs at 5 meters per second and Natasha runs at 3 meters per second. In how many seconds will they first meet after starting?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "3d01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "25"
+                  ]
+                ]
+              ],
+              "answerUnit": "seconds"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Consider the sum of their distances.</em></span></p><img src='/assets/MOEMS/O3-2-3-Q4-M-EXPLANATION.svg' style='width:100px; height: auto;' class='mb-2' /><p><span class='audio-enabled'>When Boris and Natasha first meet after starting, the sum of the distances they have run is equal to one complete lap (distance around the track). Every second, Boris runs 5 meters and Natasha runs 3 meters. Between them they cover 8 meters every second. They cover one complete lap in 200 &divide; 8 = 25 sec. <strong>They will first meet 25 seconds after starting.</strong></span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Use algebra.</em></span></p><p><span class='audio-enabled'>Suppose each runs for <em>x</em> seconds before they meet. Then Natasha covers 3<em>x</em> and Boris 5<em>x</em> meters before they meet. </span></p><p><span class='audio-enabled'>3<em>x</em> + 5<em>x</em> = 200</span></p><p><span class='audio-enabled'> 8<em>x</em> = 200</span></p><p><span class='audio-enabled'> <em>x</em> = 25.</span></p><p><span class='audio-enabled'> They will first meet 25 seconds after starting.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Four circles radius 2 cm arranged so each touches two others – find area of shaded region using π = 3.14",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 7,
+      "tags": [
+        "circles",
+        "area",
+        "shaded-region",
+        "composite-figure"
+      ],
+      "skillCategoryCode": "COMPAREA-SUBTRACT",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Four circles, each with radius 2 cm, are arranged so that each circle touches exactly two other circles at a single point as shown. If 3.14 is used to approximate &pi;, find the area of the shaded region in sq cm, <em>correct to the nearest tenth.</em></span></p><img src='/assets/MOEMS/O3-2-3-Q5-M.svg' style='width:100px; height:auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "3e01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "3.4"
+                  ]
+                ]
+              ],
+              "answerUnit": "sq cm"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Express the area to be found in terms of figures whose areas are known.</em></span></p><img src='/assets/MOEMS/O3-2-3-Q5-M-EXPLANATION.svg' style='width:100px; height: auto;' class='mb-2' /><p><span class='audio-enabled'>Connect the centers of the circles to form a square with side 4 cm. The area of the square is 4 &times; 4 = 16 cm<sup>2</sup>. The unshaded region inside the square consists of 4 quarter-circles each of radius 2 cm. These 4 quarter-circles can be arranged to form a circle of radius 2 cm. The area of the circle is &pi;r<sup>2</sup> or approximately 3.14 &times; 2 &times; 2, which is 12.56.</span></p><p><span class='audio-enabled'>The area of the shaded region can then be found by subtracting the area of the circle from the area of the square, 16 &minus; 12.56 = 3.44. Round this to the nearest tenth. <strong>The area of the shaded region is 3.4 cm<sup>2</sup>.</strong></span></p>"
+    }
+  ]
+}

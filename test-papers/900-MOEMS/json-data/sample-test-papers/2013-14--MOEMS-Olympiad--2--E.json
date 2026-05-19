@@ -1,0 +1,301 @@
+{
+  "paperTitle": "Olympiad 2 (Div E), December 10, 2013",
+  "contestCode": "division-e",
+  "paperYear": 2013,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Counting people standing between two positions in a line",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 3,
+      "tags": [
+        "counting",
+        "subtraction",
+        "fence-post-problem"
+      ],
+      "skillCategoryCode": "FENCE-STRAIGHT-POSTS",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Gregor is the first person standing on line. His friend, Harold, is the 17th person on that same line. How many people are standing between them on line?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "2a01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "15"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><b>METHOD 1: Strategy: Draw a simple diagram.</b></span></p><p><span class='audio-enabled'>Use x's to represent unnamed people. Count the number of x's between them.</span></p><p><span class='audio-enabled'>Gregor x x x x x x x x x x x x x x x Harold</span></p><p><span class='audio-enabled'><b>There are <span class='em-answer'>15</span> x's or people between Gregor and Harold.</b></span></p><p><span class='audio-enabled'><b>METHOD 2: Strategy: Use Subtraction.</b></span></p><p><span class='audio-enabled'>Gregor and Harold are two of the 17 people. Subtract these two people from the 17 in the line and there are 15 people remaining.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Counting 2-digit odd numbers greater than 30",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "tags": [
+        "counting",
+        "odd-numbers",
+        "number-theory"
+      ],
+      "skillCategoryCode": "SYSCOUNT-CONSTRAINT",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>How many 2-digit odd numbers are greater than 30?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "2b01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "35"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><b>METHOD 1: Strategy: Establish a pattern in the first group of 10's.</b></span></p><p><span class='audio-enabled'>There are five odd 2-digit numbers in the thirties: 31, 33, 35, 37, and 39. There will be five in the forties, five in the fifties, and so on, all the way up to the nineties. Therefore there are 7 groups of 5 numbers each. <b>There are 7 × 5 = <span class='em-answer'>35</span> two-digit odd numbers greater than 30.</b></span></p><p><span class='audio-enabled'><b>METHOD 2: Strategy: Realize that half the 2-digit numbers starting with 30 are odd.</b></span></p><p><span class='audio-enabled'>Since there are 99 − 30 = 69 two-digit numbers greater than 30. Since they start and end with an odd number, 31 and 99, 35 must be odd and 34 must be even.</span></p><p><span class='audio-enabled'><b>METHOD 3: Strategy: Arrange the numbers in a grid for easier counting.</b></span></p><p><span class='audio-enabled'>Create a table using the ten's digits to determine the row and the unit's digits to determine the column.</span></p><table class='tbl-blue-grid'><tr><td></td><td>1</td><td>3</td><td>5</td><td>7</td><td>9</td></tr><tr><td>3</td><td style='border-top: 3px solid #000000;border-left: 3px solid #000000;'>31</td><td style='border-top: 3px solid #000000;'>33</td><td style='border-top: 3px solid #000000;'>35</td><td style='border-top: 3px solid #000000;'>37</td><td style='border-top: 3px solid #000000;'>39</td></tr><tr><td>4</td><td style='border-left: 3px solid #000000;'>41</td><td>43</td><td>45</td><td>47</td><td>49</td></tr><tr><td>5</td><td  style='border-left: 3px solid #000000;'>51</td><td>53</td><td>55</td><td>57</td><td>59</td></tr><tr><td>6</td><td  style='border-left: 3px solid #000000;'>61</td><td>63</td><td>65</td><td>67</td><td>69</td></tr><tr><td>7</td><td style='border-left: 3px solid #000000;'>71</td><td>73</td><td>75</td><td>77</td><td>79</td></tr><tr><td>8</td><td  style='border-left: 3px solid #000000;'>81</td><td>83</td><td>85</td><td>87</td><td>89</td></tr><tr><td>9</td><td style='border-left: 3px solid #000000;'>91</td><td>93</td><td>95</td><td>97</td><td>99</td></tr></table>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Finding a sixth number given average changes",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "average",
+        "mean",
+        "algebra"
+      ],
+      "skillCategoryCode": "GAUSS-ANALYZE-WP",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The sum of five numbers divided by 5 is 10. A sixth number is added to the sum of the original five numbers. This sum divided by 6 is 9. What is the sixth number?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "2c01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "4"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><b>METHOD 1: Strategy: The average of a set of values is the sum of the values divided by the number of values in the set.</b></span></p><p><span class='audio-enabled'>If the sum of five numbers divided by 5 is 10, then the sum must be 5 × 10 = 50. If the sum of six numbers divided by 6 is 9, then the sum of the six numbers is 6 × 9 = 54. <b>Therefore the number that was added to the original five numbers is 54 − 50 = <span class='em-answer'>4</span>.</b></span></p><p><span class='audio-enabled'><b>METHOD 2: Strategy: Apply algebraic techniques.</b></span></p><p><span class='audio-enabled'>Let N be the number added to the original five numbers and let S be the sum of these numbers. Then S ÷ 5 = 10 so S = 50. We also know that (50 + N) ÷ 6 = 9. Multiply each side of this equation by 6 to get 50 + N = 54. Subtract 50 from each side of the equation to find that N = 4.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Maximum number of distinct rectangular solids from 48 cubes",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 7,
+      "tags": [
+        "factors",
+        "rectangular-solids",
+        "3D-geometry",
+        "combinatorics"
+      ],
+      "skillCategoryCode": "SYSCOUNT-TABLE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Each student in an art class has 48 identical one-inch cubes. Each student glues all of his or her cubes together to make a rectangular solid. No two solids are identical. What is the maximum number of students in that art class?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "2d01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "9"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><b>Strategy:</b> Find the number of ways three-dimensional rectangular solids can be made from a given number of cubes.</span></p><p><span class='audio-enabled'>Since each student is given 48 identical cubes to glue together, and all the solids have different dimensions, determine how many ways the product of 3 factors is 48. List the factors of 48: 1, 2, 3, 4, 6, 8, 12, 16, 24, and 48. Start with the largest factor and then find the two smaller factors: 48 × 1 × 1, 24 × 2 × 1, 16 × 3 × 1, 12 × 4 × 1, 12 × 2 × 2, 8 × 6 × 1, 8 × 3 × 2, 6 × 4 × 2, and 4 × 4 × 3.</span></p><p><span class='audio-enabled'><b>There are a total of <span class='em-answer'>9</span> different rectangular solids so there are at most 9 children in the class.</b></span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Greatest whole number unreachable by combinations of 3 and 10",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 7,
+      "tags": [
+        "number-theory",
+        "Frobenius",
+        "linear-combinations",
+        "coin-problem"
+      ],
+      "skillCategoryCode": "DIGNUM-MULTIPLES",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Emily plays a game that uses a marker, a coin and a number line. Her marker begins at zero on the number line. She flips the coin. If the coin lands heads up, she moves her marker 3 units to the right. If the coin lands tails up, she moves her marker 10 units to the right. Therefore there are some numbers that the marker cannot land on, such as 1, 2, 4 and 5. What is the greatest whole number on the number line that cannot be landed on?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "2e01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "17"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><b>METHOD 1: Strategy: Create a table of numbers the marker can land on.</b></span></p><p><span class='audio-enabled'>Examine the table and note that these are the numbers that can be generated using multiples of 3 and multiples of 10. Therefore, the numbers not in the table cannot be generated. These numbers are: 1, 2, 4, 5, 7, 8, 11, 14, and 17. Notice that 18, 19, and 20 are in the table. By adding 3 to each of these all of the remaining whole numbers can be formed.</span></p><table class='tbl-blue-grid mb-2'><tr><td></td><td>0</td><td>3</td><td>6</td><td>9</td><td>12</td><td>15</td><td>18</td><td>...</td></tr><tr><td>0</td><td>0</td><td>3</td><td>6</td><td>9</td><td>12</td><td>15</td><td>18</td><td>...</td></tr><tr><td>10</td><td>10</td><td>13</td><td>16</td><td>19</td><td>22</td><td>25</td><td>28</td><td>...</td></tr><tr><td>20</td><td>20</td><td>23</td><td>26</td><td>29</td><td>32</td><td>35</td><td>38</td><td>...</td></tr><tr><td>30</td><td>30</td><td>33</td><td>36</td><td>39</td><td>42</td><td>45</td><td>48</td><td>...</td></tr><tr><td>...</td><td>...</td><td>...</td><td>...</td><td>...</td><td>...</td><td>...</td><td>...</td><td>...</td></tr></table><p><span class='audio-enabled'><b>Therefore the greatest whole number on the number line that cannot be landed on is <span class='em-answer'>17</span>.</b></span></p><p><span class='audio-enabled'><b>METHOD 2: Strategy: Consider multiples of 3.</b></span></p><p><span class='audio-enabled'>Every multiple of 3 can be landed on: 3, 6, 9, 12, 15, 18, 21, 24, 27, and 30. The units digit can be every possible digit. By adding 10 to each of these numbers, the units digit remains the same. Therefore the greatest number that is not in this list and cannot be formed by adding 10 is 17.</span></p>"
+    }
+  ]
+}

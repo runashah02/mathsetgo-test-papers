@@ -1,0 +1,154 @@
+{
+    "paperTitle": "Division E Olympiads – Set 3, Olympiad 4",
+    "contestCode": "division-e",
+    "paperYear": 1997,
+    "actualPaper": true,
+    "paperByConductingBody": true,
+    "questions": [
+        {
+            "scoringPolicy": {"points": 1, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Find the last year in the twentieth century divisible by 37",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 0,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 3,
+            "tags": ["divisibility", "year", "twentieth-century", "multiples"],
+            "skillCategoryCode": "DIVMOD-CALENDAR",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>What is the last year in the twentieth century which is divisible by 37?</span></p>",
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+                    "answerKeys": [{"caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["4a01"], "allowedAnswers": [[["1998"]]]}]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Divide 2000 by 37 and adjust downwards.</em></span></p><p><span class='audio-enabled'>If 2000 is divided by 37, the remainder is 2. Thus 2000 &minus; 2 = 1998 is a multiple of 37. <strong>The last year in the twentieth century is 1998.</strong></span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Divide 1900 by 37 and adjust upwards.</em></span></p><p><span class='audio-enabled'>If 1900 is divided by 37, the remainder is 13. To find the first year in the twentieth century which is divisible by 37, add 37 &minus; 13 = 24. Then multiples of 37 are: 1900 + 24 = 1924, 1924 + 37 = 1961, and 1961 + 37 = 1998. <strong>The last year in the twentieth century is 1998.</strong></span></p>"
+        },
+        {
+            "scoringPolicy": {"points": 2, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Tribonacci sequence P, Q, 86, 158, 291 – find P",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 6,
+            "tags": ["Tribonacci", "sequence", "sum-of-three", "work-backwards", "pattern"],
+            "skillCategoryCode": "PATTERN-TRIBONACCI",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>In a &ldquo;Tribonacci Sequence,&rdquo; each number after the third number is the sum of the preceding three numbers. For example, if the first three numbers are 5, 6, and 7, then the fourth number is 18 because 5 + 6 + 7 = 18 and the fifth number is 31 because 6 + 7 + 18 = 31. The first five numbers of another Tribonacci Sequence are <em>P</em>, <em>Q</em>, 86, 158, and 291 in that order. What is the value of <em>P</em>?</span></p>",
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+                    "answerKeys": [{"caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["4b01"], "allowedAnswers": [[["25"]]]}]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Work backwards.</em></span></p><p><span class='audio-enabled'>First, <em>Q</em> + 86 + 158 = 291, so <em>Q</em> = 47.</span></p><p><span class='audio-enabled'>Then <em>P</em> + 47 + 86 = 158, so <em>P</em> = 25.</span></p><p><span class='audio-enabled'><strong>The value of <em>P</em> is 25.</strong></span></p>"
+        },
+        {
+            "scoringPolicy": {"points": 3, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Kim:Amy ratio 3:2; if 8 switch ratio becomes 1:2 – find total voters",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 2,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 5,
+            "tags": ["ratio", "voting", "transfer", "two-quantities", "word-problem"],
+            "skillCategoryCode": "TWOQ-RATIO",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>Kim was elected class president. She received 3 votes for every 2 that Amy got. No one else ran. However, if 8 of the people who voted for Kim had voted for Amy instead, Kim would have received only 1 vote for every 2 that Amy would have gotten. How many people voted?</span></p>",
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+                    "answerKeys": [{"caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["4c01"], "allowedAnswers": [[["30"]]]}]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: A group of 3 combined with a group of 2 makes a group of 5.</em></span></p><p><span class='audio-enabled'>Think of the class as consisting of 5 groups of equal size: 3 whole groups vote for Kim and 2 for Amy. After 8 people switch, think of the class as now consisting of 3 groups of equal size: 2 groups vote for Amy and 1 for Kim. To be divided into either 3 equal groups or 5 equal groups, the class must contain 15, 30, 45 people or some other multiple of 15.</span></p><p><span class='audio-enabled'>Suppose 15 people are in the class. Then Kim would win 9&ndash;6. Switch 8 votes and Amy would win 14&ndash;1. Reject &ndash; the ratio is not 2:1.</span></p><p><span class='audio-enabled'>Suppose 30 people are in the class. Then Kim would win 18&ndash;12. Switch 8 votes and Amy would win 20&ndash;10. Accept &ndash; the ratio is 2:1. Thus <strong>a total of 30 people voted.</strong></span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Set up two tables and see where they match.</em></span></p><div class='scroller-h'><table class='number-tbl'><tr><th colspan='2'>Actual (3:2 ratio)</th><th colspan='2'>Switch 8 votes (1:2 ratio)</th></tr><tr><td>Kim&rsquo;s Votes</td><td>9 | 12 | 15 | <strong>18</strong></td><td>Kim&rsquo;s Votes &minus; 8</td><td>1 | 4 | 7 | <strong>10</strong></td></tr><tr><td>Amy&rsquo;s Votes</td><td>6 | 8 | 10 | <strong>12</strong></td><td>Amy&rsquo;s Votes + 8</td><td>14 | 16 | 18 | <strong>20</strong></td></tr></table></div><p><span class='audio-enabled'>Since 10 + 20 = 18 + 12 = 30, a total of <strong>30 people voted</strong>.</span></p>"
+        },
+        {
+            "scoringPolicy": {"points": 4, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Fewest stones to make any whole-number weight from 1 to 31 ounces",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 2,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 6,
+            "tags": ["binary", "powers-of-2", "fewest-stones", "weights", "optimization"],
+            "skillCategoryCode": "BASE-BINARY",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>Alma has a set of stones. Each weighs a whole number of ounces. By choosing the appropriate stones from the set, she can make any whole number of ounces from 1 to 31 ounces, inclusive. What is the fewest number of stones that Alma can have?</span></p>",
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+                    "answerKeys": [{"caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["4d01"], "allowedAnswers": [[["5"]]]}]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Start with a 1-ounce stone and increase 1 ounce at a time.</em></span></p><p><span class='audio-enabled'>To make 1 ounce, one stone that weighs 1 ounce is needed.</span></p><p><span class='audio-enabled'>To make 2 ounces, a second stone weighing 1 or 2 ounces is needed. Suppose it weighs exactly 2 ounces. Then Alma can make 1, 2, or 3 ounces by using one or both stones.</span></p><p><span class='audio-enabled'>To make 4 ounces, a third stone that weighs up to 4 ounces is needed. Suppose it weighs exactly 4 ounces. Then Alma can make 1, 2, 3, &hellip;, 7 ounces by using one or more stones.</span></p><p><span class='audio-enabled'>To make 8 ounces, a fourth stone that weighs up to 8 ounces is needed. Suppose it weighs exactly 8 ounces. Then Alma can make 1, 2, 3, &hellip;, 15 ounces by using one or more stones.</span></p><p><span class='audio-enabled'>To make 16 ounces, a fifth stone that weighs up to 16 ounces is needed. Suppose it weighs exactly 16 ounces. Then Alma can make 1, 2, 3, &hellip;, 31 ounces by using one or more stones.</span></p><p><span class='audio-enabled'>Thus, <strong>the fewest number of stones Alma needs is 5.</strong></span></p>"
+        },
+        {
+            "scoringPolicy": {"points": 5, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Three circular streets intersect at A,B,C,D,E,F – count different paths from A to F, no intersection entered twice",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 2,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 7,
+            "tags": ["counting-paths", "graph", "systematic-counting", "tree-diagram", "circular-streets"],
+            "skillCategoryCode": "SYSCOUNT-TREE",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>Three circular streets intersect at points <em>A</em>, <em>B</em>, <em>C</em>, <em>D</em>, <em>E</em>, and <em>F</em> as shown. How many different paths can be walked along the streets from <em>A</em> to <em>F</em>, if no intersection is entered more than once when walking each path?</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---1997-1998---G-04-05-06---actual---004-Q05-001.svg' style='width:160px; height: auto;' class='mb-2' />",
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+                    "answerKeys": [{"caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["4e01"], "allowedAnswers": [[["28"]]]}]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: List in an orderly way.</em></span></p><p><span class='audio-enabled'>Group 1 (from <em>A</em> through <em>B</em>): ABF, ABCF, ABCEF, ABCEDF, ABDF, ABDEF, ABDECF &ndash; 7 paths</span></p><p><span class='audio-enabled'>Group 2 (from <em>A</em> through <em>C</em>): ACF, ACBF, ACBDF, ACBDEF, ACEF, ACEDF, ACEDBF &ndash; 7 paths</span></p><p><span class='audio-enabled'>Group 3 (from <em>A</em> through <em>D</em>): ADF, ADBF, ADBCF, ADBCEF, ADEF, ADECF, ADECBF &ndash; 7 paths</span></p><p><span class='audio-enabled'>Group 4 (from <em>A</em> through <em>E</em>): AEF, AECF, AECBF, AECBDF, AEDF, AEDBF, AEDBCF &ndash; 7 paths</span></p><p><span class='audio-enabled'>Since Groups 2 and 4 are mirror images of Groups 1 and 3, it is faster to count the number of paths in Groups 1 and 3, and then double that number. <strong>There are 28 paths.</strong></span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Use a tree diagram.</em></span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---1997-1998---G-04-05-06---actual---004-Q05-EXPLANATION-001.svg' style='width:420px; height: auto;' class='mb-2' /><p><span class='audio-enabled'>Start from <em>A</em>. Draw the four possible paths to <em>B</em>, <em>C</em>, <em>D</em>, and <em>E</em>. From each draw paths to each of the three remaining points, circling <em>F</em>. Then continue the tree diagram, circling <em>F</em> each time it appears. Count the number of times the circled letter <em>F</em> appears. <strong>There are 28 paths.</strong></span></p>"
+        }
+    ]
+}

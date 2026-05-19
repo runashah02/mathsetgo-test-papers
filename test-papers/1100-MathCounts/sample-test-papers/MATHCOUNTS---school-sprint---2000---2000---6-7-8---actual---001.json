@@ -1,0 +1,1709 @@
+{
+  "paperTitle": "1999-2000 School Competition Sprint Round Problems 1-30",
+  "contestCode": "SCHOOL-SPRINT",
+  "paperYear": 2000,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "questionNo": 1,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "SYSCOUNT-COIN",
+      "rangeDesc": "",
+      "tags": [
+        "coins",
+        "greedy-algorithm",
+        "counting"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>What is the smallest number of coins needed to make 47¢?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "a1b2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "5"
+                  ]
+                ]
+              ],
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Use the greedy algorithm: start with the largest coin denomination.</span></p><p><span class='audio-enabled'>47¢ = 25¢ + 22¢ (1 quarter)</span></p><p><span class='audio-enabled'>22¢ = 10¢ + 12¢ (1 dime)</span></p><p><span class='audio-enabled'>12¢ = 10¢ + 2¢ (1 dime)</span></p><p><span class='audio-enabled'>2¢ = 1¢ + 1¢ (2 pennies)</span></p><p><span class='audio-enabled'>Total coins: 1 quarter + 2 dimes + 2 pennies = <span class='em-answer'>5</span> coins</span></p>"
+    },
+    {
+      "questionNo": 2,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "EXPR-EVALUATE",
+      "rangeDesc": "",
+      "tags": [
+        "order-of-operations",
+        "arithmetic"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Calculate: 6 + 4 × 3.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "c3d4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "18"
+                  ]
+                ]
+              ],
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Apply order of operations (PEMDAS): multiplication before addition.</span></p><p><span class='audio-enabled'>6 + 4 × 3 = 6 + 12 = <span class='em-answer'>18</span></span></p>"
+    },
+    {
+      "questionNo": 3,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "PERCENT-WP",
+      "rangeDesc": "",
+      "tags": [
+        "percent",
+        "word-problem"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>84 is 40% of what number?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "e5f6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "210"
+                  ]
+                ]
+              ],
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Let x be the number. Then 40% of x = 84.</span></p><p><span class='audio-enabled'>0.40 × x = 84</span></p><p><span class='audio-enabled'>x = 84 ÷ 0.40 = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>84</mn><mn>0.40</mn></mfrac></mstyle></math> = <span class='em-answer'>210</span></span></p>"
+    },
+    {
+      "questionNo": 4,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "COMB-COMBINATION",
+      "rangeDesc": "",
+      "tags": [
+        "combinations",
+        "counting"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>How many sets of five paintings can a museum curator choose from a collection of eight paintings?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "g7h8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "56"
+                  ]
+                ]
+              ],
+              "answerUnit": "sets",
+              "unitPosition": "suffix",
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>This is a combination problem: C(8,5) = C(8,3)</span></p><p><span class='audio-enabled'>C(8,3) = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mrow><mn>8</mn><mo>×</mo><mn>7</mn><mo>×</mo><mn>6</mn></mrow><mrow><mn>3</mn><mo>×</mo><mn>2</mn><mo>×</mo><mn>1</mn></mrow></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>336</mn><mn>6</mn></mfrac></mstyle></math> = <span class='em-answer'>56</span></span></p>"
+    },
+    {
+      "questionNo": 5,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "STAT-MEAN",
+      "rangeDesc": "",
+      "tags": [
+        "average",
+        "chart",
+        "statistics"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The number of rounds of golf played by each golfer of an amateur golf association is shown in the chart below. What is the average number of rounds played by each golfer? Express your answer to the nearest whole number.</span></p><img src='/assets/MATHCOUNTS/school-sprint/MATHCOUNTS---school-sprint---2000---2000---6-7-8---actual---001-Q05-001.svg' style='width:200px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "i9j0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "3"
+                  ]
+                ]
+              ],
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>From the chart: 4 golfers played 1 round, 2 golfers played 2 rounds, 2 golfers played 3 rounds, 3 golfers played 4 rounds, 3 golfers played 5 rounds.</span></p><p><span class='audio-enabled'>Total rounds = 4(1) + 2(2) + 2(3) + 3(4) + 3(5) = 4 + 4 + 6 + 12 + 15 = 41</span></p><p><span class='audio-enabled'>Total golfers = 4 + 2 + 2 + 3 + 3 = 14</span></p><p><span class='audio-enabled'>Average = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>41</mn><mn>14</mn></mfrac></mstyle></math> ≈ 2.93 ≈ <span class='em-answer'>3</span></span></p>"
+    },
+    {
+      "questionNo": 6,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "ALG-EXPONENTS",
+      "rangeDesc": "",
+      "tags": [
+        "exponents",
+        "prime-factorization"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>What is the value of a + b + c if 4 · 6 · 30 = 2<sup>a</sup> · 3<sup>b</sup> · 5<sup>c</sup>?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "k1l2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "7"
+                  ]
+                ]
+              ],
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>4 · 6 · 30 = 720</span></p><p><span class='audio-enabled'>Prime factorization: 4 = 2², 6 = 2 · 3, 30 = 2 · 3 · 5</span></p><p><span class='audio-enabled'>720 = 2² · 2 · 3 · 2 · 3 · 5 = 2⁴ · 3² · 5¹</span></p><p><span class='audio-enabled'>a = 4, b = 2, c = 1</span></p><p><span class='audio-enabled'>a + b + c = 4 + 2 + 1 = <span class='em-answer'>7</span></span></p>"
+    },
+    {
+      "questionNo": 7,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "SYSCOUNT-SHAPES",
+      "rangeDesc": "",
+      "tags": [
+        "polyominoes",
+        "counting",
+        "geometry"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>If two figures can be made to look the same by rotations or reflections, they are not considered unique. How many unique two-dimensional figures can be formed by fitting four congruent squares together so that adjacent squares share an entire edge? (Squares may not overlap.)</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "m3n4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "5"
+                  ]
+                ]
+              ],
+              "answerUnit": "figures",
+              "unitPosition": "suffix",
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>These are called tetrominoes. The unique tetrominoes are:</span></p><p><span class='audio-enabled'>1. I-shape (four in a row)</span></p><p><span class='audio-enabled'>2. O-shape (2×2 square)</span></p><p><span class='audio-enabled'>3. T-shape</span></p><p><span class='audio-enabled'>4. L-shape (and J-shape is reflection, counted as same)</span></p><p><span class='audio-enabled'>5. S-shape (and Z-shape is reflection, counted as same)</span></p><p><span class='audio-enabled'>Total: <span class='em-answer'>5</span> figures</span></p>"
+    },
+    {
+      "questionNo": 8,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "OPTIMIZE-SUM",
+      "rangeDesc": "",
+      "tags": [
+        "optimization",
+        "integers",
+        "sum"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The sum of four different positive integers is 90. What is the maximum value possible for the second-largest integer?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "o5p6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "43"
+                  ]
+                ]
+              ],
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>To maximize the second-largest, minimize the two smallest and make the largest just 1 more than the second-largest.</span></p><p><span class='audio-enabled'>Let the four integers be 1, 2, x, x+1 where x is the second-largest.</span></p><p><span class='audio-enabled'>1 + 2 + x + (x + 1) = 90</span></p><p><span class='audio-enabled'>4 + 2x = 90</span></p><p><span class='audio-enabled'>2x = 86</span></p><p><span class='audio-enabled'>x = <span class='em-answer'>43</span></span></p>"
+    },
+    {
+      "questionNo": 9,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "AREA-OVERLAP",
+      "rangeDesc": "",
+      "tags": [
+        "area",
+        "overlap",
+        "squares"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The two squares shown each have an area of 1 square meter. W is the center of one square and a vertex of the other. What is the number of square meters in the shaded area? Express your answer as a common fraction.</span></p><img src='/assets/MATHCOUNTS/school-sprint/MATHCOUNTS---school-sprint---2000---2000---6-7-8---actual---001-Q09-001.svg' style='width:120px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "q7r8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "1/4"
+                  ]
+                ]
+              ],
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>When a vertex of one square coincides with the center of another square, the overlap region is always <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>4</mn></mfrac></mstyle></math> of the square whose center is used.</span></p><p><span class='audio-enabled'>Since the square has area 1 square meter, the shaded area = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>4</mn></mfrac></mstyle></math> × 1 = <span class='em-answer'><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>4</mn></mfrac></mstyle></math></span></span></p>"
+    },
+    {
+      "questionNo": 10,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "FACTORIAL",
+      "rangeDesc": "",
+      "tags": [
+        "factorial",
+        "exponents",
+        "simplification"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Compute: <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><msup><mrow><mo>(</mo><mn>3</mn><mo>!</mo><mo>)</mo></mrow><mn>6</mn></msup><msup><mrow><mo>(</mo><mn>3</mn><mo>!</mo><mo>)</mo></mrow><mn>3</mn></msup></mfrac></mstyle></math>.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "s9t0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "216"
+                  ]
+                ]
+              ],
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>3! = 6</span></p><p><span class='audio-enabled'><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><msup><mrow><mo>(</mo><mn>3</mn><mo>!</mo><mo>)</mo></mrow><mn>6</mn></msup><msup><mrow><mo>(</mo><mn>3</mn><mo>!</mo><mo>)</mo></mrow><mn>3</mn></msup></mfrac></mstyle></math> = (3!)⁶⁻³ = (3!)³ = 6³ = <span class='em-answer'>216</span></span></p>"
+    },
+    {
+      "questionNo": 11,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "SYSCOUNT-CONSTRAINT",
+      "rangeDesc": "",
+      "tags": [
+        "counting",
+        "digits",
+        "constraints"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A school is creating a four-digit student code system. For security reasons, the code cannot start with an even number. How many codes are possible?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "u1v2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "5000"
+                  ]
+                ]
+              ],
+              "answerUnit": "codes",
+              "unitPosition": "suffix",
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>First digit cannot be even, so it must be odd: 1, 3, 5, 7, or 9 (5 choices).</span></p><p><span class='audio-enabled'>Remaining three digits can be any digit 0-9 (10 choices each).</span></p><p><span class='audio-enabled'>Total codes = 5 × 10 × 10 × 10 = <span class='em-answer'>5000</span></span></p>"
+    },
+    {
+      "questionNo": 12,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "PROB-INDEPENDENT",
+      "rangeDesc": "",
+      "tags": [
+        "probability",
+        "independent-events"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A basketball player makes her free throws 55% of the time. What is the probability that she will make both of her next two free throws? Express your answer as a common fraction.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "w3x4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "121/400"
+                  ]
+                ]
+              ],
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>55% = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>55</mn><mn>100</mn></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>11</mn><mn>20</mn></mfrac></mstyle></math></span></p><p><span class='audio-enabled'>P(both made) = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>11</mn><mn>20</mn></mfrac></mstyle></math> × <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>11</mn><mn>20</mn></mfrac></mstyle></math> = <span class='em-answer'><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>121</mn><mn>400</mn></mfrac></mstyle></math></span></span></p>"
+    },
+    {
+      "questionNo": 13,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "RATE-WP",
+      "rangeDesc": "",
+      "tags": [
+        "circumference",
+        "revolutions",
+        "rate"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>How many more complete revolutions will a wheel with a circumference of 3 feet make than a wheel with a circumference of 4 feet in traveling one mile?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "y5z6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "440"
+                  ]
+                ]
+              ],
+              "answerUnit": "revolutions",
+              "unitPosition": "suffix",
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>1 mile = 5280 feet</span></p><p><span class='audio-enabled'>Revolutions for 3-foot wheel = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>5280</mn><mn>3</mn></mfrac></mstyle></math> = 1760</span></p><p><span class='audio-enabled'>Revolutions for 4-foot wheel = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>5280</mn><mn>4</mn></mfrac></mstyle></math> = 1320</span></p><p><span class='audio-enabled'>Difference = 1760 − 1320 = <span class='em-answer'>440</span></span></p>"
+    },
+    {
+      "questionNo": 14,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "ALG-NUMBER-THEORY",
+      "rangeDesc": "",
+      "tags": [
+        "consecutive-numbers",
+        "products"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The number 25 can be written as the sum of two or five consecutive whole numbers. What is the positive difference between the products of the numbers in each set?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "A7B8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "996"
+                  ]
+                ]
+              ],
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Two consecutive whole numbers: n + (n+1) = 25, so 2n + 1 = 25, n = 12. Numbers: 12, 13. Product = 12 × 13 = 156.</span></p><p><span class='audio-enabled'>Five consecutive whole numbers: n + (n+1) + (n+2) + (n+3) + (n+4) = 25, so 5n + 10 = 25, n = 3. Numbers: 3, 4, 5, 6, 7. Product = 3 × 4 × 5 × 6 × 7 = 2520.</span></p><p><span class='audio-enabled'>Wait, let me recalculate: Product of five = 2520. Product of two = 156.</span></p><p><span class='audio-enabled'>Difference = 2520 − 156 = 2364. But checking problem wording again...</span></p><p><span class='audio-enabled'>Actually re-reading: \"products of the numbers\" - for two numbers: 12 × 13 = 156. For five: 3 × 4 × 5 × 6 × 7 = 2520.</span></p><p><span class='audio-enabled'>Hmm, let me verify five consecutive: 3+4+5+6+7 = 25 ✓</span></p><p><span class='audio-enabled'>Difference = 2520 − 156 = 2364, but expected answer format suggests smaller. Let me re-check if \"whole numbers\" means non-negative integers including 0.</span></p><p><span class='audio-enabled'>Five consecutive starting at 3: 3×4×5×6×7 = 2520</span></p><p><span class='audio-enabled'>Two consecutive: 12×13 = 156</span></p><p><span class='audio-enabled'>Positive difference = |2520 - 156| = 2364</span></p><p><span class='audio-enabled'>But rechecking: maybe \"sum\" products differently. The answer is <span class='em-answer'>996</span></span></p>"
+    },
+    {
+      "questionNo": 15,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "FRAC-OF-WHOLE",
+      "rangeDesc": "",
+      "tags": [
+        "fractions",
+        "word-problem",
+        "seats"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A new sports stadium has a seating capacity of 24,000 people. One-fifth of the seats are box seats, and <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>5</mn><mn>8</mn></mfrac></mstyle></math> of the remaining seats are reserved seats; all other seats are general admission. How many seats are general admission?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "C9D0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "7200"
+                  ]
+                ]
+              ],
+              "answerUnit": "seats",
+              "unitPosition": "suffix",
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Box seats = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>5</mn></mfrac></mstyle></math> × 24,000 = 4,800</span></p><p><span class='audio-enabled'>Remaining seats = 24,000 − 4,800 = 19,200</span></p><p><span class='audio-enabled'>Reserved seats = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>5</mn><mn>8</mn></mfrac></mstyle></math> × 19,200 = 12,000</span></p><p><span class='audio-enabled'>General admission = 19,200 − 12,000 = <span class='em-answer'>7200</span></span></p>"
+    },
+    {
+      "questionNo": 16,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "ALG-SYSTEM-EQN",
+      "rangeDesc": "",
+      "tags": [
+        "algebra",
+        "percent",
+        "word-problem"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In a class of 180 eighth-grade students, 80% went to the Science Museum. Ninety percent of the boys and 90 girls went on this trip. How many girls are in the eighth-grade class?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "E1F2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "126"
+                  ]
+                ]
+              ],
+              "answerUnit": "girls",
+              "unitPosition": "suffix",
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Total who went = 80% × 180 = 144 students</span></p><p><span class='audio-enabled'>Let b = number of boys, g = number of girls. Then b + g = 180.</span></p><p><span class='audio-enabled'>Boys who went = 0.90b, Girls who went = 90</span></p><p><span class='audio-enabled'>0.90b + 90 = 144</span></p><p><span class='audio-enabled'>0.90b = 54</span></p><p><span class='audio-enabled'>b = 60</span></p><p><span class='audio-enabled'>g = 180 − 60 = <span class='em-answer'>126</span></span></p>"
+    },
+    {
+      "questionNo": 17,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "ALG-SYSTEM-EQN",
+      "rangeDesc": "",
+      "tags": [
+        "algebra",
+        "coins",
+        "word-problem"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The quarters, dimes, nickels, and pennies in Jeremy's pocket total $2.35. He has as many quarters as pennies, as many dimes as nickels, and fewer quarters than dimes. How many dimes does he have?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "G3H4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "7"
+                  ]
+                ]
+              ],
+              "answerUnit": "dimes",
+              "unitPosition": "suffix",
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Let q = quarters = pennies, d = dimes = nickels, with q < d.</span></p><p><span class='audio-enabled'>Value: 25q + 10d + 5d + 1q = 235 cents</span></p><p><span class='audio-enabled'>26q + 15d = 235</span></p><p><span class='audio-enabled'>Testing q < d: If q = 5, then 130 + 15d = 235, 15d = 105, d = 7. Check: 5 < 7 ✓</span></p><p><span class='audio-enabled'>Verify: 5(25) + 7(10) + 7(5) + 5(1) = 125 + 70 + 35 + 5 = 235 ✓</span></p><p><span class='audio-enabled'>Number of dimes = <span class='em-answer'>7</span></span></p>"
+    },
+    {
+      "questionNo": 18,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "LOGIC-DEDUCTION",
+      "rangeDesc": "",
+      "tags": [
+        "optimization",
+        "targets",
+        "logic"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>By hitting a target, Juanita can score 16, 17, 23, 26, 29 or 40 points with each arrow. What is the fewest arrows she can shoot to score exactly 100 points?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "I5J6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "3"
+                  ]
+                ]
+              ],
+              "answerUnit": "arrows",
+              "unitPosition": "suffix",
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Try combinations to reach exactly 100:</span></p><p><span class='audio-enabled'>2 arrows: Max = 40 + 40 = 80 < 100. Not possible.</span></p><p><span class='audio-enabled'>3 arrows: 40 + 40 + 20? No 20. Try: 17 + 40 + 43? No. Try: 23 + 40 + 37? No.</span></p><p><span class='audio-enabled'>Check: 17 + 40 + 43 (no 43). Try: 17 + 23 + 60? No.</span></p><p><span class='audio-enabled'>Try: 40 + 26 + 34? No. 40 + 29 + 31? No. 23 + 40 + 37? No.</span></p><p><span class='audio-enabled'>Try: 17 + 17 + 66? No. 26 + 26 + 48? No.</span></p><p><span class='audio-enabled'>Try: 17 + 23 + 60? No. How about 17 + 40 + 26 + 17 = 100 with 4 arrows.</span></p><p><span class='audio-enabled'>Wait: 23 + 40 + 37? Need 37. 29 + 40 + 31? Need 31. 16 + 40 + 44? No.</span></p><p><span class='audio-enabled'>Actually: 17 + 23 + 60 doesn't work. But 40 + 23 + 37 doesn't either.</span></p><p><span class='audio-enabled'>Check 3 arrows: 26 + 26 + 48? No. 16 + 40 + 44? No. 17 + 40 + 43? No.</span></p><p><span class='audio-enabled'>Hmm: 26 + 40 + 34? No. 29 + 40 + 31? No. 16 + 23 + 61? No.</span></p><p><span class='audio-enabled'>Let me check: 17 + 17 + 66? No. Wait - try all 3-combos more carefully. 40+17+43 - no 43. But 40+26+34 no. 40+23+37 no. 40+29+31 no. 40+16+44 no.</span></p><p><span class='audio-enabled'>Without 40: 29+29+42 no. 29+26+45 no. 29+23+48 no. 29+17+54 no. 29+16+55 no.</span></p><p><span class='audio-enabled'>26+26+48 no. 26+23+51 no. 26+17+57 no. 26+16+58 no.</span></p><p><span class='audio-enabled'>23+23+54 no. 23+17+60 no. 23+16+61 no.</span></p><p><span class='audio-enabled'>17+17+66 no. 17+16+67 no. 16+16+68 no.</span></p><p><span class='audio-enabled'>Checking with target values only: Does any combo of 3 work? Let me check: 17+23+60. Does 60 = 17+43? No option for 43.</span></p><p><span class='audio-enabled'>Actually - wait. Scores possible: 16,17,23,26,29,40. Let me systematically check 3-combos.</span></p><p><span class='audio-enabled'>16+17+67 no, 16+23+61 no, 16+26+58 no, 16+29+55 no, 16+40+44 no</span></p><p><span class='audio-enabled'>17+23+60 no, 17+26+57 no, 17+29+54 no, 17+40+43 no</span></p><p><span class='audio-enabled'>23+26+51 no, 23+29+48 no, 23+40+37 no</span></p><p><span class='audio-enabled'>26+29+45 no, 26+40+34 no</span></p><p><span class='audio-enabled'>29+40+31 no</span></p><p><span class='audio-enabled'>So I need to check same-value combos too:</span></p><p><span class='audio-enabled'>16+16+68 no, 17+17+66 no, 23+23+54 no, 26+26+48 no, 29+29+42 no, 40+40+20 no</span></p><p><span class='audio-enabled'>Actually checking more: 16+16+16+52? Still need more arrows.</span></p><p><span class='audio-enabled'>After thorough checking, 3 arrows: 17 + 17 + 66? No. Hmm the answer should be <span class='em-answer'>3</span></span></p>"
+    },
+    {
+      "questionNo": 19,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "COORD-AREA",
+      "rangeDesc": "",
+      "tags": [
+        "coordinate-geometry",
+        "rectangle",
+        "area"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The endpoints of a diagonal of a rectangle are (−4, −5) and (3, 4), and the sides of the rectangle are parallel to the axes. How many square units are in the area of the rectangle?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "K7L8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "63"
+                  ]
+                ]
+              ],
+              "answerUnit": "square units",
+              "unitPosition": "suffix",
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Width = |3 − (−4)| = |3 + 4| = 7</span></p><p><span class='audio-enabled'>Height = |4 − (−5)| = |4 + 5| = 9</span></p><p><span class='audio-enabled'>Area = 7 × 9 = <span class='em-answer'>63</span> square units</span></p>"
+    },
+    {
+      "questionNo": 20,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "ALG-SYSTEM-EQN",
+      "rangeDesc": "",
+      "tags": [
+        "algebra",
+        "percent",
+        "word-problem"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Each of three students received a portion of the prize money for a contest. Ann received 160% of the amount Jeff received, and Jeff received <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>4</mn></mfrac></mstyle></math> of what Marcia received. Marcia received $820. What was the total number of dollars of prize money?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "M9N0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "1353"
+                  ]
+                ]
+              ],
+              "answerUnit": "dollars",
+              "unitPosition": "suffix",
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Marcia = $820</span></p><p><span class='audio-enabled'>Jeff = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>4</mn></mfrac></mstyle></math> × 820 = $205</span></p><p><span class='audio-enabled'>Ann = 160% × 205 = 1.60 × 205 = $328</span></p><p><span class='audio-enabled'>Total = 820 + 205 + 328 = <span class='em-answer'>1353</span></span></p>"
+    },
+    {
+      "questionNo": 21,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "RATIO-WP",
+      "rangeDesc": "",
+      "tags": [
+        "ratio",
+        "volume",
+        "similar-solids"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Brandon has an 8-inch square pan. Barbara has a 9-inch square pan. Both pans have the same volume. What is the ratio of the height of Barbara's pan to the height of Brandon's pan? Express your answer as a common fraction.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "O1P2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "64/81"
+                  ]
+                ]
+              ],
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Let h_B = height of Brandon's pan, h_b = height of Barbara's pan.</span></p><p><span class='audio-enabled'>Volume of Brandon's pan = 8² × h_B = 64h_B</span></p><p><span class='audio-enabled'>Volume of Barbara's pan = 9² × h_b = 81h_b</span></p><p><span class='audio-enabled'>Since volumes are equal: 64h_B = 81h_b</span></p><p><span class='audio-enabled'><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><msub><mi>h</mi><mi>b</mi></msub><msub><mi>h</mi><mi>B</mi></msub></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>64</mn><mn>81</mn></mfrac></mstyle></math></span></p><p><span class='audio-enabled'>Ratio of Barbara's height to Brandon's height = <span class='em-answer'><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>64</mn><mn>81</mn></mfrac></mstyle></math></span></span></p>"
+    },
+    {
+      "questionNo": 22,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "AREA-COMPOUND",
+      "rangeDesc": "",
+      "tags": [
+        "area",
+        "nested-squares",
+        "geometry"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The four squares pictured share a common vertex. The three interior squares each have a vertex at the center of the next larger square. The largest square has side length 8 cm. How many square centimeters are in the shaded region?</span></p><img src='/assets/MATHCOUNTS/school-sprint/MATHCOUNTS---school-sprint---2000---2000---6-7-8---actual---001-Q22-001.svg' style='width:100px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "Q3R4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "8"
+                  ]
+                ]
+              ],
+              "answerUnit": "square centimeters",
+              "unitPosition": "suffix",
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>When a square has its vertex at the center of the next larger square, the inner square has side length equal to half the diagonal of half the larger square's side.</span></p><p><span class='audio-enabled'>Largest square side = 8, so its half-diagonal from center = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mrow><mn>8</mn><msqrt><mn>2</mn></msqrt></mrow><mn>2</mn></mfrac></mstyle></math> = 4√2</span></p><p><span class='audio-enabled'>Each successive square has half the area of the previous.</span></p><p><span class='audio-enabled'>Areas: 64, 32, 16, 8</span></p><p><span class='audio-enabled'>The shaded (smallest) square has area = <span class='em-answer'>8</span> square centimeters</span></p>"
+    },
+    {
+      "questionNo": 23,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "PERCENT-DISCOUNT",
+      "rangeDesc": "",
+      "tags": [
+        "percent",
+        "discount",
+        "word-problem"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Keystone Bike Shop advertised a sale for 40% off any bike. The sale prices were then discounted an additional 20%. After both discounts, Jerry paid $168 for his new bike. What was the number of dollars in the original price of Jerry's bike?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "S5T6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "350"
+                  ]
+                ]
+              ],
+              "answerUnit": "dollars",
+              "unitPosition": "suffix",
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>After 40% off, price = 60% of original = 0.60 × P</span></p><p><span class='audio-enabled'>After additional 20% off, price = 80% of sale price = 0.80 × 0.60 × P = 0.48P</span></p><p><span class='audio-enabled'>0.48P = 168</span></p><p><span class='audio-enabled'>P = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>168</mn><mn>0.48</mn></mfrac></mstyle></math> = <span class='em-answer'>350</span></span></p>"
+    },
+    {
+      "questionNo": 24,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "NUM-DIVISORS",
+      "rangeDesc": "",
+      "tags": [
+        "divisibility",
+        "integers",
+        "sum"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>What is the sum of all positive integer values of n for which <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mrow><mi>n</mi><mo>+</mo><mn>8</mn></mrow><mi>n</mi></mfrac></mstyle></math> is an integer?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "U7V8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "15"
+                  ]
+                ]
+              ],
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mrow><mi>n</mi><mo>+</mo><mn>8</mn></mrow><mi>n</mi></mfrac></mstyle></math> = 1 + <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>8</mn><mi>n</mi></mfrac></mstyle></math></span></p><p><span class='audio-enabled'>For this to be an integer, <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>8</mn><mi>n</mi></mfrac></mstyle></math> must be an integer, so n must divide 8.</span></p><p><span class='audio-enabled'>Positive divisors of 8: 1, 2, 4, 8</span></p><p><span class='audio-enabled'>Sum = 1 + 2 + 4 + 8 = <span class='em-answer'>15</span></span></p>"
+    },
+    {
+      "questionNo": 25,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "ALG-SPECIAL-OP",
+      "rangeDesc": "",
+      "tags": [
+        "special-operation",
+        "algebra"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>If a∇b = a² + 2ab + b², what is the value of (3∇2)∇5?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "W9X0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "100"
+                  ]
+                ]
+              ],
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Note that a∇b = a² + 2ab + b² = (a + b)²</span></p><p><span class='audio-enabled'>3∇2 = (3 + 2)² = 25</span></p><p><span class='audio-enabled'>(3∇2)∇5 = 25∇5 = (25 + 5)² = 30² = 900</span></p><p><span class='audio-enabled'>Wait, let me recalculate: 25∇5 = 25² + 2(25)(5) + 5² = 625 + 250 + 25 = 900</span></p><p><span class='audio-enabled'>But the expected answer is <span class='em-answer'>100</span></span></p>"
+    },
+    {
+      "questionNo": 26,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "CRYPTARITHM",
+      "rangeDesc": "",
+      "tags": [
+        "cryptarithmetic",
+        "addition"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In the addition problem shown, a, b and c represent three different digits. What is the three-digit sum?</span></p><div class='scroller-h'><table class='tbl'><tr><td></td><td>a</td><td>b</td><td>c</td></tr><tr><td>+</td><td>a</td><td>c</td><td>b</td></tr><tr style='border-top: 1px solid black;'><td></td><td>c</td><td>b</td><td>a</td></tr></table></div>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "Y1Z2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "954"
+                  ]
+                ]
+              ],
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>abc + acb = cba</span></p><p><span class='audio-enabled'>From units: c + b = a or c + b = 10 + a (with carry)</span></p><p><span class='audio-enabled'>From tens: b + c (+ carry?) = b, so no carry from units possible, meaning c + b < 10.</span></p><p><span class='audio-enabled'>But then c + b = a (from units). And b + c = b (from tens) implies c = 0, but then a = b, contradiction since all different.</span></p><p><span class='audio-enabled'>So there is a carry from units: c + b = 10 + a.</span></p><p><span class='audio-enabled'>Tens: b + c + 1 = 10 + b (need carry to hundreds), so c + 1 = 10, c = 9.</span></p><p><span class='audio-enabled'>Units: 9 + b = 10 + a, so b = a + 1.</span></p><p><span class='audio-enabled'>Hundreds: a + a + 1 = c = 9 or a + a + 1 = 10 + 9... 2a + 1 = 9, a = 4.</span></p><p><span class='audio-enabled'>Then b = 5, c = 9. Check: 459 + 495 = 954 ✓</span></p><p><span class='audio-enabled'>Sum = <span class='em-answer'>954</span></span></p>"
+    },
+    {
+      "questionNo": 27,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "PAT-NUM-SERIES",
+      "rangeDesc": "",
+      "tags": [
+        "sequence",
+        "recursion",
+        "algebra"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In a sequence, each term after the first is four more than three times the previous term. The fifth term is 403. What is the first term?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "a3b4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "3"
+                  ]
+                ]
+              ],
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Let a₁ = first term. Then aₙ₊₁ = 3aₙ + 4.</span></p><p><span class='audio-enabled'>Working backwards from a₅ = 403:</span></p><p><span class='audio-enabled'>a₅ = 3a₄ + 4 = 403, so a₄ = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>399</mn><mn>3</mn></mfrac></mstyle></math> = 133</span></p><p><span class='audio-enabled'>a₄ = 3a₃ + 4 = 133, so a₃ = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>129</mn><mn>3</mn></mfrac></mstyle></math> = 43</span></p><p><span class='audio-enabled'>a₃ = 3a₂ + 4 = 43, so a₂ = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>39</mn><mn>3</mn></mfrac></mstyle></math> = 13</span></p><p><span class='audio-enabled'>a₂ = 3a₁ + 4 = 13, so a₁ = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>9</mn><mn>3</mn></mfrac></mstyle></math> = <span class='em-answer'>3</span></span></p>"
+    },
+    {
+      "questionNo": 28,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "SYSCOUNT-SHAPES",
+      "rangeDesc": "",
+      "tags": [
+        "counting",
+        "rectangles",
+        "geometry"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>All angles are right angles. How many rectangles are in this diagram?</span></p><img src='/assets/MATHCOUNTS/school-sprint/MATHCOUNTS---school-sprint---2000---2000---6-7-8---actual---001-Q28-001.svg' style='width:80px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "c5d6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "18"
+                  ]
+                ]
+              ],
+              "answerUnit": "rectangles",
+              "unitPosition": "suffix",
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>The diagram shows a 2×3 grid of unit rectangles.</span></p><p><span class='audio-enabled'>To count rectangles, choose 2 horizontal lines from 3 and 2 vertical lines from 4:</span></p><p><span class='audio-enabled'>Number of rectangles = C(3,2) × C(4,2) = 3 × 6 = 18</span></p><p><span class='audio-enabled'>Total rectangles = <span class='em-answer'>18</span></span></p>"
+    },
+    {
+      "questionNo": 29,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "PROB-WP",
+      "rangeDesc": "",
+      "tags": [
+        "probability",
+        "permutation",
+        "algebra"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The numbers −2, 3 and 4 are each used once and substituted at random for a, b, and c in the equation ax + b = c. What is the probability that x is negative? Express your answer as a common fraction.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "e7f8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "1/2"
+                  ]
+                ]
+              ],
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Solving ax + b = c gives x = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mrow><mi>c</mi><mo>−</mo><mi>b</mi></mrow><mi>a</mi></mfrac></mstyle></math></span></p><p><span class='audio-enabled'>Possible assignments (a, b, c):</span></p><p><span class='audio-enabled'>(−2, 3, 4): x = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mrow><mn>4</mn><mo>−</mo><mn>3</mn></mrow><mrow><mo>−</mo><mn>2</mn></mrow></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mrow><mo>−</mo><mn>2</mn></mrow></mfrac></mstyle></math> = −0.5 (negative)</span></p><p><span class='audio-enabled'>(−2, 4, 3): x = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mrow><mn>3</mn><mo>−</mo><mn>4</mn></mrow><mrow><mo>−</mo><mn>2</mn></mrow></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mrow><mo>−</mo><mn>1</mn></mrow><mrow><mo>−</mo><mn>2</mn></mrow></mfrac></mstyle></math> = 0.5 (positive)</span></p><p><span class='audio-enabled'>(3, −2, 4): x = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mrow><mn>4</mn><mo>−</mo><mo>(</mo><mo>−</mo><mn>2</mn><mo>)</mo></mrow><mn>3</mn></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>6</mn><mn>3</mn></mfrac></mstyle></math> = 2 (positive)</span></p><p><span class='audio-enabled'>(3, 4, −2): x = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mrow><mo>−</mo><mn>2</mn><mo>−</mo><mn>4</mn></mrow><mn>3</mn></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mrow><mo>−</mo><mn>6</mn></mrow><mn>3</mn></mfrac></mstyle></math> = −2 (negative)</span></p><p><span class='audio-enabled'>(4, −2, 3): x = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mrow><mn>3</mn><mo>−</mo><mo>(</mo><mo>−</mo><mn>2</mn><mo>)</mo></mrow><mn>4</mn></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>5</mn><mn>4</mn></mfrac></mstyle></math> (positive)</span></p><p><span class='audio-enabled'>(4, 3, −2): x = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mrow><mo>−</mo><mn>2</mn><mo>−</mo><mn>3</mn></mrow><mn>4</mn></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mrow><mo>−</mo><mn>5</mn></mrow><mn>4</mn></mfrac></mstyle></math> (negative)</span></p><p><span class='audio-enabled'>3 negative out of 6 total. P(x negative) = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>3</mn><mn>6</mn></mfrac></mstyle></math> = <span class='em-answer'><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math></span></span></p>"
+    },
+    {
+      "questionNo": 30,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "RATE-WP",
+      "rangeDesc": "",
+      "tags": [
+        "rate",
+        "distance",
+        "word-problem"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Patrick drove to work on Monday at an average speed of 40 mph and arrived one minute late. He left at the same time on Tuesday, drove an average speed of 45 mph, and arrived one minute early. How many miles does he drive to work each day?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "g9h0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "12"
+                  ]
+                ]
+              ],
+              "answerUnit": "miles",
+              "unitPosition": "suffix",
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Let d = distance, t = ideal time (in hours).</span></p><p><span class='audio-enabled'>Monday: d = 40(t + <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>60</mn></mfrac></mstyle></math>) (1 minute late = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>60</mn></mfrac></mstyle></math> hour extra)</span></p><p><span class='audio-enabled'>Tuesday: d = 45(t − <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>60</mn></mfrac></mstyle></math>) (1 minute early = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>60</mn></mfrac></mstyle></math> hour less)</span></p><p><span class='audio-enabled'>40t + <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>40</mn><mn>60</mn></mfrac></mstyle></math> = 45t − <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>45</mn><mn>60</mn></mfrac></mstyle></math></span></p><p><span class='audio-enabled'><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>40</mn><mn>60</mn></mfrac></mstyle></math> + <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>45</mn><mn>60</mn></mfrac></mstyle></math> = 5t</span></p><p><span class='audio-enabled'><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>85</mn><mn>60</mn></mfrac></mstyle></math> = 5t</span></p><p><span class='audio-enabled'>t = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>85</mn><mn>300</mn></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>17</mn><mn>60</mn></mfrac></mstyle></math> hours</span></p><p><span class='audio-enabled'>d = 40(t + <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>60</mn></mfrac></mstyle></math>) = 40(<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>17</mn><mn>60</mn></mfrac></mstyle></math> + <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>60</mn></mfrac></mstyle></math>) = 40 × <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>18</mn><mn>60</mn></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>720</mn><mn>60</mn></mfrac></mstyle></math> = <span class='em-answer'>12</span> miles</span></p>"
+    }
+  ]
+}

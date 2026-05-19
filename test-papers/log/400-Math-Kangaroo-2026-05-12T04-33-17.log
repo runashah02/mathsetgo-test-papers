@@ -1,0 +1,757 @@
+[04:33:17] ══════════════════════════════════════════════════════════════════════
+[04:33:17] STARTUP
+[04:33:17] ══════════════════════════════════════════════════════════════════════
+[04:33:17] ✅ Anthropic client initialized (model: claude-opus-4-5-20251101)
+[04:33:17] ✅ General prompt loaded: ./general-prompt.txt
+[04:33:17]   📄 Loaded reference: required-data\question.model.js
+[04:33:17]   📄 Loaded reference: required-data\utility.js
+[04:33:17]   📄 Loaded sample: sample-test-papers\MATH-KANGAROO---benjamin---2009---2009---G-5-6---actual---001.json
+[04:33:17]   📄 Loaded sample: sample-test-papers\MK---2014-pre-ecolier-g1-and-g2-001.json
+[04:33:17]   📄 Loaded sample: sample-test-papers\MK---2015-pre-ecolier-g1-and-g2-001.json
+[04:33:17] ✅ Extra prompt loaded: .\400-Math-Kangaroo\prompt\scoring-point-prompts.txt
+[04:33:17] 📂 Found 91 PDF(s) in 400-Math-Kangaroo\docs
+[04:33:17]   ⏭️  Already processed (skipping): MATH-KANGAROO---benjamin---2009---2009---G-5-6---actual---001.pdf
+[04:33:17]   ⏭️  Already processed (skipping): MATH-KANGAROO---benjamin---2010---2010---G-5-6---actual---001.pdf
+[04:33:17]   ⏭️  Already processed (skipping): MATH-KANGAROO---benjamin---2011---2011---G-5-6---actual---001.pdf
+[04:33:17]   ⏭️  Already processed (skipping): MATH-KANGAROO---benjamin---2012---2012---G-5-6---actual---001.pdf
+[04:33:17]   ⏭️  Already processed (skipping): MATH-KANGAROO---benjamin---2013---2013---G-5-6---actual---001.pdf
+[04:33:17]   ⏭️  Already processed (skipping): MATH-KANGAROO---benjamin---2014---2014---G-5-6---actual---001.pdf
+[04:33:17]   ⏭️  Already processed (skipping): MATH-KANGAROO---benjamin---2015---2015---G-5-6---actual---001.pdf
+[04:33:17]   ⏭️  Already processed (skipping): MATH-KANGAROO---benjamin---2017---2017---G-5-6---actual---001.pdf
+[04:33:17]   ⏭️  Already processed (skipping): MATH-KANGAROO---benjamin---2019---2019---G-5-6---actual---001.pdf
+[04:33:17]   ⏭️  Already processed (skipping): MATH-KANGAROO---benjamin---2020---2020---G-5-6---actual---001.pdf
+[04:33:17]   ⏭️  Already processed (skipping): MATH-KANGAROO---benjamin---2021---2021---G-5-6---actual---001.pdf
+[04:33:17]   ⏭️  Already processed (skipping): MATH-KANGAROO---benjamin---2024---2024---G-5-6---actual---001.pdf
+[04:33:17]   ⏭️  Already processed (skipping): MATH-KANGAROO---benjamin---2025---2025---G-5-6---actual---001.pdf
+[04:33:17]   ⏭️  Already processed (skipping): MATH-KANGAROO---cadet---2009---2009---G-7-8---actual---001.pdf
+[04:33:17] 
+[04:33:17] [1/77] 🔄 PROCESSING: MATH-KANGAROO---benjamin---2018---2018---G-5-6---actual---001.pdf
+[04:33:17]   [1/77] PDF loaded (759.1 KB base64)
+[04:33:17]     [1/77] API attempt 1/5...
+[04:33:19]     [1/77] ⚠️  Attempt 1 failed: Connection error.
+[04:33:23]     [1/77] API attempt 2/5...
+[04:33:25]     [1/77] ⚠️  Attempt 2 failed: Connection error.
+[04:33:33]     [1/77] API attempt 3/5...
+[04:33:34]     [1/77] ⚠️  Attempt 3 failed: Connection error.
+[04:33:50]     [1/77] API attempt 4/5...
+[04:37:58]     [1/77] ✅ API call successful (247396ms)
+[04:37:58]   [1/77] ✅ Written: 400-Math-Kangaroo\json-data\MATH-KANGAROO---benjamin---2018---2018---G-5-6---actual---001.json
+[04:37:58]   [1/77] paperTitle: Känguru der Mathematik 2018 Group Benjamin (Grade 5 and 6) Austria – 15. 3. 2018
+[04:37:58]   [1/77] contestCode: benjamin
+[04:37:58]   [1/77] paperYear: 2018
+[04:37:58]   [1/77] questions: 24
+[04:38:03] 
+[04:38:03] [2/77] 🔄 PROCESSING: MATH-KANGAROO---benjamin---2022---2022---G-5-6---actual---001.pdf
+[04:38:03]   [2/77] PDF loaded (1941.8 KB base64)
+[04:38:03]     [2/77] API attempt 1/5...
+[04:42:17]     [2/77] ✅ API call successful (254023ms)
+[04:42:17]     [2/77] ⚠️  Direct parse failed, trying brace extraction...
+[04:42:17] ❌ [2/77] FAILED: MATH-KANGAROO---benjamin---2022---2022---G-5-6---actual---001.pdf
+[04:42:17]    Error: Expected ',' or '}' after property value in JSON at position 83353 (line 2453 column 314)
+[04:42:22] 
+[04:42:22] [3/77] 🔄 PROCESSING: MATH-KANGAROO---benjamin---2023---2023---G-5-6---actual---001.pdf
+[04:42:22]   [3/77] PDF loaded (1926.5 KB base64)
+[04:42:22]     [3/77] API attempt 1/5...
+[04:46:50]     [3/77] ✅ API call successful (268104ms)
+[04:46:50]   [3/77] ✅ Written: 400-Math-Kangaroo\json-data\MATH-KANGAROO---benjamin---2023---2023---G-5-6---actual---001.json
+[04:46:50]   [3/77] paperTitle: Känguru der Mathematik 2023 Level Benjamin (Schulstufe 5 and 6) Austria – 16. 3. 2023
+[04:46:50]   [3/77] contestCode: benjamin
+[04:46:50]   [3/77] paperYear: 2023
+[04:46:50]   [3/77] questions: 24
+[04:46:50] 
+[04:46:50] ⏸️  BATCH PAUSE — processed 3 PDFs
+[04:46:50]    Waiting 60s...
+[04:47:51] 
+[04:47:51] [4/77] 🔄 PROCESSING: MATH-KANGAROO---cadet---2010---2010---G-7-8---actual---001.pdf
+[04:47:51]   [4/77] PDF loaded (592.8 KB base64)
+[04:47:51]     [4/77] API attempt 1/5...
+[04:52:51]     [4/77] ✅ API call successful (300013ms)
+[04:52:51]     [4/77] ⚠️  Direct parse failed, trying brace extraction...
+[04:52:51] ❌ [4/77] FAILED: MATH-KANGAROO---cadet---2010---2010---G-7-8---actual---001.pdf
+[04:52:51]    Error: Expected ',' or '}' after property value in JSON at position 92808 (line 2893 column 381)
+[04:52:56] 
+[04:52:56] [5/77] 🔄 PROCESSING: MATH-KANGAROO---cadet---2011---2011---G-7-8---actual---001.pdf
+[04:52:56]   [5/77] PDF loaded (447.6 KB base64)
+[04:52:56]     [5/77] API attempt 1/5...
+[04:58:15]     [5/77] ✅ API call successful (318516ms)
+[04:58:15]   [5/77] ✅ Written: 400-Math-Kangaroo\json-data\MATH-KANGAROO---cadet---2011---2011---G-7-8---actual---001.json
+[04:58:15]   [5/77] paperTitle: Mathematics Kangaroo 2011 Group Kadett (Grades 7 and 8) Austria - 17.3.2011
+[04:58:15]   [5/77] contestCode: cadet
+[04:58:15]   [5/77] paperYear: 2011
+[04:58:15]   [5/77] questions: 30
+[04:58:20] 
+[04:58:20] [6/77] 🔄 PROCESSING: MATH-KANGAROO---cadet---2012---2012---G-7-8---actual---001.pdf
+[04:58:20]   [6/77] PDF loaded (378.9 KB base64)
+[04:58:20]     [6/77] API attempt 1/5...
+[05:03:27]     [6/77] ✅ API call successful (307096ms)
+[05:03:27]   [6/77] ✅ Written: 400-Math-Kangaroo\json-data\MATH-KANGAROO---cadet---2012---2012---G-7-8---actual---001.json
+[05:03:27]   [6/77] paperTitle: Mathematics Kangaroo 2012 Group Kadett (Grades 7./8.) Austria - 15.3.2012
+[05:03:27]   [6/77] contestCode: cadet
+[05:03:27]   [6/77] paperYear: 2012
+[05:03:27]   [6/77] questions: 30
+[05:03:27] 
+[05:03:27] ⏸️  BATCH PAUSE — processed 3 PDFs
+[05:03:27]    Waiting 60s...
+[05:04:28] 
+[05:04:28] [7/77] 🔄 PROCESSING: MATH-KANGAROO---cadet---2013---2013---G-7-8---actual---001.pdf
+[05:04:28]   [7/77] PDF loaded (653.6 KB base64)
+[05:04:28]     [7/77] API attempt 1/5...
+[05:09:43]     [7/77] ✅ API call successful (314975ms)
+[05:09:43]   [7/77] ✅ Written: 400-Math-Kangaroo\json-data\MATH-KANGAROO---cadet---2013---2013---G-7-8---actual---001.json
+[05:09:43]   [7/77] paperTitle: Mathematical Kangaroo 2013 Group Kadett (Grade 7./8.) Austria - 21.3.2013
+[05:09:43]   [7/77] contestCode: cadet
+[05:09:43]   [7/77] paperYear: 2013
+[05:09:43]   [7/77] questions: 30
+[05:09:48] 
+[05:09:48] [8/77] 🔄 PROCESSING: MATH-KANGAROO---cadet---2014---2014---G-7-8---actual---001.pdf
+[05:09:48]   [8/77] PDF loaded (920.5 KB base64)
+[05:09:48]     [8/77] API attempt 1/5...
+[05:16:59]     [8/77] ⚠️  Attempt 1 failed: terminated
+[05:17:03]     [8/77] API attempt 2/5...
+[05:22:35]     [8/77] ✅ API call successful (332247ms)
+[05:22:36]   [8/77] ✅ Written: 400-Math-Kangaroo\json-data\MATH-KANGAROO---cadet---2014---2014---G-7-8---actual---001.json
+[05:22:36]   [8/77] paperTitle: Mathematical Kangaroo 2014 Group Kadett (Grade 7 and 8) Austria - 20.3.2014
+[05:22:36]   [8/77] contestCode: cadet
+[05:22:36]   [8/77] paperYear: 2014
+[05:22:36]   [8/77] questions: 30
+[05:22:41] 
+[05:22:41] [9/77] 🔄 PROCESSING: MATH-KANGAROO---cadet---2015---2015---G-7-8---actual---001.pdf
+[05:22:41]   [9/77] PDF loaded (687.4 KB base64)
+[05:22:41]     [9/77] API attempt 1/5...
+[05:27:59]     [9/77] ✅ API call successful (318661ms)
+[05:27:59]   [9/77] ✅ Written: 400-Math-Kangaroo\json-data\MATH-KANGAROO---cadet---2015---2015---G-7-8---actual---001.json
+[05:27:59]   [9/77] paperTitle: Mathematical Kangaroo 2015 Group Kadett (Grades 7 and 8) Austria - 23. 3. 2015
+[05:27:59]   [9/77] contestCode: cadet
+[05:27:59]   [9/77] paperYear: 2015
+[05:27:59]   [9/77] questions: 30
+[05:27:59] 
+[05:27:59] ⏸️  BATCH PAUSE — processed 3 PDFs
+[05:27:59]    Waiting 60s...
+[05:29:00] 
+[05:29:00] [10/77] 🔄 PROCESSING: MATH-KANGAROO---cadet---2017---2017---G-7-8---actual---001.pdf
+[05:29:00]   [10/77] PDF loaded (574.1 KB base64)
+[05:29:00]     [10/77] API attempt 1/5...
+[05:35:16]     [10/77] ✅ API call successful (376102ms)
+[05:35:16]   [10/77] ✅ Written: 400-Math-Kangaroo\json-data\MATH-KANGAROO---cadet---2017---2017---G-7-8---actual---001.json
+[05:35:16]   [10/77] paperTitle: Känguru der Mathematik 2017 Level Kadett (Grade 7 and 8) Österreich – 16. 3. 2017
+[05:35:16]   [10/77] contestCode: cadet
+[05:35:16]   [10/77] paperYear: 2017
+[05:35:16]   [10/77] questions: 30
+[05:35:21] 
+[05:35:21] [11/77] 🔄 PROCESSING: MATH-KANGAROO---cadet---2018---2018---G-7-8---actual---001.pdf
+[05:35:21]   [11/77] PDF loaded (643.4 KB base64)
+[05:35:21]     [11/77] API attempt 1/5...
+[05:40:48]     [11/77] ✅ API call successful (327311ms)
+[05:40:48]   [11/77] ✅ Written: 400-Math-Kangaroo\json-data\MATH-KANGAROO---cadet---2018---2018---G-7-8---actual---001.json
+[05:40:48]   [11/77] paperTitle: Känguru der Mathematik 2018 Level Kadett (Grade 7 and 8) Austria – 15. 3. 2018
+[05:40:48]   [11/77] contestCode: cadet
+[05:40:48]   [11/77] paperYear: 2018
+[05:40:48]   [11/77] questions: 30
+[05:40:54] 
+[05:40:54] [12/77] 🔄 PROCESSING: MATH-KANGAROO---cadet---2019---2019---G-7-8---actual---001.pdf
+[05:40:54]   [12/77] PDF loaded (1600.3 KB base64)
+[05:40:54]     [12/77] API attempt 1/5...
+[05:46:01]     [12/77] ✅ API call successful (306834ms)
+[05:46:01]   [12/77] ✅ Written: 400-Math-Kangaroo\json-data\MATH-KANGAROO---cadet---2019---2019---G-7-8---actual---001.json
+[05:46:01]   [12/77] paperTitle: Känguru der Mathematik 2019 Level Kadett (Schulstufe 7 and 8) Austria – 21. 3. 2019
+[05:46:01]   [12/77] contestCode: cadet
+[05:46:01]   [12/77] paperYear: 2019
+[05:46:01]   [12/77] questions: 30
+[05:46:01] 
+[05:46:01] ⏸️  BATCH PAUSE — processed 3 PDFs
+[05:46:01]    Waiting 60s...
+[05:47:01] 
+[05:47:01] [13/77] 🔄 PROCESSING: MATH-KANGAROO---cadet---2020---2020---G-7-8---actual---001.pdf
+[05:47:01]   [13/77] PDF loaded (593.1 KB base64)
+[05:47:01]     [13/77] API attempt 1/5...
+[05:52:37]     [13/77] ✅ API call successful (336199ms)
+[05:52:37]   [13/77] ✅ Written: 400-Math-Kangaroo\json-data\MATH-KANGAROO---cadet---2020---2020---G-7-8---actual---001.json
+[05:52:37]   [13/77] paperTitle: Canguru de Matemática Brasil – Level C – 2020 – Second Application
+[05:52:37]   [13/77] contestCode: cadet
+[05:52:37]   [13/77] paperYear: 2020
+[05:52:37]   [13/77] questions: 30
+[05:52:43] 
+[05:52:43] [14/77] 🔄 PROCESSING: MATH-KANGAROO---cadet---2021---2021---G-7-8---actual---001.pdf
+[05:52:43]   [14/77] PDF loaded (700.3 KB base64)
+[05:52:43]     [14/77] API attempt 1/5...
+[05:58:20]     [14/77] ✅ API call successful (337438ms)
+[05:58:20]   [14/77] ✅ Written: 400-Math-Kangaroo\json-data\MATH-KANGAROO---cadet---2021---2021---G-7-8---actual---001.json
+[05:58:20]   [14/77] paperTitle: KSF 2021 – Cadet (C)
+[05:58:20]   [14/77] contestCode: cadet
+[05:58:20]   [14/77] paperYear: 2021
+[05:58:20]   [14/77] questions: 30
+[05:58:25] 
+[05:58:25] [15/77] 🔄 PROCESSING: MATH-KANGAROO---cadet---2022---2022---G-7-8---actual---001.pdf
+[05:58:25]   [15/77] PDF loaded (1772.6 KB base64)
+[05:58:25]     [15/77] API attempt 1/5...
+[06:03:45]     [15/77] ✅ API call successful (320323ms)
+[06:03:45]   [15/77] ✅ Written: 400-Math-Kangaroo\json-data\MATH-KANGAROO---cadet---2022---2022---G-7-8---actual---001.json
+[06:03:45]   [15/77] paperTitle: Känguru der Mathematik 2022 Level Kadett (Schulstufe 7 and 8) Austria – 17. 3. 2022
+[06:03:45]   [15/77] contestCode: cadet
+[06:03:45]   [15/77] paperYear: 2022
+[06:03:45]   [15/77] questions: 30
+[06:03:45] 
+[06:03:45] ⏸️  BATCH PAUSE — processed 3 PDFs
+[06:03:45]    Waiting 60s...
+[06:04:46] 
+[06:04:46] [16/77] 🔄 PROCESSING: MATH-KANGAROO---cadet---2023---2023---G-7-8---actual---001.pdf
+[06:04:46]   [16/77] PDF loaded (1729.3 KB base64)
+[06:04:46]     [16/77] API attempt 1/5...
+[06:10:36]     [16/77] ✅ API call successful (350159ms)
+[06:10:36]   [16/77] ✅ Written: 400-Math-Kangaroo\json-data\MATH-KANGAROO---cadet---2023---2023---G-7-8---actual---001.json
+[06:10:36]   [16/77] paperTitle: Känguru der Mathematik 2023 Level Kadett (Schulstufe 7 and 8) Austria – 16. 3. 2023
+[06:10:36]   [16/77] contestCode: cadet
+[06:10:36]   [16/77] paperYear: 2023
+[06:10:36]   [16/77] questions: 30
+[06:10:41] 
+[06:10:41] [17/77] 🔄 PROCESSING: MATH-KANGAROO---cadet---2024---2024---G-7-8---actual---001.pdf
+[06:10:41]   [17/77] PDF loaded (1685.0 KB base64)
+[06:10:41]     [17/77] API attempt 1/5...
+[06:16:23]     [17/77] ✅ API call successful (341710ms)
+[06:16:23]   [17/77] ✅ Written: 400-Math-Kangaroo\json-data\MATH-KANGAROO---cadet---2024---2024---G-7-8---actual---001.json
+[06:16:23]   [17/77] paperTitle: Mathematical Kangaroo 2024 Level Kadett (Grades 7 and 8) Austria – 21.03.2024
+[06:16:23]   [17/77] contestCode: cadet
+[06:16:23]   [17/77] paperYear: 2024
+[06:16:23]   [17/77] questions: 30
+[06:16:28] 
+[06:16:28] [18/77] 🔄 PROCESSING: MATH-KANGAROO---cadet---2025---2025---G-7-8---actual---001.pdf
+[06:16:28]   [18/77] PDF loaded (1494.5 KB base64)
+[06:16:28]     [18/77] API attempt 1/5...
+[06:21:12]     [18/77] ⚠️  Attempt 1 failed: {"type":"error","error":{"details":null,"type":"api_error","message":"Internal server error"},"request_id":"req_011CaxBjALtibcASwLym4CnJ"}
+[06:21:16]     [18/77] API attempt 2/5...
+[06:26:44]     [18/77] ✅ API call successful (327338ms)
+[06:26:44]   [18/77] ✅ Written: 400-Math-Kangaroo\json-data\MATH-KANGAROO---cadet---2025---2025---G-7-8---actual---001.json
+[06:26:44]   [18/77] paperTitle: Känguru der Mathematik 2025 Level Kadett (Schulstufe 7 and 8) Austria – 20th March 2025
+[06:26:44]   [18/77] contestCode: cadet
+[06:26:44]   [18/77] paperYear: 2025
+[06:26:44]   [18/77] questions: 30
+[06:26:44] 
+[06:26:44] ⏸️  BATCH PAUSE — processed 3 PDFs
+[06:26:44]    Waiting 60s...
+[06:27:44] 
+[06:27:44] [19/77] 🔄 PROCESSING: MATH-KANGAROO---ecolier---2009---2009---G-3-4---actual---001.pdf
+[06:27:44]   [19/77] PDF loaded (902.6 KB base64)
+[06:27:44]     [19/77] API attempt 1/5...
+[06:31:38]     [19/77] ✅ API call successful (234430ms)
+[06:31:38]   [19/77] ✅ Written: 400-Math-Kangaroo\json-data\MATH-KANGAROO---ecolier---2009---2009---G-3-4---actual---001.json
+[06:31:38]   [19/77] paperTitle: Kangaroo of Mathematics 2009 Level Écolier (Grades 3. and 4.) Austria - 23.3.2009
+[06:31:38]   [19/77] contestCode: ecolier
+[06:31:38]   [19/77] paperYear: 2009
+[06:31:38]   [19/77] questions: 24
+[06:31:44] 
+[06:31:44] [20/77] 🔄 PROCESSING: MATH-KANGAROO---ecolier---2010---2010---G-3-4---actual---001.pdf
+[06:31:44]   [20/77] PDF loaded (607.3 KB base64)
+[06:31:44]     [20/77] API attempt 1/5...
+[06:35:52]     [20/77] ✅ API call successful (248204ms)
+[06:35:52]     [20/77] ⚠️  Direct parse failed, trying brace extraction...
+[06:35:52] ❌ [20/77] FAILED: MATH-KANGAROO---ecolier---2010---2010---G-3-4---actual---001.pdf
+[06:35:52]    Error: Expected ',' or '}' after property value in JSON at position 71642 (line 2233 column 125)
+[06:35:57] 
+[06:35:57] [21/77] 🔄 PROCESSING: MATH-KANGAROO---ecolier---2011---2011---G-3-4---actual---001.pdf
+[06:35:57]   [21/77] PDF loaded (487.5 KB base64)
+[06:35:57]     [21/77] API attempt 1/5...
+[06:39:54]     [21/77] ✅ API call successful (236849ms)
+[06:39:54]     [21/77] ⚠️  Direct parse failed, trying brace extraction...
+[06:39:54] ❌ [21/77] FAILED: MATH-KANGAROO---ecolier---2011---2011---G-3-4---actual---001.pdf
+[06:39:54]    Error: Expected ',' or '}' after property value in JSON at position 15299 (line 473 column 186)
+[06:39:54] 
+[06:39:54] ⏸️  BATCH PAUSE — processed 3 PDFs
+[06:39:54]    Waiting 60s...
+[06:40:54] 
+[06:40:54] [22/77] 🔄 PROCESSING: MATH-KANGAROO---ecolier---2012---2012---G-3-4---actual---001.pdf
+[06:40:54]   [22/77] PDF loaded (554.7 KB base64)
+[06:40:54]     [22/77] API attempt 1/5...
+[06:44:38]     [22/77] ✅ API call successful (223952ms)
+[06:44:38]   [22/77] ✅ Written: 400-Math-Kangaroo\json-data\MATH-KANGAROO---ecolier---2012---2012---G-3-4---actual---001.json
+[06:44:38]   [22/77] paperTitle: Mathematics Kangaroo 2012 Group Écolier (Grades 3./4.) Austria - 15.3.2012
+[06:44:38]   [22/77] contestCode: ecolier
+[06:44:38]   [22/77] paperYear: 2012
+[06:44:38]   [22/77] questions: 24
+[06:44:44] 
+[06:44:44] [23/77] 🔄 PROCESSING: MATH-KANGAROO---ecolier---2013---2013---G-3-4---actual---001.pdf
+[06:44:44]   [23/77] PDF loaded (1153.5 KB base64)
+[06:44:44]     [23/77] API attempt 1/5...
+[06:48:42]     [23/77] ✅ API call successful (238352ms)
+[06:48:42]   [23/77] ✅ Written: 400-Math-Kangaroo\json-data\MATH-KANGAROO---ecolier---2013---2013---G-3-4---actual---001.json
+[06:48:42]   [23/77] paperTitle: Mathematical Kangaroo 2013 Group Écolier (Grade 3./4.) Austria - 21.3.2013
+[06:48:42]   [23/77] contestCode: ecolier
+[06:48:42]   [23/77] paperYear: 2013
+[06:48:42]   [23/77] questions: 24
+[06:48:47] 
+[06:48:47] [24/77] 🔄 PROCESSING: MATH-KANGAROO---ecolier---2014---2014---G-3-4---actual---001.pdf
+[06:48:47]   [24/77] PDF loaded (883.6 KB base64)
+[06:48:47]     [24/77] API attempt 1/5...
+[06:53:14]     [24/77] ✅ API call successful (266628ms)
+[06:53:14]   [24/77] ✅ Written: 400-Math-Kangaroo\json-data\MATH-KANGAROO---ecolier---2014---2014---G-3-4---actual---001.json
+[06:53:14]   [24/77] paperTitle: Mathematical Kangaroo 2014 Group Ecolier (Grade 3 and 4) Austria – 20.3.2014
+[06:53:14]   [24/77] contestCode: ecolier
+[06:53:14]   [24/77] paperYear: 2014
+[06:53:14]   [24/77] questions: 24
+[06:53:14] 
+[06:53:14] ⏸️  BATCH PAUSE — processed 3 PDFs
+[06:53:14]    Waiting 60s...
+[06:54:14] 
+[06:54:14] [25/77] 🔄 PROCESSING: MATH-KANGAROO---ecolier---2015---2015---G-3-4---actual---001.pdf
+[06:54:14]   [25/77] PDF loaded (794.6 KB base64)
+[06:54:14]     [25/77] API attempt 1/5...
+[07:08:23]     [25/77] ⚠️  Attempt 1 failed: terminated
+[07:08:27]     [25/77] API attempt 2/5...
+[07:12:33]     [25/77] ✅ API call successful (245644ms)
+[07:12:33]   [25/77] ✅ Written: 400-Math-Kangaroo\json-data\MATH-KANGAROO---ecolier---2015---2015---G-3-4---actual---001.json
+[07:12:33]   [25/77] paperTitle: Mathematical Kangaroo 2015 Group Ecolier (Grade 3 and 4) Austria – 23. 3. 2015
+[07:12:33]   [25/77] contestCode: ecolier
+[07:12:33]   [25/77] paperYear: 2015
+[07:12:33]   [25/77] questions: 24
+[07:12:38] 
+[07:12:38] [26/77] 🔄 PROCESSING: MATH-KANGAROO---ecolier---2017---2017---G-3-4---actual---001.pdf
+[07:12:38]   [26/77] PDF loaded (878.2 KB base64)
+[07:12:38]     [26/77] API attempt 1/5...
+[07:17:03]     [26/77] ✅ API call successful (265249ms)
+[07:17:03]   [26/77] ✅ Written: 400-Math-Kangaroo\json-data\MATH-KANGAROO---ecolier---2017---2017---G-3-4---actual---001.json
+[07:17:03]   [26/77] paperTitle: Känguru der Mathematik 2017 Level Ecolier (Grade 3 and 4) Österreich – 16. 3. 2017
+[07:17:03]   [26/77] contestCode: ecolier
+[07:17:03]   [26/77] paperYear: 2017
+[07:17:03]   [26/77] questions: 24
+[07:17:09] 
+[07:17:09] [27/77] 🔄 PROCESSING: MATH-KANGAROO---ecolier---2018---2018---G-3-4---actual---001.pdf
+[07:17:09]   [27/77] PDF loaded (1024.8 KB base64)
+[07:17:09]     [27/77] API attempt 1/5...
+[07:21:20]     [27/77] ✅ API call successful (251725ms)
+[07:21:20]   [27/77] ✅ Written: 400-Math-Kangaroo\json-data\MATH-KANGAROO---ecolier---2018---2018---G-3-4---actual---001.json
+[07:21:20]   [27/77] paperTitle: Känguru der Mathematik 2018 Level Ecolier (Grade 3 and 4) Austria – 15. 3. 2018
+[07:21:20]   [27/77] contestCode: ecolier
+[07:21:20]   [27/77] paperYear: 2018
+[07:21:20]   [27/77] questions: 24
+[07:21:20] 
+[07:21:20] ⏸️  BATCH PAUSE — processed 3 PDFs
+[07:21:20]    Waiting 60s...
+[07:22:21] 
+[07:22:21] [28/77] 🔄 PROCESSING: MATH-KANGAROO---ecolier---2019---2019---G-3-4---actual---001.pdf
+[07:22:21]   [28/77] PDF loaded (2079.6 KB base64)
+[07:22:21]     [28/77] API attempt 1/5...
+[07:26:23]     [28/77] ✅ API call successful (242556ms)
+[07:26:23]   [28/77] ✅ Written: 400-Math-Kangaroo\json-data\MATH-KANGAROO---ecolier---2019---2019---G-3-4---actual---001.json
+[07:26:23]   [28/77] paperTitle: Känguru der Mathematik 2019 Level Écolier (Schulstufe 3 and 4) Austria – 21. 3. 2019
+[07:26:23]   [28/77] contestCode: ecolier
+[07:26:23]   [28/77] paperYear: 2019
+[07:26:23]   [28/77] questions: 24
+[07:26:29] 
+[07:26:29] [29/77] 🔄 PROCESSING: MATH-KANGAROO---ecolier---2020---2020---G-3-4---actual---001.pdf
+[07:26:29]   [29/77] PDF loaded (1753.2 KB base64)
+[07:26:29]     [29/77] API attempt 1/5...
+[07:31:02]     [29/77] ✅ API call successful (273217ms)
+[07:31:02]   [29/77] ✅ Written: 400-Math-Kangaroo\json-data\MATH-KANGAROO---ecolier---2020---2020---G-3-4---actual---001.json
+[07:31:02]   [29/77] paperTitle: Canguru de Matemática Brasil – Level E – 2020 – Second Application
+[07:31:02]   [29/77] contestCode: ecolier
+[07:31:02]   [29/77] paperYear: 2020
+[07:31:02]   [29/77] questions: 24
+[07:31:07] 
+[07:31:07] [30/77] 🔄 PROCESSING: MATH-KANGAROO---ecolier---2021---2021---G-3-4---actual---001.pdf
+[07:31:07]   [30/77] PDF loaded (946.7 KB base64)
+[07:31:07]     [30/77] API attempt 1/5...
+[07:35:33]     [30/77] ✅ API call successful (265243ms)
+[07:35:33]   [30/77] ✅ Written: 400-Math-Kangaroo\json-data\MATH-KANGAROO---ecolier---2021---2021---G-3-4---actual---001.json
+[07:35:33]   [30/77] paperTitle: KSF 2021 – Ecolier (E)
+[07:35:33]   [30/77] contestCode: ecolier
+[07:35:33]   [30/77] paperYear: 2021
+[07:35:33]   [30/77] questions: 24
+[07:35:33] 
+[07:35:33] ⏸️  BATCH PAUSE — processed 3 PDFs
+[07:35:33]    Waiting 60s...
+[07:36:33] 
+[07:36:33] [31/77] 🔄 PROCESSING: MATH-KANGAROO---ecolier---2022---2022---G-3-4---actual---001.pdf
+[07:36:33]   [31/77] PDF loaded (1678.3 KB base64)
+[07:36:33]     [31/77] API attempt 1/5...
+[07:40:44]     [31/77] ✅ API call successful (250941ms)
+[07:40:44]     [31/77] ⚠️  Direct parse failed, trying brace extraction...
+[07:40:44] ❌ [31/77] FAILED: MATH-KANGAROO---ecolier---2022---2022---G-3-4---actual---001.pdf
+[07:40:44]    Error: Expected ',' or '}' after property value in JSON at position 59925 (line 1793 column 166)
+[07:40:49] 
+[07:40:49] [32/77] 🔄 PROCESSING: MATH-KANGAROO---ecolier---2023---2023---G-3-4---actual---001.pdf
+[07:40:49]   [32/77] PDF loaded (1660.2 KB base64)
+[07:40:49]     [32/77] API attempt 1/5...
+[07:45:05]     [32/77] ✅ API call successful (255804ms)
+[07:45:05]   [32/77] ✅ Written: 400-Math-Kangaroo\json-data\MATH-KANGAROO---ecolier---2023---2023---G-3-4---actual---001.json
+[07:45:05]   [32/77] paperTitle: Känguru der Mathematik 2023 Level Écolier (Schulstufe 3 and 4)
+[07:45:05]   [32/77] contestCode: ecolier
+[07:45:05]   [32/77] paperYear: 2023
+[07:45:05]   [32/77] questions: 24
+[07:45:10] 
+[07:45:10] [33/77] 🔄 PROCESSING: MATH-KANGAROO---ecolier---2024---2024---G-3-4---actual---001.pdf
+[07:45:10]   [33/77] PDF loaded (1790.1 KB base64)
+[07:45:10]     [33/77] API attempt 1/5...
+[07:49:29]     [33/77] ✅ API call successful (259172ms)
+[07:49:29]   [33/77] ✅ Written: 400-Math-Kangaroo\json-data\MATH-KANGAROO---ecolier---2024---2024---G-3-4---actual---001.json
+[07:49:29]   [33/77] paperTitle: Mathematical Kangaroo 2024 Level Écolier (Grades 3 and 4)
+[07:49:29]   [33/77] contestCode: ecolier
+[07:49:29]   [33/77] paperYear: 2024
+[07:49:29]   [33/77] questions: 24
+[07:49:29] 
+[07:49:29] ⏸️  BATCH PAUSE — processed 3 PDFs
+[07:49:29]    Waiting 60s...
+[07:50:29] 
+[07:50:29] [34/77] 🔄 PROCESSING: MATH-KANGAROO---ecolier---2025---2025---G-3-4---actual---001.pdf
+[07:50:29]   [34/77] PDF loaded (4188.5 KB base64)
+[07:50:29]     [34/77] API attempt 1/5...
+[07:55:06]     [34/77] ✅ API call successful (276428ms)
+[07:55:06]   [34/77] ✅ Written: 400-Math-Kangaroo\json-data\MATH-KANGAROO---ecolier---2025---2025---G-3-4---actual---001.json
+[07:55:06]   [34/77] paperTitle: Känguru der Mathematik 2025 Level Écolier (Schulstufe 3 and 4) Austria – 20th March 2025
+[07:55:06]   [34/77] contestCode: ecolier
+[07:55:06]   [34/77] paperYear: 2025
+[07:55:06]   [34/77] questions: 24
+[07:55:11] 
+[07:55:11] [35/77] 🔄 PROCESSING: MATH-KANGAROO---junior---2009---2009---G-9-10---actual---001.pdf
+[07:55:11]   [35/77] PDF loaded (590.3 KB base64)
+[07:55:11]     [35/77] API attempt 1/5...
+[08:00:35]     [35/77] ✅ API call successful (324192ms)
+[08:00:35]   [35/77] ✅ Written: 400-Math-Kangaroo\json-data\MATH-KANGAROO---junior---2009---2009---G-9-10---actual---001.json
+[08:00:35]   [35/77] paperTitle: Kangaroo of Mathematics 2009 Level Junior (Grades 9 and 10) Austria - 23.3.2009
+[08:00:35]   [35/77] contestCode: junior
+[08:00:35]   [35/77] paperYear: 2009
+[08:00:35]   [35/77] questions: 30
+[08:00:40] 
+[08:00:40] [36/77] 🔄 PROCESSING: MATH-KANGAROO---junior---2010---2010---G-9-10---actual---001.pdf
+[08:00:40]   [36/77] PDF loaded (523.2 KB base64)
+[08:00:40]     [36/77] API attempt 1/5...
+[08:05:29]     [36/77] ✅ API call successful (289222ms)
+[08:05:29]     [36/77] ⚠️  Direct parse failed, trying brace extraction...
+[08:05:29] ❌ [36/77] FAILED: MATH-KANGAROO---junior---2010---2010---G-9-10---actual---001.pdf
+[08:05:29]    Error: Expected ',' or '}' after property value in JSON at position 84686 (line 2673 column 320)
+[08:05:29] 
+[08:05:29] ⏸️  BATCH PAUSE — processed 3 PDFs
+[08:05:29]    Waiting 60s...
+[08:06:30] 
+[08:06:30] [37/77] 🔄 PROCESSING: MATH-KANGAROO---junior---2011---2011---G-9-10---actual---001.pdf
+[08:06:30]   [37/77] PDF loaded (654.5 KB base64)
+[08:06:30]     [37/77] API attempt 1/5...
+[08:11:37]     [37/77] ✅ API call successful (307681ms)
+[08:11:37]   [37/77] ✅ Written: 400-Math-Kangaroo\json-data\MATH-KANGAROO---junior---2011---2011---G-9-10---actual---001.json
+[08:11:37]   [37/77] paperTitle: Mathematics Kangaroo 2011 Group Junior (Grade 9 and 10) Austria - 17.3.2011
+[08:11:37]   [37/77] contestCode: junior
+[08:11:37]   [37/77] paperYear: 2011
+[08:11:37]   [37/77] questions: 30
+[08:11:42] 
+[08:11:42] [38/77] 🔄 PROCESSING: MATH-KANGAROO---junior---2012---2012---G-9-10---actual---001.pdf
+[08:11:43]   [38/77] PDF loaded (474.2 KB base64)
+[08:11:43]     [38/77] API attempt 1/5...
+[08:16:57]     [38/77] ✅ API call successful (314381ms)
+[08:16:57]   [38/77] ✅ Written: 400-Math-Kangaroo\json-data\MATH-KANGAROO---junior---2012---2012---G-9-10---actual---001.json
+[08:16:57]   [38/77] paperTitle: Mathematics Kangaroo 2012 Group Junior (Grades 9./10.) Austria - 15.3.2012
+[08:16:57]   [38/77] contestCode: junior
+[08:16:57]   [38/77] paperYear: 2012
+[08:16:57]   [38/77] questions: 30
+[08:17:02] 
+[08:17:02] [39/77] 🔄 PROCESSING: MATH-KANGAROO---junior---2013---2013---G-9-10---actual---001.pdf
+[08:17:02]   [39/77] PDF loaded (556.1 KB base64)
+[08:17:02]     [39/77] API attempt 1/5...
+[08:22:17]     [39/77] ✅ API call successful (315523ms)
+[08:22:17]   [39/77] ✅ Written: 400-Math-Kangaroo\json-data\MATH-KANGAROO---junior---2013---2013---G-9-10---actual---001.json
+[08:22:17]   [39/77] paperTitle: Mathematical Kangaroo 2013 Group Junior (Grade 9./10.) Austria - 21.3.2013
+[08:22:17]   [39/77] contestCode: junior
+[08:22:17]   [39/77] paperYear: 2013
+[08:22:17]   [39/77] questions: 30
+[08:22:17] 
+[08:22:17] ⏸️  BATCH PAUSE — processed 3 PDFs
+[08:22:17]    Waiting 60s...
+[08:23:18] 
+[08:23:18] [40/77] 🔄 PROCESSING: MATH-KANGAROO---junior---2014---2014---G-9-10---actual---001.pdf
+[08:23:18]   [40/77] PDF loaded (591.0 KB base64)
+[08:23:18]     [40/77] API attempt 1/5...
+[08:28:45]     [40/77] ✅ API call successful (327045ms)
+[08:28:45]     [40/77] ⚠️  Direct parse failed, trying brace extraction...
+[08:28:45] ❌ [40/77] FAILED: MATH-KANGAROO---junior---2014---2014---G-9-10---actual---001.pdf
+[08:28:45]    Error: Expected ',' or '}' after property value in JSON at position 23637 (line 693 column 174)
+[08:28:50] 
+[08:28:50] [41/77] 🔄 PROCESSING: MATH-KANGAROO---junior---2015---2015---G-9-10---actual---001.pdf
+[08:28:50]   [41/77] PDF loaded (866.8 KB base64)
+[08:28:50]     [41/77] API attempt 1/5...
+[08:33:53]     [41/77] ✅ API call successful (302154ms)
+[08:33:53]   [41/77] ✅ Written: 400-Math-Kangaroo\json-data\MATH-KANGAROO---junior---2015---2015---G-9-10---actual---001.json
+[08:33:53]   [41/77] paperTitle: Mathematical Kangaroo 2015 Group Junior (Grades 9 and 10) Austria - 23. 3. 2015
+[08:33:53]   [41/77] contestCode: junior
+[08:33:53]   [41/77] paperYear: 2015
+[08:33:53]   [41/77] questions: 30
+[08:33:58] 
+[08:33:58] [42/77] 🔄 PROCESSING: MATH-KANGAROO---junior---2017---2017---G-9-10---actual---001.pdf
+[08:33:58]   [42/77] PDF loaded (718.4 KB base64)
+[08:33:58]     [42/77] API attempt 1/5...
+[08:39:57]     [42/77] ✅ API call successful (359014ms)
+[08:39:57]   [42/77] ✅ Written: 400-Math-Kangaroo\json-data\MATH-KANGAROO---junior---2017---2017---G-9-10---actual---001.json
+[08:39:57]   [42/77] paperTitle: Känguru der Mathematik 2017 Level Junior (Grade 9 and 10) Österreich – 16. 3. 2017
+[08:39:57]   [42/77] contestCode: junior
+[08:39:57]   [42/77] paperYear: 2017
+[08:39:57]   [42/77] questions: 30
+[08:39:57] 
+[08:39:57] ⏸️  BATCH PAUSE — processed 3 PDFs
+[08:39:57]    Waiting 60s...
+[08:40:57] 
+[08:40:57] [43/77] 🔄 PROCESSING: MATH-KANGAROO---junior---2018---2018---G-9-10---actual---001.pdf
+[08:40:57]   [43/77] PDF loaded (562.0 KB base64)
+[08:40:57]     [43/77] API attempt 1/5...
+[08:44:15]     [43/77] ⚠️  Attempt 1 failed: terminated
+[08:44:19]     [43/77] API attempt 2/5...
+[08:49:39]     [43/77] ✅ API call successful (319703ms)
+[08:49:39]   [43/77] ✅ Written: 400-Math-Kangaroo\json-data\MATH-KANGAROO---junior---2018---2018---G-9-10---actual---001.json
+[08:49:39]   [43/77] paperTitle: Känguru der Mathematik 2018 Level Junior (Grade 9 and 10) Austria – 15.3.2018
+[08:49:39]   [43/77] contestCode: junior
+[08:49:39]   [43/77] paperYear: 2018
+[08:49:39]   [43/77] questions: 30
+[08:49:44] 
+[08:49:44] [44/77] 🔄 PROCESSING: MATH-KANGAROO---junior---2019---2019---G-9-10---actual---001.pdf
+[08:49:44]   [44/77] PDF loaded (1496.5 KB base64)
+[08:49:44]     [44/77] API attempt 1/5...
+[08:54:57]     [44/77] ✅ API call successful (312750ms)
+[08:54:57]   [44/77] ✅ Written: 400-Math-Kangaroo\json-data\MATH-KANGAROO---junior---2019---2019---G-9-10---actual---001.json
+[08:54:57]   [44/77] paperTitle: Känguru der Mathematik 2019 Level Junior (Schulstufe 9 and 10) Austria – 21. 3. 2019
+[08:54:57]   [44/77] contestCode: junior
+[08:54:57]   [44/77] paperYear: 2019
+[08:54:57]   [44/77] questions: 30
+[08:55:02] 
+[08:55:02] [45/77] 🔄 PROCESSING: MATH-KANGAROO---junior---2020---2020---G-9-10---actual---001.pdf
+[08:55:02]   [45/77] PDF loaded (1408.7 KB base64)
+[08:55:02]     [45/77] API attempt 1/5...
+[09:00:50]     [45/77] ✅ API call successful (348185ms)
+[09:00:50]   [45/77] ✅ Written: 400-Math-Kangaroo\json-data\MATH-KANGAROO---junior---2020---2020---G-9-10---actual---001.json
+[09:00:50]   [45/77] paperTitle: Canguru de Matemática Brasil – Level J – 2020 – Second Application
+[09:00:50]   [45/77] contestCode: junior
+[09:00:50]   [45/77] paperYear: 2020
+[09:00:50]   [45/77] questions: 30
+[09:00:50] 
+[09:00:50] ⏸️  BATCH PAUSE — processed 3 PDFs
+[09:00:50]    Waiting 60s...
+[09:01:51] 
+[09:01:51] [46/77] 🔄 PROCESSING: MATH-KANGAROO---junior---2021---2021---G-9-10---actual---001.pdf
+[09:01:51]   [46/77] PDF loaded (662.4 KB base64)
+[09:01:51]     [46/77] API attempt 1/5...
+[09:07:27]     [46/77] ✅ API call successful (336755ms)
+[09:07:27]   [46/77] ✅ Written: 400-Math-Kangaroo\json-data\MATH-KANGAROO---junior---2021---2021---G-9-10---actual---001.json
+[09:07:27]   [46/77] paperTitle: KSF 2021 – Junior (J)
+[09:07:27]   [46/77] contestCode: junior
+[09:07:27]   [46/77] paperYear: 2021
+[09:07:27]   [46/77] questions: 30
+[09:07:33] 
+[09:07:33] [47/77] 🔄 PROCESSING: MATH-KANGAROO---junior---2022---2022---G-9-10---actual---001.pdf
+[09:07:33]   [47/77] PDF loaded (1745.9 KB base64)
+[09:07:33]     [47/77] API attempt 1/5...
+[09:13:08]     [47/77] ✅ API call successful (334823ms)
+[09:13:08]   [47/77] ✅ Written: 400-Math-Kangaroo\json-data\MATH-KANGAROO---junior---2022---2022---G-9-10---actual---001.json
+[09:13:08]   [47/77] paperTitle: Känguru der Mathematik 2022 Level Junior (Schulstufe 9 and 10) Austria – 17. 3. 2022
+[09:13:08]   [47/77] contestCode: junior
+[09:13:08]   [47/77] paperYear: 2022
+[09:13:08]   [47/77] questions: 30
+[09:13:13] 
+[09:13:13] [48/77] 🔄 PROCESSING: MATH-KANGAROO---junior---2023---2023---G-9-10---actual---001.pdf
+[09:13:13]   [48/77] PDF loaded (1637.2 KB base64)
+[09:13:13]     [48/77] API attempt 1/5...
+[09:18:56]     [48/77] ✅ API call successful (342832ms)
+[09:18:56]   [48/77] ✅ Written: 400-Math-Kangaroo\json-data\MATH-KANGAROO---junior---2023---2023---G-9-10---actual---001.json
+[09:18:56]   [48/77] paperTitle: Känguru der Mathematik 2023 Level Junior (Schulstufe 9 and 10) Austria – 16. 3. 2023
+[09:18:56]   [48/77] contestCode: junior
+[09:18:56]   [48/77] paperYear: 2023
+[09:18:56]   [48/77] questions: 30
+[09:18:56] 
+[09:18:56] ⏸️  BATCH PAUSE — processed 3 PDFs
+[09:18:56]    Waiting 60s...
+[09:19:56] 
+[09:19:56] [49/77] 🔄 PROCESSING: MATH-KANGAROO---junior---2024---2024---G-9-10---actual---001.pdf
+[09:19:56]   [49/77] PDF loaded (1704.4 KB base64)
+[09:19:56]     [49/77] API attempt 1/5...
+[09:25:25]     [49/77] ✅ API call successful (328313ms)
+[09:25:25]   [49/77] ✅ Written: 400-Math-Kangaroo\json-data\MATH-KANGAROO---junior---2024---2024---G-9-10---actual---001.json
+[09:25:25]   [49/77] paperTitle: Mathematical Kangaroo 2024 Level Junior (Grades 9 and 10) Austria – 21.3.2024
+[09:25:25]   [49/77] contestCode: junior
+[09:25:25]   [49/77] paperYear: 2024
+[09:25:25]   [49/77] questions: 30
+[09:25:30] 
+[09:25:30] [50/77] 🔄 PROCESSING: MATH-KANGAROO---junior---2025---2025---G-9-10---actual---001.pdf
+[09:25:30]   [50/77] PDF loaded (1351.3 KB base64)
+[09:25:30]     [50/77] API attempt 1/5...
+[09:30:50]     [50/77] ✅ API call successful (319854ms)
+[09:30:50]   [50/77] ✅ Written: 400-Math-Kangaroo\json-data\MATH-KANGAROO---junior---2025---2025---G-9-10---actual---001.json
+[09:30:50]   [50/77] paperTitle: Känguru der Mathematik 2025 Level Junior (Schulstufe 9 and 10) Austria – 20th March 2025
+[09:30:50]   [50/77] contestCode: junior
+[09:30:50]   [50/77] paperYear: 2025
+[09:30:50]   [50/77] questions: 30
+[09:30:55] 
+[09:30:55] [51/77] 🔄 PROCESSING: MATH-KANGAROO---pre-ecolier---2014---2014---G-1-2---actual---001.pdf
+[09:30:55]   [51/77] PDF loaded (957.6 KB base64)
+[09:30:55]     [51/77] API attempt 1/5...
+[09:33:37]     [51/77] ✅ API call successful (161628ms)
+[09:33:37]   [51/77] ✅ Written: 400-Math-Kangaroo\json-data\MATH-KANGAROO---pre-ecolier---2014---2014---G-1-2---actual---001.json
+[09:33:37]   [51/77] paperTitle: Mathematical Kangaroo 2014 Group Felix (Grade 1 and 2) Austria – 20.3.2014
+[09:33:37]   [51/77] contestCode: pre-ecolier
+[09:33:37]   [51/77] paperYear: 2014
+[09:33:37]   [51/77] questions: 15
+[09:33:37] 
+[09:33:37] ⏸️  BATCH PAUSE — processed 3 PDFs
+[09:33:37]    Waiting 60s...
+[09:34:37] 
+[09:34:37] [52/77] 🔄 PROCESSING: MATH-KANGAROO---pre-ecolier---2015---2015---G-1-2---actual---001.pdf
+[09:34:37]   [52/77] PDF loaded (802.8 KB base64)
+[09:34:38]     [52/77] API attempt 1/5...
+[09:37:10]     [52/77] ✅ API call successful (152087ms)
+[09:37:10]   [52/77] ✅ Written: 400-Math-Kangaroo\json-data\MATH-KANGAROO---pre-ecolier---2015---2015---G-1-2---actual---001.json
+[09:37:10]   [52/77] paperTitle: Mathematical Kangaroo 2015 Group Felix (Grades 1 and 2) Austria – 23. 3. 2015
+[09:37:10]   [52/77] contestCode: pre-ecolier
+[09:37:10]   [52/77] paperYear: 2015
+[09:37:10]   [52/77] questions: 15
+[09:37:15] 
+[09:37:15] [53/77] 🔄 PROCESSING: MATH-KANGAROO---pre-ecolier---2017---2017---G-1-2---actual---001.pdf
+[09:37:15]   [53/77] PDF loaded (786.3 KB base64)
+[09:37:15]     [53/77] API attempt 1/5...
+[09:40:02]     [53/77] ✅ API call successful (167242ms)
+[09:40:02]   [53/77] ✅ Written: 400-Math-Kangaroo\json-data\MATH-KANGAROO---pre-ecolier---2017---2017---G-1-2---actual---001.json
+[09:40:02]   [53/77] paperTitle: Känguru der Mathematik 2017 Level Felix (Grade 1 and 2) Österreich – 16. 3. 2017
+[09:40:02]   [53/77] contestCode: pre-ecolier
+[09:40:02]   [53/77] paperYear: 2017
+[09:40:02]   [53/77] questions: 15
+[09:40:07] 
+[09:40:07] [54/77] 🔄 PROCESSING: MATH-KANGAROO---pre-ecolier---2018---2018---G-1-2---actual---001.pdf
+[09:40:07]   [54/77] PDF loaded (692.4 KB base64)
+[09:40:07]     [54/77] API attempt 1/5...
+[09:42:46]     [54/77] ✅ API call successful (158175ms)
+[09:42:46]   [54/77] ✅ Written: 400-Math-Kangaroo\json-data\MATH-KANGAROO---pre-ecolier---2018---2018---G-1-2---actual---001.json
+[09:42:46]   [54/77] paperTitle: Känguru der Mathematik 2018 Level Felix (Grade 1 and 2) Austria – 15. 3. 2018
+[09:42:46]   [54/77] contestCode: pre-ecolier
+[09:42:46]   [54/77] paperYear: 2018
+[09:42:46]   [54/77] questions: 15
+[09:42:46] 
+[09:42:46] ⏸️  BATCH PAUSE — processed 3 PDFs
+[09:42:46]    Waiting 60s...
+[09:43:50] 
+[09:43:50] [55/77] 🔄 PROCESSING: MATH-KANGAROO---pre-ecolier---2019---2019---G-1-2---actual---001.pdf
+[09:43:50]   [55/77] PDF loaded (1376.4 KB base64)
+[09:43:50]     [55/77] API attempt 1/5...
+[09:46:39]     [55/77] ✅ API call successful (169242ms)
+[09:46:39]   [55/77] ✅ Written: 400-Math-Kangaroo\json-data\MATH-KANGAROO---pre-ecolier---2019---2019---G-1-2---actual---001.json
+[09:46:39]   [55/77] paperTitle: Känguru der Mathematik 2019 Level Felix (Grade 1 and 2) Austria – 21. 3. 2019
+[09:46:39]   [55/77] contestCode: pre-ecolier
+[09:46:39]   [55/77] paperYear: 2019
+[09:46:39]   [55/77] questions: 15
+[09:46:45] 
+[09:46:45] [56/77] 🔄 PROCESSING: MATH-KANGAROO---pre-ecolier---2020---2020---G-1-2---actual---001.pdf
+[09:46:45]   [56/77] PDF loaded (1522.8 KB base64)
+[09:46:45]     [56/77] API attempt 1/5...
+[09:51:07]     [56/77] ✅ API call successful (262068ms)
+[09:51:07]   [56/77] ✅ Written: 400-Math-Kangaroo\json-data\MATH-KANGAROO---pre-ecolier---2020---2020---G-1-2---actual---001.json
+[09:51:07]   [56/77] paperTitle: Canguru de Matemática Brasil – Level P – 2020 – Second Application
+[09:51:07]   [56/77] contestCode: pre-ecolier
+[09:51:07]   [56/77] paperYear: 2020
+[09:51:07]   [56/77] questions: 24
+[09:51:12] 
+[09:51:12] [57/77] 🔄 PROCESSING: MATH-KANGAROO---pre-ecolier---2021---2021---G-1-2---actual---001.pdf
+[09:51:12]   [57/77] PDF loaded (1008.9 KB base64)
+[09:51:12]     [57/77] API attempt 1/5...
+[09:55:03]     [57/77] ✅ API call successful (230786ms)
+[09:55:03]   [57/77] ✅ Written: 400-Math-Kangaroo\json-data\MATH-KANGAROO---pre-ecolier---2021---2021---G-1-2---actual---001.json
+[09:55:03]   [57/77] paperTitle: KSF 2021 – PreEcolier (P)
+[09:55:03]   [57/77] contestCode: pre-ecolier
+[09:55:03]   [57/77] paperYear: 2021
+[09:55:03]   [57/77] questions: 24
+[09:55:03] 
+[09:55:03] ⏸️  BATCH PAUSE — processed 3 PDFs
+[09:55:03]    Waiting 60s...
+[09:56:03] 
+[09:56:03] [58/77] 🔄 PROCESSING: MATH-KANGAROO---pre-ecolier---2022---2022---G-1-2---actual---001.pdf
+[09:56:03]   [58/77] PDF loaded (1659.4 KB base64)
+[09:56:03]     [58/77] API attempt 1/5...
+[09:58:48]     [58/77] ✅ API call successful (165033ms)
+[09:58:48]   [58/77] ✅ Written: 400-Math-Kangaroo\json-data\MATH-KANGAROO---pre-ecolier---2022---2022---G-1-2---actual---001.json
+[09:58:48]   [58/77] paperTitle: Mathematical Kangaroo 2022 Level Felix (Grades 1-2) Austria – 17.3.2022
+[09:58:48]   [58/77] contestCode: pre-ecolier
+[09:58:48]   [58/77] paperYear: 2022
+[09:58:48]   [58/77] questions: 15
+[09:58:54] 
+[09:58:54] [59/77] 🔄 PROCESSING: MATH-KANGAROO---pre-ecolier---2023---2023---G-1-2---actual---001.pdf
+[09:58:54]   [59/77] PDF loaded (1858.5 KB base64)
+[09:58:54]     [59/77] API attempt 1/5...
+[10:01:41]     [59/77] ✅ API call successful (167636ms)
+[10:01:41]   [59/77] ✅ Written: 400-Math-Kangaroo\json-data\MATH-KANGAROO---pre-ecolier---2023---2023---G-1-2---actual---001.json
+[10:01:41]   [59/77] paperTitle: Mathematical Kangaroo 2023 Level Felix (Grade 2)
+[10:01:41]   [59/77] contestCode: pre-ecolier
+[10:01:41]   [59/77] paperYear: 2023
+[10:01:41]   [59/77] questions: 15
+[10:01:47] 
+[10:01:47] [60/77] 🔄 PROCESSING: MATH-KANGAROO---pre-ecolier---2024---2024---G-1-2---actual---001.pdf
+[10:01:47]   [60/77] PDF loaded (1984.9 KB base64)
+[10:01:47]     [60/77] API attempt 1/5...
+[10:04:27]     [60/77] ✅ API call successful (160213ms)
+[10:04:27]   [60/77] ✅ Written: 400-Math-Kangaroo\json-data\MATH-KANGAROO---pre-ecolier---2024---2024---G-1-2---actual---001.json
+[10:04:27]   [60/77] paperTitle: Mathematical Kangaroo 2024 Level Felix (Grade 2) Austria – 21.3.2024
+[10:04:27]   [60/77] contestCode: pre-ecolier
+[10:04:27]   [60/77] paperYear: 2024
+[10:04:27]   [60/77] questions: 15
+[10:04:27] 
+[10:04:27] ⏸️  BATCH PAUSE — processed 3 PDFs
+[10:04:27]    Waiting 60s...
+[10:05:27] 
+[10:05:27] [61/77] 🔄 PROCESSING: MATH-KANGAROO---pre-ecolier---2025---2025---G-1-2---actual---001.pdf
+[10:05:27]   [61/77] PDF loaded (2421.8 KB base64)
+[10:05:27]     [61/77] API attempt 1/5...
+[10:08:29]     [61/77] ⚠️  Attempt 1 failed: terminated
+[10:08:33]     [61/77] API attempt 2/5...
+[10:11:07]     [61/77] ✅ API call successful (154427ms)
+[10:11:07]   [61/77] ✅ Written: 400-Math-Kangaroo\json-data\MATH-KANGAROO---pre-ecolier---2025---2025---G-1-2---actual---001.json
+[10:11:07]   [61/77] paperTitle: Känguru der Mathematik 2025 Level Felix (Schulstufe 2)
+[10:11:07]   [61/77] contestCode: pre-ecolier
+[10:11:07]   [61/77] paperYear: 2025
+[10:11:07]   [61/77] questions: 15
+[10:11:13] 
+[10:11:13] [62/77] 🔄 PROCESSING: MATH-KANGAROO---student---2009---2009---G-11-12---actual---001.pdf
+[10:11:13]   [62/77] PDF loaded (681.3 KB base64)
+[10:11:13]     [62/77] API attempt 1/5...
+[10:16:48]     [62/77] ✅ API call successful (335169ms)
+[10:16:48]   [62/77] ✅ Written: 400-Math-Kangaroo\json-data\MATH-KANGAROO---student---2009---2009---G-11-12---actual---001.json
+[10:16:48]   [62/77] paperTitle: Kangaroo of Mathematics 2009 Level Student (Grade 11+) Austria - 23.3.2009
+[10:16:48]   [62/77] contestCode: student
+[10:16:48]   [62/77] paperYear: 2009
+[10:16:48]   [62/77] questions: 30
+[10:16:54] 
+[10:16:54] [63/77] 🔄 PROCESSING: MATH-KANGAROO---student---2010---2010---G-11-12---actual---001.pdf
+[10:16:54]   [63/77] PDF loaded (530.5 KB base64)
+[10:16:54]     [63/77] API attempt 1/5...
+[10:21:56]     [63/77] ✅ API call successful (302039ms)
+[10:21:56]   [63/77] ✅ Written: 400-Math-Kangaroo\json-data\MATH-KANGAROO---student---2010---2010---G-11-12---actual---001.json
+[10:21:56]   [63/77] paperTitle: Känguru der Mathematik 2010 Group Student (From Grade 11.) Austria - 18.3.2010
+[10:21:56]   [63/77] contestCode: student
+[10:21:56]   [63/77] paperYear: 2010
+[10:21:56]   [63/77] questions: 30
+[10:21:56] 
+[10:21:56] ⏸️  BATCH PAUSE — processed 3 PDFs
+[10:21:56]    Waiting 60s...
+[10:22:56] 
+[10:22:56] [64/77] 🔄 PROCESSING: MATH-KANGAROO---student---2011---2011---G-11-12---actual---001.pdf
+[10:22:56]   [64/77] PDF loaded (540.8 KB base64)
+[10:22:56]     [64/77] API attempt 1/5...
+[10:27:20]     [64/77] ⚠️  Attempt 1 failed: {"type":"error","error":{"details":null,"type":"api_error","message":"Internal server error"},"request_id":"req_011CaxWXFwciSaJi7mF4CUvs"}
+[10:27:24]     [64/77] API attempt 2/5...
+[10:31:52]     [64/77] ⚠️  Attempt 2 failed: {"type":"error","error":{"details":null,"type":"api_error","message":"Internal server error"},"request_id":"req_011CaxWs1upV5yvwK6Tvcd52"}
+[10:32:00]     [64/77] API attempt 3/5...
+[10:36:25]     [64/77] ⚠️  Attempt 3 failed: {"type":"error","error":{"details":null,"type":"api_error","message":"Internal server error"},"request_id":"req_011CaxXDNwQwMgeD769Zbt9c"}
+[10:36:42]     [64/77] API attempt 4/5...
+[10:40:57]     [64/77] ⚠️  Attempt 4 failed: {"type":"error","error":{"details":null,"type":"api_error","message":"Internal server error"},"request_id":"req_011CaxXa6qNsAgH2HPKJuj6a"}
+[10:41:29]     [64/77] API attempt 5/5...
+[10:45:30]     [64/77] ⚠️  Attempt 5 failed: terminated
+[10:45:30] ❌ [64/77] FAILED: MATH-KANGAROO---student---2011---2011---G-11-12---actual---001.pdf
+[10:45:30]    Error: API failed after 5 attempts: terminated
+[10:45:35] 
+[10:45:35] [65/77] 🔄 PROCESSING: MATH-KANGAROO---student---2012---2012---G-11-12---actual---001.pdf
+[10:45:35]   [65/77] PDF loaded (570.1 KB base64)
+[10:45:35]     [65/77] API attempt 1/5...
+[10:51:09]     [65/77] ✅ API call successful (334157ms)
+[10:51:09]   [65/77] ✅ Written: 400-Math-Kangaroo\json-data\MATH-KANGAROO---student---2012---2012---G-11-12---actual---001.json
+[10:51:09]   [65/77] paperTitle: Mathematics Kangaroo 2012 Group Student (Grade 11 onwards) Austria - 15.3.2012
+[10:51:09]   [65/77] contestCode: student
+[10:51:09]   [65/77] paperYear: 2012
+[10:51:09]   [65/77] questions: 30
+[10:51:15] 
+[10:51:15] [66/77] 🔄 PROCESSING: MATH-KANGAROO---student---2013---2013---G-11-12---actual---001.pdf
+[10:51:15]   [66/77] PDF loaded (657.0 KB base64)
+[10:51:15]     [66/77] API attempt 1/5...
+[10:51:16]     [66/77] ⚠️  Attempt 1 failed: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011CaxYgUYdbEtHn36NtKpTa"}
+[10:51:20]     [66/77] API attempt 2/5...
+[10:51:21]     [66/77] ⚠️  Attempt 2 failed: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011CaxYgsQ41au6UdGN5nh3y"}
+[10:51:29]     [66/77] API attempt 3/5...
+[10:51:30]     [66/77] ⚠️  Attempt 3 failed: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011CaxYhYkRAiPLT4vq5QVzs"}
+[10:51:46]     [66/77] API attempt 4/5...
+[10:51:48]     [66/77] ⚠️  Attempt 4 failed: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011CaxYiriS8iKGY4tDuhvyD"}

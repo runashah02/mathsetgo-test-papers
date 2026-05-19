@@ -1,0 +1,306 @@
+{
+  "paperTitle": "Olympiad 4 (Div E), Feburary 10, 2015",
+  "contestCode": "division-e",
+  "paperYear": 2015,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Number of nickels given coins count and total value",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 3,
+      "tags": [
+        "coins",
+        "word-problem",
+        "nickels",
+        "dimes"
+      ],
+      "skillCategoryCode": "CHICK-CONTEXT",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Pablo has nickels and dimes and no other coins. He has five more dimes than nickels. Altogether, he has $1.40. How many nickels does Pablo have?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "4a01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "6"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Group nickels and dimes together.</em></span></p><p><span class='audio-enabled'>Pair up every nickel with a dime. There are five dimes left over, and those are worth $.50. Therefore the pairs of nickels and dimes make up a total of $1.40 &minus; $.50 = $.90. Each nickel-dime pair is worth $.15, so there are 90/15 = 6 pairs of nickels and dimes. Pablo has <strong>6 nickels</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Use an organized guess and check.</em></span></p><p><span class='audio-enabled'>Since the sum of all the coins does not end in a five, there must be an even number of nickels. If there are 2 nickels and 7 dimes the total amount is $.80. With 4 nickels and 9 dimes, the total is $1.10. With 6 nickels and 11 dimes the total amount is $1.40. Pablo has <strong>6 nickels</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Evaluate expression using the distributive property",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "tags": [
+        "distributive-property",
+        "arithmetic",
+        "multiplication",
+        "number-sense"
+      ],
+      "skillCategoryCode": "IQ-DISTRIBUTE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>What is the value of (18 &times; 40) + (12 &times; 40) + (20 &times; 28) + (20 &times; 12)?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "4b01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "2000"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Apply the distributive property.</em></span></p><p><span class='audio-enabled'>Recognize that (18 &times; 40) + (12 &times; 40) = (18 + 12) &times; 40 = 30 &times; 40. Then recognize that (20 &times; 28) + (20 &times; 12) = 20 &times; (28 + 12) = 20 &times; 40. Add 30 &times; 40 + 20 &times; 40 = (30 + 20) &times; 40 = 50 &times; 40 = <strong>2000</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Create a common factor.</em></span></p><p><span class='audio-enabled'>(18 × 40) + (12 × 40) + (20 × 28) + (20 × 12) =</span></p><p><span class='audio-enabled'>(18 × 40) + (12 × 40) + (40 × 14) + (40 × 6) = 40(18 + 12 + 14 + 6) = 40(50) = <strong>2000</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find a number between 200 and 300 divisible by 3, 5, and 7",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "LCM",
+        "divisibility",
+        "multiples",
+        "number-theory"
+      ],
+      "skillCategoryCode": "MF-LCM-WP",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>What number between 200 and 300 is exactly divisible by 3, by 5, and by 7?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "4c01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "210"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Use the least common multiple (LCM).</em></span></p><p><span class='audio-enabled'>If a number is divisible by 3, 5, and 7, it is divisible by their least common multiple. The LCM of 3, 5, and 7 is their product, since the three numbers have no common factors other than 1. Since 3 &times; 5 &times; 7 = 105, which is not between 200 and 300, we must multiply this result by 2. This gives us 105 &times; 2 = 210 which is divisible by 3, 5, and 7 and is also between 200 and 300. The number is <strong>210</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Consider the multiples of 7 between 200 and 300.</em></span></p><p><span class='audio-enabled'>We first consider multiples of 7 to lessen the number of possibilities. The multiples of 7 in the given interval are 203, 210, 217, &hellip;, 294. Since the number must be divisible by 5 as well, it must end in either a 5 or a 0. A number that is divisible by 3 has the sum of its digits divisible by 3. The number 210 satisfies all three conditions so <strong>210</strong> is the answer.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Count 3-digit numbers with digit sum equal to 24",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 7,
+      "tags": [
+        "digit-sum",
+        "counting",
+        "3-digit-numbers",
+        "organized-counting"
+      ],
+      "skillCategoryCode": "DIGNUM-DIGIT-SUM",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The sum of the digits of the number 789 is 24. How many 3-digit numbers have the sum of their digits equal to 24 including 789?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "4d01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "10"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Count in an organized fashion.</em></span></p><p><span class='audio-enabled'>If the first digit is 6, the other two digits must add to 18. There is only one such 3-digit number whose digit sum is 24. That number is 699.</span></p><p><span class='audio-enabled'>If the first digit is 7, the other two digits must add to 17. There are two such numbers: 789 and 798.</span></p><p><span class='audio-enabled'>If the first digit is 8, the remaining two digits must add to 16. We can use 7 and 9 or 8 and 8. There are three such numbers: 879, 897, and 888.</span></p><p><span class='audio-enabled'>If the first digit is 9, the other two digits add to 15. There are four such numbers: 969, 996, 987, and 978.</span></p><p><span class='audio-enabled'>The total number of counting numbers for which the digit sum is 24 is 1 + 2 + 3 + 4 = <strong>10</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Total painted surface area of a stepped pyramid of unit cubes",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 7,
+      "tags": [
+        "3D-geometry",
+        "surface-area",
+        "pyramid",
+        "cubes",
+        "painted-faces"
+      ],
+      "skillCategoryCode": "VIS3D-PAINT-CUBE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A pyramid of 1 cm &times; 1 cm &times; 1 cm cubes is formed. The bottom layer has a 9 &times; 9 arrangement of these cubes. The second layer has a 7 &times; 7 arrangement. The third layer has a 5 &times; 5 arrangement. The fourth layer has a 3 &times; 3 arrangement. The top layer is a single cube. The sides and tops of the pyramid were painted (not the bottom). How many square centimeters in total were painted?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "4e01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "181"
+                  ]
+                ]
+              ],
+              "answerUnit": "sq cm"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Count the painted areas for corner and edge cubes separately.</em></span></p><p><span class='audio-enabled'>The top cube has 5 painted faces, a total of 5 sq cm on that layer. For each layer below the top, there are two kinds of cubes: corner cubes that have 3 painted faces and edge cubes which have only 2 painted faces. Each layer will have 4 corner cubes so there are 4 &times; 4 = 16 corner cubes for a total of 16 &times; 3 = 48 sq cm.</span></p><img src='/assets/MOEMS/O4-14-15-Q5-EXPLANATION.svg' style='width:200px; height: auto;' class='mb-2' /><p><span class='audio-enabled'>On a layer with <em>n</em> cubes on a side, there will be <em>n</em> &minus; 2 edge cubes on each of four sides. Therefore in the 3 &times; 3 layer there are 4 &times; (3 &minus; 2) = 4 edge cubes for a total of 4 &times; 2 = 8 sq cm. In the 5 &times; 5 layer there is a total of 4 &times; (5 &minus; 2) = 12 edge cubes with an area of 12 &times; 2 = 24 sq cm. The remaining two layers have areas of 4 &times; (7 &minus; 2) &times; 2 = 40 sq cm and 4 &times; (9 &minus; 2) &times; 2 = 56 sq cm. The total painted area is 5 + 48 + 8 + 24 + 40 + 56 = <strong>181 sq cm</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Look at the picture from different angles.</em></span></p><p><span class='audio-enabled'>Looking down from the top, the exposed area is just the area of a 9 &times; 9 rectangle or 81 sq cm. Look at the shape from the side and the exposed area is 1 + 3 + 5 + 7 + 9 = 25 sq cm. Since there are 4 sides the total area that would be painted is 81 + 4 &times; 25 = <strong>181 sq cm</strong>.</span></p><img src='/assets/MOEMS/O4-14-15-Q5-EXPLANATION-2.svg' style='width:200px; height: auto;' class='mb-2' />"
+    }
+  ]
+}

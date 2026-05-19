@@ -1,0 +1,28 @@
+[07:02:50] ══════════════════════════════════════════════════════════════════════
+[07:02:50] STARTUP
+[07:02:50] ══════════════════════════════════════════════════════════════════════
+[07:02:50] ✅ Anthropic client initialized (model: claude-opus-4-5-20251101)
+[07:02:50] ✅ General prompt loaded: ./general-prompt.txt
+[07:02:50]   📄 Loaded reference: required-data\question.model.js
+[07:02:50]   📄 Loaded reference: required-data\utility.js
+[07:02:50]   📄 Loaded sample: sample-test-papers\UNIMO---class-1---2014-2015---G-1---actual---001.json
+[07:02:50]   📄 Loaded sample: sample-test-papers\UNIMO---class-1---2015-2016---G-1---actual---001.json
+[07:02:50]   📄 Loaded sample: sample-test-papers\UNIMO---class-1---2016-2017---G-1---actual---001.json
+[07:02:50] ✅ Extra prompt loaded: .\300-IPM\prompt\extra-prompt.txt
+[07:02:50] 📂 Found 162 PDF(s) in 300-IPM\docs
+[07:02:50]   ⏭️  Already processed (skipping): IPM---class-2---2012-2012---G-2---actual---001.pdf
+[07:02:50] 
+[07:02:50] [1/161] 🔄 PROCESSING: IPM---class-2---2013-2013---G-2---actual---001.pdf
+[07:02:50]   [1/161] PDF loaded (3044.8 KB base64)
+[07:02:50]     [1/161] API attempt 1/5...
+[07:02:50]     [1/161] Estimated payload: 3638 KB
+[07:02:51]     [1/161] request_id: N/A
+[07:02:51]     [1/161] status: 400
+[07:02:51]     [1/161] error body: {"type":"error","error":{"type":"invalid_request_error","message":"max_tokens: 100000 > 64000, which is the maximum allowed number of output tokens for claude-opus-4-5-20251101"},"request_id":"req_011Cb9c7qrd34DHXRFUmtP3q"}
+[07:02:51]     [1/161] ⚠️  Attempt 1 failed: 400 {"type":"error","error":{"type":"invalid_request_error","message":"max_tokens: 100000 > 64000, which is the maximum allowed number of output tokens for claude-opus-4-5-20251101"},"request_id":"req_011Cb9c7qrd34DHXRFUmtP3q"}
+[07:02:55]     [1/161] API attempt 2/5...
+[07:02:55]     [1/161] Estimated payload: 3638 KB
+[07:02:56]     [1/161] request_id: N/A
+[07:02:56]     [1/161] status: 400
+[07:02:56]     [1/161] error body: {"type":"error","error":{"type":"invalid_request_error","message":"max_tokens: 100000 > 64000, which is the maximum allowed number of output tokens for claude-opus-4-5-20251101"},"request_id":"req_011Cb9c8CGwuAS7SxVrMevJP"}
+[07:02:56]     [1/161] ⚠️  Attempt 2 failed: 400 {"type":"error","error":{"type":"invalid_request_error","message":"max_tokens: 100000 > 64000, which is the maximum allowed number of output tokens for claude-opus-4-5-20251101"},"request_id":"req_011Cb9c8CGwuAS7SxVrMevJP"}

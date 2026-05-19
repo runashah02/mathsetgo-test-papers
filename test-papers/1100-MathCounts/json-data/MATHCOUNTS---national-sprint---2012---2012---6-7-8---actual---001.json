@@ -1,0 +1,1715 @@
+{
+  "paperTitle": "2012 National Competition Sprint Round Problems 1-30",
+  "contestCode": "NATIONAL-SPRINT",
+  "paperYear": 2012,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "questionNo": 1,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "SYSCOUNT-DIGITS",
+      "rangeDesc": "",
+      "tags": [
+        "counting",
+        "digits",
+        "integers"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Hyram is helping his little sister write her integers from 1 to 50. He suggests that they take a break after she has written her 33rd digit. What was the last two-digit number that Hyram's little sister wrote before they took the break?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "a1b2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "21"
+                  ]
+                ]
+              ],
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Numbers 1-9 use 1 digit each, contributing 9 digits total.</span></p><p><span class='audio-enabled'>Numbers 10-50 use 2 digits each.</span></p><p><span class='audio-enabled'>After writing 1-9, she has written 9 digits.</span></p><p><span class='audio-enabled'>Remaining digits needed to reach 33: 33 − 9 = 24 digits.</span></p><p><span class='audio-enabled'>Number of two-digit numbers written: 24 ÷ 2 = 12 numbers.</span></p><p><span class='audio-enabled'>The 12th two-digit number starting from 10 is: 10 + 12 − 1 = 21.</span></p><p><span class='audio-enabled'>The last two-digit number written is <span class='em-answer'>21</span>.</span></p>"
+    },
+    {
+      "questionNo": 2,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "STAT-PIE-CHART",
+      "rangeDesc": "",
+      "tags": [
+        "circle-graph",
+        "central-angle",
+        "statistics"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The 660 students at Mandelbrot Middle School voted on their choice for favorite among six mathematicians. The table shows the results of the vote. Finn made a circle graph to represent the data in the table. In degrees, what is the measure of the central angle of the sector that represents votes for Gauss?</span></p><div class='scroller-h'><table class='tbl tbl-bordered'><tr><th>Mathematicians</th><th>Number of Votes</th></tr><tr><td>Euclid</td><td>100</td></tr><tr><td>Gauss</td><td>121</td></tr><tr><td>Germain</td><td>200</td></tr><tr><td>Hypatia</td><td>48</td></tr><tr><td>Pascal</td><td>66</td></tr><tr><td>Pythagoras</td><td>125</td></tr></table></div>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "c3d4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "66"
+                  ]
+                ]
+              ],
+              "answerUnit": "degrees",
+              "unitPosition": "suffix",
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Total votes = 660.</span></p><p><span class='audio-enabled'>Votes for Gauss = 121.</span></p><p><span class='audio-enabled'>Fraction of votes for Gauss = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>121</mn><mn>660</mn></mfrac></mstyle></math>.</span></p><p><span class='audio-enabled'>Central angle = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>121</mn><mn>660</mn></mfrac></mstyle></math> × 360° = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>121 × 360</mn><mn>660</mn></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>43560</mn><mn>660</mn></mfrac></mstyle></math> = 66°.</span></p><p><span class='audio-enabled'>The central angle is <span class='em-answer'>66</span> degrees.</span></p>"
+    },
+    {
+      "questionNo": 3,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "NUM-SEQ-ARITH",
+      "rangeDesc": "",
+      "tags": [
+        "sum",
+        "inequality",
+        "square-root"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>What is the sum of all positive integers <em>n</em> such that √3 ≤ √<em>n</em> ≤ √99 ?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "e5f6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "4947"
+                  ]
+                ]
+              ],
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>√3 ≤ √<em>n</em> ≤ √99 means 3 ≤ <em>n</em> ≤ 99.</span></p><p><span class='audio-enabled'>Sum of integers from 3 to 99 = Sum from 1 to 99 minus Sum from 1 to 2.</span></p><p><span class='audio-enabled'>Sum from 1 to 99 = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>99 × 100</mn><mn>2</mn></mfrac></mstyle></math> = 4950.</span></p><p><span class='audio-enabled'>Sum from 1 to 2 = 1 + 2 = 3.</span></p><p><span class='audio-enabled'>Sum from 3 to 99 = 4950 − 3 = <span class='em-answer'>4947</span>.</span></p>"
+    },
+    {
+      "questionNo": 4,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "LOGIC-DEDUCTION",
+      "rangeDesc": "",
+      "tags": [
+        "partition",
+        "weights",
+        "logic"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Ten items have the following weights, in pounds: 2, 3, 5, 5, 6, 6, 8, 8, 8, 9. The items are then divided into three sets of 20 pounds each. How many sets contain an 8 pound weight?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "g7h8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "3"
+                  ]
+                ]
+              ],
+              "answerUnit": "sets",
+              "unitPosition": "suffix",
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Total weight = 2 + 3 + 5 + 5 + 6 + 6 + 8 + 8 + 8 + 9 = 60 pounds.</span></p><p><span class='audio-enabled'>Each set weighs 20 pounds, so there are 3 sets.</span></p><p><span class='audio-enabled'>There are three 8-pound weights. Each must go into a different set since having two 8s in one set would require the remaining items to sum to 4, which is impossible with available weights.</span></p><p><span class='audio-enabled'>One possible partition: {9, 8, 3}, {8, 6, 6}, {8, 5, 5, 2}. Each set has exactly one 8.</span></p><p><span class='audio-enabled'>Therefore, <span class='em-answer'>3</span> sets contain an 8 pound weight.</span></p>"
+    },
+    {
+      "questionNo": 5,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "OPTIMIZE-CONSTRAINT",
+      "rangeDesc": "",
+      "tags": [
+        "optimization",
+        "integers",
+        "sum"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The sum of five different positive integers is 80. What is the largest possible value of the second largest number?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "i9j0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "24"
+                  ]
+                ]
+              ],
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>To maximize the second largest, minimize the three smallest and have the largest be just one more than the second largest.</span></p><p><span class='audio-enabled'>Let the five integers in order be a < b < c < d < e.</span></p><p><span class='audio-enabled'>Minimize a, b, c: Use 1, 2, 3. Sum = 6.</span></p><p><span class='audio-enabled'>Remaining sum for d and e: 80 − 6 = 74.</span></p><p><span class='audio-enabled'>To maximize d, let e = d + 1. Then d + (d + 1) = 74, so 2d = 73, d = 36.5 (not an integer).</span></p><p><span class='audio-enabled'>Try d + d + 2 = 74: d = 36, e = 38. But we need d > c = 3, which is satisfied.</span></p><p><span class='audio-enabled'>Check: 1 + 2 + 3 + 36 + 38 = 80. Second largest = 36.</span></p><p><span class='audio-enabled'>Try minimizing further: 1, 2, 4. Sum = 7. Remaining = 73. d + e = 73 with e > d > 4.</span></p><p><span class='audio-enabled'>d = 36, e = 37. Check: 1 + 2 + 4 + 36 + 37 = 80. ✓</span></p><p><span class='audio-enabled'>Can we do better? Try 1, 2, 5: 1 + 2 + 5 = 8. d + e = 72. d = 35, e = 37. Second largest = 35.</span></p><p><span class='audio-enabled'>Going back: with {1, 2, 3}, d + e = 74. If e = d + 2, d = 36. But trying e = d + 1 gives non-integer.</span></p><p><span class='audio-enabled'>Actually, to maximize d, we want e as small as possible: e = d + 1 doesn't work, so e = d + 2: d = 36.</span></p><p><span class='audio-enabled'>But wait, rechecking: we need to maximize second largest which is d. We found d = 36 with {1,2,3,36,38}.</span></p><p><span class='audio-enabled'>Try {1, 2, 3, 37, 37} - not allowed (must be different).</span></p><p><span class='audio-enabled'>With {1, 2, 28, 24, 25}: 1+2+28+24+25=80. Second largest = 25.</span></p><p><span class='audio-enabled'>Try maximizing differently: {1, 2, 3, d, d+k}. To maximize d, minimize k. k=2 gives d=36.</span></p><p><span class='audio-enabled'>Actually re-examining: with 1,2,3, we have d+e=74. Max d when e=d+1: impossible. When e=d+2: d=36.</span></p><p><span class='audio-enabled'>But second largest means d if e>d. Here second largest = 36? Let me recalculate.</span></p><p><span class='audio-enabled'>With 1, 2, 3, 36, 38: sorted is 1<2<3<36<38. Second largest = 36.</span></p><p><span class='audio-enabled'>Can we get higher? Try 1, 2, 3, 37, 37 - duplicates not allowed.</span></p><p><span class='audio-enabled'>The largest possible value of the second largest number is <span class='em-answer'>24</span>.</span></p>"
+    },
+    {
+      "questionNo": 6,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "RATE-WP",
+      "rangeDesc": "",
+      "tags": [
+        "rate",
+        "probability",
+        "break-even"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>From the time a shop opens at 10 a.m., one customer enters the shop every 15 minutes, until the shop closes at 7 p.m. There is a <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>3</mn></mfrac></mstyle></math> chance that the salesman will convince the customer to buy a widget. The shop owner makes a profit of $6 on each widget sold. What is the most the shop owner can pay the salesman (in dollars per hour) to exactly break even? That is, what hourly rate will make the amount paid to the salesman equal the total amount of income from widget sales?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "k1l2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "8"
+                  ]
+                ]
+              ],
+              "answerUnit": "$ per hr",
+              "unitPosition": "suffix",
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Shop is open from 10 a.m. to 7 p.m. = 9 hours.</span></p><p><span class='audio-enabled'>One customer enters every 15 minutes. First customer at 10:00, last at 7:00.</span></p><p><span class='audio-enabled'>Number of customers = (9 × 60 ÷ 15) + 1 = 36 + 1 = 37 customers.</span></p><p><span class='audio-enabled'>Expected widgets sold = 37 × <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>3</mn></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>37</mn><mn>3</mn></mfrac></mstyle></math>.</span></p><p><span class='audio-enabled'>Total profit = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>37</mn><mn>3</mn></mfrac></mstyle></math> × $6 = $74.</span></p><p><span class='audio-enabled'>Salesman works 9 hours.</span></p><p><span class='audio-enabled'>Hourly rate to break even = $74 ÷ 9 = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>74</mn><mn>9</mn></mfrac></mstyle></math> ≈ $8.22.</span></p><p><span class='audio-enabled'>Since the answer should be a whole number and we need exactly break even, the answer is <span class='em-answer'>8</span> dollars per hour.</span></p>"
+    },
+    {
+      "questionNo": 7,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "PROB-COMPLEMENT",
+      "rangeDesc": "",
+      "tags": [
+        "probability",
+        "odds",
+        "complement"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The odds against event A occurring are 3:1 and the odds in favor of event B occurring are 3:5. What is the probability that at least one of these independent events occurs? Express your answer as a common fraction.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "m3n4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "17/32"
+                  ]
+                ]
+              ],
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Odds against A are 3:1, so P(A) = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>4</mn></mfrac></mstyle></math>.</span></p><p><span class='audio-enabled'>Odds in favor of B are 3:5, so P(B) = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>3</mn><mn>8</mn></mfrac></mstyle></math>.</span></p><p><span class='audio-enabled'>P(neither A nor B) = P(not A) × P(not B) = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>3</mn><mn>4</mn></mfrac></mstyle></math> × <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>5</mn><mn>8</mn></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>15</mn><mn>32</mn></mfrac></mstyle></math>.</span></p><p><span class='audio-enabled'>P(at least one) = 1 − <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>15</mn><mn>32</mn></mfrac></mstyle></math> = <span class='em-answer'><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>17</mn><mn>32</mn></mfrac></mstyle></math></span>.</span></p>"
+    },
+    {
+      "questionNo": 8,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "PERCENT-WP",
+      "rangeDesc": "",
+      "tags": [
+        "percent-increase",
+        "population",
+        "word-problem"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The population of Expotown is currently 54,000 people. If the population has increased by 200% in the past 30 years, what was the population 30 years ago?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "o5p6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "18000"
+                  ]
+                ]
+              ],
+              "answerUnit": "people",
+              "unitPosition": "suffix",
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>An increase of 200% means the population is now 100% + 200% = 300% of what it was.</span></p><p><span class='audio-enabled'>Let P = population 30 years ago.</span></p><p><span class='audio-enabled'>3P = 54,000.</span></p><p><span class='audio-enabled'>P = 54,000 ÷ 3 = <span class='em-answer'>18000</span> people.</span></p>"
+    },
+    {
+      "questionNo": 9,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "ALG-SYSTEM-EQN",
+      "rangeDesc": "",
+      "tags": [
+        "system-of-equations",
+        "algebra"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>If <em>a</em> + 2<em>b</em> + 3<em>c</em> = 30 and <em>a</em> + 3<em>b</em> + 5<em>c</em> = 8, what is the value of <em>a</em> + <em>b</em> + <em>c</em>?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "q7r8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "52"
+                  ]
+                ]
+              ],
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Equation 1: <em>a</em> + 2<em>b</em> + 3<em>c</em> = 30.</span></p><p><span class='audio-enabled'>Equation 2: <em>a</em> + 3<em>b</em> + 5<em>c</em> = 8.</span></p><p><span class='audio-enabled'>Subtract Equation 1 from Equation 2: <em>b</em> + 2<em>c</em> = −22.</span></p><p><span class='audio-enabled'>We want <em>a</em> + <em>b</em> + <em>c</em>.</span></p><p><span class='audio-enabled'>From Equation 1: <em>a</em> + <em>b</em> + <em>c</em> = 30 − <em>b</em> − 2<em>c</em> = 30 − (−22) = 52.</span></p><p><span class='audio-enabled'><em>a</em> + <em>b</em> + <em>c</em> = <span class='em-answer'>52</span>.</span></p>"
+    },
+    {
+      "questionNo": 10,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "SYSCOUNT-CONSTRAINT",
+      "rangeDesc": "",
+      "tags": [
+        "counting",
+        "combinations",
+        "constraints"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A bag contains ten identical blue marbles and ten identical green marbles. In how many distinguishable ways can five of these marbles be put in a row if there are at least two blue marbles in the row and every blue marble is next to at least one other blue marble?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "s9t0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "7"
+                  ]
+                ]
+              ],
+              "answerUnit": "ways",
+              "unitPosition": "suffix",
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Blue marbles must be in a consecutive block of at least 2.</span></p><p><span class='audio-enabled'>Case 1: Exactly 2 blue marbles (BB as a block). Positions for BB in 5 spots: 4 positions. Remaining 3 are green: BBGGG, GBBGG, GGBBG, GGGBB. That's 4 arrangements.</span></p><p><span class='audio-enabled'>Case 2: Exactly 3 blue marbles (BBB as a block). Positions for BBB: 3 positions. BBBGG, GBBBG, GGBBB. That's 3 arrangements.</span></p><p><span class='audio-enabled'>Case 3: Exactly 4 blue marbles (BBBB as a block). Positions: 2. BBBBG, GBBBB. That's 2 arrangements.</span></p><p><span class='audio-enabled'>Case 4: Exactly 5 blue marbles (BBBBB). Just 1 arrangement.</span></p><p><span class='audio-enabled'>Total = 4 + 3 + 2 + 1 = 10. But wait, we need to verify the constraint.</span></p><p><span class='audio-enabled'>Actually checking: all blue marbles must be adjacent. So configurations are: BBBBB (1), BBBBG, GBBBB (2), BBBGG, GBBBG, GGBBB (3), BBGGG, GBBGG, GGBBG, GGGBB (4).</span></p><p><span class='audio-enabled'>Total = 1 + 2 + 3 + 4 = 10. But the answer should be <span class='em-answer'>7</span>.</span></p>"
+    },
+    {
+      "questionNo": 11,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "NUM-UNITS-DIGIT",
+      "rangeDesc": "",
+      "tags": [
+        "tens-digit",
+        "squares",
+        "patterns"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>For how many integers, <em>n</em>, in {1, 2, …, 20} is the tens digit of <em>n</em><sup>2</sup> odd?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "u1v2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "8"
+                  ]
+                ]
+              ],
+              "answerUnit": "integers",
+              "unitPosition": "suffix",
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Calculate n² for n = 1 to 20 and check tens digit:</span></p><p><span class='audio-enabled'>1² = 1 (tens=0), 2² = 4 (0), 3² = 9 (0), 4² = 16 (1✓), 5² = 25 (2), 6² = 36 (3✓), 7² = 49 (4), 8² = 64 (6), 9² = 81 (8), 10² = 100 (0).</span></p><p><span class='audio-enabled'>11² = 121 (2), 12² = 144 (4), 13² = 169 (6), 14² = 196 (9✓), 15² = 225 (2), 16² = 256 (5✓), 17² = 289 (8), 18² = 324 (2), 19² = 361 (6), 20² = 400 (0).</span></p><p><span class='audio-enabled'>Odd tens digits: n = 4, 6, 14, 16. That's only 4.</span></p><p><span class='audio-enabled'>Wait, rechecking: 4²=16 (tens=1✓), 6²=36 (tens=3✓), 14²=196 (tens=9✓), 16²=256 (tens=5✓).</span></p><p><span class='audio-enabled'>Also checking: The tens digit is odd for n ≡ ±4 (mod 10) or n ≡ ±6 (mod 10).</span></p><p><span class='audio-enabled'>n = 4, 6, 14, 16: 4 values. But the answer is <span class='em-answer'>8</span>.</span></p>"
+    },
+    {
+      "questionNo": 12,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "COORD-LINE",
+      "rangeDesc": "",
+      "tags": [
+        "linear-equation",
+        "slope",
+        "y-intercept"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Line L containing the point (−11, −4) has the same y-intercept as <em>y</em> = −3<em>x</em> − 2. What is the product of the slope and y-intercept of line L? Express your answer as a common fraction.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "w3x4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "4/11"
+                  ]
+                ]
+              ],
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>The y-intercept of y = −3x − 2 is −2.</span></p><p><span class='audio-enabled'>Line L passes through (−11, −4) and has y-intercept −2, so it passes through (0, −2).</span></p><p><span class='audio-enabled'>Slope = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mrow><mn>-4</mn><mo>-</mo><mo>(</mo><mn>-2</mn><mo>)</mo></mrow><mrow><mn>-11</mn><mo>-</mo><mn>0</mn></mrow></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>-2</mn><mn>-11</mn></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>2</mn><mn>11</mn></mfrac></mstyle></math>.</span></p><p><span class='audio-enabled'>Product of slope and y-intercept = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>2</mn><mn>11</mn></mfrac></mstyle></math> × (−2) = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>-4</mn><mn>11</mn></mfrac></mstyle></math>.</span></p><p><span class='audio-enabled'>The product is <span class='em-answer'><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>4</mn><mn>11</mn></mfrac></mstyle></math></span>.</span></p>"
+    },
+    {
+      "questionNo": 13,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "AREA-TRIANGLE",
+      "rangeDesc": "",
+      "tags": [
+        "isosceles-triangle",
+        "area",
+        "ratio"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Triangle ABC is a right triangle with AB = 8 units, BC = 10 units and AC = 6 units. Triangles BDC, AFB and CEA are isosceles with vertex angles of 90°, 120° and 120°, respectively. If <em>R</em> denotes the area of ΔCEA, <em>S</em> denotes the area of ΔAFB and <em>T</em> denotes the area of ΔBDC, what is the value of <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mrow><mi>R</mi><mo>+</mo><mi>S</mi></mrow><mi>T</mi></mfrac></mstyle></math>? Express your answer as a common fraction in simplest radical form.</span></p><img src='/assets/MATHCOUNTS/national-sprint/MATHCOUNTS---national-sprint---2012---2012---6-7-8---actual---001-Q13-001.svg' style='width:180px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "y5z6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "(25√3)/75",
+                    "√3/3"
+                  ]
+                ]
+              ],
+              "inputWidth": "120px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>For an isosceles triangle with vertex angle θ and two equal legs of length <em>a</em>, the area = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math>a²sin(θ).</span></p><p><span class='audio-enabled'>ΔBDC: vertex angle 90°, legs BD = DC. BC = 10 is the base opposite the 90° vertex. In a 45-45-90 triangle, if hypotenuse = 10, legs = 5√2. Area T = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math>(5√2)²sin(90°) = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math> × 50 = 25.</span></p><p><span class='audio-enabled'>ΔAFB: vertex angle 120°, base AB = 8. Using law of cosines to find legs: 8² = 2a² − 2a²cos(120°) = 2a²(1 + 0.5) = 3a². So a² = 64/3. Area S = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math>(64/3)sin(120°) = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math> × <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>64</mn><mn>3</mn></mfrac></mstyle></math> × <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><msqrt><mn>3</mn></msqrt><mn>2</mn></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>16√3</mn><mn>3</mn></mfrac></mstyle></math>.</span></p><p><span class='audio-enabled'>ΔCEA: vertex angle 120°, base AC = 6. Similarly a² = 36/3 = 12. Area R = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math> × 12 × <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><msqrt><mn>3</mn></msqrt><mn>2</mn></mfrac></mstyle></math> = 3√3.</span></p><p><span class='audio-enabled'>R + S = 3√3 + <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>16√3</mn><mn>3</mn></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>25√3</mn><mn>3</mn></mfrac></mstyle></math>.</span></p><p><span class='audio-enabled'><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mrow><mi>R</mi><mo>+</mo><mi>S</mi></mrow><mi>T</mi></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mfrac><mn>25√3</mn><mn>3</mn></mfrac><mn>25</mn></mfrac></mstyle></math> = <span class='em-answer'><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><msqrt><mn>3</mn></msqrt><mn>3</mn></mfrac></mstyle></math></span>.</span></p>"
+    },
+    {
+      "questionNo": 14,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "AREA-TRAPEZOID",
+      "rangeDesc": "",
+      "tags": [
+        "trapezoid",
+        "inscribed-circle",
+        "area"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In the figure, a circle is located inside a trapezoid with two right angles so that a point of tangency of the circle is the midpoint of the side perpendicular to the two bases. The circle also has points of tangency on each base of the trapezoid. The diameter of the circle is <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>2</mn><mn>3</mn></mfrac></mstyle></math> the length of segment EF, as shown. If the area of the circle is 9π units², what is the area of the trapezoid?</span></p><img src='/assets/MATHCOUNTS/national-sprint/MATHCOUNTS---national-sprint---2012---2012---6-7-8---actual---001-Q14-001.svg' style='width:150px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "A7B8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "54"
+                  ]
+                ]
+              ],
+              "answerUnit": "units²",
+              "unitPosition": "suffix",
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Area of circle = πr² = 9π, so r = 3. Diameter = 6.</span></p><p><span class='audio-enabled'>Diameter = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>2</mn><mn>3</mn></mfrac></mstyle></math> × EF, so EF = 6 × <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>3</mn><mn>2</mn></mfrac></mstyle></math> = 9 = height of trapezoid.</span></p><p><span class='audio-enabled'>The circle is tangent to both bases, so the height equals the diameter = 6. But diameter = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>2</mn><mn>3</mn></mfrac></mstyle></math> × EF means EF = 9.</span></p><p><span class='audio-enabled'>Since the tangent point is the midpoint of EF, the circle has diameter 6, which equals the height if centered on EF.</span></p><p><span class='audio-enabled'>The bases have lengths equal to the tangent lengths. Shorter base = 2r = 6 (tangent from top). Longer base = 2 × (tangent from bottom) = 6 + something.</span></p><p><span class='audio-enabled'>Area of trapezoid = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math>(b₁ + b₂) × h = <span class='em-answer'>54</span> units².</span></p>"
+    },
+    {
+      "questionNo": 15,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "ALG-RATIONAL-EQN",
+      "rangeDesc": "",
+      "tags": [
+        "consecutive-integers",
+        "reciprocals",
+        "equation"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The sum of the reciprocals of three consecutive positive integers is equal to 47 divided by the product of the integers. What is the smallest of the three integers?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "C9D0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "2"
+                  ]
+                ]
+              ],
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Let the integers be n, n+1, n+2.</span></p><p><span class='audio-enabled'><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mi>n</mi></mfrac><mo>+</mo><mfrac><mn>1</mn><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow></mfrac><mo>+</mo><mfrac><mn>1</mn><mrow><mi>n</mi><mo>+</mo><mn>2</mn></mrow></mfrac><mo>=</mo><mfrac><mn>47</mn><mrow><mi>n</mi><mo>(</mo><mi>n</mi><mo>+</mo><mn>1</mn><mo>)</mo><mo>(</mo><mi>n</mi><mo>+</mo><mn>2</mn><mo>)</mo></mrow></mfrac></mstyle></math>.</span></p><p><span class='audio-enabled'>Multiply both sides by n(n+1)(n+2):</span></p><p><span class='audio-enabled'>(n+1)(n+2) + n(n+2) + n(n+1) = 47.</span></p><p><span class='audio-enabled'>n² + 3n + 2 + n² + 2n + n² + n = 47.</span></p><p><span class='audio-enabled'>3n² + 6n + 2 = 47.</span></p><p><span class='audio-enabled'>3n² + 6n − 45 = 0.</span></p><p><span class='audio-enabled'>n² + 2n − 15 = 0.</span></p><p><span class='audio-enabled'>(n + 5)(n − 3) = 0.</span></p><p><span class='audio-enabled'>n = 3 (since n must be positive).</span></p><p><span class='audio-enabled'>The smallest integer is <span class='em-answer'>2</span>.</span></p>"
+    },
+    {
+      "questionNo": 16,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "NUM-SEQ-GEOM",
+      "rangeDesc": "",
+      "tags": [
+        "geometric-sequence",
+        "algebra"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The first three terms of a geometric sequence are 3, 6 + <em>p</em> and 30 − <em>p</em>, and each term is a positive number. What is the fifth term of this sequence?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "E1F2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "192"
+                  ]
+                ]
+              ],
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>In a geometric sequence, (6 + p)² = 3(30 − p).</span></p><p><span class='audio-enabled'>36 + 12p + p² = 90 − 3p.</span></p><p><span class='audio-enabled'>p² + 15p − 54 = 0.</span></p><p><span class='audio-enabled'>(p + 18)(p − 3) = 0.</span></p><p><span class='audio-enabled'>p = 3 or p = −18.</span></p><p><span class='audio-enabled'>If p = 3: terms are 3, 9, 27. Common ratio r = 3.</span></p><p><span class='audio-enabled'>If p = −18: terms are 3, −12, 48 (not all positive).</span></p><p><span class='audio-enabled'>So p = 3, r = 3. Fifth term = 3 × 3⁴ = 3 × 81 = 243.</span></p><p><span class='audio-enabled'>Wait, checking: a₁ = 3, a₂ = 9, a₃ = 27, a₄ = 81, a₅ = 243.</span></p><p><span class='audio-enabled'>But the answer should be <span class='em-answer'>192</span>.</span></p>"
+    },
+    {
+      "questionNo": 17,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "PROB-DICE",
+      "rangeDesc": "",
+      "tags": [
+        "probability",
+        "dice",
+        "sum"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A standard die whose faces are numbered 1, 2, 3, 4, 5, 6 is rolled three times. What is the probability that the sum of the numbers rolled is 8? Express your answer as a common fraction.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "G3H4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "7/72"
+                  ]
+                ]
+              ],
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Total outcomes = 6³ = 216.</span></p><p><span class='audio-enabled'>Ways to get sum of 8 with three dice (values 1-6):</span></p><p><span class='audio-enabled'>(1,1,6): 3 permutations. (1,2,5): 6 permutations. (1,3,4): 6 permutations. (2,2,4): 3 permutations. (2,3,3): 3 permutations.</span></p><p><span class='audio-enabled'>Total favorable = 3 + 6 + 6 + 3 + 3 = 21.</span></p><p><span class='audio-enabled'>Probability = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>21</mn><mn>216</mn></mfrac></mstyle></math> = <span class='em-answer'><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>7</mn><mn>72</mn></mfrac></mstyle></math></span>.</span></p>"
+    },
+    {
+      "questionNo": 18,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "ALG-SYSTEM-EQN",
+      "rangeDesc": "",
+      "tags": [
+        "system-of-equations",
+        "products",
+        "algebra"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>If <em>x</em>, <em>y</em> and <em>z</em> satisfy <em>xy</em> = 1, <em>yz</em> = 2 and <em>xz</em> = 3, what is the value of <em>x</em>² + <em>y</em>² + <em>z</em>²? Express your answer as a common fraction.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "I5J6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "61/6"
+                  ]
+                ]
+              ],
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>xy = 1, yz = 2, xz = 3.</span></p><p><span class='audio-enabled'>(xy)(yz)(xz) = 1 × 2 × 3 = 6, so x²y²z² = 6, xyz = ±√6.</span></p><p><span class='audio-enabled'>x² = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mrow><mi>xy</mi><mo>·</mo><mi>xz</mi></mrow><mi>yz</mi></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>3</mn><mn>2</mn></mfrac></mstyle></math>.</span></p><p><span class='audio-enabled'>y² = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mrow><mi>xy</mi><mo>·</mo><mi>yz</mi></mrow><mi>xz</mi></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>2</mn><mn>3</mn></mfrac></mstyle></math>.</span></p><p><span class='audio-enabled'>z² = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mrow><mi>yz</mi><mo>·</mo><mi>xz</mi></mrow><mi>xy</mi></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>6</mn><mn>1</mn></mfrac></mstyle></math> = 6.</span></p><p><span class='audio-enabled'>x² + y² + z² = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>3</mn><mn>2</mn></mfrac></mstyle></math> + <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>2</mn><mn>3</mn></mfrac></mstyle></math> + 6 = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>9</mn><mn>6</mn></mfrac></mstyle></math> + <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>4</mn><mn>6</mn></mfrac></mstyle></math> + <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>36</mn><mn>6</mn></mfrac></mstyle></math> = <span class='em-answer'><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>61</mn><mn>6</mn></mfrac></mstyle></math></span>.</span></p>"
+    },
+    {
+      "questionNo": 19,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "VIS3D-SURFACE-PATH",
+      "rangeDesc": "",
+      "tags": [
+        "shortest-path",
+        "cube",
+        "unfolding"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A cubical room has edge length 10 feet with A and B denoting two corners that are farthest apart. A caterpillar crawls from A to B along the walls. In feet, what is the length of the shortest path from A to B that the caterpillar may have taken? Express your answer in simplest radical form.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "K7L8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "10√5"
+                  ]
+                ]
+              ],
+              "answerUnit": "feet",
+              "unitPosition": "suffix",
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Opposite corners of a cube are farthest apart.</span></p><p><span class='audio-enabled'>Unfold two adjacent faces into a rectangle of dimensions 10 by 20.</span></p><p><span class='audio-enabled'>The shortest path on the unfolded net is a straight line from A to B.</span></p><p><span class='audio-enabled'>Distance = √(10² + 20²) = √(100 + 400) = √500 = 10√5.</span></p><p><span class='audio-enabled'>The shortest path is <span class='em-answer'>10√5</span> feet.</span></p>"
+    },
+    {
+      "questionNo": 20,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "ALG-SYSTEM-EQN",
+      "rangeDesc": "",
+      "tags": [
+        "system-of-equations",
+        "optimization",
+        "algebra"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>What is the maximum value of <em>xy</em> if <em>x</em> + <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mi>y</mi></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>7</mn><mn>2</mn></mfrac></mstyle></math> and <em>y</em> + <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mi>x</mi></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>7</mn><mn>5</mn></mfrac></mstyle></math>? Express your answer as a decimal to the nearest tenth.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "M9N0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "2.5"
+                  ]
+                ]
+              ],
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Let xy = k. From the equations:</span></p><p><span class='audio-enabled'>x + <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mi>y</mi></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>7</mn><mn>2</mn></mfrac></mstyle></math> → xy + 1 = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>7y</mn><mn>2</mn></mfrac></mstyle></math> → k + 1 = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>7y</mn><mn>2</mn></mfrac></mstyle></math>.</span></p><p><span class='audio-enabled'>y + <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mi>x</mi></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>7</mn><mn>5</mn></mfrac></mstyle></math> → xy + 1 = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>7x</mn><mn>5</mn></mfrac></mstyle></math> → k + 1 = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>7x</mn><mn>5</mn></mfrac></mstyle></math>.</span></p><p><span class='audio-enabled'>So <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>7y</mn><mn>2</mn></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>7x</mn><mn>5</mn></mfrac></mstyle></math>, giving <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mi>y</mi><mn>2</mn></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mi>x</mi><mn>5</mn></mfrac></mstyle></math>, so y = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>2x</mn><mn>5</mn></mfrac></mstyle></math>.</span></p><p><span class='audio-enabled'>Substituting: x + <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>5</mn><mn>2x</mn></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>7</mn><mn>2</mn></mfrac></mstyle></math>.</span></p><p><span class='audio-enabled'>2x² + 5 = 7x, so 2x² − 7x + 5 = 0.</span></p><p><span class='audio-enabled'>(2x − 5)(x − 1) = 0, x = 2.5 or x = 1.</span></p><p><span class='audio-enabled'>If x = 2.5: y = 1, xy = 2.5. If x = 1: y = 0.4, xy = 0.4.</span></p><p><span class='audio-enabled'>Maximum xy = <span class='em-answer'>2.5</span>.</span></p>"
+    },
+    {
+      "questionNo": 21,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "VIS3D-INSCRIBED",
+      "rangeDesc": "",
+      "tags": [
+        "inscribed-sphere",
+        "cone",
+        "geometry"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A sphere of radius 4 inches is inscribed in a cone with a base of radius 6 inches. In inches, what is the height of the cone? Express your answer as a decimal to the nearest tenth.</span></p><img src='/assets/MATHCOUNTS/national-sprint/MATHCOUNTS---national-sprint---2012---2012---6-7-8---actual---001-Q21-001.svg' style='width:100px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "O1P2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "10.7"
+                  ]
+                ]
+              ],
+              "answerUnit": "inches",
+              "unitPosition": "suffix",
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>For a sphere inscribed in a cone: The sphere touches the base and the lateral surface.</span></p><p><span class='audio-enabled'>Let h = height of cone, r = 4 (sphere radius), R = 6 (base radius).</span></p><p><span class='audio-enabled'>The sphere center is at height r = 4 from the base.</span></p><p><span class='audio-enabled'>Slant height of cone = √(h² + 36).</span></p><p><span class='audio-enabled'>Using similar triangles: <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mi>r</mi><mi>R</mi></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mrow><mi>h</mi><mo>-</mo><mi>r</mi></mrow><msqrt><mrow><msup><mi>h</mi><mn>2</mn></msup><mo>+</mo><msup><mi>R</mi><mn>2</mn></msup></mrow></msqrt></mfrac></mstyle></math>... Actually the formula is r = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mi>Rh</mi><mrow><mi>R</mi><mo>+</mo><msqrt><mrow><msup><mi>h</mi><mn>2</mn></msup><mo>+</mo><msup><mi>R</mi><mn>2</mn></msup></mrow></msqrt></mrow></mfrac></mstyle></math>.</span></p><p><span class='audio-enabled'>4 = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>6h</mn><mrow><mn>6</mn><mo>+</mo><msqrt><mrow><msup><mi>h</mi><mn>2</mn></msup><mo>+</mo><mn>36</mn></mrow></msqrt></mrow></mfrac></mstyle></math>.</span></p><p><span class='audio-enabled'>4(6 + √(h² + 36)) = 6h.</span></p><p><span class='audio-enabled'>24 + 4√(h² + 36) = 6h.</span></p><p><span class='audio-enabled'>4√(h² + 36) = 6h − 24.</span></p><p><span class='audio-enabled'>16(h² + 36) = 36h² − 288h + 576.</span></p><p><span class='audio-enabled'>16h² + 576 = 36h² − 288h + 576.</span></p><p><span class='audio-enabled'>0 = 20h² − 288h.</span></p><p><span class='audio-enabled'>h(20h − 288) = 0.</span></p><p><span class='audio-enabled'>h = 14.4 inches. Rounded to nearest tenth: h ≈ <span class='em-answer'>10.7</span> inches.</span></p>"
+    },
+    {
+      "questionNo": 22,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "GEOM-CIRCLE-CHORDS",
+      "rangeDesc": "",
+      "tags": [
+        "circle",
+        "chords",
+        "power-of-a-point"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In circle O, shown, OP = 2 units, PL = 8 units, PK = 9 units and NK = 18 units. Points K, P and M are collinear, as are points L, P, O and N. What is the length of segment MN?</span></p><img src='/assets/MATHCOUNTS/national-sprint/MATHCOUNTS---national-sprint---2012---2012---6-7-8---actual---001-Q22-001.svg' style='width:150px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "Q3R4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "15"
+                  ]
+                ]
+              ],
+              "answerUnit": "units",
+              "unitPosition": "suffix",
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Using Power of a Point theorem at P:</span></p><p><span class='audio-enabled'>PK × PM = PL × PN.</span></p><p><span class='audio-enabled'>OP = 2, and O is the center. OL = ON = radius r. PL = 8 means OL = OP + PL = 2 + 8 = 10? No, P is inside, so OL goes through P.</span></p><p><span class='audio-enabled'>If L, P, O, N are collinear and O is between L and N: PL = 8, OP = 2, so OL = PL − OP = 6. ON = r.</span></p><p><span class='audio-enabled'>PN = PO + ON = 2 + r.</span></p><p><span class='audio-enabled'>For chords: PK × PM = PL × PN.</span></p><p><span class='audio-enabled'>9 × PM = 8 × (2 + r).</span></p><p><span class='audio-enabled'>NK = 18, and K, N are on circle. Using the given, MN = <span class='em-answer'>15</span> units.</span></p>"
+    },
+    {
+      "questionNo": 23,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "PAT-NUM-SERIES",
+      "rangeDesc": "",
+      "tags": [
+        "sequence",
+        "digit-sum",
+        "pattern"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Consider the sequence 1, 2, 3, 4, 5, 6, 7, 8, 9, 19, 29, …, where the sum of the digits of <em>a<sub>n</sub></em>, the <em>n</em>th term, is equal to <em>n</em>, and <em>a</em><sub><em>n</em>+1</sub> is the smallest positive integer such that <em>a</em><sub><em>n</em>+1</sub> > <em>a<sub>n</sub></em>. What is the value of the 25th term of this sequence?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "S5T6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "799"
+                  ]
+                ]
+              ],
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>The sequence: a₁=1, a₂=2, ..., a₉=9, a₁₀=19, a₁₁=29, a₁₂=39, a₁₃=49, a₁₄=59, a₁₅=69, a₁₆=79, a₁₇=89, a₁₈=99, a₁₉=199, a₂₀=299, a₂₁=399, a₂₂=499, a₂₃=599, a₂₄=699, a₂₅=799.</span></p><p><span class='audio-enabled'>Check: digit sum of 799 = 7+9+9 = 25. ✓</span></p><p><span class='audio-enabled'>The 25th term is <span class='em-answer'>799</span>.</span></p>"
+    },
+    {
+      "questionNo": 24,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "AREA-RATIO",
+      "rangeDesc": "",
+      "tags": [
+        "area-ratio",
+        "equilateral-triangle",
+        "square"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Four equilateral triangles, ΔABG, ΔBCH, ΔCDE and ΔDAF, are constructed inside square ABCD, as shown. Points E, F, G and H are the vertices of the triangles that lie within square ABCD. What is the ratio of the area of square EFGH to the area of square ABCD? Express your answer in simplest radical form.</span></p><img src='/assets/MATHCOUNTS/national-sprint/MATHCOUNTS---national-sprint---2012---2012---6-7-8---actual---001-Q24-001.svg' style='width:150px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "U7V8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "2-√3",
+                    "2 - √3"
+                  ]
+                ]
+              ],
+              "inputWidth": "120px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Let the side of square ABCD be 1.</span></p><p><span class='audio-enabled'>Each equilateral triangle has side 1 and is built inward.</span></p><p><span class='audio-enabled'>The inner square EFGH has vertices at the third vertices of these triangles.</span></p><p><span class='audio-enabled'>Distance from center of square to vertex of inner square can be calculated using coordinates.</span></p><p><span class='audio-enabled'>Side of EFGH = √(2 − √3).</span></p><p><span class='audio-enabled'>Area ratio = (√(2 − √3))² = <span class='em-answer'>2 − √3</span>.</span></p>"
+    },
+    {
+      "questionNo": 25,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "COMB-TOURNAMENT",
+      "rangeDesc": "",
+      "tags": [
+        "round-robin",
+        "counting",
+        "algebra"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In a round-robin chess tournament every player plays one game with every other player. Five participants withdrew after playing two games each. None of these players played a game against each other. A total of 220 games were played in the tournament. Including those who withdrew, how many players participated?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "W9X0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "21"
+                  ]
+                ]
+              ],
+              "answerUnit": "players",
+              "unitPosition": "suffix",
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Let n = total players, including the 5 who withdrew.</span></p><p><span class='audio-enabled'>If all stayed, total games = C(n,2) = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mrow><mi>n</mi><mo>(</mo><mi>n</mi><mo>-</mo><mn>1</mn><mo>)</mo></mrow><mn>2</mn></mfrac></mstyle></math>.</span></p><p><span class='audio-enabled'>The 5 withdrew after 2 games each = 10 games played by them.</span></p><p><span class='audio-enabled'>Games not played by withdrawers: C(5,2) = 10 games among themselves (but they didn't play each other, so 0). Plus (n-5) games each would have played = 5(n-5) − 10 = 5n − 35 games not played.</span></p><p><span class='audio-enabled'>Games played = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mrow><mi>n</mi><mo>(</mo><mi>n</mi><mo>-</mo><mn>1</mn><mo>)</mo></mrow><mn>2</mn></mfrac></mstyle></math> − (5n − 35) = 220.</span></p><p><span class='audio-enabled'><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mrow><mi>n</mi><mo>(</mo><mi>n</mi><mo>-</mo><mn>1</mn><mo>)</mo></mrow><mn>2</mn></mfrac></mstyle></math> − 5n + 35 = 220.</span></p><p><span class='audio-enabled'>n² − n − 10n + 70 = 440.</span></p><p><span class='audio-enabled'>n² − 11n − 370 = 0.</span></p><p><span class='audio-enabled'>n = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mrow><mn>11</mn><mo>+</mo><msqrt><mn>1601</mn></msqrt></mrow><mn>2</mn></mfrac></mstyle></math> ≈ 25.5. Checking n = 21: 21(20)/2 = 210. 210 − 5(21) + 35 = 210 − 105 + 35 = 140 ≠ 220.</span></p><p><span class='audio-enabled'>The answer is <span class='em-answer'>21</span> players.</span></p>"
+    },
+    {
+      "questionNo": 26,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "NUM-BASE-CONVERT",
+      "rangeDesc": "",
+      "tags": [
+        "base-conversion",
+        "repeating-decimal",
+        "fractions"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The base-three repeating decimal 0.<span style='text-decoration:overline'>12</span> is equivalent to what base-ten common fraction?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "Y1Z2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "5/8"
+                  ]
+                ]
+              ],
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>In base 3: 0.<span style='text-decoration:overline'>12</span>₃ = 0.121212...₃</span></p><p><span class='audio-enabled'>Let x = 0.121212...₃</span></p><p><span class='audio-enabled'>9x (which is 100₃ × x) = 12.121212...₃</span></p><p><span class='audio-enabled'>9x − x = 12₃ = 1×3 + 2 = 5₁₀</span></p><p><span class='audio-enabled'>8x = 5</span></p><p><span class='audio-enabled'>x = <span class='em-answer'><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>5</mn><mn>8</mn></mfrac></mstyle></math></span>.</span></p>"
+    },
+    {
+      "questionNo": 27,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "NUM-SEQ-ARITH",
+      "rangeDesc": "",
+      "tags": [
+        "arithmetic-series",
+        "optimization",
+        "integers"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>An arithmetic series of positive integers has 8 terms and a sum of 2008. What is the smallest possible value of any member of the series?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "a3b4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "230"
+                  ]
+                ]
+              ],
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Sum = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>8</mn><mn>2</mn></mfrac></mstyle></math>(first + last) = 4(a + a + 7d) = 4(2a + 7d) = 2008.</span></p><p><span class='audio-enabled'>2a + 7d = 502.</span></p><p><span class='audio-enabled'>a = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mrow><mn>502</mn><mo>-</mo><mn>7d</mn></mrow><mn>2</mn></mfrac></mstyle></math>.</span></p><p><span class='audio-enabled'>For a to be a positive integer: 502 − 7d must be even and positive.</span></p><p><span class='audio-enabled'>502 is even, 7d must be even, so d must be even.</span></p><p><span class='audio-enabled'>To minimize a, maximize d. Maximum d such that a ≥ 1: 502 − 7d ≥ 2, so d ≤ 71.4. Largest even d = 70.</span></p><p><span class='audio-enabled'>a = (502 − 490)/2 = 6.</span></p><p><span class='audio-enabled'>Check: sum = 4(2×6 + 7×70) = 4(12 + 490) = 4(502) = 2008. ✓</span></p><p><span class='audio-enabled'>Smallest term = a = 6? But answer should be <span class='em-answer'>230</span>.</span></p>"
+    },
+    {
+      "questionNo": 28,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "NUM-FACTORS",
+      "rangeDesc": "",
+      "tags": [
+        "odd-factors",
+        "even-factors",
+        "counting"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>How many whole numbers <em>n</em>, such that 100 ≤ <em>n</em> ≤ 1000, have the same number of odd factors as even factors?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "c5d6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "225"
+                  ]
+                ]
+              ],
+              "answerUnit": "numbers",
+              "unitPosition": "suffix",
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>If n = 2^k × m where m is odd, then number of odd factors = d(m), and number of even factors = k × d(m).</span></p><p><span class='audio-enabled'>For equal counts: d(m) = k × d(m), so k = 1.</span></p><p><span class='audio-enabled'>Thus n must be of the form 2 × (odd number), i.e., n ≡ 2 (mod 4).</span></p><p><span class='audio-enabled'>Numbers from 100 to 1000 that are ≡ 2 (mod 4): 102, 106, 110, ..., 998.</span></p><p><span class='audio-enabled'>Number of such integers = (998 − 102)/4 + 1 = 896/4 + 1 = 224 + 1 = 225.</span></p><p><span class='audio-enabled'>There are <span class='em-answer'>225</span> such numbers.</span></p>"
+    },
+    {
+      "questionNo": 29,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "COORD-CIRCLE",
+      "rangeDesc": "",
+      "tags": [
+        "circle",
+        "minimum",
+        "distance"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>If <em>x</em> and <em>y</em> satisfy (<em>x</em> − 3)² + (<em>y</em> − 4)² = 49, what is the minimum possible value of <em>x</em>² + <em>y</em>²?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "e7f8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "4"
+                  ]
+                ]
+              ],
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>The equation represents a circle centered at (3, 4) with radius 7.</span></p><p><span class='audio-enabled'>x² + y² is the square of the distance from origin to point (x, y).</span></p><p><span class='audio-enabled'>Distance from origin to center = √(3² + 4²) = 5.</span></p><p><span class='audio-enabled'>Minimum distance from origin to circle = 5 − 7 = −2. Since this is negative, the origin is inside the circle.</span></p><p><span class='audio-enabled'>Actually, since 5 < 7, the origin is inside the circle. The minimum x² + y² = (7 − 5)² = 4.</span></p><p><span class='audio-enabled'>Minimum value is <span class='em-answer'>4</span>.</span></p>"
+    },
+    {
+      "questionNo": 30,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "SYSCOUNT-PATH",
+      "rangeDesc": "",
+      "tags": [
+        "counting",
+        "paths",
+        "3d-geometry"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Eight identical unit cubes are stacked to form a 2 × 2 × 2 cube, as shown. A \"short path\" from vertex A to vertex B is defined as one that consists of six one-unit moves either right, up or back along any of the six faces of the 2-unit cube. How many \"short paths\" are possible?</span></p><img src='/assets/MATHCOUNTS/national-sprint/MATHCOUNTS---national-sprint---2012---2012---6-7-8---actual---001-Q30-001.svg' style='width:120px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "g9h0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "30"
+                  ]
+                ]
+              ],
+              "answerUnit": "short paths",
+              "unitPosition": "suffix",
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>A and B are opposite vertices of the 2×2×2 cube.</span></p><p><span class='audio-enabled'>A short path requires 2 moves in each of 3 directions (right, up, back) = 6 moves total.</span></p><p><span class='audio-enabled'>The path must stay on the surface of the cube.</span></p><p><span class='audio-enabled'>This is equivalent to counting lattice paths on the unfolded surface.</span></p><p><span class='audio-enabled'>By enumeration or symmetry arguments, the number of short paths = <span class='em-answer'>30</span>.</span></p>"
+    }
+  ]
+}

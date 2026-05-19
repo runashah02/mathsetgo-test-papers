@@ -1,0 +1,304 @@
+{
+  "paperTitle": "Olympiad 1 (Div E), November 16, 2020",
+  "contestCode": "division-e",
+  "paperYear": 2020,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Evaluate alternating addition and subtraction expression",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 3,
+      "tags": [
+        "arithmetic",
+        "alternating-operations",
+        "addition",
+        "subtraction"
+      ],
+      "skillCategoryCode": "GAUSS-PAIRING-ADD-SUB",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Evaluate: 51 − 33 + 42 − 33 + 24 − 33 + 15 − 33.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "1a01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "0"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Find the difference of each pair of numbers and then find the sum.</em></span></p><p><span class='audio-enabled'>Notice that each pair (51 − 33) + (42 − 33) + (24 − 33) + (15 − 33) = (+18) + (+9) + (−9) + (−18). The differences result in two pairs of additive inverses, (+28) + (−28) + (+9) + (−9), which sum to <strong>0</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Use the Commutative and Associative Properties to find the sum of the positive numbers and the sum of the negative numbers and then combine.</em></span></p><p><span class='audio-enabled'>Looking at the problem, there are four groups of −33: 4 × (−33) = −132. Also, there are two groups of +66 (15 + 51 and 24 + 42): 2 × (+66) = +132. It follows that (−132) + (+132) = <strong>0</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 3:</strong> <em>Strategy: Do the arithmetic left to right.</em></span></p><p><span class='audio-enabled'>Start with 51 − 33 = 18, and 18 + 42 = 60, and 60 − 33 = 27, and 27 + 24 = 51, and 51 − 33 = 18, and 18 + 15 = 33, and finally, 33 − 33 = <strong>0</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find sum of nine products with pattern",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "arithmetic",
+        "patterns",
+        "multiplication",
+        "products"
+      ],
+      "skillCategoryCode": "PATTERN-DIGIT-BASED",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Find the sum of the following nine products:</span></p><p><span class='audio-enabled'>1 × (10 − 1), 2 × (10 − 2), 3 × (10 − 3), ..., 9 × (10 − 9).</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "1b01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "165"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Look for patterns in the parentheses and the product terms.</em></span></p><p><span class='audio-enabled'>Notice that the first term of each product increases consecutively from 1 to 9 and the second term for each difference in the parentheses increases by 1 so each resulting difference decreases consecutively from 9 to 1. This pattern creates the products 1 × 9 and 9 × 1, 2 × 8 and 8 × 2, 3 × 7 and 7 × 3, 4 × 6 and 6 × 4, and 5 × 5. The sum will be 9 + 9 + 16 + 16 + 21 + 21 + 24 + 24 + 25 = 18 + 32 + 42 + 48 + 25 = <strong>165</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Square tablecloth folded in half – find number of folds",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "area",
+        "halving",
+        "patterns",
+        "exponents"
+      ],
+      "skillCategoryCode": "PATTERN-DOUBLING-HALVING",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A square tablecloth covers an area of 256 in². It is folded in half some number of times until the area that it covers is 8 in². How many times was it folded in half?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "1c01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "5"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Divide the given area in half until the result is 8 in².</em></span></p><p><span class='audio-enabled'>Each fold cuts the area of the rectangle in half. The first fold reduces the area to 256 / 2 = 128 in². The second fold reduces the area to 128 / 2 = 64 in². The third fold reduces the area to 64 / 2 = 32 in². The fourth fold reduces the area to 32 / 2 = 16 in². The fifth fold reduces the area to 16 / 2 = 8 in². The tablecloth must be folded <strong>5</strong> times.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Work backwards.</em></span></p><p><span class='audio-enabled'>Unfold the tablecloth which will double the area: 8 × 2 = 16, 16 × 2 = 32, 32 × 2 = 64, 64 × 2 = 128, and 128 × 2 = 256. Since we multiplied 8 five times to get to 256, the answer is <strong>5</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Robots filling orders – find total orders in one hour",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": [
+        "rates",
+        "proportions",
+        "word-problem",
+        "work-problems"
+      ],
+      "skillCategoryCode": "RATIO-UNITARY-MULTI-STEP",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In a warehouse, a group of identical robots fills orders. In 10 minutes, 5 robots can fill 20 orders. If 8 robots worked at that same rate for an hour, how many orders would they fill?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "1d01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "192"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Find the amount of orders one robot can fulfill in 10 minutes.</em></span></p><p><span class='audio-enabled'>Since 5 robots can complete 20 orders in 10 minutes, 1 robot can complete 20 ÷ 5 = 4 orders in 10 minutes. Therefore, 8 robots can complete 4 × 8 = 32 orders in 10 minutes. Since we want to know how many orders are completed in one hour (60 min ÷ 10 = 6), we can see that the 8 robots will fulfill 32 × 6 = <strong>192</strong> orders in 1 hour.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Use proportions.</em></span></p><p><span class='audio-enabled'>Since 5 robots working for 10 minutes produces 20 orders, it takes 50 robot minutes to complete the 20 orders. We are looking for the number of orders filled by 8 robots in 60 minutes or 480 robot minutes. Set up and solve the proportion: <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"480/50\"><mstyle displaystyle=\"true\"><mfrac><mn>480</mn><mn>50</mn></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"x/20\"><mstyle displaystyle=\"true\"><mfrac><mn>x</mn><mn>20</mn></mfrac></mstyle></math> → x = <strong>192</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find digit A such that 2A5A0A2 is divisible by 99",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 7,
+      "tags": [
+        "divisibility",
+        "number-theory",
+        "digits",
+        "divisibility-rules"
+      ],
+      "skillCategoryCode": "MF-DIVISIBILITY-RULES",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The number 2A5A0A2 is divisible by 99. What is the digit A?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "1e01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "3"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Use the divisibility rules.</em></span></p><p><span class='audio-enabled'>If a number is divisible by 99, it must be divisible by 9 and 11. A number is divisible by 9 if the sum of its digits is divisible by 9. The sum 2 + A + 5 + A + 0 + A + 2 = 9 + 3A, therefore 3A must be a multiple of 9. Thus, A can be 0, 3, 6, or 9. A number is divisible by 11 if the alternating digit sum is a multiple of 11. Since 2 − A + 5 − A + 0 − A + 2 = 9 − 3A, look for a resulting difference that will be a multiple of 11 by substituting 0, 3, 6, and 9 for A: 9 − 3(0) = 9, 9 − 3(3) = 0, 9 − 3(6) = −9, and 9 − 3(9) = −18. The only difference that is a multiple of 11 is 0, therefore A = <strong>3</strong>. [Note: The solution does not require the divisibility by 9 if you use the divisibility by 11 first.]</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Use trial and success to find A.</em></span></p><p><span class='audio-enabled'>If you only know the test for numbers divisible by 9, that is, the sum of the digits must be a multiple of 9, use division to test the possibilities. Since 2 + A + 5 + A + 0 + A + 2 = 9 + 3A, 3A must be a multiple of 9, so A can be 0, 3, 6, or 9. Divide 2050002 by 11 to get a remainder of 9. Divide 2353032 by 11 to get 213912. Therefore, A = <strong>3</strong>. When you divide the other two possible values for A, there is a non-zero remainder: 2656062/11 has remainder 2 and 2959092/11 has remainder 4.</span></p>"
+    }
+  ]
+}

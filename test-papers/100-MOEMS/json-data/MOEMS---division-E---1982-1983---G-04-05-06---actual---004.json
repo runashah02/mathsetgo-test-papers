@@ -1,0 +1,309 @@
+{
+  "paperTitle": "Olympiad 19",
+  "contestCode": "division-e",
+  "paperYear": 1982,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the cost of a camera case given the total and difference with the camera",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "isQuestionCopyrighted": true,
+      "tags": [
+        "sum-difference",
+        "algebra",
+        "money"
+      ],
+      "skillCategoryCode": "TWOQ-SUM-DIFF",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A camera and case together cost $100. If the camera costs $90 more than the case, how much does the case cost?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "19a01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "$5",
+                    "5",
+                    "5 dollars"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Let the case cost S dollars and the camera cost M dollars.</span></p><p><span class='audio-enabled'>M + S = 100 and M − S = 90. Adding: 2M = 190, M = 95. So S = 100 − 95 = <span class='em-answer'>$5</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find digits A, B, C in a vertical addition problem where moving C to tens column changes the sum",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 3,
+      "isQuestionCopyrighted": true,
+      "tags": [
+        "cryptarithmetic",
+        "digit-puzzle",
+        "addition"
+      ],
+      "skillCategoryCode": "CRYPT-ALPHA-ADD",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In the addition problem, A, B, and C are digits. If C is placed in the tens column instead of the units column as shown at the far right, the sum is 97. What are the values of A, B, and C?</span></p><div class='scroller-h'><table style='border-collapse:collapse; margin:8px auto; font-size:1.1em; display:inline-block; vertical-align:top; margin-right:24px;'><tr><td style='text-align:right; padding:2px 8px;'>A B</td></tr><tr><td style='text-align:right; padding:2px 8px; border-top:2px solid #333;'>+ C</td></tr><tr><td style='text-align:right; padding:2px 8px; border-top:2px solid #333;'>5 2</td></tr></table><table style='border-collapse:collapse; margin:8px auto; font-size:1.1em; display:inline-block; vertical-align:top;'><tr><td style='text-align:right; padding:2px 8px;'>A B</td></tr><tr><td style='text-align:right; padding:2px 8px; border-top:2px solid #333;'>+ C&nbsp;(tens)</td></tr><tr><td style='text-align:right; padding:2px 8px; border-top:2px solid #333;'>9 7</td></tr></table></div>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "19a02"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "A=4, B=7, C=5",
+                    "4, 7, 5"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>AB + C = 52 and AB + 10C = 97. Subtracting: 9C = 45, so C = 5.</span></p><p><span class='audio-enabled'>AB = 52 − 5 = 47. Therefore A = 4 and B = 7.</span></p><p><span class='audio-enabled'><span class='em-answer'>A = 4, B = 7, C = 5</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the point value M for the inner region of a target given three pairwise sums",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "tags": [
+        "system-of-equations",
+        "algebra",
+        "logic"
+      ],
+      "skillCategoryCode": "CHAIN-DIRECT-REL",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Suppose K, L, and M represent the number of points assigned to the three target regions shown at the right. The sum of K and L is 11, the sum of L and M is 19, and the sum of K and M is 16. How many points are assigned to M?</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---1982-1983---G-04-05-06---actual---004-Q03-001.svg' style='width:180px; height:auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "19a03"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "12"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>K + L = 11, L + M = 19, K + M = 16. Adding all three: 2(K + L + M) = 46, so K + L + M = 23.</span></p><p><span class='audio-enabled'>M = (K + L + M) − (K + L) = 23 − 11 = <span class='em-answer'>12</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find Mrs. Winthrop's starting money given she spent half plus $10 at each of two stores",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "tags": [
+        "work-backwards",
+        "algebra",
+        "fractions"
+      ],
+      "skillCategoryCode": "CHAIN-DIRECT-REL",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Mrs. Winthrop went to a store, spent half of her money and then $10 more. She went to a second store, spent half of her remaining money and then $10 more. But she then had no money left. How much money did she have to begin with when she went to the first store?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "19a04"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "$60",
+                    "60"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Work backward from $0. Before the last $10 purchase at store 2, she had $10. This was half of what she had entering store 2, so she had $20 entering store 2.</span></p><p><span class='audio-enabled'>$20 is what she had leaving store 1. Before the last $10 purchase at store 1, she had $30. $30 was half of what she had entering store 1, so she started with $30 × 2 = <span class='em-answer'>$60</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find digits A and B in A4273B divisible by 72 using divisibility rules for 8 and 9",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "tags": [
+        "divisibility",
+        "digit-puzzle",
+        "number-theory"
+      ],
+      "skillCategoryCode": "DIVMOD-DIVISIBILITY",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A4273B is a six-digit number in which A and B are digits, and the number is divisible by 72 without remainder. Find the value of A and the value of B.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "19a05"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "A=5, B=6",
+                    "5, 6"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>72 = 8 × 9. Divisible by 8: the last three digits 73B must be divisible by 8. 736 ÷ 8 = 92, so B = 6.</span></p><p><span class='audio-enabled'>Divisible by 9: digit sum A + 4 + 2 + 7 + 3 + 6 = A + 22 must be a multiple of 9. A + 22 = 27, so A = 5.</span></p><p><span class='audio-enabled'><span class='em-answer'>A = 5, B = 6</span>.</span></p>"
+    }
+  ]
+}

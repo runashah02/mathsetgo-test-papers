@@ -1,0 +1,305 @@
+{
+  "paperTitle": "Olympiad 4 (Div E), February 13, 2018",
+  "contestCode": "division-e",
+  "paperYear": 2018,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the remainder when 123456789 is divided by 9",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 3,
+      "tags": [
+        "divisibility",
+        "remainder",
+        "digit-sum",
+        "number-theory"
+      ],
+      "skillCategoryCode": "MF-DIVISIBILITY-RULES",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>What is the remainder when 123456789 is divided by 9?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "4a01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "0"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Use the divisibility rule for 9.</em></span></p><p><span class='audio-enabled'>Find the digit sum of 123456789. This sum is 1 + 2 + 3 + 4 + 5 + 6 + 7 + 8 + 9 = (1 + 9) + (2 + 8) + (3 + 7) + (4 + 6) + 5 = 45, which is a multiple of 9. Therefore, 123456789 is a multiple of 9. For all multiples of 9, the remainder when dividing by 9 is 0. Therefore, the remainder when 123456789 is divided by 9 is <strong>0</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Subtract known multiples of 9.</em></span></p><p><span class='audio-enabled'>If a multiple of 9 is subtracted from our number, the difference will have the same remainder after division by 9 as the original number has. Subtract multiples of 9 from 123456789 as follows:</span></p><p><span class='audio-enabled'>123456789 − 90000000 = 33456789</span></p><p><span class='audio-enabled'>33456789 − 27000000 = 6456789</span></p><p><span class='audio-enabled'>6456789 − 6300000 = 156789</span></p><p><span class='audio-enabled'>156789 − 90000 = 66789</span></p><p><span class='audio-enabled'>66789 − 63000 = 3789</span></p><p><span class='audio-enabled'>3789 − 3600 = 189</span></p><p><span class='audio-enabled'>189 − 180 = 9</span></p><p><span class='audio-enabled'>9 − 9 = 0</span></p><p><span class='audio-enabled'>Therefore, the remainder when 123456789 is divided by 9 is <strong>0</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the sum of powers of 2 from 1 to 2048",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "tags": [
+        "powers-of-2",
+        "pattern",
+        "geometric-series",
+        "addition"
+      ],
+      "skillCategoryCode": "PATTERN-POWERS-OF-2",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Find the sum:</span></p><p><span class='audio-enabled'>1 + 2 + 4 + 8 + 16 + 32 + 64 + 128 + 256 + 512 + 1024 + 2048.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "4b01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "4095"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Look for a pattern in the first few summations.</em></span></p><p><span class='audio-enabled'>Consider the following sums:</span></p><p><span class='audio-enabled'>1 + 2 = 3 (4 − 1)</span></p><p><span class='audio-enabled'>1 + 2 + 4 = 7 (8 − 1)</span></p><p><span class='audio-enabled'>1 + 2 + 4 + 8 = 15 (16 − 1)</span></p><p><span class='audio-enabled'>Each time, adding powers of 2 obtains a sum that is 1 less than the next highest power of 2. This is true for all such sums. So, the sum we are finding is equal to 1 less than the next highest power of 2, which is 4096. Therefore, the sum 2048 + 1024 + 512 + 256 + 128 + 64 + 32 + 16 + 8 + 4 + 2 + 1 = <strong>4095</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Age problem with three brothers – find oldest brother's current age",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": [
+        "age-problem",
+        "algebra",
+        "word-problem",
+        "ratios"
+      ],
+      "skillCategoryCode": "AGE-WORD-PROBLEMS",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Three brothers have the same birthday, but were born in different years. Four years ago, the oldest brother's age was 5 times the age of the youngest brother. At that time, the age of the middle brother was 3 times the age of the youngest brother. Today, the middle brother's age is twice the age of the youngest brother. Today, how old is the oldest brother?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "4c01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "24"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Use a table.</em></span></p><div class='scroller-h'><table class='tbl-blue-grid'><tr><td>Ages 4 years ago</td><td>1, 3, 5</td><td>2, 6, 10</td><td>3, 9, 15</td><td>4, 12, 20</td></tr><tr><td>Current ages =</td><td>5, 7, 9</td><td>6, 10, 14</td><td>7, 13, 19</td><td>8, 16, 24</td></tr></table></div><p><span class='audio-enabled'>If the ages of the 3 brothers were 4, 12, and 20 four years ago, the middle brother today, 16, would be twice the age of the youngest brother, 8, and the oldest one would be <strong>24</strong> years old.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Set up an equation and use algebra to solve it.</em></span></p><p><span class='audio-enabled'>Let the ages of the three brothers 4 years ago be x, 3x, and 5x. Their current ages are x + 4, 3x + 4, and 5x + 4. The fourth sentence can be written as the equation: 3x + 4 = 2(x + 4). To solve this equation apply the distributive property for multiplication over addition to get 3x + 4 = 2x + 8. Now subtract 2x and 4 from each side of the equation to find that x = 4. Therefore, the oldest brother is 5(4) + 4 = <strong>24</strong> years old.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Maximum L-tiles (L-shaped triominoes) that fit in a 7×5 rectangle",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": [
+        "tiling",
+        "L-tiles",
+        "geometry",
+        "spatial-reasoning"
+      ],
+      "skillCategoryCode": "TILE-FILL-AREA",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Orville has L-tiles, each made up of three 1 × 1 squares (as shown). What is the greatest number of these L-tiles that can fit into a 7 × 5 rectangle so long as there is no overlap? [Note: The L-tiles can be rotated in order to fit better but not cut.]</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---2017-2018---G-04-05-06---actual---004-Q04-001.svg' style='width:75px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "4d01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "11"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Create 2 × 3 blocks and pack them in as tightly as possible.</em></span></p><p><span class='audio-enabled'>A good guess for the answer can be found by dividing the number of 1 × 1 squares in the large rectangle by the number of 1 × 1 squares in the L-tile. Notice that 35 ÷ 3 = 11 R 2, so the answer cannot be greater than 11. Can the answer be 11? Yes, if the tiles are packed as seen in the diagram. Therefore, the greatest number of these L-tiles that can fit into a 7 × 5 rectangle is <strong>11</strong>. The two shaded squares are empty.</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---2017-2018---G-04-05-06---actual---004-Q04-002.svg' style='width:150px; height: auto;' class='mb-2' />"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Work problem – Adam and Ben painting a classroom together",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": [
+        "work-problem",
+        "rates",
+        "fractions",
+        "combined-work"
+      ],
+      "skillCategoryCode": "RATE-WORK-PROBLEM",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Adam can paint a classroom in 6 hours. Ben can paint the same classroom in 12 hours. If they work together, each at their own rate, to paint this classroom, how many hours would they take?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "4e01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "4"
+                  ]
+                ]
+              ],
+              "answerUnit": "hours"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Consider what part of a classroom each person could paint in one hour.</em></span></p><p><span class='audio-enabled'>Adam can paint 1/6 of a classroom in one hour. Ben can paint 1/12 of a classroom in one hour. Together, they can paint 1/6 + 1/12 = 2/12 + 1/12 = 3/12 = 1/4 of a classroom in one hour. This means to paint the entire classroom, they need 4 × 1 = <strong>4 hours</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Use a tape diagram.</em></span></p><p><span class='audio-enabled'>Adam takes 6 hours, so in 1 hour he completes 1/6 of the job. Ben completes 1/12 of the job in one hour. Draw a tape to show total time to complete the work. Divide the tape in sixths and then into twelfths. Shade in one-sixth and one-twelfth of the tape. Notice that this is one fourth of the tape and it represents one hour of work. Therefore, it will take four hours to complete the job.</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---2017-2018---G-04-05-06---actual---004-Q05-001.svg' style='width:200px; height: auto;' class='mb-2' />"
+    }
+  ]
+}

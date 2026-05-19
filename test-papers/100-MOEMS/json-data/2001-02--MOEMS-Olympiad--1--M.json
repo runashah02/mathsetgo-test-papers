@@ -1,0 +1,319 @@
+{
+    "paperTitle": "Olympiad 1 (Div M), November, 2001",
+    "contestCode": "division-m",
+    "paperYear": 2001,
+    "actualPaper": true,
+    "paperByConductingBody": true,
+    "questions": [
+        {
+            "scoringPolicy": {
+                "points": 1,
+                "negativePoints": 0,
+                "unansweredPenalty": 0,
+                "allowPartialScoring": 0
+            },
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Find the value of 1² + 1⁴ + 1⁶ + 1⁸ + … + 1¹⁰⁰",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 0,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 3,
+            "tags": [
+                "exponents",
+                "powers-of-one",
+                "sum",
+                "pattern"
+            ],
+            "skillCategoryCode": "EXPONENT-EVALUATE-SMALL",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>Find the value of the sum:</span></p><p style='text-align:left;'><span class='audio-enabled'>1<sup>2</sup> + 1<sup>4</sup> + 1<sup>6</sup> + 1<sup>8</sup> + &hellip; + 1<sup>100</sup></span></p>",
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": [
+                        {
+                            "caseSensitive": false,
+                            "ignoreSpaces": true,
+                            "answerCodes": [
+                                "1a01"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        "50"
+                                    ]
+                                ]
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Evaluate each term separately.</em></span></p><p><span class='audio-enabled'>The value of 1 raised to any integral power is still 1. For example, 1<sup>4</sup> = 1 &times; 1 &times; 1 &times; 1 = 1. Since there are only even powers of 1, there are 50 addends of 1 to be summed. Therefore <strong>the sum is 50 &times; 1 = 50.</strong></span></p>"
+        },
+        {
+            "scoringPolicy": {
+                "points": 2,
+                "negativePoints": 0,
+                "unansweredPenalty": 0,
+                "allowPartialScoring": 0
+            },
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Jenny picks 1/4 and Lenny picks 1/3 of apples; Lenny picks 7 more than Jenny – how many does Penny pick",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 5,
+            "tags": [
+                "fractions",
+                "word-problem",
+                "LCM",
+                "algebra"
+            ],
+            "skillCategoryCode": "TWOQ-WP",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>Jenny and Lenny pick <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mn>1</mn><mn>4</mn></mfrac></mstyle></math> and <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mn>1</mn><mn>3</mn></mfrac></mstyle></math> of a treeful of apples, respectively. Penny picks the rest of the apples. If Lenny picks 7 more apples than Jenny does, how many apples does Penny pick?</span></p>",
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": [
+                        {
+                            "caseSensitive": false,
+                            "ignoreSpaces": true,
+                            "answerCodes": [
+                                "1b01"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        "35"
+                                    ]
+                                ]
+                            ],
+                            "answerUnit": "apples"
+                        }
+                    ]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Examine the common multiples of 3 and 4.</em></span></p><p><span class='audio-enabled'>The least common denominator of <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mn>1</mn><mn>3</mn></mfrac></mstyle></math> and <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mn>1</mn><mn>4</mn></mfrac></mstyle></math> is 12. Only multiples of 12 will be divisible by both 3 and 4. The actual number of whole apples therefore is a multiple of 12. Suppose for the moment that the total number of apples picked is 12. Then Lenny would pick 4 apples, Jenny would pick 3 apples, and the difference would be 1. However, it is given that the actual difference is 7, not 1. Therefore, multiply all quantities by 7: Lenny picks 28 apples, Jenny picks 21 apples, for a total of 49 apples. The trio picks a total of 7 &times; 12 = 84 apples and <strong>Penny picks 84 &minus; 49 = 35 apples.</strong></span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Use algebra.</em></span></p><p><span class='audio-enabled'>Let <em>x</em> = the total number of apples picked. Then Jenny picks <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mn>1</mn><mn>4</mn></mfrac></mstyle></math><em>x</em> apples and Lenny picks <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mn>1</mn><mn>3</mn></mfrac></mstyle></math><em>x</em> apples. <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mn>1</mn><mn>3</mn></mfrac><mi>x</mi><mo>&#x2212;</mo><mfrac><mn>1</mn><mn>4</mn></mfrac><mi>x</mi><mo>=</mo><mn>7</mn></mstyle></math>; <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mn>1</mn><mn>12</mn></mfrac><mi>x</mi><mo>=</mo><mn>7</mn></mstyle></math>. Multiply each side by 12 to get <em>x</em> = 84. Therefore, the total number of apples picked is 84, Jenny picks &frac14; of 84 = 21 apples, Lenny picks &frac13; of 84 = 28 apples, and Penny picks 84 &minus; (28 + 21) = 35 apples.</span></p><p><span class='audio-enabled'><strong>METHOD 3:</strong> <em>Strategy: Consider each person&rsquo;s fraction of the total.</em></span></p><p><span class='audio-enabled'>Jenny and Lenny together pick <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mn>1</mn><mn>3</mn></mfrac><mo>+</mo><mfrac><mn>1</mn><mn>4</mn></mfrac><mo>=</mo><mfrac><mn>7</mn><mn>12</mn></mfrac></mstyle></math> of the apples. Thus Penny picks the remaining <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mn>5</mn><mn>12</mn></mfrac></mstyle></math> of the apples. Lenny picks <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mn>1</mn><mn>3</mn></mfrac><mo>&#x2212;</mo><mfrac><mn>1</mn><mn>4</mn></mfrac><mo>=</mo><mfrac><mn>1</mn><mn>12</mn></mfrac></mstyle></math> more of the apples than Jenny, which represents 7 apples. So the total number of apples picked is 12 &times; 7 = 84. Then Penny picks <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mn>5</mn><mn>12</mn></mfrac></mstyle></math> of 84 = 35 apples.</span></p>"
+        },
+        {
+            "scoringPolicy": {
+                "points": 3,
+                "negativePoints": 0,
+                "unansweredPenalty": 0,
+                "allowPartialScoring": 0
+            },
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Computer: September $1000, October +20%, November −20% – November price in dollars",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 0,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 5,
+            "tags": [
+                "percentage-increase",
+                "percentage-decrease",
+                "successive-percent",
+                "word-problem"
+            ],
+            "skillCategoryCode": "PERCENT-WORD-INTERMEDIATE",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>The September price of a computer was $1000. Later, an October price was obtained by raising the September price by 20%. Then a November price was obtained by lowering the October price by 20%. What was the November price in dollars?</span></p>",
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": [
+                        {
+                            "caseSensitive": false,
+                            "ignoreSpaces": true,
+                            "answerCodes": [
+                                "1c01"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        "960"
+                                    ]
+                                ],
+                                [
+                                    [
+                                        "$960"
+                                    ]
+                                ]
+                            ],
+                            "unitPosition": "prefix",
+                            "answerUnit": "$"
+                        }
+                    ]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Track the dollar changes.</em></span></p><div class='scroller-h'><table class='tbl-blue-grid' style='text-align:center;'><tr><td><strong>Month</strong></td><td><strong>Before Change</strong></td><td><strong>Change (%)</strong></td><td><strong>Change ($)</strong></td><td><strong>After Change</strong></td></tr><tr><td>October</td><td>$1,000</td><td>20%</td><td>$200</td><td>$1,200</td></tr><tr><td>November</td><td>$1,200</td><td>&minus;20%</td><td>&minus;$240</td><td>$960</td></tr></table></div><p><span class='audio-enabled'><strong>The November price is $960.</strong></span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Track the percent changes.</em></span></p><p><span class='audio-enabled'>Note that in Method 1, $1200 is 120% of the $1000. Increasing an amount by 20% is equivalent to finding 120% of that amount, so that the October price is 120% of the September price. Then 1.20 &times; $1,000 = $1,200. Similarly, a decrease of 20% is equivalent to finding 80% of the amount. Then 80% of $1200 = $960.</span></p><p><span class='audio-enabled'><strong>METHOD 3:</strong> <em>Strategy: Replace the two percents with a single percent.</em></span></p><p><span class='audio-enabled'>The October price is 120% of the September price, as shown in Method 2, and the November price is 80% of the October price. Then the November price is 80% of 120% = 96% of the September price: 96% of $1000 is $960.</span></p>"
+        },
+        {
+            "scoringPolicy": {
+                "points": 4,
+                "negativePoints": 0,
+                "unansweredPenalty": 0,
+                "allowPartialScoring": 0
+            },
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Quiz: 20 questions, +5 correct, −2 incorrect, 0 omitted; Jana scores 59 – how many did she omit",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 2,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 6,
+            "tags": [
+                "scoring",
+                "algebra",
+                "even-odd",
+                "word-problem"
+            ],
+            "skillCategoryCode": "ALGEBRA-TWO-STEP",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>In a quiz game of 20 questions, each correct answer earns 5 points. Each incorrect answer reduces the score by 2 points. Omitted questions score 0 points. Jana has a total score of 59 points. How many questions did she omit?</span></p>",
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": [
+                        {
+                            "caseSensitive": false,
+                            "ignoreSpaces": true,
+                            "answerCodes": [
+                                "1d01"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        "4"
+                                    ]
+                                ]
+                            ],
+                            "answerUnit": "questions"
+                        }
+                    ]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Consider the fewest number of correct answers; check even vs. odd.</em></span></p><p><span class='audio-enabled'>To score 59 points Jana needs to get at least 12 questions right (5 &times; 12 = 60). Because 59 is odd but the total deduction (at 2 points each) is even, the number of correct answers (at 5 points each) is odd. Thus Jana has 13, 15, 17, or 19 correct answers. Suppose Jana has 13 correct answers: 5 &times; 13 = 65. Then the deduction would be 65 &minus; 59 = 6 points for 3 incorrect answers. Therefore <strong>Jana omitted 20 &minus; 13 &minus; 3 = 4 questions.</strong></span></p><p><span class='audio-enabled'>Do any other answers produce a score of 59? For every two additional correct answers (10 additional points), Jana needs 5 additional incorrect answers (10 points less) to maintain the score of 59. Then these seven additional questions produce a total of at least twenty-three questions. Since only 20 questions are asked, just one way exists to score 59 points.</span></p>"
+        },
+        {
+            "scoringPolicy": {
+                "points": 5,
+                "negativePoints": 0,
+                "unansweredPenalty": 0,
+                "allowPartialScoring": 0
+            },
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Degree-measure of angle between hour and minute hands at 2:20 PM",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 7,
+            "tags": [
+                "clock-angle",
+                "proportional-reasoning",
+                "geometry",
+                "time"
+            ],
+            "skillCategoryCode": "CLOCK-ANGLE-BETWEEN",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>What is the degree-measure of the angle between the hour and minute hands at 2:20 PM?</span></p><img src='/assets/MOEMS/O1-1-2-Q5-M.svg' style='width:80px; height:auto;' class='mb-2' />",
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": [
+                        {
+                            "caseSensitive": false,
+                            "ignoreSpaces": true,
+                            "answerCodes": [
+                                "1e01"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        "50"
+                                    ]
+                                ],
+                                [
+                                    [
+                                        "50°"
+                                    ]
+                                ]
+                            ],
+                            "answerUnit": "degrees"
+                        }
+                    ]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Use the fact that the hour hand moves proportionately to the minute hand.</em></span></p><p><span class='audio-enabled'>In any one hour the hour hand sweeps through 360 &divide; 12 = 30 degrees. If at 2:20, the hour hand were pointing directly at the 2 and the minute hand at the 4, the angle formed by the hands would be 60 degrees. However at 2:20, since the minute hand has moved through &frac13; of a rotation, the hour hand sweeps through &frac13; of the 30&deg; between 2 and 3 o&rsquo;clock, that is through 10&deg;. <strong>The angle between the hands of a clock at 2:20 is 60 &minus; 10 = 50&deg;.</strong></span></p><p><span class='audio-enabled'>Alternately, the same result can be achieved by adding &frac23; of the 30&deg; between 2 and 3 o&rsquo;clock to the 30&deg; between 3 and 4 o&rsquo;clock. Or, consider the 12 noon as a 0&deg; position. Then the minute hand is at the 120&deg; position and the hour hand is at the 30 + 30 + 10 = 70&deg; position. The difference in their positions is 50&deg;.</span></p>"
+        }
+    ]
+}

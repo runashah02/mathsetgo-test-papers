@@ -1,0 +1,259 @@
+{
+  "paperTitle": "Olympiad 75",
+  "contestCode": "division-e",
+  "paperYear": 1993,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Day of week puzzle: 6 days after day before yesterday is Thursday — find day after tomorrow",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 3,
+      "tags": ["calendar", "days-of-week", "modular-arithmetic"],
+      "skillCategoryCode": "DIVMOD-CALENDAR",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "Source: MOEMS (Mathematical Olympiads for Elementary and Middle Schools), Division E, 1993–1994",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Suppose 6 days after the day before yesterday is Thursday. What day of the week is the day after tomorrow?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["j101"],
+              "allowedAnswers": [[["Tuesday"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Make a line-diagram with the following shown on the diagram: N representing now or today, T for tomorrow and T+1 for the day after tomorrow, Y for yesterday and Y&minus;1 for the day before yesterday.</span></p><p><span class='audio-enabled'>Count 6 days to the right of Y&minus;1 (the day before yesterday). Mark that day in the diagram as H for Thursday. Count back 2 days to T+1 (the day after tomorrow).</span></p><p><span class='audio-enabled'>That day is <strong>Tuesday</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find sum of first 25 even numbers",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": ["arithmetic-sequence", "sum", "even-numbers"],
+      "skillCategoryCode": "GAUSS-WP",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "Source: MOEMS (Mathematical Olympiads for Elementary and Middle Schools), Division E, 1993–1994",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The number 2 is the first even number, 4 is the second even number, 6 is the third even number, and so forth. What is the sum of the first twenty-five even numbers?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["j201"],
+              "allowedAnswers": [[["650"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>Method 1:</strong> The average of the terms of the arithmetic series is the middle or 13th term, which is 13 &times; 2 = 26. Since there are 25 terms, the sum = 26 &times; 25 = <strong>650</strong>.</span></p><p><span class='audio-enabled'><strong>Method 2:</strong></span></p><p><span class='audio-enabled'>Given: S = 2 + 4 + 6 + &hellip; + 46 + 48 + 50</span></p><p><span class='audio-enabled'>Reverse: S = 50 + 48 + 46 + &hellip; + 6 + 4 + 2</span></p><p><span class='audio-enabled'>Add: 2S = 52 + 52 + 52 + &hellip; + 52 + 52 + 52</span></p><p><span class='audio-enabled'>Simplify: 2S = 25 &times; 52 = 1300, so S = <strong>650</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Addition cryptarithm VCR + VCCT = SERVE — find the five-digit number SERVE",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": ["cryptarithm", "alphametic", "addition", "digits"],
+      "skillCategoryCode": "CRYPT-ALPHA-ADD",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "Source: MOEMS (Mathematical Olympiads for Elementary and Middle Schools), Division E, 1993–1994",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In the addition problem at the right, different letters stand for different digits. What five-digit number does S E R V E represent?</span></p><div class='scroller-h'><table class='number-tbl'><tr><td></td><td style='text-align:right;'>V</td><td style='text-align:right;'>C</td><td style='text-align:right;'>R</td></tr><tr><td>+</td><td style='text-align:right;'>V</td><td style='text-align:right;'>C</td><td style='text-align:right;'>C</td><td style='text-align:right;'>T</td></tr><tr><td colspan='5' style='border-top:1px solid;'></td></tr><tr><td style='text-align:right;'>S</td><td style='text-align:right;'>E</td><td style='text-align:right;'>R</td><td style='text-align:right;'>V</td><td style='text-align:right;'>E</td></tr></table></div>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["j301"],
+              "allowedAnswers": [[["10390"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Find the values of S, V, and E in that order: S = 1, V = 9, E = 0. Substitute those values in the cryptogram.</span></p><p><span class='audio-enabled'>Clearly R + T in the units column must equal 10, which will yield a carry of 1 in the tens column. So C + C + 1 must end in 9. C can be 9 or 4. But V = 9, so C must be 4. Substitute 4 for C.</span></p><p><span class='audio-enabled'>Since there is no carry from the tens column, R in the hundreds column must be 3 (and T in the units column must be 7). SERVE is the number <strong>10390</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "School with 90 children, each attends 4 classes of 15, each teacher teaches 3 — find minimum teachers",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": ["distribution", "arithmetic", "word-problem"],
+      "skillCategoryCode": "IQ-DISTRIBUTE",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "Source: MOEMS (Mathematical Olympiads for Elementary and Middle Schools), Division E, 1993–1994",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A school has 90 children. During the day, each child attends 4 classes. Each class has 15 children and 1 teacher. During the day, each teacher teaches 3 classes. What is the smallest number of teachers the school can have?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["j401"],
+              "allowedAnswers": [[["8"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Calculate the total number of classes during the school day.</span></p><p><span class='audio-enabled'>The 90 children can be separated into 6 classes of 15. Since each child has 4 classes during the day, a total of 4 &times; 6 = 24 classes meet during the day.</span></p><p><span class='audio-enabled'>Since each teacher teaches 3 classes during the day, there must be 24 &divide; 3 = <strong>8 teachers</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Archery scores: David and Eric shoot into regions A and B — find points for arrow in B",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": ["simultaneous-equations", "two-quantities", "algebra"],
+      "skillCategoryCode": "CHAIN-SYMBOL-VALUE",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "Source: MOEMS (Mathematical Olympiads for Elementary and Middle Schools), Division E, 1993–1994",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>David and Eric each shot 6 arrows at the target shown. David shot 4 arrows into A and 2 into B; his score was 18 points. Eric shot 3 into A and 3 into B; his score was 21 points. How many points were given for an arrow in B?</span></p><div><img src='/assets/MOEMS/division-e/MOEMS---division-E---1993-1994---G-04-05-06---actual---005-Q05-001.svg' style='width:100px; height: auto;' class='mb-2' /></div>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["j501"],
+              "allowedAnswers": [[["5"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>Method 1:</strong> Let A* and B* be the points for 1 arrow in the A-region and B-region respectively. Then:</span></p><p><span class='audio-enabled'>(1) David's point-score is 4A* + 2B* = 18 points, and</span></p><p><span class='audio-enabled'>(2) Eric's point-score is 3A* + 3B* = 21 points.</span></p><p><span class='audio-enabled'>If David could exchange 1A* for 1B*, he would then have Eric's point-score and thus gain 3 points. This tells us that B* is worth 3 more points than A*.</span></p><p><span class='audio-enabled'>If Eric's point score in (2) is divided by 3, the result is 1A* + 1B* = 7 points. We need to find two numbers A* and B* which have a sum of 7 points and a difference of 3 points. Clearly A* = 2 points and B* = <strong>5 points</strong>.</span></p><p><span class='audio-enabled'><strong>Method 2:</strong> Divide equation (1) by 2, and equation (2) by 3. The results are: (1) 2A* + 1B* = 9 points; (2) 1A* + 1B* = 7 points. Subtract (2) from (1): 1A* = 2 points. Subtract (3) from (2): 1B* = <strong>5 points</strong>.</span></p>"
+    }
+  ]
+}

@@ -1,0 +1,613 @@
+[08:54:27] ══════════════════════════════════════════════════════════════════════
+[08:54:27] STARTUP
+[08:54:27] ══════════════════════════════════════════════════════════════════════
+[08:54:27] ✅ Anthropic client initialized (model: claude-opus-4-6)
+[08:54:27] ✅ General prompt loaded: ./general-prompt.txt
+[08:54:27]   📄 Loaded reference: required-data\question.model.js
+[08:54:27]   📄 Loaded reference: required-data\utility.js
+[08:54:27]   📄 Loaded sample: sample-test-papers\2014-15--MOEMS-Olympiad--1--E.json
+[08:54:27]   📄 Loaded sample: sample-test-papers\MATH-KANGAROO---benjamin---2009---2009---G-5-6---actual---001.json
+[08:54:27]   📄 Loaded sample: sample-test-papers\MATH-KANGAROO---benjamin---2010---2010---G-5-6---actual---001.json
+[08:54:27]   📄 Loaded sample: sample-test-papers\MATHCOUNTS---chapter-countdown---2015---2015---6-7-8---actual---001.json
+[08:54:27] ✅ Extra prompt loaded: .\500-NSTSE-UIMO\prompts\extra-prompt.txt
+[08:54:27] 📂 Found 64 PDF(s) in 500-NSTSE-UIMO\docs
+[08:54:27]   ⏭️  Already processed (skipping): UNIMO---class-1---2014-2015---G-1---actual---001.pdf
+[08:54:27]   ⏭️  Already processed (skipping): UNIMO---class-1---2015-2016---G-1---actual---001.pdf
+[08:54:27]   ⏭️  Already processed (skipping): UNIMO---class-1---2016-2017---G-1---actual---001.pdf
+[08:54:27]   ⏭️  Already processed (skipping): UNIMO---class-1---2017-2018---G-1---actual---001.pdf
+[08:54:27]   ⏭️  Already processed (skipping): UNIMO---class-1---2018-2019---G-1---actual---001.pdf
+[08:54:27]   ⏭️  Already processed (skipping): UNIMO---class-1---2019-2020---G-1---actual---001.pdf
+[08:54:27]   ⏭️  Already processed (skipping): UNIMO---class-1---2020-2021---G-1---actual---001.pdf
+[08:54:27] 
+[08:54:27] [1/57] 🔄 PROCESSING: UNIMO---class-1---2020-2021---G-1---sample---001.pdf
+[08:54:27]   [1/57] PDF loaded (2417.2 KB base64)
+[08:54:27]     [1/57] API attempt 1/5...
+[08:59:07]     [1/57] ✅ API call successful (279331ms)
+[08:59:07]   [1/57] ✅ Written: 500-NSTSE-UIMO\json-data\UNIMO---class-1---2020-2021---G-1---sample---001.json
+[08:59:07]   [1/57] paperTitle: Class – 1 Mathematics
+[08:59:07]   [1/57] contestCode: class-1
+[08:59:07]   [1/57] paperYear: 2020
+[08:59:07]   [1/57] questions: 40
+[08:59:12] 
+[08:59:12] [2/57] 🔄 PROCESSING: UNIMO---class-2---2014-2015---G-2---actual---001.pdf
+[08:59:12]   [2/57] PDF loaded (1542.2 KB base64)
+[08:59:12]     [2/57] API attempt 1/5...
+[09:03:51]     [2/57] ✅ API call successful (279023ms)
+[09:03:51]   [2/57] ✅ Written: 500-NSTSE-UIMO\json-data\UNIMO---class-2---2014-2015---G-2---actual---001.json
+[09:03:51]   [2/57] paperTitle: Unified International Mathematics Olympiad Class 2
+[09:03:51]   [2/57] contestCode: class-2
+[09:03:51]   [2/57] paperYear: 2014
+[09:03:51]   [2/57] questions: 40
+[09:03:56] 
+[09:03:56] [3/57] 🔄 PROCESSING: UNIMO---class-2---2015-2016---G-2---actual---001.pdf
+[09:03:56]   [3/57] PDF loaded (3818.7 KB base64)
+[09:03:56]     [3/57] API attempt 1/5...
+[09:08:46]     [3/57] ✅ API call successful (289446ms)
+[09:08:46]   [3/57] ✅ Written: 500-NSTSE-UIMO\json-data\UNIMO---class-2---2015-2016---G-2---actual---001.json
+[09:08:46]   [3/57] paperTitle: Unified International Mathematics Olympiad (UPDATED), Class – 2, Mathematics & Reasoning
+[09:08:46]   [3/57] contestCode: class-2
+[09:08:46]   [3/57] paperYear: 2015
+[09:08:46]   [3/57] questions: 40
+[09:08:46] 
+[09:08:46] ⏸️  BATCH PAUSE — processed 3 PDFs
+[09:08:46]    Waiting 60s...
+[09:09:46] 
+[09:09:46] [4/57] 🔄 PROCESSING: UNIMO---class-2---2016-2017---G-2---actual---001.pdf
+[09:09:46]   [4/57] PDF loaded (1989.5 KB base64)
+[09:09:46]     [4/57] API attempt 1/5...
+[09:14:43]     [4/57] ✅ API call successful (296907ms)
+[09:14:43]   [4/57] ✅ Written: 500-NSTSE-UIMO\json-data\UNIMO---class-2---2016-2017---G-2---actual---001.json
+[09:14:43]   [4/57] paperTitle: Unified International Mathematics Olympiad Class 2
+[09:14:43]   [4/57] contestCode: class-2
+[09:14:43]   [4/57] paperYear: 2016
+[09:14:43]   [4/57] questions: 40
+[09:14:48] 
+[09:14:48] [5/57] 🔄 PROCESSING: UNIMO---class-2---2017-2018---G-2---actual---001.pdf
+[09:14:48]   [5/57] PDF loaded (2436.8 KB base64)
+[09:14:48]     [5/57] API attempt 1/5...
+[09:19:35]     [5/57] ✅ API call successful (286310ms)
+[09:19:35]   [5/57] ✅ Written: 500-NSTSE-UIMO\json-data\UNIMO---class-2---2017-2018---G-2---actual---001.json
+[09:19:35]   [5/57] paperTitle: Unified International Mathematics Olympiad Class 2
+[09:19:35]   [5/57] contestCode: class-2
+[09:19:35]   [5/57] paperYear: 2017
+[09:19:35]   [5/57] questions: 40
+[09:19:40] 
+[09:19:40] [6/57] 🔄 PROCESSING: UNIMO---class-2---2018-2019---G-2---actual---001.pdf
+[09:19:40]   [6/57] PDF loaded (4121.1 KB base64)
+[09:19:40]     [6/57] API attempt 1/5...
+[09:24:23]     [6/57] ✅ API call successful (283233ms)
+[09:24:23]   [6/57] ✅ Written: 500-NSTSE-UIMO\json-data\UNIMO---class-2---2018-2019---G-2---actual---001.json
+[09:24:23]   [6/57] paperTitle: Unified International Mathematics Olympiad Class 2
+[09:24:23]   [6/57] contestCode: class-2
+[09:24:23]   [6/57] paperYear: 2018
+[09:24:23]   [6/57] questions: 40
+[09:24:23] 
+[09:24:23] ⏸️  BATCH PAUSE — processed 3 PDFs
+[09:24:23]    Waiting 60s...
+[09:25:23] 
+[09:25:23] [7/57] 🔄 PROCESSING: UNIMO---class-2---2019-2020---G-2---actual---001.pdf
+[09:25:23]   [7/57] PDF loaded (3786.5 KB base64)
+[09:25:23]     [7/57] API attempt 1/5...
+[09:30:12]     [7/57] ✅ API call successful (289171ms)
+[09:30:12]   [7/57] ✅ Written: 500-NSTSE-UIMO\json-data\UNIMO---class-2---2019-2020---G-2---actual---001.json
+[09:30:12]   [7/57] paperTitle: Class – 2 Mathematics
+[09:30:12]   [7/57] contestCode: class-2
+[09:30:12]   [7/57] paperYear: 2019
+[09:30:12]   [7/57] questions: 40
+[09:30:18] 
+[09:30:18] [8/57] 🔄 PROCESSING: UNIMO---class-2---2020-2021---G-2---actual---001.pdf
+[09:30:18]   [8/57] PDF loaded (3345.2 KB base64)
+[09:30:18]     [8/57] API attempt 1/5...
+[09:35:09]     [8/57] ✅ API call successful (291658ms)
+[09:35:09]   [8/57] ✅ Written: 500-NSTSE-UIMO\json-data\UNIMO---class-2---2020-2021---G-2---actual---001.json
+[09:35:09]   [8/57] paperTitle: Class – 2 Mathematics
+[09:35:09]   [8/57] contestCode: class-2
+[09:35:09]   [8/57] paperYear: 2020
+[09:35:09]   [8/57] questions: 40
+[09:35:15] 
+[09:35:15] [9/57] 🔄 PROCESSING: UNIMO---class-2---2020-2021---G-2---sample---001.pdf
+[09:35:15]   [9/57] PDF loaded (1738.5 KB base64)
+[09:35:15]     [9/57] API attempt 1/5...
+[09:39:41]     [9/57] ⚠️  Attempt 1 failed: terminated
+[09:39:45]     [9/57] API attempt 2/5...
+[09:42:56]     [9/57] ⚠️  Attempt 2 failed: terminated
+[09:43:05]     [9/57] API attempt 3/5...
+[09:48:14]     [9/57] ✅ API call successful (309526ms)
+[09:48:14]   [9/57] ✅ Written: 500-NSTSE-UIMO\json-data\UNIMO---class-2---2020-2021---G-2---sample---001.json
+[09:48:14]   [9/57] paperTitle: Class – 2 Mathematics
+[09:48:14]   [9/57] contestCode: class-2
+[09:48:14]   [9/57] paperYear: 2020
+[09:48:14]   [9/57] questions: 40
+[09:48:14] 
+[09:48:14] ⏸️  BATCH PAUSE — processed 3 PDFs
+[09:48:14]    Waiting 60s...
+[09:49:15] 
+[09:49:15] [10/57] 🔄 PROCESSING: UNIMO---class-3---2014-2015---G-3---actual---001.pdf
+[09:49:15]   [10/57] PDF loaded (1123.2 KB base64)
+[09:49:15]     [10/57] API attempt 1/5...
+[09:49:58]     [10/57] ⚠️  Attempt 1 failed: terminated
+[09:50:03]     [10/57] API attempt 2/5...
+[09:56:07]     [10/57] ✅ API call successful (364020ms)
+[09:56:07]   [10/57] ✅ Written: 500-NSTSE-UIMO\json-data\UNIMO---class-3---2014-2015---G-3---actual---001.json
+[09:56:07]   [10/57] paperTitle: Unified International Mathematics Olympiad Class 3
+[09:56:07]   [10/57] contestCode: class-3
+[09:56:07]   [10/57] paperYear: 2014
+[09:56:07]   [10/57] questions: 50
+[09:56:12] 
+[09:56:12] [11/57] 🔄 PROCESSING: UNIMO---class-3---2015-2016---G-3---actual---001.pdf
+[09:56:12]   [11/57] PDF loaded (2618.1 KB base64)
+[09:56:12]     [11/57] API attempt 1/5...
+[10:00:38]     [11/57] ⚠️  Attempt 1 failed: terminated
+[10:00:42]     [11/57] API attempt 2/5...
+[10:07:01]     [11/57] ✅ API call successful (379513ms)
+[10:07:01]   [11/57] ✅ Written: 500-NSTSE-UIMO\json-data\UNIMO---class-3---2015-2016---G-3---actual---001.json
+[10:07:01]   [11/57] paperTitle: Unified International Mathematics Olympiad (UPDATED) Class - 3
+[10:07:01]   [11/57] contestCode: class-3
+[10:07:01]   [11/57] paperYear: 2015
+[10:07:01]   [11/57] questions: 50
+[10:07:07] 
+[10:07:07] [12/57] 🔄 PROCESSING: UNIMO---class-3---2016-2017---G-3---actual---001.pdf
+[10:07:07]   [12/57] PDF loaded (2995.3 KB base64)
+[10:07:07]     [12/57] API attempt 1/5...
+[10:13:30]     [12/57] ✅ API call successful (383337ms)
+[10:13:30]   [12/57] ✅ Written: 500-NSTSE-UIMO\json-data\UNIMO---class-3---2016-2017---G-3---actual---001.json
+[10:13:30]   [12/57] paperTitle: Unified International Mathematics Olympiad (UPDATED) Class - 3, Question Paper Code: UM9246
+[10:13:30]   [12/57] contestCode: class-3
+[10:13:30]   [12/57] paperYear: 2016
+[10:13:30]   [12/57] questions: 50
+[10:13:30] 
+[10:13:30] ⏸️  BATCH PAUSE — processed 3 PDFs
+[10:13:30]    Waiting 60s...
+[10:14:31] 
+[10:14:31] [13/57] 🔄 PROCESSING: UNIMO---class-3---2017-2018---G-3---actual---001.pdf
+[10:14:31]   [13/57] PDF loaded (2635.0 KB base64)
+[10:14:31]     [13/57] API attempt 1/5...
+[10:20:23]     [13/57] ✅ API call successful (352499ms)
+[10:20:23]   [13/57] ✅ Written: 500-NSTSE-UIMO\json-data\UNIMO---class-3---2017-2018---G-3---actual---001.json
+[10:20:23]   [13/57] paperTitle: Unified International Mathematics Olympiad - Class 3
+[10:20:23]   [13/57] contestCode: class-3
+[10:20:23]   [13/57] paperYear: 2017
+[10:20:23]   [13/57] questions: 50
+[10:20:29] 
+[10:20:29] [14/57] 🔄 PROCESSING: UNIMO---class-3---2018-2019---G-3---actual---001.pdf
+[10:20:29]   [14/57] PDF loaded (2267.8 KB base64)
+[10:20:29]     [14/57] API attempt 1/5...
+[10:25:35]     [14/57] ✅ API call successful (306810ms)
+[10:25:35]   [14/57] ✅ Written: 500-NSTSE-UIMO\json-data\UNIMO---class-3---2018-2019---G-3---actual---001.json
+[10:25:35]   [14/57] paperTitle: Unified International Mathematics Olympiad, Class 3, Paper Code: UM9254
+[10:25:35]   [14/57] contestCode: class-3
+[10:25:35]   [14/57] paperYear: 2018
+[10:25:35]   [14/57] questions: 38
+[10:25:41] 
+[10:25:41] [15/57] 🔄 PROCESSING: UNIMO---class-3---2019-2020---G-3---actual---001.pdf
+[10:25:41]   [15/57] PDF loaded (4030.9 KB base64)
+[10:25:41]     [15/57] API attempt 1/5...
+[10:32:18]     [15/57] ✅ API call successful (397135ms)
+[10:32:18]   [15/57] ✅ Written: 500-NSTSE-UIMO\json-data\UNIMO---class-3---2019-2020---G-3---actual---001.json
+[10:32:18]   [15/57] paperTitle: Unified International Mathematics Olympiad Class 3
+[10:32:18]   [15/57] contestCode: class-3
+[10:32:18]   [15/57] paperYear: 2019
+[10:32:18]   [15/57] questions: 50
+[10:32:18] 
+[10:32:18] ⏸️  BATCH PAUSE — processed 3 PDFs
+[10:32:18]    Waiting 60s...
+[10:33:18] 
+[10:33:18] [16/57] 🔄 PROCESSING: UNIMO---class-3---2020-2021---G-3---actual---001.pdf
+[10:33:18]   [16/57] PDF loaded (3108.8 KB base64)
+[10:33:18]     [16/57] API attempt 1/5...
+[10:39:30]     [16/57] ✅ API call successful (371940ms)
+[10:39:30]   [16/57] ✅ Written: 500-NSTSE-UIMO\json-data\UNIMO---class-3---2020-2021---G-3---actual---001.json
+[10:39:30]   [16/57] paperTitle: Unified International Mathematics Olympiad Class 3
+[10:39:30]   [16/57] contestCode: class-3
+[10:39:30]   [16/57] paperYear: 2020
+[10:39:30]   [16/57] questions: 50
+[10:39:35] 
+[10:39:35] [17/57] 🔄 PROCESSING: UNIMO---class-3---2020-2021---G-3---sample---001.pdf
+[10:39:35]   [17/57] PDF loaded (2333.2 KB base64)
+[10:39:35]     [17/57] API attempt 1/5...
+[10:45:39]     [17/57] ✅ API call successful (363460ms)
+[10:45:39]   [17/57] ✅ Written: 500-NSTSE-UIMO\json-data\UNIMO---class-3---2020-2021---G-3---sample---001.json
+[10:45:39]   [17/57] paperTitle: Class – 3 Mathematics
+[10:45:39]   [17/57] contestCode: class-3
+[10:45:39]   [17/57] paperYear: 2020
+[10:45:39]   [17/57] questions: 50
+[10:45:44] 
+[10:45:44] [18/57] 🔄 PROCESSING: UNIMO---class-4---2014-2015---G-4---actual---001.pdf
+[10:45:44]   [18/57] PDF loaded (996.7 KB base64)
+[10:45:44]     [18/57] API attempt 1/5...
+[10:51:57]     [18/57] ✅ API call successful (372449ms)
+[10:51:57]   [18/57] ✅ Written: 500-NSTSE-UIMO\json-data\UNIMO---class-4---2014-2015---G-4---actual---001.json
+[10:51:57]   [18/57] paperTitle: Unified International Mathematics Olympiad Class 4
+[10:51:57]   [18/57] contestCode: class-4
+[10:51:57]   [18/57] paperYear: 2014
+[10:51:57]   [18/57] questions: 50
+[10:51:57] 
+[10:51:57] ⏸️  BATCH PAUSE — processed 3 PDFs
+[10:51:57]    Waiting 60s...
+[10:52:57] 
+[10:52:57] [19/57] 🔄 PROCESSING: UNIMO---class-4---2015-2016---G-4---actual---001.pdf
+[10:52:57]   [19/57] PDF loaded (2335.9 KB base64)
+[10:52:57]     [19/57] API attempt 1/5...
+[10:59:38]     [19/57] ✅ API call successful (400636ms)
+[10:59:38]   [19/57] ✅ Written: 500-NSTSE-UIMO\json-data\UNIMO---class-4---2015-2016---G-4---actual---001.json
+[10:59:38]   [19/57] paperTitle: Unified International Mathematics Olympiad (UPDATED) CLASS - 4
+[10:59:38]   [19/57] contestCode: class-4
+[10:59:38]   [19/57] paperYear: 2015
+[10:59:38]   [19/57] questions: 50
+[10:59:43] 
+[10:59:43] [20/57] 🔄 PROCESSING: UNIMO---class-4---2016-2017---G-4---actual---001.pdf
+[10:59:43]   [20/57] PDF loaded (1647.9 KB base64)
+[10:59:43]     [20/57] API attempt 1/5...
+[11:06:14]     [20/57] ✅ API call successful (391507ms)
+[11:06:14]   [20/57] ✅ Written: 500-NSTSE-UIMO\json-data\UNIMO---class-4---2016-2017---G-4---actual---001.json
+[11:06:14]   [20/57] paperTitle: Unified International Mathematics Olympiad (UPDATED) Class - 4 Question Paper Code : UM9246
+[11:06:14]   [20/57] contestCode: class-4
+[11:06:14]   [20/57] paperYear: 2016
+[11:06:14]   [20/57] questions: 50
+[11:06:20] 
+[11:06:20] [21/57] 🔄 PROCESSING: UNIMO---class-4---2017-2018---G-4---actual---001.pdf
+[11:06:20]   [21/57] PDF loaded (2355.7 KB base64)
+[11:06:20]     [21/57] API attempt 1/5...
+[11:12:51]     [21/57] ✅ API call successful (391366ms)
+[11:12:51]   [21/57] ✅ Written: 500-NSTSE-UIMO\json-data\UNIMO---class-4---2017-2018---G-4---actual---001.json
+[11:12:51]   [21/57] paperTitle: Unified International Mathematics Olympiad Class 4
+[11:12:51]   [21/57] contestCode: class-4
+[11:12:51]   [21/57] paperYear: 2017
+[11:12:51]   [21/57] questions: 50
+[11:12:51] 
+[11:12:51] ⏸️  BATCH PAUSE — processed 3 PDFs
+[11:12:51]    Waiting 60s...
+[11:13:51] 
+[11:13:51] [22/57] 🔄 PROCESSING: UNIMO---class-4---2018-2019---G-4---actual---001.pdf
+[11:13:51]   [22/57] PDF loaded (3275.7 KB base64)
+[11:13:51]     [22/57] API attempt 1/5...
+[11:19:54]     [22/57] ⚠️  Attempt 1 failed: {"type":"error","error":{"details":null,"type":"api_error","message":"Internal server error"},"request_id":"req_011Cb4FqJFo6o99QYw8uDu2o"}
+[11:19:58]     [22/57] API attempt 2/5...
+[11:26:08]     [22/57] ⚠️  Attempt 2 failed: {"type":"error","error":{"details":null,"type":"api_error","message":"Internal server error"},"request_id":"req_011Cb4GJMSndph7AXrF9iKz6"}
+[11:26:17]     [22/57] API attempt 3/5...
+[11:32:29]     [22/57] ⚠️  Attempt 3 failed: {"type":"error","error":{"details":null,"type":"api_error","message":"Internal server error"},"request_id":"req_011Cb4GnDzbnNZ2GYxR8TDaL"}
+[11:32:45]     [22/57] API attempt 4/5...
+[11:38:53]     [22/57] ⚠️  Attempt 4 failed: {"type":"error","error":{"details":null,"type":"api_error","message":"Internal server error"},"request_id":"req_011Cb4HGsenonHD267b4phFq"}
+[11:39:26]     [22/57] API attempt 5/5...
+[11:45:43]     [22/57] ⚠️  Attempt 5 failed: {"type":"error","error":{"details":null,"type":"api_error","message":"Internal server error"},"request_id":"req_011Cb4HnPXChqdJdhTKKCeYr"}
+[11:45:43] ❌ [22/57] FAILED: UNIMO---class-4---2018-2019---G-4---actual---001.pdf
+[11:45:43]    Error: API failed after 5 attempts: {"type":"error","error":{"details":null,"type":"api_error","message":"Internal server error"},"request_id":"req_011Cb4HnPXChqdJdhTKKCeYr"}
+[11:45:48] 
+[11:45:48] [23/57] 🔄 PROCESSING: UNIMO---class-4---2019-2020---G-4---actual---001.pdf
+[11:45:48]   [23/57] PDF loaded (3676.1 KB base64)
+[11:45:48]     [23/57] API attempt 1/5...
+[11:52:29]     [23/57] ✅ API call successful (401292ms)
+[11:52:29]   [23/57] ✅ Written: 500-NSTSE-UIMO\json-data\UNIMO---class-4---2019-2020---G-4---actual---001.json
+[11:52:29]   [23/57] paperTitle: Unified International Mathematics Olympiad Class 4
+[11:52:29]   [23/57] contestCode: class-4
+[11:52:29]   [23/57] paperYear: 2019
+[11:52:29]   [23/57] questions: 50
+[11:52:35] 
+[11:52:35] [24/57] 🔄 PROCESSING: UNIMO---class-4---2020-2021---G-4---actual---001.pdf
+[11:52:35]   [24/57] PDF loaded (3507.8 KB base64)
+[11:52:35]     [24/57] API attempt 1/5...
+[11:59:14]     [24/57] ⚠️  Attempt 1 failed: {"type":"error","error":{"details":null,"type":"api_error","message":"Internal server error"},"request_id":"req_011Cb4JnYAiqsb4uGNZnZ9n9"}
+[11:59:18]     [24/57] API attempt 2/5...
+[12:05:51]     [24/57] ✅ API call successful (393252ms)
+[12:05:51]   [24/57] ✅ Written: 500-NSTSE-UIMO\json-data\UNIMO---class-4---2020-2021---G-4---actual---001.json
+[12:05:51]   [24/57] paperTitle: Unified International Mathematics Olympiad Class 4
+[12:05:52]   [24/57] contestCode: class-4
+[12:05:52]   [24/57] paperYear: 2020
+[12:05:52]   [24/57] questions: 50
+[12:05:52] 
+[12:05:52] ⏸️  BATCH PAUSE — processed 3 PDFs
+[12:05:52]    Waiting 60s...
+[12:06:52] 
+[12:06:52] [25/57] 🔄 PROCESSING: UNIMO---class-4---2020-2021---G-4---sample---001.pdf
+[12:06:52]   [25/57] PDF loaded (1513.5 KB base64)
+[12:06:52]     [25/57] API attempt 1/5...
+[12:12:41]     [25/57] ✅ API call successful (349252ms)
+[12:12:41]   [25/57] ✅ Written: 500-NSTSE-UIMO\json-data\UNIMO---class-4---2020-2021---G-4---sample---001.json
+[12:12:41]   [25/57] paperTitle: Class – 4 Mathematics
+[12:12:41]   [25/57] contestCode: class-4
+[12:12:41]   [25/57] paperYear: 2020
+[12:12:41]   [25/57] questions: 50
+[12:12:46] 
+[12:12:46] [26/57] 🔄 PROCESSING: UNIMO---class-5---2014-2015---G-5---actual---001.pdf
+[12:12:46]   [26/57] PDF loaded (929.4 KB base64)
+[12:12:46]     [26/57] API attempt 1/5...
+[12:18:40]     [26/57] ⚠️  Attempt 1 failed: {"type":"error","error":{"details":null,"type":"api_error","message":"Internal server error"},"request_id":"req_011Cb4LKsPbU5qv62axMLF7j"}
+[12:18:44]     [26/57] API attempt 2/5...
+[12:24:46]     [26/57] ✅ API call successful (361984ms)
+[12:24:46]   [26/57] ✅ Written: 500-NSTSE-UIMO\json-data\UNIMO---class-5---2014-2015---G-5---actual---001.json
+[12:24:46]   [26/57] paperTitle: Unified International Mathematics Olympiad Class 5
+[12:24:46]   [26/57] contestCode: class-5
+[12:24:46]   [26/57] paperYear: 2014
+[12:24:46]   [26/57] questions: 50
+[12:24:52] 
+[12:24:52] [27/57] 🔄 PROCESSING: UNIMO---class-5---2015-2016---G-5---actual---001.pdf
+[12:24:52]   [27/57] PDF loaded (2276.9 KB base64)
+[12:24:52]     [27/57] API attempt 1/5...
+[12:31:43]     [27/57] ✅ API call successful (411110ms)
+[12:31:43]   [27/57] ✅ Written: 500-NSTSE-UIMO\json-data\UNIMO---class-5---2015-2016---G-5---actual---001.json
+[12:31:43]   [27/57] paperTitle: Unified International Mathematics Olympiad (UPDATED) CLASS - 5
+[12:31:43]   [27/57] contestCode: class-5
+[12:31:43]   [27/57] paperYear: 2015
+[12:31:43]   [27/57] questions: 50
+[12:31:43] 
+[12:31:43] ⏸️  BATCH PAUSE — processed 3 PDFs
+[12:31:43]    Waiting 60s...
+[12:32:43] 
+[12:32:43] [28/57] 🔄 PROCESSING: UNIMO---class-5---2016-2017---G-5---actual---001.pdf
+[12:32:43]   [28/57] PDF loaded (1302.1 KB base64)
+[12:32:43]     [28/57] API attempt 1/5...
+[12:39:24]     [28/57] ✅ API call successful (400565ms)
+[12:39:24]   [28/57] ✅ Written: 500-NSTSE-UIMO\json-data\UNIMO---class-5---2016-2017---G-5---actual---001.json
+[12:39:24]   [28/57] paperTitle: Class – 5 Mathematics
+[12:39:24]   [28/57] contestCode: class-5
+[12:39:24]   [28/57] paperYear: 2016
+[12:39:24]   [28/57] questions: 50
+[12:39:29] 
+[12:39:29] [29/57] 🔄 PROCESSING: UNIMO---class-5---2017-2018---G-5---actual---001.pdf
+[12:39:29]   [29/57] PDF loaded (1528.2 KB base64)
+[12:39:29]     [29/57] API attempt 1/5...
+[12:46:31]     [29/57] ✅ API call successful (421805ms)
+[12:46:31]   [29/57] ✅ Written: 500-NSTSE-UIMO\json-data\UNIMO---class-5---2017-2018---G-5---actual---001.json
+[12:46:31]   [29/57] paperTitle: Unified International Mathematics Olympiad Class 5
+[12:46:31]   [29/57] contestCode: class-5
+[12:46:31]   [29/57] paperYear: 2017
+[12:46:31]   [29/57] questions: 50
+[12:46:36] 
+[12:46:36] [30/57] 🔄 PROCESSING: UNIMO---class-5---2018-2019---G-5---actual---001.pdf
+[12:46:36]   [30/57] PDF loaded (2730.7 KB base64)
+[12:46:36]     [30/57] API attempt 1/5...
+[12:53:09]     [30/57] ✅ API call successful (393345ms)
+[12:53:09]   [30/57] ✅ Written: 500-NSTSE-UIMO\json-data\UNIMO---class-5---2018-2019---G-5---actual---001.json
+[12:53:09]   [30/57] paperTitle: Unified International Mathematics Olympiad Class 5
+[12:53:09]   [30/57] contestCode: class-5
+[12:53:09]   [30/57] paperYear: 2018
+[12:53:09]   [30/57] questions: 50
+[12:53:09] 
+[12:53:09] ⏸️  BATCH PAUSE — processed 3 PDFs
+[12:53:09]    Waiting 60s...
+[12:54:09] 
+[12:54:09] [31/57] 🔄 PROCESSING: UNIMO---class-5---2019-2020---G-5---actual---001.pdf
+[12:54:09]   [31/57] PDF loaded (3046.5 KB base64)
+[12:54:09]     [31/57] API attempt 1/5...
+[13:00:41]     [31/57] ✅ API call successful (391919ms)
+[13:00:41]   [31/57] ✅ Written: 500-NSTSE-UIMO\json-data\UNIMO---class-5---2019-2020---G-5---actual---001.json
+[13:00:41]   [31/57] paperTitle: Unified International Mathematics Olympiad Class 5 Mathematics
+[13:00:41]   [31/57] contestCode: class-5
+[13:00:41]   [31/57] paperYear: 2019
+[13:00:41]   [31/57] questions: 50
+[13:00:47] 
+[13:00:47] [32/57] 🔄 PROCESSING: UNIMO---class-5---2020-2021---G-5---actual---001.pdf
+[13:00:47]   [32/57] PDF loaded (3400.6 KB base64)
+[13:00:47]     [32/57] API attempt 1/5...
+[13:00:48]     [32/57] ⚠️  Attempt 1 failed: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cb4PzBgqnxbu16Mi1wj43"}
+[13:00:52]     [32/57] API attempt 2/5...
+[13:00:53]     [32/57] ⚠️  Attempt 2 failed: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cb4PzbVozi82fYRB19M1z"}
+[13:01:01]     [32/57] API attempt 3/5...
+[13:01:02]     [32/57] ⚠️  Attempt 3 failed: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cb4Q1G5nanUcqGD4NhgFb"}
+[13:01:18]     [32/57] API attempt 4/5...
+[13:01:19]     [32/57] ⚠️  Attempt 4 failed: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cb4Q2WoLxwKJ4hQkhRTz1"}
+[13:01:52]     [32/57] API attempt 5/5...
+[13:01:52]     [32/57] ⚠️  Attempt 5 failed: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cb4Q4y2EAYmzb4VuvcpLq"}
+[13:01:52] ❌ [32/57] FAILED: UNIMO---class-5---2020-2021---G-5---actual---001.pdf
+[13:01:52]    Error: API failed after 5 attempts: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cb4Q4y2EAYmzb4VuvcpLq"}
+[13:01:58] 
+[13:01:58] [33/57] 🔄 PROCESSING: UNIMO---class-5---2020-2021---G-5---sample---001.pdf
+[13:01:58]   [33/57] PDF loaded (1817.4 KB base64)
+[13:01:58]     [33/57] API attempt 1/5...
+[13:01:58]     [33/57] ⚠️  Attempt 1 failed: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cb4Q5RLGVCm8FdBoQqyhy"}
+[13:02:03]     [33/57] API attempt 2/5...
+[13:02:03]     [33/57] ⚠️  Attempt 2 failed: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cb4Q5nWyzPyAqH4ruumQe"}
+[13:02:11]     [33/57] API attempt 3/5...
+[13:02:12]     [33/57] ⚠️  Attempt 3 failed: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cb4Q6REqnPwm4ritMviiG"}
+[13:02:28]     [33/57] API attempt 4/5...
+[13:02:28]     [33/57] ⚠️  Attempt 4 failed: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cb4Q7evdoZbXBfeZkCP9y"}
+[13:03:01]     [33/57] API attempt 5/5...
+[13:03:02]     [33/57] ⚠️  Attempt 5 failed: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cb4QA5DgTjhxmD1WV66ex"}
+[13:03:02] ❌ [33/57] FAILED: UNIMO---class-5---2020-2021---G-5---sample---001.pdf
+[13:03:02]    Error: API failed after 5 attempts: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cb4QA5DgTjhxmD1WV66ex"}
+[13:03:02] 
+[13:03:02] ⏸️  BATCH PAUSE — processed 3 PDFs
+[13:03:02]    Waiting 60s...
+[13:04:02] 
+[13:04:02] [34/57] 🔄 PROCESSING: UNIMO---class-6---2014-2015---G-6---actual---001.pdf
+[13:04:02]   [34/57] PDF loaded (870.8 KB base64)
+[13:04:02]     [34/57] API attempt 1/5...
+[13:04:02]     [34/57] ⚠️  Attempt 1 failed: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cb4QEZepzqmEdLngv8oHB"}
+[13:04:07]     [34/57] API attempt 2/5...
+[13:04:07]     [34/57] ⚠️  Attempt 2 failed: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cb4QEwxWjLfh1Y3GdB5wY"}
+[13:04:16]     [34/57] API attempt 3/5...
+[13:04:16]     [34/57] ⚠️  Attempt 3 failed: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cb4QFc4TuLxmWVNmKSZ3x"}
+[13:04:33]     [34/57] API attempt 4/5...
+[13:04:34]     [34/57] ⚠️  Attempt 4 failed: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cb4QGvLLVs7t7sbhEzNpY"}
+[13:05:06]     [34/57] API attempt 5/5...
+[13:05:07]     [34/57] ⚠️  Attempt 5 failed: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cb4QKKj4mHFnJqwXqNt1N"}
+[13:05:07] ❌ [34/57] FAILED: UNIMO---class-6---2014-2015---G-6---actual---001.pdf
+[13:05:07]    Error: API failed after 5 attempts: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cb4QKKj4mHFnJqwXqNt1N"}
+[13:05:12] 
+[13:05:12] [35/57] 🔄 PROCESSING: UNIMO---class-6---2015-2016---G-6---actual---001.pdf
+[13:05:12]   [35/57] PDF loaded (2255.3 KB base64)
+[13:05:12]     [35/57] API attempt 1/5...
+[13:05:12]     [35/57] ⚠️  Attempt 1 failed: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cb4QKjwM9Qog2PNzdeQ1x"}
+[13:05:17]     [35/57] API attempt 2/5...
+[13:05:17]     [35/57] ⚠️  Attempt 2 failed: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cb4QL5ekxwQm3pDggasrQ"}
+[13:05:25]     [35/57] API attempt 3/5...
+[13:05:26]     [35/57] ⚠️  Attempt 3 failed: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cb4QLjQdBJRup4pgZtost"}
+[13:05:42]     [35/57] API attempt 4/5...
+[13:05:43]     [35/57] ⚠️  Attempt 4 failed: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cb4QMyzF9LzQgreSe7uuK"}
+[13:06:15]     [35/57] API attempt 5/5...
+[13:06:16]     [35/57] ⚠️  Attempt 5 failed: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cb4QQQHnoh9RiiM6NriXN"}
+[13:06:16] ❌ [35/57] FAILED: UNIMO---class-6---2015-2016---G-6---actual---001.pdf
+[13:06:16]    Error: API failed after 5 attempts: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cb4QQQHnoh9RiiM6NriXN"}
+[13:06:21] 
+[13:06:21] [36/57] 🔄 PROCESSING: UNIMO---class-6---2016-2017---G-6---actual---001.pdf
+[13:06:21]   [36/57] PDF loaded (1410.7 KB base64)
+[13:06:21]     [36/57] API attempt 1/5...
+[13:06:22]     [36/57] ⚠️  Attempt 1 failed: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cb4QQq4okxqnLkD98Woob"}
+[13:06:26]     [36/57] API attempt 2/5...
+[13:06:27]     [36/57] ⚠️  Attempt 2 failed: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cb4QRCUujjbHKXvqA1KPZ"}
+[13:06:35]     [36/57] API attempt 3/5...
+[13:06:35]     [36/57] ⚠️  Attempt 3 failed: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cb4QRqAnVREXZhFKJtz61"}
+[13:06:52]     [36/57] API attempt 4/5...
+[13:06:52]     [36/57] ⚠️  Attempt 4 failed: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cb4QT6GQcwgZNzW2dW3Nb"}
+[13:07:24]     [36/57] API attempt 5/5...
+[13:07:25]     [36/57] ⚠️  Attempt 5 failed: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cb4QVVhNStxr4Q1EBnbPH"}
+[13:07:25] ❌ [36/57] FAILED: UNIMO---class-6---2016-2017---G-6---actual---001.pdf
+[13:07:25]    Error: API failed after 5 attempts: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cb4QVVhNStxr4Q1EBnbPH"}
+[13:07:25] 
+[13:07:25] ⏸️  BATCH PAUSE — processed 3 PDFs
+[13:07:25]    Waiting 60s...
+[13:08:25] 
+[13:08:25] [37/57] 🔄 PROCESSING: UNIMO---class-6---2017-2018---G-6---actual---001.pdf
+[13:08:25]   [37/57] PDF loaded (1272.1 KB base64)
+[13:08:25]     [37/57] API attempt 1/5...
+[13:08:26]     [37/57] ⚠️  Attempt 1 failed: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cb4QZyUpPLAupYuiAcYxu"}
+[13:08:30]     [37/57] API attempt 2/5...
+[13:08:30]     [37/57] ⚠️  Attempt 2 failed: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cb4QaKMuUewrPQJ4oRtKi"}
+[13:08:38]     [37/57] API attempt 3/5...
+[13:08:39]     [37/57] ⚠️  Attempt 3 failed: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cb4Qax8VNskBDBKeUL49V"}
+[13:08:55]     [37/57] API attempt 4/5...
+[13:08:55]     [37/57] ⚠️  Attempt 4 failed: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cb4QcBHn8R9HLEt6My9Cm"}
+[13:09:27]     [37/57] API attempt 5/5...
+[13:09:28]     [37/57] ⚠️  Attempt 5 failed: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cb4QeaDELjq2REfDJT82G"}
+[13:09:28] ❌ [37/57] FAILED: UNIMO---class-6---2017-2018---G-6---actual---001.pdf
+[13:09:28]    Error: API failed after 5 attempts: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cb4QeaDELjq2REfDJT82G"}
+[13:09:33] 
+[13:09:33] [38/57] 🔄 PROCESSING: UNIMO---class-6---2018-2019---G-6---actual---001.pdf
+[13:09:33]   [38/57] PDF loaded (3038.4 KB base64)
+[13:09:33]     [38/57] API attempt 1/5...
+[13:09:34]     [38/57] ⚠️  Attempt 1 failed: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cb4Qezo5pspz5SFGdrqjH"}
+[13:09:38]     [38/57] API attempt 2/5...
+[13:09:40]     [38/57] ⚠️  Attempt 2 failed: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cb4QfModqioSQ9uWVYH67"}
+[13:09:48]     [38/57] API attempt 3/5...
+[13:09:49]     [38/57] ⚠️  Attempt 3 failed: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cb4Qg8WiBVvf9KsdveU2W"}
+[13:10:06]     [38/57] API attempt 4/5...
+[13:10:06]     [38/57] ⚠️  Attempt 4 failed: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cb4QhPxRD3FTQVWMiaupa"}
+[13:10:39]     [38/57] API attempt 5/5...
+[13:10:40]     [38/57] ⚠️  Attempt 5 failed: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cb4QjqMT6H5WygBsfcxqH"}
+[13:10:40] ❌ [38/57] FAILED: UNIMO---class-6---2018-2019---G-6---actual---001.pdf
+[13:10:40]    Error: API failed after 5 attempts: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cb4QjqMT6H5WygBsfcxqH"}
+[13:10:45] 
+[13:10:45] [39/57] 🔄 PROCESSING: UNIMO---class-6---2019-2020---G-6---actual---001.pdf
+[13:10:45]   [39/57] PDF loaded (3404.8 KB base64)
+[13:10:45]     [39/57] API attempt 1/5...
+[13:10:45]     [39/57] ⚠️  Attempt 1 failed: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cb4QkG7igpNZgdWJiwcWQ"}
+[13:10:49]     [39/57] API attempt 2/5...
+[13:10:50]     [39/57] ⚠️  Attempt 2 failed: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cb4Qkcr9nnwU36CeG3BGc"}
+[13:10:58]     [39/57] API attempt 3/5...
+[13:10:59]     [39/57] ⚠️  Attempt 3 failed: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cb4QmJZqQmtn9WW9U54K1"}
+[13:11:16]     [39/57] API attempt 4/5...
+[13:11:17]     [39/57] ⚠️  Attempt 4 failed: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cb4QnYtLPQ4Penq3LPeuH"}
+[13:11:49]     [39/57] API attempt 5/5...
+[13:11:50]     [39/57] ⚠️  Attempt 5 failed: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cb4QpzdwZLQycEomY5VpM"}
+[13:11:50] ❌ [39/57] FAILED: UNIMO---class-6---2019-2020---G-6---actual---001.pdf
+[13:11:50]    Error: API failed after 5 attempts: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cb4QpzdwZLQycEomY5VpM"}
+[13:11:50] 
+[13:11:50] ⏸️  BATCH PAUSE — processed 3 PDFs
+[13:11:50]    Waiting 60s...
+[13:12:50] 
+[13:12:50] [40/57] 🔄 PROCESSING: UNIMO---class-6---2020-2021---G-6---actual---001.pdf
+[13:12:50]   [40/57] PDF loaded (3225.4 KB base64)
+[13:12:50]     [40/57] API attempt 1/5...
+[13:12:51]     [40/57] ⚠️  Attempt 1 failed: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cb4QuVsTYaAgiK653HEtk"}
+[13:12:55]     [40/57] API attempt 2/5...
+[13:12:56]     [40/57] ⚠️  Attempt 2 failed: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cb4Qurwiz1xpiSDDxotZY"}
+[13:13:04]     [40/57] API attempt 3/5...
+[13:13:05]     [40/57] ⚠️  Attempt 3 failed: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cb4QvZPpK2nrh6nwnUzpU"}
+[13:13:22]     [40/57] API attempt 4/5...
+[13:13:22]     [40/57] ⚠️  Attempt 4 failed: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cb4QwpwEXmyMLL29J3oQe"}
+[13:13:54]     [40/57] API attempt 5/5...
+[13:13:55]     [40/57] ⚠️  Attempt 5 failed: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cb4QzF2dDVCu7EpK6Q5kU"}
+[13:13:55] ❌ [40/57] FAILED: UNIMO---class-6---2020-2021---G-6---actual---001.pdf
+[13:13:55]    Error: API failed after 5 attempts: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cb4QzF2dDVCu7EpK6Q5kU"}
+[13:14:00] 
+[13:14:00] [41/57] 🔄 PROCESSING: UNIMO---class-6---2020-2021---G-6---sample---001.pdf
+[13:14:00]   [41/57] PDF loaded (1717.4 KB base64)
+[13:14:00]     [41/57] API attempt 1/5...
+[13:14:01]     [41/57] ⚠️  Attempt 1 failed: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cb4QzhSs1qxyzHHJRb4P1"}
+[13:14:05]     [41/57] API attempt 2/5...
+[13:14:06]     [41/57] ⚠️  Attempt 2 failed: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cb4R14wgAvb8153PHrKiD"}
+[13:14:15]     [41/57] API attempt 3/5...
+[13:14:15]     [41/57] ⚠️  Attempt 3 failed: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cb4R1kQypsFmT9Vx6VNfQ"}
+[13:14:31]     [41/57] API attempt 4/5...
+[13:14:32]     [41/57] ⚠️  Attempt 4 failed: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cb4R2yECAuYma5QUedrex"}
+[13:15:04]     [41/57] API attempt 5/5...
+[13:15:05]     [41/57] ⚠️  Attempt 5 failed: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cb4R5PPJUuTPL8r5Mibhh"}
+[13:15:05] ❌ [41/57] FAILED: UNIMO---class-6---2020-2021---G-6---sample---001.pdf
+[13:15:05]    Error: API failed after 5 attempts: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cb4R5PPJUuTPL8r5Mibhh"}
+[13:15:10] 
+[13:15:10] [42/57] 🔄 PROCESSING: UNIMO---class-7---2014-2015---G-7---actual---001.pdf
+[13:15:10]   [42/57] PDF loaded (871.7 KB base64)
+[13:15:10]     [42/57] API attempt 1/5...
+[13:15:10]     [42/57] ⚠️  Attempt 1 failed: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cb4R5ofJazTfwQDRAUMQp"}
+[13:15:14]     [42/57] API attempt 2/5...
+[13:15:15]     [42/57] ⚠️  Attempt 2 failed: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cb4R6AonrMA5Z4PEavGgt"}
+[13:15:24]     [42/57] API attempt 3/5...
+[13:15:24]     [42/57] ⚠️  Attempt 3 failed: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cb4R6qF5jFxrdLGZSp1c5"}
+[13:15:40]     [42/57] API attempt 4/5...
+[13:15:41]     [42/57] ⚠️  Attempt 4 failed: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cb4R83sNyEcFttU4jf6ao"}
+[13:16:13]     [42/57] API attempt 5/5...
+[13:16:14]     [42/57] ⚠️  Attempt 5 failed: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cb4RATor2f7eBs1jBHX2n"}
+[13:16:14] ❌ [42/57] FAILED: UNIMO---class-7---2014-2015---G-7---actual---001.pdf
+[13:16:14]    Error: API failed after 5 attempts: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cb4RATor2f7eBs1jBHX2n"}
+[13:16:14] 
+[13:16:14] ⏸️  BATCH PAUSE — processed 3 PDFs
+[13:16:14]    Waiting 60s...
+[13:17:14] 
+[13:17:14] [43/57] 🔄 PROCESSING: UNIMO---class-7---2015-2016---G-7---actual---001.pdf
+[13:17:14]   [43/57] PDF loaded (2687.6 KB base64)
+[13:17:14]     [43/57] API attempt 1/5...
+[13:17:15]     [43/57] ⚠️  Attempt 1 failed: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cb4RExUsrU3TzaUdabbe8"}
+[13:17:19]     [43/57] API attempt 2/5...
+[13:17:20]     [43/57] ⚠️  Attempt 2 failed: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cb4RFLAMjh337ygnrgDmy"}
+[13:17:28]     [43/57] API attempt 3/5...
+[13:17:30]     [43/57] ⚠️  Attempt 3 failed: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cb4RFzYBV4VZMiCX7jNFX"}
+[13:17:47]     [43/57] API attempt 4/5...
+[13:17:48]     [43/57] ⚠️  Attempt 4 failed: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cb4RHNgxz4H967wBEqPfM"}
+[13:18:20]     [43/57] API attempt 5/5...
+[13:18:23]     [43/57] ⚠️  Attempt 5 failed: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cb4RKtUfd1iVbfpjpr95P"}
+[13:18:23] ❌ [43/57] FAILED: UNIMO---class-7---2015-2016---G-7---actual---001.pdf
+[13:18:23]    Error: API failed after 5 attempts: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cb4RKtUfd1iVbfpjpr95P"}
+[13:18:28] 
+[13:18:28] [44/57] 🔄 PROCESSING: UNIMO---class-7---2016-2017---G-7---actual---001.pdf
+[13:18:28]   [44/57] PDF loaded (1378.2 KB base64)
+[13:18:28]     [44/57] API attempt 1/5...
+[13:18:29]     [44/57] ⚠️  Attempt 1 failed: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cb4RLSXyu1SCW1WrZM1gs"}
+[13:18:33]     [44/57] API attempt 2/5...
+[13:18:34]     [44/57] ⚠️  Attempt 2 failed: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cb4RLoUZnQWGrMp4JaEr8"}
+[13:18:42]     [44/57] API attempt 3/5...
+[13:18:43]     [44/57] ⚠️  Attempt 3 failed: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cb4RMSz3WERZ2gsWUL4DC"}
+[13:18:59]     [44/57] API attempt 4/5...
+[13:19:00]     [44/57] ⚠️  Attempt 4 failed: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cb4RNiMYYBvgpd949Ayb4"}
+[13:19:32]     [44/57] API attempt 5/5...
+[13:19:32]     [44/57] ⚠️  Attempt 5 failed: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cb4RR7mG3hG99Yu4gLhRh"}
+[13:19:32] ❌ [44/57] FAILED: UNIMO---class-7---2016-2017---G-7---actual---001.pdf
+[13:19:32]    Error: API failed after 5 attempts: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cb4RR7mG3hG99Yu4gLhRh"}
+[13:19:37] 
+[13:19:37] [45/57] 🔄 PROCESSING: UNIMO---class-7---2017-2018---G-7---actual---001.pdf
+[13:19:37]   [45/57] PDF loaded (1381.7 KB base64)
+[13:19:37]     [45/57] API attempt 1/5...
+[13:19:39]     [45/57] ⚠️  Attempt 1 failed: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cb4RRXk9sWb7X62XvKfSF"}
+[13:19:43]     [45/57] API attempt 2/5...
+[13:19:44]     [45/57] ⚠️  Attempt 2 failed: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cb4RRyJ3zuKKVThKY5rMx"}
+[13:19:52]     [45/57] API attempt 3/5...
+[13:19:53]     [45/57] ⚠️  Attempt 3 failed: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cb4RSdSEXtRu5C6WHrtpm"}
+[13:20:09]     [45/57] API attempt 4/5...
+[13:20:10]     [45/57] ⚠️  Attempt 4 failed: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cb4RTsbJyjeXFHr8Te5Zb"}
+[13:20:42]     [45/57] API attempt 5/5...
+[13:20:42]     [45/57] ⚠️  Attempt 5 failed: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cb4RWH4kCDCnGr2CwMtUm"}
+[13:20:42] ❌ [45/57] FAILED: UNIMO---class-7---2017-2018---G-7---actual---001.pdf
+[13:20:42]    Error: API failed after 5 attempts: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cb4RWH4kCDCnGr2CwMtUm"}
+[13:20:42] 
+[13:20:42] ⏸️  BATCH PAUSE — processed 3 PDFs
+[13:20:42]    Waiting 60s...
+[13:21:42] 
+[13:21:42] [46/57] 🔄 PROCESSING: UNIMO---class-7---2018-2019---G-7---actual---001.pdf
+[13:21:42]   [46/57] PDF loaded (3186.9 KB base64)
+[13:21:42]     [46/57] API attempt 1/5...
+[13:21:43]     [46/57] ⚠️  Attempt 1 failed: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cb4RakkFQGrCAQ3Qi4Yiz"}
+[13:21:47]     [46/57] API attempt 2/5...
+[13:21:48]     [46/57] ⚠️  Attempt 2 failed: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cb4Rb7JkjB6ezN3t52GG6"}
+[13:21:56]     [46/57] API attempt 3/5...
+[13:21:58]     [46/57] ⚠️  Attempt 3 failed: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cb4RbmrVuUBPwxx6LFgGK"}
+[13:22:14]     [46/57] API attempt 4/5...
+[13:22:15]     [46/57] ⚠️  Attempt 4 failed: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011Cb4Rd6hMD3Gdxo5E57cQh"}

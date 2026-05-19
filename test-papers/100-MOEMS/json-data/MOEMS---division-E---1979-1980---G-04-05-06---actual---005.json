@@ -1,0 +1,250 @@
+{
+  "paperTitle": "Mathematical Olympiads for Elementary Schools, Division E, Olympiad 5, 1979-1980",
+  "contestCode": "division-e",
+  "paperYear": 1979,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the smallest of five consecutive even numbers whose sum is 320",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "tags": ["consecutive-even-numbers", "sum", "algebra", "middle-number"],
+      "skillCategoryCode": "EVENODD-FIND-CONSEC-EVENS-FROM-SUM",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "MOEMS Mathematical Olympiads for Elementary and Middle Schools, Division E, 1979-80",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The numbers 2, 4, 6, and 8 are a set of four consecutive even numbers. Suppose the sum of five consecutive even numbers is 320. What is the smallest of the five numbers?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["5a01"],
+              "allowedAnswers": [[["60"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Use the middle number.</em></span></p><p><span class='audio-enabled'>The middle number of an odd number of consecutive numbers is always the average of the set. The average of the numbers is 320 &divide; 5 = 64, which is also the third or middle number. Count back by twos. The required number is 64 &minus; 4 = <strong>60</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Use algebra.</em></span></p><p><span class='audio-enabled'>Represent the middle number by n. Then the five consecutive even numbers are n &minus; 4, n &minus; 2, n, n + 2, and n + 4. The sum of the five numbers is 5n. Since 5n = 320, n = 64. Thus n &minus; 4, the first number, is <strong>60</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Convert mowing rate from square yards per hour to find minutes to mow square feet",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": ["unit-conversion", "rate", "square-yards-to-square-feet", "proportional-reasoning"],
+      "skillCategoryCode": "SPEED-FIND-TIME",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "MOEMS Mathematical Olympiads for Elementary and Middle Schools, Division E, 1979-80",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Amy can mow 600 square yards of grass in 1&frac12; hours. At this rate, how many minutes would it take her to mow 600 square feet?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["5b01"],
+              "allowedAnswers": [[["10"]]],
+              "answerUnit": "minutes"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Convert using the relationship 1 sq yd = 9 sq ft.</em></span></p><p><span class='audio-enabled'>1 sq yd = 9 sq ft. Then 600 sq yd = 600 &times; 9 sq ft. Since 600 sq ft is <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>9</mn></mfrac></mstyle></math> of 600 &times; 9 sq ft, the time needed to mow 600 sq ft is <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>9</mn></mfrac></mstyle></math> of the time required to mow 600 sq yd. Therefore <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>9</mn></mfrac></mstyle></math> of 1&frac12; hrs = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>9</mn></mfrac></mstyle></math> &times; <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>3</mn><mn>2</mn></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>6</mn></mfrac></mstyle></math> hr = <strong>10 minutes</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> Since 9 sq ft = 1 sq yd, 1 sq ft = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>9</mn></mfrac></mstyle></math> sq yd. Then the time needed to mow 1 sq ft is <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>9</mn></mfrac></mstyle></math> of the time needed to mow 1 sq yd. Therefore, 600 sq ft will require <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>9</mn></mfrac></mstyle></math> of 1&frac12; hr, or <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>6</mn></mfrac></mstyle></math> hr = <strong>10 minutes</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Simplify a nested continued fraction working from the bottom up",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": ["continued-fraction", "nested-fraction", "simplify", "lowest-terms"],
+      "skillCategoryCode": "GAUSS-TELESCOPING-SUMS",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "MOEMS Mathematical Olympiads for Elementary and Middle Schools, Division E, 1979-80",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Express the extended fraction at the right as a simple fraction in lowest terms.</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---1979-1980---G-04-05-06---actual---005-Q03-001.svg' style='width:100px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["5c01"],
+              "allowedAnswers": [[["12/29"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Work from the bottom up.</span></p><p><span class='audio-enabled'><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mrow><mn>2</mn><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac></mrow></mfrac><mo>=</mo><mfrac><mn>1</mn><mrow><mn>5</mn><mo>/</mo><mn>2</mn></mrow></mfrac><mo>=</mo><mfrac><mn>2</mn><mn>5</mn></mfrac></mstyle></math></span></p><p><span class='audio-enabled'><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mrow><mn>2</mn><mo>+</mo><mfrac><mn>2</mn><mn>5</mn></mfrac></mrow></mfrac><mo>=</mo><mfrac><mn>1</mn><mrow><mn>12</mn><mo>/</mo><mn>5</mn></mrow></mfrac><mo>=</mo><mfrac><mn>5</mn><mn>12</mn></mfrac></mstyle></math></span></p><p><span class='audio-enabled'><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mrow><mn>2</mn><mo>+</mo><mfrac><mn>5</mn><mn>12</mn></mfrac></mrow></mfrac><mo>=</mo><mfrac><mn>1</mn><mrow><mn>29</mn><mo>/</mo><mn>12</mn></mrow></mfrac><mo>=</mo><strong><mfrac><mn>12</mn><mn>29</mn></mfrac></strong></mstyle></math></span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "List all two-digit numbers that divide 109 with a remainder of 4",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": ["divisibility", "remainder", "two-digit-numbers", "systematic-listing"],
+      "skillCategoryCode": "DIVMOD-2DIGIT-MULTI",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "MOEMS Mathematical Olympiads for Elementary and Middle Schools, Division E, 1979-80",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>There are many numbers that divide 109 with a remainder of 4. List all two-digit numbers that have that property.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 3,
+          "displayRepeatCount": 3,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["5d01", "5d02", "5d03"],
+              "matchInAnyOrder": true,
+              "allowedAnswers": [[["15"], ["21"], ["35"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>If 4 is subtracted from 109, the result is 105. Then each of the two-digit numbers that will divide 109 with a remainder of 4 will divide 105 exactly. Thus, the problem is equivalent to finding all two-digit divisors of 105.</span></p><p><span class='audio-enabled'>Since the prime factors of 105 are 3, 5, and 7, the divisors are 3 &times; 5, 3 &times; 7, and 5 &times; 7, or <strong>15, 21, and 35</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find number of 5-marble and 12-marble boxes to package exactly 99 marbles using more than 10 boxes",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": ["diophantine", "two-unknowns", "word-problem", "supposition-method"],
+      "skillCategoryCode": "CHICK-STRATEGY-ASSUME-REPLACE",
+      "rangeDesc": "more than 10 animals",
+      "isQuestionCopyrighted": true,
+      "credit": "MOEMS Mathematical Olympiads for Elementary and Middle Schools, Division E, 1979-80",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A dealer packages marbles in two different box sizes. One size holds 5 marbles and the other size holds 12 marbles. If the dealer packaged 99 marbles and used more than 10 boxes, how many boxes of each size did he use?</span></p><div class='question-grid' style='grid-template-columns:repeat(6, auto)'><div><span class='audio-enabled'>12-marble boxes:</span></div><div><input name='5e01' answer-code='5e01' type='text' size='4' class='form-control' /></div><div><span class='audio-enabled'>&nbsp;&nbsp;5-marble boxes:</span></div><div><input name='5e02' answer-code='5e02' type='text' size='4' class='form-control' /></div><div></div><div></div></div>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["5e01"],
+              "allowedAnswers": [[["2"]]]
+            },
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["5e02"],
+              "allowedAnswers": [[["15"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Make a table.</em></span></p><div class='scroller-h'><table class='number-tbl'><tr><th>Number of 12-marble boxes</th><th>Number of extra marbles</th><th>Number of 5-marble boxes</th><th>Total number of boxes</th></tr><tr><td>1</td><td>99 &minus; 12 = 87</td><td>17; 2 m left over</td><td>&mdash;</td></tr><tr><td>*2</td><td>99 &minus; 24 = 75</td><td>15</td><td>17</td></tr><tr><td>3</td><td>99 &minus; 36 = 63</td><td>12; 3 m left over</td><td>&mdash;</td></tr><tr><td>&hellip;</td><td>&hellip;</td><td>&hellip;</td><td>&hellip;</td></tr><tr><td>*7</td><td>99 &minus; 84 = 15</td><td>3</td><td>10</td></tr></table></div><p><span class='audio-enabled'>Only in two cases (marked with an asterisk) can all 99 marbles be completely packaged. However, only the first of these two cases satisfies the condition that more than 10 boxes must be used. Therefore <strong>2 of the large boxes and 15 of the small boxes</strong> were used.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Use algebra.</em></span></p><p><span class='audio-enabled'>Let S represent the number of 5-marble boxes and L the number of 12-marble boxes. Then 5S + 12L = 99, or S = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mrow><mn>99</mn><mo>-</mo><mn>12</mn><mi>L</mi></mrow><mn>5</mn></mfrac></mstyle></math>. In the second equation, 99 &minus; 12L must be divisible by 5 if S is to be a whole number. This will happen only if L = 2 or 7. If L = 2, S = 15. If L = 7, S = 3. The number of boxes will be greater than 10 only when L = 2 and S = 15.</span></p>"
+    }
+  ]
+}

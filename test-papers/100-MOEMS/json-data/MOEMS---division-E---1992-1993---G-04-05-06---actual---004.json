@@ -1,0 +1,259 @@
+{
+  "paperTitle": "Olympiad 69",
+  "contestCode": "division-e",
+  "paperYear": 1992,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Order powers A=2^5, B=3^4, C=4^3, D=5^2 from smallest to largest",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "tags": ["exponents", "powers", "ordering"],
+      "skillCategoryCode": "PATTERN-DIGIT-BASED",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "Source: MOEMS (Mathematical Olympiads for Elementary and Middle Schools), Division E, 1992–1993",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The product 7&times;7 may be written as 7&sup2;, 6&times;6&times;6 as 6&sup3;, and 5&times;5&times;5&times;5 as 5<sup>4</sup>. Let A = 2<sup>5</sup>, B = 3<sup>4</sup>, C = 4<sup>3</sup>, and D = 5<sup>2</sup>. Write A, B, C, and D in order of their values beginning with the smallest value at the left.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["d101"],
+              "allowedAnswers": [[["D, A, C, B", "D,A,C,B", "25, 32, 64, 81"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>A = 2&times;2&times;2&times;2&times;2 = 32; B = 3&times;3&times;3&times;3 = 81; C = 4&times;4&times;4 = 64; D = 5&times;5 = 25.</span></p><p><span class='audio-enabled'>Answer: <strong>D, A, C, B</strong>; or 5&sup2;, 2<sup>5</sup>, 4<sup>3</sup>, 3<sup>4</sup>; or 25, 32, 64, 81.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "First-class postage: 29¢ first ounce, 23¢ each additional — find N ounces for $1.90",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "tags": ["postage", "arithmetic", "rates"],
+      "skillCategoryCode": "CHICK-REPLACE",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "Source: MOEMS (Mathematical Olympiads for Elementary and Middle Schools), Division E, 1992–1993",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The cost of mailing a letter first-class is 29&cent; for the first ounce and 23&cent; for each additional ounce. A letter weighs exactly N ounces where N is a counting number, and the total mailing cost is $1.90. What is the value of N?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["d201"],
+              "allowedAnswers": [[["8"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Since the cost of the first ounce was 29&cent;, the total cost of the remaining ounces was 190 &minus; 29 = 161&cent;.</span></p><p><span class='audio-enabled'>Since the cost of each of the remaining ounces was 23&cent; per ounce, the number of remaining ounces was 161 &divide; 23 = 7.</span></p><p><span class='audio-enabled'>The total number of ounces in the letter was <strong>8</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Fast clock gains 12 min per hour — find correct time when fast clock shows 2 PM",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": ["clock", "fast-clock", "rate"],
+      "skillCategoryCode": "CLOCK-WRONG-RATE",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "Source: MOEMS (Mathematical Olympiads for Elementary and Middle Schools), Division E, 1992–1993",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A fast clock gains 12 minutes every normal hour, and the fast clock shows the correct time at 1 PM. What is the correct time when the fast clock first registers 2 PM?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["d301"],
+              "allowedAnswers": [[["1:50 PM", "1:50"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>Method 1:</strong> Compare the two rates.</span></p><div class='scroller-h'><table class='number-tbl'><tr><th></th><th>Fast</th><th>Normal</th></tr><tr><td>The fast clock goes 72 min. in 1 normal hr.</td><td>72 min.</td><td>60 min.</td></tr><tr><td>Divide both times in (1) by 12</td><td>6 min.</td><td>5 min.</td></tr><tr><td>Multiply both times in (2) by 10</td><td>60 min.</td><td>50 min.</td></tr></table></div><p><span class='audio-enabled'>Both clocks registered the correct time at 1 PM. When the fast clock registered 2 PM, it had advanced 60 minutes. According to the table, the normal clock had advanced 50 minutes and registered <strong>1:50 PM</strong>.</span></p><p><span class='audio-enabled'><strong>Method 2:</strong> The ratio of fast clock to normal clock is 72 minutes / 60 minutes = 6 minutes / 5 minutes. Every 6 minutes on the fast clock is equivalent to 5 minutes on the normal clock. Then 10 &times; 6 minutes on the fast clock is equivalent to 10 &times; 5 minutes = 50 minutes on the normal clock. The time on the normal clock is <strong>1:50 PM</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "8 people build wall in 6 days — how many days for 12 people?",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": ["work-rate", "inverse-proportion", "arithmetic"],
+      "skillCategoryCode": "IQ-DISTRIBUTE",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "Source: MOEMS (Mathematical Olympiads for Elementary and Middle Schools), Division E, 1992–1993",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A crew of 8 people can build a concrete wall in 6 days. Suppose 4 more people had joined the crew at the start. Assume that each person works at the same rate as each of the other people. How many days would it have taken the new crew to build the same wall?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["d401"],
+              "allowedAnswers": [[["4"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Since each of the 8 men works 6 days, they work a total of 48 individual-work-days.</span></p><p><span class='audio-enabled'>A crew of 12 people must also work a total of 48 individual-work-days to build the wall.</span></p><p><span class='audio-enabled'>If each of the 12 people works 4 days, the crew will have a total of 48 individual-work-days.</span></p><p><span class='audio-enabled'>The new crew would take <strong>4 days</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Multiplication cryptarithm ABCD × 9 = DCBA — find ABCD",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": ["cryptarithm", "multiplication", "digits"],
+      "skillCategoryCode": "CRYPT-MULT",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "Source: MOEMS (Mathematical Olympiads for Elementary and Middle Schools), Division E, 1992–1993",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In the multiplication example at the right ABCD and DCBA represent 4-digit numerals, and different letters represent different digits. What 4-digit number does ABCD represent?</span></p><div class='scroller-h'><table class='number-tbl'><tr><td style='text-align:right;'>A</td><td style='text-align:right;'>B</td><td style='text-align:right;'>C</td><td style='text-align:right;'>D</td></tr><tr><td></td><td></td><td style='text-align:right;'>&times;</td><td style='text-align:right;'>9</td></tr><tr><td style='border-top:1px solid;text-align:right;'>D</td><td style='border-top:1px solid;text-align:right;'>C</td><td style='border-top:1px solid;text-align:right;'>B</td><td style='border-top:1px solid;text-align:right;'>A</td></tr></table></div>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["d501"],
+              "allowedAnswers": [[["1089"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>A in ABCD must be 1. Otherwise the product will have 5 digits.</span></p><p><span class='audio-enabled'>D in 1BCD must be 9 to produce 1 in the product.</span></p><p><span class='audio-enabled'>B in 1BC9 must be 0. Otherwise the product will have 5 digits.</span></p><p><span class='audio-enabled'>9 &times; C plus a carry of 8 must end in 0 in the product; 9 &times; C must end in 2. C must be 8.</span></p><p><span class='audio-enabled'><strong>ABCD = 1089</strong>.</span></p>"
+    }
+  ]
+}

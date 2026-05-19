@@ -1,0 +1,257 @@
+{
+  "paperTitle": "Olympiad 11",
+  "contestCode": "division-e",
+  "paperYear": 1981,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Order Roman numerals I-V given positional clues about Julius Caesar's writing",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "tags": ["logic", "ordering", "deductive-reasoning"],
+      "skillCategoryCode": "LOGIC-RANK-ELIM",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Julius Caesar wrote the Roman Numerals I, II, III, IV, and V in a certain order from left to right. He wrote I before III but after IV. He wrote II after IV but before I. He wrote V after II but before III. If V was not the third numeral, in what order did Caesar write the five numerals from left to right?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["11a01"],
+              "allowedAnswers": [[["IV, II, I, V, III", "IV II I V III"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>From the clues: I is before III but after IV, so the order includes IV … I … III.</span></p><p><span class='audio-enabled'>II is after IV but before I, so IV … II … I … III.</span></p><p><span class='audio-enabled'>V is after II but before III, giving IV … II … V … I … III or IV … II … I … V … III.</span></p><p><span class='audio-enabled'>Since V is not the third numeral, V cannot be between II and I. Therefore the order is <span class='em-answer'>IV, II, I, V, III</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the product in a multiplication problem with blanks representing missing digits",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "tags": ["multiplication", "missing-digits", "logic"],
+      "skillCategoryCode": "CRYPT-MULT",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In the multiplication problem at the right, each blank space represents a missing digit. Find the product.</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---1981-1982---G-04-05-06---actual---001-Q02-001.svg' style='width:200px; height:auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["11b01"],
+              "allowedAnswers": [[["15762", "15,762"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>The units digit of the first partial product (fpp) is 2, so the units digit of the multiplicand must be 6.</span></p><p><span class='audio-enabled'>The tens digit of the fpp is 8, which comes from multiplying the tens digit of the multiplicand by 7 and then adding the carry of 4 (from 7 × 6 = 42). The tens digit of the multiplicand must be 2.</span></p><p><span class='audio-enabled'>The tens digit of the multiplier must be 3 to give the second partial product (spp) starting with 12.</span></p><p><span class='audio-enabled'>The multiplicand is 426 and the multiplier is 37. The product is 426 × 37 = <span class='em-answer'>15,762</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Determine favorite sport of Glen, Harry, Kim using elimination logic",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "isQuestionCopyrighted": true,
+      "tags": ["logic", "elimination", "grid-logic"],
+      "skillCategoryCode": "LOGIC-GRID",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Glen, Harry, and Kim each have a different favorite sport among tennis, baseball, and soccer. Glen does not like baseball or soccer. Harry does not like baseball. Name the favorite sport of each person.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": false,
+          "content": "<div class='question-grid'><span class='audio-enabled'>Glen: </span><input/></div><div class='question-grid'><span class='audio-enabled'>Harry: </span><input/></div><div class='question-grid'><span class='audio-enabled'>Kim: </span><input/></div>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["11c01"],
+              "allowedAnswers": [[["tennis"]]]
+            },
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["11c02"],
+              "allowedAnswers": [[["soccer"]]]
+            },
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["11c03"],
+              "allowedAnswers": [[["baseball"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Since Glen likes neither baseball nor soccer, tennis must be his favorite sport.</span></p><p><span class='audio-enabled'>Since Harry does not like baseball and cannot like tennis (Glen's favorite), soccer is Harry's favorite.</span></p><p><span class='audio-enabled'>Kim must like baseball.</span></p><p><span class='audio-enabled'>Glen: <span class='em-answer'>tennis</span>, Harry: <span class='em-answer'>soccer</span>, Kim: <span class='em-answer'>baseball</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Count acute angles formed by 5 rays from a common point",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "isQuestionCopyrighted": true,
+      "tags": ["angles", "counting", "geometry"],
+      "skillCategoryCode": "CSHAPE-SEG-OBS",
+      "rangeDesc": "answer ≤ 10",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>An acute angle is an angle whose measure is between 0° and 90°. Using the rays in the diagram, how many different acute angles can be formed?</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---1981-1982---G-04-05-06---actual---001-Q04-001.svg' style='width:150px; height:auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["11d01"],
+              "allowedAnswers": [[["10"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Let a, b, c, d, and e represent the 5 rays, and let (a,b) represent the angle formed by rays a and b.</span></p><p><span class='audio-enabled'>The different angles that can be formed are: (a,b), (a,c), (a,d), (a,e), (b,c), (b,d), (b,e), (c,d), (c,e), (d,e).</span></p><p><span class='audio-enabled'>There are 5 × 4 ÷ 2 = <span class='em-answer'>10</span> different acute angles.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "How many plums equal the weight of one pear given two balance equations",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "isQuestionCopyrighted": true,
+      "tags": ["algebra", "systems-of-equations", "substitution"],
+      "skillCategoryCode": "CHAIN-DIRECT-REL",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Thirteen plums weigh as much as two apples and one pear. Four plums and one apple have the same weight as one pear. How many plums have the weight of one pear?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["11e01"],
+              "allowedAnswers": [[["7"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Let P, A, and R represent the respective weights of a plum, apple, and pear.</span></p><p><span class='audio-enabled'>Given: (1) 13P = 2A + 1R and (2) 1R = 4P + 1A.</span></p><p><span class='audio-enabled'>Substitute 1R from (2) into (1): 13P = 2A + 4P + 1A = 3A + 4P.</span></p><p><span class='audio-enabled'>Subtract 4P from both sides: 9P = 3A, so 3P = A.</span></p><p><span class='audio-enabled'>Substitute 3P for A in (2): 1R = 4P + 3P = 7P.</span></p><p><span class='audio-enabled'>A pear has the same weight as <span class='em-answer'>7</span> plums.</span></p>"
+    }
+  ]
+}

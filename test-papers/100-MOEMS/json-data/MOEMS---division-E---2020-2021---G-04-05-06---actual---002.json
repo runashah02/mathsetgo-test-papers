@@ -1,0 +1,306 @@
+{
+  "paperTitle": "Olympiad 2 (Div E), December 14, 2020",
+  "contestCode": "division-e",
+  "paperYear": 2020,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Compute the sum of all nine 2-digit numbers with a ones digit of 6",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 3,
+      "tags": [
+        "arithmetic",
+        "addition",
+        "place-value",
+        "patterns"
+      ],
+      "skillCategoryCode": "GAUSS-PAIRING-METHOD",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Compute the sum of all nine 2-digit numbers with a ones digit of 6.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "2a01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "504"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Use patterns in each place-value, then add.</em></span></p><p><span class='audio-enabled'>List of 2-digit numbers: 16, 26, 36, 46, 56, 66, 76, 86, 96.</span></p><p><span class='audio-enabled'>Compute the sum of the ones digits: 9 × 6 = 54.</span></p><p><span class='audio-enabled'>Compute the sum of the tens digits: 1 + 2 + 3 + 4 + 5 + 6 + 7 + 8 + 9 = 45.</span></p><p><span class='audio-enabled'>Combine the sums: 45 × 10 + 54 × 1 = 450 + 54 = <strong>504</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Use a method for adding numbers in an arithmetic sequence.</em></span></p><p><span class='audio-enabled'>Each pair of numbers has the same sum: 16 + 96 = 26 + 86 = 36 + 76 = 46 + 66 = 112. Therefore, the sum of the nine numbers is 4 × 112 + 56 = <strong>504</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Compute 123 × 45 + 246 × 30 + 369 × 15 using common factors",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "arithmetic",
+        "multiplication",
+        "distributive-property",
+        "common-factors"
+      ],
+      "skillCategoryCode": "IQ-CUSTOM-OP",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Compute 123 × 45 + 246 × 30 + 369 × 15.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "2b01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "18450",
+                    "18,450"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Find like factors, then use commutativity and redistribute.</em></span></p><p><span class='audio-enabled'>The numbers 123 and 15 are common factors in each product.</span></p><p><span class='audio-enabled'>123 × 15 × [(1 × 3) + (2 × 2) + (3 × 1)] = 1845 × (3 + 4 + 3) = 1845 × 10 = <strong>18450</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Multiply and add.</em></span></p><p><span class='audio-enabled'>Do the 3 multiplications and then add the results:</span></p><p><span class='audio-enabled'>123 × 45 = 5535</span></p><p><span class='audio-enabled'>246 × 30 = 7380</span></p><p><span class='audio-enabled'>369 × 15 = 5535.</span></p><p><span class='audio-enabled'>It follows that 5535 + 7380 + 5535 = <strong>18450</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find a four-digit number with specific digit constraints",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": [
+        "number-theory",
+        "digit-constraints",
+        "logic",
+        "cryptarithm"
+      ],
+      "skillCategoryCode": "CRYPT-MIXED-3ADD-SOME-REVEALED",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Nat is thinking of a four-digit counting number. The thousands digit and the hundreds digit are the same. The sum of all 4 digits is 28. The four-digit number is an odd multiple of 5. Exactly two digits are even. What is Nat's number?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "2c01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "8875"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Apply the process of elimination.</em></span></p><p><span class='audio-enabled'>Since the number is an odd multiple of 5, the ones digit must be 5. Since the sum of the 4 digits is 28, the sum of the first 3 digits must be 23. Since exactly 2 digits are even, they must be in the thousands and hundreds columns. Create a table of possible solutions:</span></p><div class='scroller-h'><table class='tbl-blue-grid'><tr><td>Thousands</td><td>Hundreds</td><td>Tens</td><td>Sum</td><td>Comment</td></tr><tr><td>2</td><td>2</td><td>19</td><td>23</td><td>Not possible</td></tr><tr><td>4</td><td>4</td><td>15</td><td>23</td><td>Not possible</td></tr><tr><td>6</td><td>6</td><td>11</td><td>23</td><td>Not possible</td></tr><tr><td>8</td><td>8</td><td>7</td><td>23</td><td>Only solution</td></tr></table></div><p><span class='audio-enabled'>Nat's number is <strong>8875</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Model the problem like a cryptarithm.</em></span></p><p><span class='audio-enabled'>Note that each letter has only one value but one value could possibly be assigned to multiple letters. Let the 4-digit number be XXYZ since Nat's number has the same digit for the thousands and hundreds places. Then X + X + Y + Z = 28. Since the number is an odd multiple of 5, Z = 5 so 2X + Y = 23. The only options are 9 + 9 + 5, 8 + 8 + 7, and 7 + 7 + 9. Since two digits are even the only solution is <strong>8875</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Count distinct paths from top to bottom in a network with downward motion only",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": [
+        "counting",
+        "paths",
+        "combinatorics",
+        "networks"
+      ],
+      "skillCategoryCode": "SYSCOUNT-CONSTRAINT",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A player can move from point to point only in a direction that includes a downward motion (slanted or not). In how many distinct ways can a player move from the top to bottom?</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---2020-2021---G-04-05-06---actual---002-Q04-001.svg' style='width:120px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "2d01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "12"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Put a weight on each point representing the number of ways to arrive there.</em></span></p><p><span class='audio-enabled'>There is only 1 starting point at the top. Assign that point the weight 1.</span></p><p><span class='audio-enabled'>When pathways split, assign that number to the next points along the pathways.</span></p><p><span class='audio-enabled'>When two (or more) pathways merge, add their weights together.</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---2020-2021---G-04-05-06---actual---002-Q04-002.svg' style='width:120px; height: auto;' class='mb-2' /><p><span class='audio-enabled'>Notice that there are 2 + 3 + 7 = <strong>12</strong> pathways from top to bottom.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Label each point, then list pathways (alphabetically, for organization).</em></span></p><p><span class='audio-enabled'>List all the pathways: ABEKQT, ABFLQT, ABFMRT, ABFMST, ABGMRT, ABGMST, ABGNST, ACGMRT, ACGMST, ACGNST, ADHNST, ADJPST.</span></p><p><span class='audio-enabled'>There are <strong>12</strong> pathways.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the area of triangle BCE using proportional reasoning",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 7,
+      "tags": [
+        "geometry",
+        "area",
+        "triangles",
+        "proportional-reasoning"
+      ],
+      "skillCategoryCode": "COMPAREA-OVERLAP",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Point B is halfway between A and C. The distance from C to D is the same as the distance from D to E, which is the same as the distance from E to F. The area of triangle ACF is 180 cm². How many square centimeters is the shaded area of triangle BCE?</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---2020-2021---G-04-05-06---actual---002-Q05-001.svg' style='width:200px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "2e01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "60"
+                  ]
+                ]
+              ],
+              "answerUnit": "sq cm"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Create a convenient unit size.</em></span></p><p><span class='audio-enabled'>Fit a second copy of the picture to itself to form a big rectangle. Then, partition that rectangle into fourths across and into thirds up-and-down to make 12 dotted rectangles as shown. The original triangle ACF is one-half of the 12 dotted rectangles, or 6 dotted rectangles. So, 6 dotted rectangles have an area of 180 cm². Or, 1 dotted rectangle has an area of 180 ÷ 6 = 30 cm². The original shaded triangle BCE has an area of 1 + ½ + ½ = 2 dotted rectangles. Thus, triangle BCE has an area of 2 × 30 = <strong>60 cm²</strong>.</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---2020-2021---G-04-05-06---actual---002-Q05-002.svg' style='width:200px; height: auto;' class='mb-2' /><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Use proportional reasoning.</em></span></p><p><span class='audio-enabled'>Recall that the area of every right triangle is A = ½ × b × h. The area of triangle ACF is 180 cm². Partition the base of triangle ACF into halves and partition the height into thirds. The base of triangle BCE is BC = 1/2 of AC and the height of the triangle is CE = 2/3 of CF.</span></p><p><span class='audio-enabled'>The area of triangle BCE = 180 × 1/2 × 2/3 = <strong>60 cm²</strong>.</span></p>"
+    }
+  ]
+}

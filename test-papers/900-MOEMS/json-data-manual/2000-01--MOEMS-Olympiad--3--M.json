@@ -1,0 +1,314 @@
+{
+  "paperTitle": "Olympiad 3 (Div M), January, 2001",
+  "contestCode": "division-m",
+  "paperYear": 2001,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Express 1−3+5−7+9−11+13−15+17−19 as a single integer",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "tags": [
+        "alternating-sum",
+        "integers",
+        "grouping",
+        "arithmetic"
+      ],
+      "skillCategoryCode": "GAUSS-PAIRING-ADD-SUB",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Express as a single integer:</span></p><p style='text-align:left;'><span class='audio-enabled'>1 &minus; 3 + 5 &minus; 7 + 9 &minus; 11 + 13 &minus; 15 + 17 &minus; 19</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "3a01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "−10"
+                  ],
+                  [
+                    "-10"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Group.</em></span></p><p><span class='audio-enabled'>(1 &minus; 3) + (5 &minus; 7) + (9 &minus; 11) + (13 &minus; 15) + (17 &minus; 19) = &minus;2 + &minus;2 + &minus;2 + &minus;2 + &minus;2 = &minus;10. <strong>The result is &minus;10.</strong></span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Group differently.</em></span></p><p><span class='audio-enabled'>1 + (&minus;3 + 5) + (&minus;7 + 9) + (&minus;11 + 13) + (&minus;15 + 17) &minus; 19 = 1 + 2 + 2 + 2 + 2 &minus; 19 = &minus;10.</span></p><p><span class='audio-enabled'><strong>METHOD 3:</strong> <em>Strategy: Group positives and negatives separately.</em></span></p><p><span class='audio-enabled'>(1 + 5 + 9 + 13 + 17) &minus; (3 + 7 + 11 + 15 + 19) = 45 &minus; 55 = &minus;10.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "5 apples + 3 bananas = $5.70; 3 apples + 5 bananas = $4.70 – how much more is one apple than one banana in cents",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": [
+        "two-unknowns",
+        "systems-of-equations",
+        "algebra",
+        "word-problem"
+      ],
+      "skillCategoryCode": "TWOQ-SUM-DIFF",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The cafeteria sells each apple at one price and each banana at another price. For 5 apples and 3 bananas Dan pays $5.70. For 3 apples and 5 bananas Chris pays $4.70. The price of one apple is how much more than the price of one banana, in cents?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "3b01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "50"
+                  ]
+                ]
+              ],
+              "answerUnit": "cents"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Compare purchases to each other.</em></span></p><p><span class='audio-enabled'>Because Dan buys two apples more than Chris but two bananas fewer than Chris, Dan pays $1 more. Thus, if Dan buys 1 apple more than Chris but 1 banana fewer than Chris, he would pay 50&cent; more. Therefore <strong>one apple costs 50&cent; more than one banana.</strong></span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Use algebra.</em></span></p><p><span class='audio-enabled'>Suppose one apple costs <em>A</em> cents and one banana costs <em>B</em> cents. Then the equations are 5<em>A</em> + 3<em>B</em> = 570 and 3<em>A</em> + 5<em>B</em> = 470. Subtracting the two equations, 2<em>A</em> &minus; 2<em>B</em> = 100, so <em>A</em> &minus; <em>B</em> = 50.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Multiplication cryptarithm UM × UM = GUM + ME + SUM – what three-digit number is SUM",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "cryptarithm",
+        "multiplication",
+        "digits",
+        "algebra"
+      ],
+      "skillCategoryCode": "CRYPT-MULT",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In this correct multiplication example, different letters represent different digits. What three-digit number is represented by <em>SUM</em>?</span></p><div style='font-family:monospace; font-size:1.2em; margin:8px 0; text-align:left;'><span>&nbsp;&nbsp;&nbsp;<em>U</em>&nbsp;<em>M</em></span><br/><span>&nbsp;&times;&nbsp;<em>U</em>&nbsp;<em>M</em></span><br/><span style='border-top:2px solid black;'>&nbsp;<em>G</em>&nbsp;<em>U</em>&nbsp;<em>M</em></span><br/><span>&nbsp;<em>M</em>&nbsp;<em>E</em></span><br/><span style='border-top:2px solid black;'>&nbsp;<em>S</em>&nbsp;<em>U</em>&nbsp;<em>M</em></span></div>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "3c01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "625"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Begin by finding the value of E.</em></span></p><p><span class='audio-enabled'>Because <em>U</em> + <em>E</em> = <em>U</em> with no carry, <em>E</em> = 0. Since <em>U</em> &times; <em>M</em> ends in zero and neither can be zero, then either <em>UM</em> = 52 or <em>UM</em> = 25. <em>UM</em> is not 52 because <em>U</em>2 &times; <em>U</em>2 does not end in 2. Then 25 &times; 25 = 625 matches all conditions in the example and <strong><em>SUM</em> represents 625.</strong></span></p><img src='/assets/MOEMS/O2-0-1-Q3-M-EXPLANATION.svg' style='width:75px; height: auto;' class='mb-2' />"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Samantha: mile marker 142 at 9:10 AM, marker 152 at 9:25 AM; constant speed – time at marker 166",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "speed",
+        "distance",
+        "time",
+        "proportion"
+      ],
+      "skillCategoryCode": "SPEED-FIND-TIME",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>During a trip, Samantha passed mile marker 142 on the highway at 9:10 AM and mile marker 152 at 9:25 AM. Her speed was constant for the whole trip. At what time AM did she pass mile marker 166?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "3d01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "9:46 AM"
+                  ]
+                ],
+                [
+                  [
+                    "9:46"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Find her rate of speed.</em></span></p><p><span class='audio-enabled'>Samantha travels 10 miles in 15 minutes. Her rate of speed is 2 miles every 3 minutes. Thus to travel another 2 &times; 7 = 14 miles, she needs 3 &times; 7 = 21 more minutes. Finally, 21 minutes after 9:25 is 9:46. <strong>Samantha passes mile marker 166 at 9:46 AM.</strong></span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Use proportions.</em></span></p><p><span class='audio-enabled'>Samantha takes <em>x</em> minutes to travel between markers 152 and 166. Then 10:15 = 14:<em>x</em>, so <em>x</em> = 21. She passes mile marker 166 at 9:46 AM.</span></p><p><span class='audio-enabled'><strong>METHOD 3:</strong> <em>Strategy: Simplify to a unit rate.</em></span></p><p><span class='audio-enabled'>Since 10 miles require 15 minutes to travel, each mile requires 1.5 minutes to travel. Then, to travel 14 miles, she would need 1.5 &times; 14 = 21 minutes. She passes marker 166 at 9:46 AM.</span></p><img src='/assets/MOEMS/O3-0-1-Q4-M-EXPLANATION.svg' style='width:300px; height: auto;' class='mb-2' /><p><span class='audio-enabled'><em>(Note: Often a diagram is helpful with any of the above.)</em></span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Path traced from A to B using segments, going only upward, right, or diagonally upward – how many different paths",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": [
+        "counting-paths",
+        "grid",
+        "systematic-counting",
+        "combinatorics"
+      ],
+      "skillCategoryCode": "IQ-GRID-PATH",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A path is traced from point <em>A</em> to point <em>B</em> by using the segments shown in the diagram at the right. Paths are traced only upwards, to the right, or diagonally upwards. How many different paths can be traced from <em>A</em> to <em>B</em>?</span></p><img src='/assets/MOEMS/O3-0-1-Q5-M.svg' style='width:100px; height:auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "3e01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "13"
+                  ]
+                ]
+              ],
+              "answerUnit": "paths"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Consider one vertex at a time.</em></span></p><img src='/assets/MOEMS/O3-0-1-Q5-M-EXPLANATION.svg' style='width:100px; height: auto;' class='mb-2' /><p><span class='audio-enabled'>To reach point <em>C</em> from point <em>A</em> there are 3 paths: <em>AFC</em>, <em>AC</em>, and <em>AHC</em>. To reach point <em>D</em> from point <em>A</em> there are 5 paths: <em>AFD</em>, <em>AFGD</em>, and the 3 paths through point <em>C</em>. Similarly, to reach point <em>E</em> from point <em>A</em> there are also 5 paths. Then <strong>to reach point <em>B</em> from point <em>A</em> a total of 13 paths can be traced:</strong> 5 through point <em>D</em>, 5 through point <em>E</em>, and the 3 through point <em>C</em> that do not pass through point <em>D</em> or <em>E</em>.</span></p>"
+    }
+  ]
+}

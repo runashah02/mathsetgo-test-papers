@@ -1,0 +1,306 @@
+{
+  "paperTitle": "Olympiad 1 (Div E), November 14, 2017",
+  "contestCode": "division-e",
+  "paperYear": 2017,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Evaluate expression with grouped addition and subtraction",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 3,
+      "tags": [
+        "arithmetic",
+        "grouping",
+        "addition",
+        "subtraction"
+      ],
+      "skillCategoryCode": "GAUSS-PAIRING-ADD-SUB",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>What is the value of (66 + 44 + 11) − (55 + 33 + 22)?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "1a01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "11"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Find each sum and then calculate the difference.</em></span></p><p><span class='audio-enabled'>The sum of the first set of numbers is 66 + 44 + 11 = 121.</span></p><p><span class='audio-enabled'>The sum of the second set of numbers is 55 + 33 + 22 = 110.</span></p><p><span class='audio-enabled'>The difference is 121 − 110 = <strong>11</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Use the regrouping to evaluate the expression.</em></span></p><p><span class='audio-enabled'>Group the first term of each set of terms, resulting in a difference of 66 − 55 = 11. Repeating this for the second term of each set also results in a difference of 44 − 33 = 11. The difference of the third term in each set results in 11 − 22 = −11. The sum of these differences will be 11 + 11 + (−11) = <strong>11</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Count total dots in triangular pattern of rows",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "pattern",
+        "triangular-numbers",
+        "Gauss-method",
+        "counting"
+      ],
+      "skillCategoryCode": "GAUSS-PAIRING-METHOD",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Lois is making rows of dots. The first five rows of dots are shown. Each additional row has one more dot than the row above it. How many total dots are there in the first 10 rows combined?</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---2017-2018---G-04-05-06---actual---001-Q02-001.svg' style='width:75px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "1b01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "55"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Set up an expression to find the total number of dots.</em></span></p><p><span class='audio-enabled'>The total number of dots = 1 + 2 + 3 + 4 + 5 + 6 + 7 + 8 + 9 + 10.</span></p><p><span class='audio-enabled'>Regroup: (1 + 10) + (2 + 9) + (3 + 8) + (4 + 7) + (5 + 6).</span></p><p><span class='audio-enabled'>This equals 11 + 11 + 11 + 11 + 11, or just 5 × 11 = <strong>55</strong> dots.</span></p><p><span class='audio-enabled'>This is an example of Gauss's method to add consecutive integers.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Create extra rows by duplicating the original diagram.</em></span></p><p><span class='audio-enabled'>Create a 10 row equilateral triangle by copying the 5 original rows and moving them below the original 5 rows. To complete the 10 rows, fill in the empty space with a 4-row equilateral triangle that has been turned upside down.</span></p><p><span class='audio-enabled'>Since the number of dots in the original 5 rows is 1 + 2 + 3 + 4 + 5 = 15, the total number of dots in the 10 rows is 3(15) + (1 + 2 + 3 + 4) = 45 + 10 = <strong>55</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 3:</strong> <em>Strategy: Consider the dots can form a rectangle.</em></span></p><p><span class='audio-enabled'>The 10 rows can be reconfigured into a rectangle as seen in the diagram. The number of rows is now 5 and there are 11 dots in each row. Thus the total number of dots is 5(11) = <strong>55</strong>. In general, a triangle of n rows can always be rearranged into a rectangle whose width is one-half n and whose length is n + 1.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find when two people have same amount of money with weekly changes",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "algebra",
+        "word-problem",
+        "linear-equations",
+        "money"
+      ],
+      "skillCategoryCode": "TWOQ-SUM-DIFF",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Sammy has $10 on Monday and gets $2 every Sunday for allowance. Tammy has $50 on the same Monday and spends $3 every Sunday on snacks. After how many weeks will they have the same amount of money on a Monday?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "1c01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "8"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Consider the difference between receiving $2 and spending $3.</em></span></p><p><span class='audio-enabled'>Since the difference between receiving $2 and spending $3 is $5, the difference between Sammy and Tammy's dollar amounts shrinks by $5 each week. Tammy has $50 and Sammy has $10 at the start, so the difference in their starting amounts is 50 − 10 = $40. At $5 per week, it will take 40/5 = <strong>8</strong> weeks for them to have the same amount of money.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Create a table showing amounts at the end of a week.</em></span></p><div class='scroller-h'><table class='tbl-blue-grid'><tr><td></td><td>Start</td><td>Week 1</td><td>Week 2</td><td>Week 3</td><td>Week 4</td><td>Week 5</td><td>Week 6</td><td>Week 7</td><td>Week 8</td></tr><tr><td>Sammy</td><td>$10</td><td>$12</td><td>$14</td><td>$16</td><td>$18</td><td>$20</td><td>$22</td><td>$24</td><td>$26</td></tr><tr><td>Tammy</td><td>$50</td><td>$47</td><td>$44</td><td>$41</td><td>$38</td><td>$35</td><td>$32</td><td>$29</td><td>$26</td></tr></table></div><p><span class='audio-enabled'>In <strong>8</strong> weeks, they will have the same amount of money.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find area of quadrilateral formed by four right triangles fitted into rectangle",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": [
+        "area",
+        "triangles",
+        "quadrilateral",
+        "geometry"
+      ],
+      "skillCategoryCode": "COMPAREA-OVERLAP",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Four shaded right triangles with leg lengths 1 × 4, 2 × 4, 3 × 4, and 4 × 4 are fitted together to make a quadrilateral. This quadrilateral is then fit into a 5 × 8 rectangle. Find the number of square units in the area of the quadrilateral that was formed (the shaded region).</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---2017-2018---G-04-05-06---actual---001-Q04-001.svg' style='width:100px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "1d01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "20"
+                  ]
+                ]
+              ],
+              "answerUnit": "sq units"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Use the properties of a rectangle.</em></span></p><p><span class='audio-enabled'>A diagonal cuts a rectangle into exactly two equal parts. Notice that the quadrilateral is formed by the four shaded triangles and each of the shaded triangles is exactly half of the smaller rectangles. The area of the 5 × 8 rectangle is 40 square units and we know that the area of the smaller quadrilateral is half of the original rectangle. Half of 40 is <strong>20</strong> square units.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Find the areas of the four shaded triangles.</em></span></p><p><span class='audio-enabled'>The area of the 1 × 4 triangle is (1/2)(1)(4) = 2 square units.</span></p><p><span class='audio-enabled'>The area of the 2 × 4 triangle is (1/2)(2)(4) = 4 square units.</span></p><p><span class='audio-enabled'>The area of the 3 × 4 triangle is (1/2)(3)(4) = 6 square units.</span></p><p><span class='audio-enabled'>The area of the 4 × 4 triangle is (1/2)(4)(4) = 8 square units.</span></p><p><span class='audio-enabled'>Therefore, the area of the quadrilateral is 2 + 4 + 6 + 8 = <strong>20</strong> square units.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Cryptarithm - find greatest possible sum of ABCDE + EDCBA",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 7,
+      "tags": [
+        "cryptarithm",
+        "addition",
+        "logic",
+        "maximize"
+      ],
+      "skillCategoryCode": "CRYPT-ALPHA-ADD-3-PLUS-DIGIT",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In the following cryptarithm, each different letter represents a different digit. What is the greatest possible numerical value for the sum?</span></p><table class='tbl-blue' style='text-align:right;'><tr><td></td><td>A</td><td>B</td><td>C</td><td>D</td><td>E</td></tr><tr><td>+</td><td>E</td><td>D</td><td>C</td><td>B</td><td>A</td></tr><tr style='border-top: 2px solid black;'><td colspan='6'></td></tr></table>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "1e01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "184147",
+                    "184,147"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Use greater valued digits to represent letters with higher place values.</em></span></p><p><span class='audio-enabled'>Since A and E have the highest place values, let them represent 8 and 9. Since B and D have the second highest place values, let them represent 6 and 7. Since C has the next highest place value, let it represent 5.</span></p><p><span class='audio-enabled'>Note that A and E share the same place value, therefore each letter could represent either digit (8 or 9) and would yield the same sum. The same applies to B and D. Therefore, the greatest possible numerical sum [sample representation: 97568 + 86579] is <strong>184,147</strong>.</span></p>"
+    }
+  ]
+}

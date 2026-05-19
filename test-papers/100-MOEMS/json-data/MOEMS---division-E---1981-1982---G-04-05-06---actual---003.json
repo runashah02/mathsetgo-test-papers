@@ -1,0 +1,251 @@
+{
+  "paperTitle": "Olympiad 13",
+  "contestCode": "division-e",
+  "paperYear": 1981,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Count different squares traceable in an L-shaped figure made of unit squares",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "isQuestionCopyrighted": true,
+      "tags": ["counting-shapes", "squares", "geometry"],
+      "skillCategoryCode": "CSHAPE-SQ-GRID-FORM",
+      "rangeDesc": "answer > 14",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Each of the boxes in the figure at the right is a square. Using the lines of the figure, how many different squares can be traced?</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---1981-1982---G-04-05-06---actual---003-Q01-001.svg' style='width:150px; height:auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["13a01"],
+              "allowedAnswers": [[["22"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Make a table of the number of different squares that can be obtained for each of the following types of squares: 1 by 1, 2 by 2, 3 by 3.</span></p><div class='scroller-h'><table class='tbl-blue-grid'><tr><td><b>Size of Squares</b></td><td><b>Number</b></td></tr><tr><td>1 by 1</td><td>15</td></tr><tr><td>2 by 2</td><td>6</td></tr><tr><td>3 by 3</td><td>1</td></tr><tr><td><b>Total</b></td><td><b>22</b></td></tr></table></div><p><span class='audio-enabled'>The total number of different squares is <span class='em-answer'>22</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find three-digit number DBC where ABC × C = DBC",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "tags": ["cryptarithm", "multiplication", "logic"],
+      "skillCategoryCode": "CRYPT-MULT",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In the multiplication problem at the right, different letters stand for different digits, and ABC and DBC each represent a three-digit number. What number does DBC represent? (Two answers are possible; give one.)</span></p><div class='scroller-h'><table class='tbl-blue' style='text-align:right; width:auto;'><tr><td>A</td><td>B</td><td>C</td></tr><tr><td></td><td>×</td><td>C</td></tr><tr style='border-top: 2px solid black;'><td>D</td><td>B</td><td>C</td></tr></table></div>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["13b01"],
+              "allowedAnswers": [[["625", "875"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>The product of the first multiplication, C × C, has a units digit which is also C. Then C may have the values 1, 5, or 6.</span></p><p><span class='audio-enabled'><b>Case 1:</b> C = 1. Then the product will be ABC. However, the product is DBC. Reject C = 1.</span></p><p><span class='audio-enabled'><b>Case 2:</b> C = 5. Then A must be 1, otherwise the product would be a four-digit number. When the tens digit B of the multiplicand is multiplied by 5 and the carry of 2 is added, the result should have a units digit of B. This occurs when B = 2 or B = 7. If B = 2, then D = 6, giving DBC = 625. If B = 7, then D = 8, giving DBC = 875.</span></p><p><span class='audio-enabled'>DBC is <span class='em-answer'>625</span> or 875.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find three consecutive numbers whose first and third sum to 118",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "isQuestionCopyrighted": true,
+      "tags": ["consecutive-numbers", "algebra", "averages"],
+      "skillCategoryCode": "GAUSS-FIND-SEQ-FROM-SUM",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Consecutive numbers are whole numbers that follow in order such as 7, 8, 9, 10, 11, and 12. Find three consecutive numbers such that the sum of the first and third is 118.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["13c01"],
+              "allowedAnswers": [[["58, 59, 60", "58,59,60", "58 59 60"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>The average of the first and third numbers is the second number.</span></p><p><span class='audio-enabled'>The average of the first and third is 118 ÷ 2 = 59, so the second (middle) number is 59.</span></p><p><span class='audio-enabled'>The three consecutive numbers are <span class='em-answer'>58, 59, and 60</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Who has least money and how much: Anne, Betty, Cynthia pairwise sums problem",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "isQuestionCopyrighted": true,
+      "tags": ["algebra", "systems-of-equations", "logic"],
+      "skillCategoryCode": "TWOQ-SUM-DIFF-3QTY",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>When Anne, Betty, and Cynthia compared the amount of money each had, they discovered that Anne and Betty together had $12, Betty and Cynthia together had $18, and Anne and Cynthia together had $10. Who had the least amount of money, and how much was it?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": false,
+          "content": "<div class='question-grid'><span class='audio-enabled'>Who: </span><input/><span class='audio-enabled'>, Amount: $</span><input/></div>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["13d01"],
+              "allowedAnswers": [[["Anne"]]]
+            },
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["13d02"],
+              "allowedAnswers": [[["2"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Let A, B, and C represent the amounts Anne, Betty, and Cynthia have. The conditions are: A + B = 12, B + C = 18, and A + C = 10.</span></p><p><span class='audio-enabled'>Add all three equations: 2A + 2B + 2C = 40, so A + B + C = 20.</span></p><p><span class='audio-enabled'>From B + C = 18, A must be 20 − 18 = 2.</span></p><p><span class='audio-enabled'>From conditions (1) and (3), B and C are larger than A. Therefore <span class='em-answer'>Anne</span> had the least amount, which was <span class='em-answer'>$2</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Smallest possible largest pile when 15 pennies divided into 4 piles of different amounts",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "tags": ["optimization", "combinations", "logic"],
+      "skillCategoryCode": "TWOQ-OPTIMIZATION",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A total of fifteen pennies are put into four piles so that each pile has a different number of pennies. What is the smallest possible number of pennies that could be in the largest pile?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["13e01"],
+              "allowedAnswers": [[["6"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>To find the smallest possible number of pennies in the largest pile, make the sum of the other three piles as large as possible.</span></p><p><span class='audio-enabled'>This occurs when the first three piles contain 1, 3, and 5 pennies, or 2, 3, and 4 pennies — their sum is 9 in either case.</span></p><p><span class='audio-enabled'>In either case the fourth pile will contain 15 − 9 = <span class='em-answer'>6</span> pennies.</span></p>"
+    }
+  ]
+}

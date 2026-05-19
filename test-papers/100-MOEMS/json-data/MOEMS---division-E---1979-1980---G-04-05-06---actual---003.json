@@ -1,0 +1,251 @@
+{
+  "paperTitle": "Mathematical Olympiads for Elementary Schools, Division E, Olympiad 3, 1979-1980",
+  "contestCode": "division-e",
+  "paperYear": 1979,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the LCM of 2, 3, 4, 5, and 6 as the least number of marbles divisible by all",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "tags": ["LCM", "least-common-multiple", "divisibility", "word-problem"],
+      "skillCategoryCode": "MF-LCM-WP",
+      "rangeDesc": "2-digit numbers",
+      "isQuestionCopyrighted": true,
+      "credit": "MOEMS Mathematical Olympiads for Elementary and Middle Schools, Division E, 1979-80",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A set of marbles can be divided in equal shares among 2, 3, 4, 5, or 6 children with no marbles left over. What is the least number of marbles that the set could have?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["3a01"],
+              "allowedAnswers": [[["60"]]],
+              "answerUnit": "marbles"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>The least number of marbles that the set could have is the least common multiple of 2, 3, 4, 5, and 6.</span></p><p><span class='audio-enabled'>LCM(2, 3, 4, 5, 6) = <strong>60</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find average speed for a round trip at different speeds using total distance and total time",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": ["average-speed", "round-trip", "harmonic-mean", "distance-time"],
+      "skillCategoryCode": "SPEED-AVG-HARMONIC",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "MOEMS Mathematical Olympiads for Elementary and Middle Schools, Division E, 1979-80",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A motorist made a 60-mile trip averaging 20 miles per hour. On the return trip, he averaged 30 miles per hour. What was the motorist&rsquo;s average speed for the entire trip?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["3b01"],
+              "allowedAnswers": [[["24"]]],
+              "answerUnit": "mph"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>The average speed for any trip is the total distance divided by the total time spent in traveling.</span></p><p><span class='audio-enabled'>The total distance was 120 miles. The time for the first leg: 60 &divide; 20 = 3 hours. The time for the return leg: 60 &divide; 30 = 2 hours. The total time was 5 hours.</span></p><p><span class='audio-enabled'>The average speed equals (120 miles) &divide; (5 hours) = <strong>24 mph</strong>.</span></p><p><span class='audio-enabled'><em>Comment: It is interesting to observe that the average speed in this problem does not depend on the distance. In other words, the average speed in this problem would be the same no matter what distance was traveled at the given rates.</em></span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find missing digit A in 3AA1 divisible by 9 using digit-sum rule",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "tags": ["divisibility-by-9", "digit-sum", "missing-digit", "number-properties"],
+      "skillCategoryCode": "DIGNUM-DIGIT-SUM",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "MOEMS Mathematical Olympiads for Elementary and Middle Schools, Division E, 1979-80",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The four-digit numeral 3AA1 is divisible by 9. What digit does A represent?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["3c01"],
+              "allowedAnswers": [[["7"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>If a number is divisible by 9, then the sum of its digits is divisible by 9.</span></p><p><span class='audio-enabled'>The digit sum is 3 + A + A + 1 = 4 + 2A.</span></p><p><span class='audio-enabled'>The digit sum cannot be 9, otherwise A = 2&frac12;. So 4 + 2A = 18, which produces A = <strong>7</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Evaluate a telescoping sum of unit fractions and express in lowest terms",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 7,
+      "tags": ["telescoping-sum", "unit-fractions", "partial-fractions", "lowest-terms"],
+      "skillCategoryCode": "GAUSS-TELESCOPING-SUMS",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "MOEMS Mathematical Olympiads for Elementary and Middle Schools, Division E, 1979-80",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Express the following sum as a simple fraction in lowest terms:</span></p><p style='text-align:center;'><math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/(1x2) + 1/(2x3) + 1/(3x4) + 1/(4x5) + 1/(5x6)\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mrow><mn>1</mn><mo>&times;</mo><mn>2</mn></mrow></mfrac><mo>+</mo><mfrac><mn>1</mn><mrow><mn>2</mn><mo>&times;</mo><mn>3</mn></mrow></mfrac><mo>+</mo><mfrac><mn>1</mn><mrow><mn>3</mn><mo>&times;</mo><mn>4</mn></mrow></mfrac><mo>+</mo><mfrac><mn>1</mn><mrow><mn>4</mn><mo>&times;</mo><mn>5</mn></mrow></mfrac><mo>+</mo><mfrac><mn>1</mn><mrow><mn>5</mn><mo>&times;</mo><mn>6</mn></mrow></mfrac></mstyle></math></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["3d01"],
+              "allowedAnswers": [[["5/6"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Any unit fraction whose denominator is the product of two consecutive numbers can be expressed as a difference of unit fractions as shown at the right. The second equation is the general rule.</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---1979-1980---G-04-05-06---actual---003-Q04-001.svg' style='width:200px; height: auto;' class='mb-2' /><p><span class='audio-enabled'>Each of the fractions in the given sum can be expressed as the difference of two unit fractions like so:</span></p><p style='text-align:center;'><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mrow><mo>(</mo><mfrac><mn>1</mn><mn>1</mn></mfrac><mo>-</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>)</mo></mrow><mo>+</mo><mrow><mo>(</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>-</mo><mfrac><mn>1</mn><mn>3</mn></mfrac><mo>)</mo></mrow><mo>+</mo><mrow><mo>(</mo><mfrac><mn>1</mn><mn>3</mn></mfrac><mo>-</mo><mfrac><mn>1</mn><mn>4</mn></mfrac><mo>)</mo></mrow><mo>+</mo><mrow><mo>(</mo><mfrac><mn>1</mn><mn>4</mn></mfrac><mo>-</mo><mfrac><mn>1</mn><mn>5</mn></mfrac><mo>)</mo></mrow><mo>+</mo><mrow><mo>(</mo><mfrac><mn>1</mn><mn>5</mn></mfrac><mo>-</mo><mfrac><mn>1</mn><mn>6</mn></mfrac><mo>)</mo></mrow></mstyle></math></p><p><span class='audio-enabled'>Observe that when the addition is performed, all terms but the first and last drop out. Therefore the sum is 1 &minus; <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>6</mn></mfrac></mstyle></math> = <strong><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>5</mn><mn>6</mn></mfrac></mstyle></math></strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the 100th term in the arithmetic sequence 1, 4, 7, 10, ... (counting by 3s starting at 1)",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": ["arithmetic-sequence", "nth-term", "counting-by-3s", "pattern"],
+      "skillCategoryCode": "PATTERN-NTH-ELEMENT",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "MOEMS Mathematical Olympiads for Elementary and Middle Schools, Division E, 1979-80",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>If we count by 3s starting with 1, the following sequence is obtained: 1, 4, 7, 10, &hellip;. What is the 100th number in the sequence?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["3e01"],
+              "allowedAnswers": [[["298"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Since the successive terms of the sequence increase by 3, relate the sequence to the multiples of 3.</span></p><div class='scroller-h'><table class='number-tbl'><tr><th>Order of terms</th><td>1</td><td>2</td><td>3</td><td>4</td><td>&hellip;</td><td>100</td></tr><tr><th>Terms of sequence</th><td>1</td><td>4</td><td>7</td><td>10</td><td>&hellip;</td><td>?</td></tr><tr><th>Multiples of 3</th><td>3</td><td>6</td><td>9</td><td>12</td><td>&hellip;</td><td>300</td></tr></table></div><p><span class='audio-enabled'>Notice that each term of the sequence is 2 less than the corresponding multiple of 3 directly below it. Since the 100th multiple of 3 is 300, the corresponding term of the sequence is 300 &minus; 2 = <strong>298</strong>.</span></p>"
+    }
+  ]
+}

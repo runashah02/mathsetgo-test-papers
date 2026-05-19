@@ -1,0 +1,303 @@
+{
+  "paperTitle": "Olympiad 5 (Div E), March 8, 2021",
+  "contestCode": "division-e",
+  "paperYear": 2021,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Evaluate expression using commutative and distributive properties",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 3,
+      "tags": [
+        "arithmetic",
+        "distributive-property",
+        "commutative-property",
+        "multiplication"
+      ],
+      "skillCategoryCode": "IQ-CUSTOM-OP",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>What is the value of 47 × 12 + 12 × 53 + 53 × 8 + 8 × 47?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "5a01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "2000"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Use Commutative and Distributive properties.</em></span></p><p><span class='audio-enabled'>Notice 47 × 12 + 12 × 53 + 53 × 8 + 8 × 47 = 12 × (47 + 53) + 8 × (53 + 47)</span></p><p><span class='audio-enabled'>= (12 + 8) × (47 + 53)</span></p><p><span class='audio-enabled'>= 20 × 100</span></p><p><span class='audio-enabled'>= <strong>2000</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Express one of the multipliers in terms of tens and ones.</em></span></p><p><span class='audio-enabled'>Rewrite as 47 × (10 + 2) + 53 × (10 + 2) + 53 × (10 − 2) + 47 × (10 − 2) =</span></p><p><span class='audio-enabled'>(470 + 94) + (530 + 106) + (530 − 106) + (470 − 94) = 940 + 1060 = <strong>2000</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find greatest possible area of rectangle with given perimeter and whole number dimensions",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "tags": [
+        "perimeter",
+        "area",
+        "rectangle",
+        "optimization"
+      ],
+      "skillCategoryCode": "MENS-FIND-AREA",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A rectangle has perimeter 26 cm, and the length and width are both whole numbers. What is the greatest possible area this rectangle may have in square cm?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "5b01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "42"
+                  ]
+                ]
+              ],
+              "answerUnit": "sq cm"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: The rectangle with greatest area is most \"square like.\"</em></span></p><p><span class='audio-enabled'>Using L for length, and W for width; perimeter = 26 → L + W = 13. The most \"square like\" whole number values which sum to 13 are: L = 7 and W = 6. The greatest area is 7 × 6 = <strong>42 sq cm</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Create a table with possible dimensions.</em></span></p><div class='scroller-h'><table class='tbl-blue-grid'><tr><td>Length</td><td>12</td><td>11</td><td>10</td><td>9</td><td>8</td><td>7</td></tr><tr><td>Width</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td></tr><tr><td>Area</td><td>12</td><td>22</td><td>30</td><td>36</td><td>40</td><td>42</td></tr></table></div><p><span class='audio-enabled'>The greatest area is <strong>42 sq cm</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Water pouring problem with fractions",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "fractions",
+        "word-problem",
+        "sequential-operations"
+      ],
+      "skillCategoryCode": "FRAC-MULT-FRAC",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Amanda pours <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"3/4\"><mstyle displaystyle=\"true\"><mfrac><mn>3</mn><mn>4</mn></mfrac></mstyle></math> of her water into Barbara's empty bottle.</span></p><p><span class='audio-enabled'>Barbara then pours <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"3/5\"><mstyle displaystyle=\"true\"><mfrac><mn>3</mn><mn>5</mn></mfrac></mstyle></math> of her water into Charlie's empty bottle. Charlie then pours <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/2\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math> of his water into David's empty bottle. If David now has 18 ounces of water, how many ounces does Amanda still have?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "5c01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "20"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Make a process chart showing the \"actions\" and \"results\" for each person.</em></span></p><p><span class='audio-enabled'>Let <em>A</em> be the amount of water Amanda has initially.</span></p><div class='scroller-h'><table class='tbl-blue-grid'><tr><td></td><td>Amanda</td><td>Barbara</td><td>Charlie</td><td>David</td></tr><tr><td></td><td><em>A</em></td><td>(3/4)<em>A</em></td><td>(3/5)(3/4)<em>A</em> = (9/20)<em>A</em></td><td>(1/2)(9/20)<em>A</em> = (9/40)<em>A</em></td></tr><tr><td>Remaining</td><td>(1/4)<em>A</em></td><td>(2/5)(3/4)<em>A</em> = (3/10)<em>A</em></td><td>not needed</td><td>not needed</td></tr></table></div><p><span class='audio-enabled'>Solving: <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"9/40\"><mstyle displaystyle=\"true\"><mfrac><mn>9</mn><mn>40</mn></mfrac></mstyle></math><em>A</em> = 18 → 9<em>A</em> = 720 → <em>A</em> = 80. Thus, Amanda has <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/4\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>4</mn></mfrac></mstyle></math> × 80 = <strong>20</strong> ounces of water.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Work backwards.</em></span></p><p><span class='audio-enabled'>David has 18 oz, which is 1/2 of what Charlie had. Therefore, Charlie had 36 oz. Charlie's 36 oz is 3/5 of what Barbara had. Therefore, Barbara had 60 oz, which is 3/4 of what Amanda had. Therefore, Amanda had 80 oz, and she still has 1/4 of 80 = <strong>20</strong> oz.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find least N such that 150 × N is a perfect square",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "perfect-squares",
+        "prime-factorization",
+        "number-theory"
+      ],
+      "skillCategoryCode": "MF-PRIME-FACTORIZATION",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A perfect square is the product of any positive whole number used as a factor exactly two times. [Example: 49 is a perfect square because 7 × 7 = 49] The positive whole number N, when multiplied by 150, is a perfect square. What is the least possible positive whole number value for the number N?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "5d01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "6"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Consider the prime factorization of 150 and use the definition of a perfect square.</em></span></p><p><span class='audio-enabled'>Notice that 150 = 2 × 3 × 5 × 5. Therefore, 150 × N = 2 × 3 × 5 × 5 × N. For 150 × N to be a least perfect square, N must contain one factor of 2, and one factor of 3. Thus, N = 2 × 3 = <strong>6</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Find a multiple of 150 that is a perfect square.</em></span></p><p><span class='audio-enabled'>Since any multiple of 150 must end in 0, try 10 × 10 = 100 (100 is NOT divisible by 150). Next try 20 × 20 = 400 (400 is NOT divisible by 150). Now try 30 × 30 = 900 (900 is divisible by 150). The least possible whole number value for N is 900/150 = <strong>6</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Cryptarithm ROTOR + LEVEL = STATS with V = 1, find greatest STATS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 7,
+      "tags": [
+        "cryptarithm",
+        "addition",
+        "logic",
+        "maximize"
+      ],
+      "skillCategoryCode": "CRYPT-ALPHA-ADD-5-PLUS-DIGIT",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>What is the greatest possible value for STATS in the cryptarithm shown here given that V = 1?</span></p><p><span class='audio-enabled'>[Different letters represent different digits, and no leading digit can equal 0.]</span></p><table class='tbl-blue' style='text-align:right;'><tr><td></td><td>R</td><td>O</td><td>T</td><td>O</td><td>R</td></tr><tr><td>+</td><td>L</td><td>E</td><td>V</td><td>E</td><td>L</td></tr><tr style='border-top: 2px solid black;'><td></td><td>S</td><td>T</td><td>A</td><td>T</td><td>S</td></tr></table>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "5e01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "97879"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Test possible values for STATS from numerically greater to numerically lesser values, starting with S = 9.</em></span></p><p><span class='audio-enabled'>The ten-thousands place has no regrouping, so the ones place causes no regrouping in the tens place. The fact that the tens place has no regrouping implies that the thousands place has no regrouping either. This means that the hundreds place has no regrouping either.</span></p><p><span class='audio-enabled'>Maximizing STATS, we try S = 9 and T = 8. Since T + 1 = A, if T = 8 then A = 9 which is unacceptable since S = 9. Try T = 7. Then T + 1 = 8 = A. So, perhaps STATS = 97879. To confirm this is the case, one has to find values for the remaining letters that satisfy: R + L = 9 and O + E = 7, using numbers from the set {0,2,3,4,5,6}. There are several possible arrangements of which one possible arrangement is: 3 + 6 = 9 and 2 + 5 = 7. Therefore, the greatest possible value for STATS = <strong>97879</strong> as seen at the right.</span></p><div class='scroller-h'><table class='tbl-blue' style='text-align:right;'><tr><td></td><td>3</td><td>5</td><td>7</td><td>5</td><td>3</td></tr><tr><td>+</td><td>6</td><td>2</td><td>1</td><td>2</td><td>6</td></tr><tr style='border-top: 2px solid black;'><td></td><td>9</td><td>7</td><td>8</td><td>7</td><td>9</td></tr></table></div>"
+    }
+  ]
+}

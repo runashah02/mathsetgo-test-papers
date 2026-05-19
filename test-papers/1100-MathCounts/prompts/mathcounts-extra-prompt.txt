@@ -1,0 +1,150 @@
+MATHCOUNTS PAPERS — SPECIALIZED RULES
+
+These rules apply ONLY when processing MATHCOUNTS competition papers. They override the general prompt where they conflict.
+
+==============================================================
+1. ROUND TYPE DETECTION
+==============================================================
+
+Detect the round from the PDF title or first page:
+
+- "Sprint Round"   → individual round, 30 problems, 40 minutes
+- "Target Round"   → individual round, 8 problems in 4 pairs, 6 minutes per pair
+- "Team Round"     → team round, 10 problems, 20 minutes
+- "Countdown Round" → oral, fast-paced
+
+If the round type cannot be determined, default to the structure visible in the PDF.
+
+==============================================================
+2. SCORING POLICY (CRITICAL — DO NOT GUESS)
+==============================================================
+
+Set scoringPolicy based on round type:
+
+- Sprint Round:
+  { "points": 1, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 }
+
+- Target Round:
+  { "points": 2, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 }
+
+- Team Round:
+  { "points": 2, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 }
+
+- Countdown Round:
+  { "points": 1, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 }
+
+There is NO negative marking in any MATHCOUNTS round.
+
+==============================================================
+3. QUESTION TYPE
+==============================================================
+
+ALL MATHCOUNTS questions are FILL_IN_THE_BLANKS.
+There are NO multiple-choice questions in MATHCOUNTS.
+
+- questionType: "FILL_IN_THE_BLANKS"
+- The answer row uses autoContent: true (platform renders the blank)
+- Do NOT invent A/B/C/D options
+
+==============================================================
+4. UNIT LABELS (IMPORTANT)
+==============================================================
+
+Many MATHCOUNTS problems pre-print a unit next to the blank, such as:
+  - "degrees"
+  - "divisors"
+  - "ordered pairs"
+  - "square inches"
+  - "cm"
+  - "minutes"
+
+Rules:
+- The unit is the BLANK'S LABEL, not part of the numerical answer
+- The answer field should contain ONLY the numerical value (e.g., 36, not "36 degrees")
+- If the unit appears next to the blank in the PDF, capture it visibly in the question content so students know what unit to give
+
+==============================================================
+5. ANSWER FORMAT (PRESERVE EXACT WORDING)
+==============================================================
+
+MATHCOUNTS often specifies answer format inside the question. Preserve this wording verbatim, e.g.:
+- "Express your answer as a common fraction."
+- "Express your answer as a decimal to the nearest tenth."
+- "Express your answer in simplest radical form."
+- "Express your answer in terms of π."
+
+Do NOT remove or paraphrase these instructions.
+
+==============================================================
+6. ANSWER EXPLANATIONS (GENERATE THEM)
+==============================================================
+
+MATHCOUNTS problem PDFs typically do NOT include solutions.
+
+You MUST generate an answerExplanation for each question:
+- Tone: instructional, concise, step-by-step
+- Audience: middle-school competition students (Grades 6–8)
+- Show formula/rule first, then substitution, then final answer
+- Use the standard HTML structure:
+    <p><span class='audio-enabled'>...step text...</span></p>
+- Highlight the final answer using <span class='em-answer'>final answer</span>
+- Use MathML for fractions and proper math symbols where needed
+- Do NOT use a conversational tone ("Let's solve this", "First, we notice…")
+- Each line of reasoning goes in its own <p>...</p>
+
+==============================================================
+7. IMAGES
+==============================================================
+
+Use the standard image handling rules from the general prompt.
+
+For MATHCOUNTS papers, images typically include:
+- Geometric diagrams (triangles, circles, coordinate planes)
+- Lists/tables shown in boxed format (treat as image if not pure tabular text)
+- Clock faces, shaded regions, graphs
+
+Inline math symbols in the question text (like "n²", "y = x − 1", "gcd", "lcm") should remain as text/HTML, NOT as images.
+
+==============================================================
+8. contestCode DERIVATION
+==============================================================
+
+Derive contestCode from the PDF filename's round + level segment:
+
+  Examples (assuming filenames like MATHCOUNTS---state-team---2026---...):
+  - "state-team"      → "state-team"
+  - "state-sprint"    → "state-sprint"
+  - "state-target"    → "state-target"
+  - "chapter-sprint"  → "chapter-sprint"
+  - "national-team"   → "national-team"
+
+Use lowercase, hyphenated, no spaces.
+
+==============================================================
+9. paperYear
+==============================================================
+
+MATHCOUNTS papers are labeled with their competition year (e.g., "2026 State Competition"). Use that year as paperYear, not the copyright year if the two differ.
+
+==============================================================
+10. SKILL CATEGORY MAPPING
+==============================================================
+
+MATHCOUNTS problems span advanced topics (number theory, combinatorics, geometry, probability). Use the skillCategoryCode that best matches each problem from the reference xlsx/json files — prefer codes from adv-challenges over core-exercises where applicable.
+
+If multiple rangeDesc values exist for the chosen skillCategoryCode, pick the one closest to the problem's number range or context. If no clear match, set rangeDesc to "".
+
+==============================================================
+11. NO HALLUCINATION
+==============================================================
+
+- Copy the question text WORD-FOR-WORD from the PDF
+- Do NOT invent diagrams that aren't there
+- Do NOT add hints not present in the original problem
+- The only thing you generate fresh is the answerExplanation (since the PDF omits solutions)
+
+
+make sure answer is correct and not estimated, carefully calculate and then decide the correct answer.
+
+where ever we have to write fraction or statements like this "(15 + 9 + 5 + 7 + x)/5" in answerExplanation or in question use this method
+<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/5\">\n<mstyle displaystyle=\"true\">\n<mfrac>\n<mn>1</mn>\n<mn>5</mn>\n</mfrac>\n</mstyle>\n</math>

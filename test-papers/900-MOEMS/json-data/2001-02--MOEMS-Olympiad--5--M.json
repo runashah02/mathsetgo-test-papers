@@ -1,0 +1,307 @@
+{
+  "paperTitle": "Olympiad 5 (Div M), March, 2002",
+  "contestCode": "division-m",
+  "paperYear": 2002,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Multiplication cryptarithm AHA × A = TADA – what digit does H represent",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "tags": [
+        "cryptarithm",
+        "multiplication",
+        "digits",
+        "algebra"
+      ],
+      "skillCategoryCode": "CRYPT-MULT",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In this multiplication example, different letters represent different digits. What digit does <em>H</em> represent in the 3-digit number <em>AHA</em>?</span></p><div style='font-family:monospace; font-size:1.2em; margin:8px 0; text-align:left;'><span>&nbsp;&nbsp;<em>A</em><em>H</em><em>A</em></span><br/><span>&times;&nbsp;&nbsp;&nbsp;<em>A</em></span><br/><span style='border-top:2px solid black;'>&nbsp;<em>T</em><em>A</em><em>D</em><em>A</em></span></div>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "5a01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "1"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Examine the ones place.</em></span></p><p><span class='audio-enabled'>Note that in the ones&rsquo; place, <em>A</em> &times; <em>A</em> ends in <em>A</em>. This is true only for the digits 0, 1, 5, or 6. But if <em>A</em> = 0 or 1, <em>TADA</em> is not possible. However, if <em>A</em> = 5, then <em>TADA</em> represents 25_5 so that <em>H</em> = 1 (to avoid &ldquo;carrying&rdquo; into the hundreds place) and <em>D</em> = 7. On the other hand, if <em>A</em> = 6, then <em>TADA</em> = 36_6 so <em>H</em> = 1 again and <em>D</em> = 9. Either way, <strong><em>H</em> represents the digit 1.</strong></span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Express as a single number: (−2)+(−2)(−2)+(−2)(−2)(−2)+(−2)(−2)(−2)(−2)+(−2)(−2)(−2)(−2)(−2)",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "tags": [
+        "negative-numbers",
+        "exponents",
+        "order-of-operations",
+        "sum"
+      ],
+      "skillCategoryCode": "EXPONENT-NEGATIVE-EVALUATE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Express as a single number:</span></p><p style='text-align:left;'><span class='audio-enabled'>(&minus;2) + (&minus;2)(&minus;2) + (&minus;2)(&minus;2)(&minus;2) + (&minus;2)(&minus;2)(&minus;2)(&minus;2) + (&minus;2)(&minus;2)(&minus;2)(&minus;2)(&minus;2)</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "5b01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "−22",
+                    "-22"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Use the Order of Operations: Multiply first, then add.</em></span></p><div class='scroller-h'><table class='' style='text-align:left;'><tbody><tr><td><strong>Term</strong></td><td style='padding-left: 10px;'><strong>Value</strong></td></tr><tr><td>(−2)</td><td style='padding-left: 10px;'>−2</td></tr><tr><td>(−2)(−2)</td><td style='padding-left: 10px;'>+4</td></tr><tr><td>(−2)(−2)(−2)</td><td style='padding-left: 10px;'>−8</td></tr><tr><td>(−2)(−2)(−2)(−2)</td><td style='padding-left: 10px;'>+16</td></tr><tr><td>(−2)(−2)(−2)(−2)(−2)</td><td style='padding-left: 10px;'>−32</td></tr><tr><td><strong>Total</strong></td><td style='padding-left: 10px; border-top: 1px solid black;'><strong>−22</strong></td></tr></tbody></table></div><p><span class='audio-enabled'>To add, group by sign: (<sup>+</sup>4 + <sup>+</sup>16) + (<sup>&minus;</sup>2 + <sup>&minus;</sup>8 + <sup>&minus;</sup>32) = <sup>+</sup>20 + <sup>&minus;</sup>42 = &minus;22. <strong>The value of the given expression is &minus;22.</strong></span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "9 apes = 4 bears; 8 bears = 15 cougars; 10 cougars = 27 deer – how many deer equal 4 apes",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 7,
+      "tags": [
+        "chain-equivalence",
+        "ratios",
+        "transitivity",
+        "proportional-reasoning"
+      ],
+      "skillCategoryCode": "CHAIN-TRANSITIVE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>9 apes weigh as much as 4 bears. 8 bears weigh as much as 15 cougars. 10 cougars weigh as much as 27 deer. How many deer weigh the same as 4 apes?</span></p><p><span class='audio-enabled'><em>(Note: In this problem, all members of each species weigh the same.)</em></span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "5c01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "9"
+                  ]
+                ]
+              ],
+              "answerUnit": "deer"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Use the Transitivity Principle.</em></span></p><p><span class='audio-enabled'>Note that 8 bears weigh as much as 15 cougars. Since 4 bears weigh as much as 9 apes, then 8 bears also weigh as much as 18 apes. Therefore, 15 cougars weigh as much as 18 apes, which means that 5 cougars weigh as much as 6 apes.</span></p><p><span class='audio-enabled'>Note that 10 cougars weigh as much as 27 deer. But 10 cougars also weigh as much as 12 apes, so 27 deer weigh as much as 12 apes. Simplifying, <strong>9 deer weigh the same as 4 apes.</strong></span></p><div class='scroller-h'><table class='tbl-blue-grid' style='text-align:center;'><tr><td></td><td><strong>A</strong></td><td><strong>B</strong></td><td><strong>C</strong></td><td><strong>D</strong></td><td></td></tr><tr><td>Start</td><td>9</td><td>4</td><td></td><td></td><td>?A = 8B</td></tr><tr><td>Step 1</td><td>18</td><td>8</td><td>15</td><td></td><td>?A = 10C</td></tr><tr><td>Step 2</td><td>12</td><td></td><td>10</td><td>27</td><td>4A = ?D</td></tr><tr><td>Step 3</td><td>4</td><td></td><td></td><td>(9)</td><td>Answer = 9</td></tr></table></div><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Use algebra.</em></span></p><p><span class='audio-enabled'>Suppose the weight of one ape, bear, cougar, and deer are represented by <em>a</em>, <em>b</em>, <em>c</em>, and <em>d</em>, respectively. Then the equations are 9<em>a</em> = 4<em>b</em>, 8<em>b</em> = 15<em>c</em>, and 10<em>c</em> = 27<em>d</em>. Rewrite the first equation as 18<em>a</em> = 8<em>b</em>. Since both 15<em>c</em> and 18<em>a</em> are equal to 8<em>b</em>, then 15<em>c</em> = 18<em>a</em>, which simplifies to 5<em>c</em> = 6<em>a</em>. Since 10<em>c</em> = 27<em>d</em>, rewrite 5<em>c</em> = 6<em>a</em> as 10<em>c</em> = 12<em>a</em>. Since 10<em>c</em> is equal to both 27<em>d</em> and 12<em>a</em>, then 27<em>d</em> = 12<em>a</em>, which simplifies to 9<em>d</em> = 4<em>a</em>. Thus, 9 deer weigh the same as 4 apes.</span></p><p><span class='audio-enabled'><strong>METHOD 3:</strong> <em>Strategy: Assume a convenient weight since all relationships are ratios.</em></span></p><p><span class='audio-enabled'>Suppose each ape weighs, say, 20 kg (With ratios, the number chosen need not be accurate but should allow ease of computation). Then the question becomes: How many deer weigh 80 kg? The chain of calculations would be as follows:</span></p><p><span class='audio-enabled'>1. If 9 apes weigh a total of 180 kg, then 4 bears also weigh 180 kg. Thus, 1 bear weighs 45 kg.</span></p><p><span class='audio-enabled'>2. Since 8 bears weigh a total of 360 kg, then 15 cougars also weigh 360 kg. Thus 1 cougar weighs 24 kg.</span></p><p><span class='audio-enabled'>3. Since 10 cougars weigh a total of 240 kg, then 27 deer also weigh 240 kg. Thus 1 deer weighs <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mn>240</mn><mn>27</mn></mfrac><mo>=</mo><mfrac><mn>80</mn><mn>9</mn></mfrac></mstyle></math> kg.</span></p><p><span class='audio-enabled'>4. Thus, it takes 9 deer to weigh 80 kg, so that 4 apes would weigh the same as 9 deer.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Regular hexagon ABCDEF with center O; area of triangle AED = 12 sq cm – find area of hexagon",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 7,
+      "tags": [
+        "regular-hexagon",
+        "area",
+        "triangle",
+        "geometry"
+      ],
+      "skillCategoryCode": "MENS-AREA-POLYGON",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'><em>ABCDEF</em> is a regular hexagon whose center is at point <em>O</em>. The area of triangle <em>AED</em> is 12 sq cm. What is the area of hexagon <em>ABCDEF</em>, in sq cm?</span></p><p><span class='audio-enabled'><em>(Note: A hexagon is regular if all 6 sides are congruent and all 6 angles are congruent.)</em></span></p><img src='/assets/MOEMS/O5-3-4-Q4-M.svg' style='width:120px; height:auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "5d01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "36"
+                  ]
+                ]
+              ],
+              "answerUnit": "sq cm"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: First find the area of triangle OED.</em></span></p><p><span class='audio-enabled'>It can be shown that if side <em style='text-decoration: overline;'>ED</em> is considered the base of triangle <em>AED</em>, then side <em style='text-decoration: overline;'>EA</em> will be the altitude to that base.</span></p><img src='/assets/MOEMS/O5-1-2-Q4-M-EXPLANATION-FIG-1.svg' style='width:100px; height: auto;' class='mb-2' /><p><span class='audio-enabled'>In triangle <em>OED</em>, draw the altitude <em style='text-decoration: overline;'>OG</em> to base <em style='text-decoration: overline;'>ED</em>. The length of <em style='text-decoration: overline;'>OG</em> is half the length of <em style='text-decoration: overline;'>EA</em>. Note that triangles <em>AED</em> and <em>OED</em> share the same base <em style='text-decoration: overline;'>ED</em>, but the altitude of triangle <em>OED</em> is half the altitude of triangle <em>AED</em>. Since the area of a triangle is one-half the product of its altitude and base, the area of triangle <em>OED</em> is one-half the area of triangle <em>AED</em>. The area of triangle <em>AED</em> is given as 12 sq cm, so the area of triangle <em>OED</em> is 6 sq cm.</span></p><img src='/assets/MOEMS/O5-1-2-Q4-M-EXPLANATION-FIG-2.svg' style='width:100px; height: auto;' class='mb-2' /><p><span class='audio-enabled'>A regular hexagon can be broken up into 6 congruent equilateral triangles, as shown in figure 2. Since the area of one of the triangles, <em>OED</em>, is 6 sq cm, <strong>the area of the hexagon is 36 sq cm.</strong></span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "If 5¹⁸ × 2²⁰ is multiplied out, what is the leading digit of the product",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "exponents",
+        "powers-of-10",
+        "leading-digit",
+        "number-theory"
+      ],
+      "skillCategoryCode": "DIVMOD-PATTERN-DIGIT",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>If 5<sup>18</sup> &times; 2<sup>20</sup> is multiplied out, what is the leading digit of the product?</span></p><p><span class='audio-enabled'><em>(Note: The leading digit of a number is the digit in the leftmost position.)</em></span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "5e01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "4"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Use the fact that the factors of 10 are 5 and 2.</em></span></p><p><span class='audio-enabled'>Noting that 2<sup>20</sup> can be written as:</span></p><p><span class='audio-enabled'>(2 &times; 2 &times; 2 &times; &hellip; &times; 2 &times; 2) &times; (2 &times; 2), then 5<sup>18</sup> &times; 2<sup>20</sup> = 5<sup>18</sup> &times; 2<sup>18</sup> &times; 2<sup>2</sup>. Since 5<sup>18</sup> &times; 2<sup>18</sup> is 1 followed by a string of 18 zeroes, then <strong>the leading digit is 1 &times; 2<sup>2</sup> = 4.</strong></span></p>"
+    }
+  ]
+}

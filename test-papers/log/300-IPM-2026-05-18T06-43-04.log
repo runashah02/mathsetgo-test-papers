@@ -1,0 +1,30 @@
+[06:43:04] ══════════════════════════════════════════════════════════════════════
+[06:43:04] STARTUP
+[06:43:04] ══════════════════════════════════════════════════════════════════════
+[06:43:04] ✅ Anthropic client initialized (model: claude-opus-4-6)
+[06:43:04] ✅ General prompt loaded: ./general-prompt.txt
+[06:43:04]   📄 Loaded reference: required-data\question.model.js
+[06:43:04]   📄 Loaded reference: required-data\utility.js
+[06:43:04]   📄 Loaded sample: sample-test-papers\UNIMO---class-1---2014-2015---G-1---actual---001.json
+[06:43:04]   📄 Loaded sample: sample-test-papers\UNIMO---class-1---2015-2016---G-1---actual---001.json
+[06:43:04]   📄 Loaded sample: sample-test-papers\UNIMO---class-1---2016-2017---G-1---actual---001.json
+[06:43:04] ✅ Extra prompt loaded: .\300-IPM\prompt\extra-prompt.txt
+[06:43:04] 📂 Found 162 PDF(s) in 300-IPM\docs
+[06:43:04]   ⏭️  Already processed (skipping): IPM---class-2---2012-2012---G-2---actual---001.pdf
+[06:43:04] 
+[06:43:04] [1/161] 🔄 PROCESSING: IPM---class-2---2013-2013---G-2---actual---001.pdf
+[06:43:04]   [1/161] PDF loaded (3044.8 KB base64)
+[06:43:04]     [1/161] API attempt 1/5...
+[06:43:04]     [1/161] Estimated payload: 3638 KB
+[06:49:35]     [1/161] request_id: N/A
+[06:49:35]     [1/161] status: undefined
+[06:49:35]     [1/161] error body: {"type":"error","error":{"details":null,"type":"api_error","message":"Internal server error"},"request_id":"req_011Cb9acQqoLbTRRKTtrZv2h"}
+[06:49:35]     [1/161] ⚠️  Attempt 1 failed: {"type":"error","error":{"details":null,"type":"api_error","message":"Internal server error"},"request_id":"req_011Cb9acQqoLbTRRKTtrZv2h"}
+[06:49:39]     [1/161] API attempt 2/5...
+[06:49:39]     [1/161] Estimated payload: 3638 KB
+[06:56:00]     [1/161] request_id: N/A
+[06:56:00]     [1/161] status: undefined
+[06:56:00]     [1/161] error body: {"type":"error","error":{"details":null,"type":"api_error","message":"Internal server error"},"request_id":"req_011Cb9b7XTy2x2bt9oJNZyz3"}
+[06:56:00]     [1/161] ⚠️  Attempt 2 failed: {"type":"error","error":{"details":null,"type":"api_error","message":"Internal server error"},"request_id":"req_011Cb9b7XTy2x2bt9oJNZyz3"}
+[06:56:08]     [1/161] API attempt 3/5...
+[06:56:08]     [1/161] Estimated payload: 3638 KB

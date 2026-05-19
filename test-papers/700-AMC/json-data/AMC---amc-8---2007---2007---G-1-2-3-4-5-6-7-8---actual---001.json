@@ -1,0 +1,1842 @@
+{
+  "paperTitle": "AMC-8 2007",
+  "contestCode": "amc-8",
+  "paperYear": 2007,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "questionNo": 0,
+      "moduleId": 4,
+      "sourceDetail": "AMC---AMC-8---2007---2007---G-1-2-3-4-5-6-7-8---ACTUAL---001",
+      "exerciseDesc": "Theresa's parents have agreed to buy her tickets to see her favorite band if she spends an average of hours per week hel",
+      "rangeDesc": "",
+      "explanation": "STATIC",
+      "answerExplanation": "<div class='solution-block'><p class='solution-number'><span class=\"mw-headline\" id=\"Solution_1\">Solution 1</span></p><p><span class='audio-enabled'>Let <img alt=\"$x$\" class=\"latex\" height=\"10\" src=\"/assets/700-AMC/2007/26eeb5258ca5099acf8fe96b2a1049c48c89a5e6.png\" style=\"vertical-align: -1px\" width=\"12\"/> be the number of hours she must work for the final week. We are looking for the average, so  <img alt=\"\\[\\frac{8 + 11 + 7 + 12 + 10 + x}{6} = 10\\]\" class=\"latexcenter\" height=\"37\" src=\"/assets/700-AMC/2007/457a1f6e032fdaed73d94270ea967818ce3e6fd8.png\" width=\"238\"/>  Solving gives:\n<img alt=\"\\[\\frac{48 + x}{6} = 10\\]\" class=\"latexcenter\" height=\"37\" src=\"/assets/700-AMC/2007/30a8628b16500da9cd381bfecc513d948b887d56.png\" width=\"94\"/>\n</span></p><p><img alt=\"\\[48 + x = 60\\]\" class=\"latexcenter\" height=\"14\" src=\"/assets/700-AMC/2007/4f4e15153e7444b765a0c52ef4902ac9003264e6.png\" width=\"92\"/>\n</p><p><img alt=\"\\[x = 12\\]\" class=\"latexcenter\" height=\"12\" src=\"/assets/700-AMC/2007/894d41d4b2af608a93a1b87a8b10fc2097d414ea.png\" width=\"51\"/>\n</p><p><span class='audio-enabled'>So, the answer is <img alt=\"$\\boxed{\\textbf{(D)}\\ 12}$\" class=\"latex\" height=\"28\" src=\"/assets/700-AMC/2007/b626211e53d323b1e98d8a77c5b4254e8fad95bf.png\" style=\"vertical-align: -10px\" width=\"65\"/>\n</span></p></div><div class='solution-block'><p class='solution-number'><span class=\"mw-headline\" id=\"Solution_2\">Solution 2</span></p><p><span class='audio-enabled'>Use average deviation:\n</span></p><p><span class='audio-enabled'>The average is 10 hour per day. If work 8 hours then it is 2 hours short; if work 11 hours then there is 1 hour surplus, the last day need to cancel out the collective deviation from the previous 5 days.\n</span></p><p><span class='audio-enabled'>So we got \n</span></p><p><img alt=\"\\[-2+1-3+2+0=-2\\]\" class=\"latexcenter\" height=\"14\" src=\"/assets/700-AMC/2007/93896faef8892a883d0e4a0aeadc1c0896356be6.png\" width=\"193\"/>\n</p><p><span class='audio-enabled'>The last day need to have +2 deviation to cancel out the<img alt=\"$\\boxed{\\textbf{(D)}\\ 12}$\" class=\"latex\" height=\"28\" src=\"/assets/700-AMC/2007/b626211e53d323b1e98d8a77c5b4254e8fad95bf.png\" style=\"vertical-align: -10px\" width=\"65\"/>.\n</span></p></div>",
+      "highestNumberHandled": 0,
+      "focusFirstInput": true,
+      "variation": 1,
+      "twistiness": 0,
+      "questionType": "FILL_IN_THE_BLANKS",
+      "skillCategoryCode": "BAR-AVERAGE-SHIFT",
+      "isQuestionCopyrighted": true,
+      "questionStatus": "PENDING_REVIEW",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Theresa's parents have agreed to buy her tickets to see her favorite band if she spends an average of <img alt=\"$10$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/fc606f7f1e530731ab4f1cc364c01dc64a4455ee.png\" style=\"vertical-align: -1px\" width=\"20\"/> hours per week helping around the house for <img alt=\"$6$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/601a7806cbfad68196c43a4665871f8c3186802e.png\" style=\"vertical-align: -1px\" width=\"11\"/> weeks. For the first <img alt=\"$5$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/79069377f91364c2f87a64e5f9f562a091c8a6c1.png\" style=\"vertical-align: -1px\" width=\"11\"/> weeks she helps around the house for <img alt=\"$8$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/8455f3b5cb3b4880b8c9d782a5c1f0334db819eb.png\" style=\"vertical-align: -1px\" width=\"11\"/>, <img alt=\"$11$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/c6878713578626763c38433b3f4c8c2205ad0c15.png\" style=\"vertical-align: -1px\" width=\"20\"/>, <img alt=\"$7$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/e0a0db32027a732ac57d37ef2ae9bb150f65b108.png\" style=\"vertical-align: -1px\" width=\"11\"/>, <img alt=\"$12$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/edf074831eb5bc9e61d6d6e09f525a86e3068f6a.png\" style=\"vertical-align: -1px\" width=\"20\"/> and <img alt=\"$10$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/fc606f7f1e530731ab4f1cc364c01dc64a4455ee.png\" style=\"vertical-align: -1px\" width=\"20\"/> hours. How many hours must she work for the final week to earn the tickets?\n</span></p><p><img alt=\"$\\mathrm{(A)}\\ 9 \\qquad\\mathrm{(B)}\\ 10 \\qquad\\mathrm{(C)}\\ 11 \\qquad\\mathrm{(D)}\\ 12 \\qquad\\mathrm{(E)}\\ 13$\" class=\"latex\" height=\"18\" src=\"/assets/700-AMC/2007/931f2c597d836c72cd5ed786b026088f1d456c68.png\" style=\"vertical-align: -4px\" width=\"378\"/>\n</p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "content": "",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "ais7"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "12"
+                  ]
+                ]
+              ],
+              "caseSensitive": false,
+              "ignoreSpaces": false,
+              "ignoreHyphens": false,
+              "ignoreCommas": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "questionNo": 1,
+      "moduleId": 4,
+      "sourceDetail": "AMC---AMC-8---2007---2007---G-1-2-3-4-5-6-7-8---ACTUAL---001",
+      "exerciseDesc": "students were surveyed about their pasta preferences. The choices were lasagna, manicotti, ravioli and spaghetti. The re",
+      "rangeDesc": "",
+      "explanation": "STATIC",
+      "answerExplanation": "<div class='solution-block'><p class='solution-number'><span class=\"mw-headline\" id=\"Solution\">Solution</span></p><p><span class='audio-enabled'>The answer is <img alt=\"$\\dfrac{\\text{number of students who preferred spaghetti}}{\\text{number of students who preferred manicotti}}$\" class=\"latex\" height=\"40\" src=\"/assets/700-AMC/2007/5c7821d4fc687c3d158d2187c1fe6e4c90c5301a.png\" style=\"vertical-align: -15px\" width=\"323\"/>\n</span></p><p><span class='audio-enabled'>So,\n</span></p><p><img alt=\"$\\frac{250}{100}$\" class=\"latex\" height=\"38\" src=\"/assets/700-AMC/2007/9ae7294b96bbede86d505c3eaec098b73245f982.png\" style=\"vertical-align: -13px\" width=\"29\"/>\n</p><p><span class='audio-enabled'>Simplify,\n</span></p><p><img alt=\"$\\frac{5}{2}$\" class=\"latex\" height=\"37\" src=\"/assets/700-AMC/2007/3adf28c1ab96fc4eddaa890ec574e4cea2caea36.png\" style=\"vertical-align: -12px\" width=\"11\"/>\n</p><p><span class='audio-enabled'>The answer is <img alt=\"$\\boxed{\\textbf{(E)}\\ \\dfrac{5}{2}}$\" class=\"latex\" height=\"48\" src=\"/assets/700-AMC/2007/17f1f2fba9040713aa05413ec929d70f1e9b1b03.png\" style=\"vertical-align: -18px\" width=\"57\"/>\n</span></p></div>",
+      "highestNumberHandled": 0,
+      "focusFirstInput": true,
+      "variation": 1,
+      "twistiness": 0,
+      "questionType": "FILL_IN_THE_BLANKS",
+      "skillCategoryCode": "DATA-BAR-GRAPH",
+      "isQuestionCopyrighted": true,
+      "questionStatus": "PENDING_REVIEW",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'><img alt=\"$650$\" class=\"latex\" height=\"12\" src=\"/assets/700-AMC/2007/12060badf8be82c1d7ae05f240e571d68f73ddfa.png\" width=\"26\"/> students were surveyed about their pasta preferences. The choices were lasagna, manicotti, ravioli and spaghetti. The results of the survey are displayed in the bar graph. What is the ratio of the number of students who preferred spaghetti to the number of students who preferred manicotti?\n</span></p><p><img alt='[asy] size(200); defaultpen(linewidth(0.7)); defaultpen(fontsize(8)); draw(origin--(0,250)); int i; for(i=0; i&lt;6; i=i+1) { draw((0,50*i)--(5,50*i)); } filldraw((25,0)--(75,0)--(75,150)--(25,150)--cycle, gray, black); filldraw((75,0)--(125,0)--(125,100)--(75,100)--cycle, gray, black); filldraw((125,0)--(175,0)--(175,150)--(125,150)--cycle, gray, black); filldraw((225,0)--(175,0)--(175,250)--(225,250)--cycle, gray, black); label(\"$50$\", (0,50), W); label(\"$100$\", (0,100), W); label(\"$150$\", (0,150), W); label(\"$200$\", (0,200), W); label(\"$250$\", (0,250), W); label(rotate(90)*\"Lasagna\", (50,0), S); label(rotate(90)*\"Manicotti\", (100,0), S); label(rotate(90)*\"Ravioli\", (150,0), S); label(rotate(90)*\"Spaghetti\", (200,0), S); label(rotate(90)*\"$\\mbox{Number of People}$\", (-40,140), W); [/asy]' class=\"latexcenter\" height=\"335\" src=\"/assets/700-AMC/2007/fec3399a97d908194ebbb1e95eff24484c816a96.png\" width=\"298\"/>\n</p><p><img alt=\"$\\mathrm{(A)} \\frac{2}{5} \\qquad \\mathrm{(B)} \\frac{1}{2} \\qquad \\mathrm{(C)} \\frac{5}{4} \\qquad \\mathrm{(D)} \\frac{5}{3} \\qquad \\mathrm{(E)} \\frac{5}{2}$\" class=\"latex\" height=\"38\" src=\"/assets/700-AMC/2007/4c440c92e71dbd0553200c041ea4c47df153b995.png\" style=\"vertical-align: -13px\" width=\"333\"/>\n</p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "content": "",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "vja1"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "B"
+                  ]
+                ]
+              ],
+              "caseSensitive": false,
+              "ignoreSpaces": false,
+              "ignoreHyphens": false,
+              "ignoreCommas": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "questionNo": 2,
+      "moduleId": 4,
+      "sourceDetail": "AMC---AMC-8---2007---2007---G-1-2-3-4-5-6-7-8---ACTUAL---001",
+      "exerciseDesc": "What is the sum of the two smallest prime factors of ?",
+      "rangeDesc": "",
+      "explanation": "STATIC",
+      "answerExplanation": "<div class='solution-block'><p class='solution-number'><span class=\"mw-headline\" id=\"Solution\">Solution</span></p><p><span class='audio-enabled'>The prime factorization of <img alt=\"$250$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/448b3c8f2596d1b93b4b3ef199f8b3241ced9da2.png\" style=\"vertical-align: -1px\" width=\"29\"/> is <img alt=\"$2 \\cdot 5^3$\" class=\"latex\" height=\"17\" src=\"/assets/700-AMC/2007/aee5307da72615078046744e359202059012669b.png\" style=\"vertical-align: -1px\" width=\"41\"/>. The smallest two are <img alt=\"$2$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/41c544263a265ff15498ee45f7392c5f86c6d151.png\" style=\"vertical-align: -1px\" width=\"11\"/> and <img alt=\"$5$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/79069377f91364c2f87a64e5f9f562a091c8a6c1.png\" style=\"vertical-align: -1px\" width=\"11\"/>. <img alt=\"$2+5 = \\boxed{\\text{(C) }7}$\" class=\"latex\" height=\"28\" src=\"/assets/700-AMC/2007/db505e415a7519ea55f32930f567763da1f1e71d.png\" style=\"vertical-align: -10px\" width=\"116\"/>.\n</span></p></div>",
+      "highestNumberHandled": 0,
+      "focusFirstInput": true,
+      "variation": 1,
+      "twistiness": 0,
+      "questionType": "FILL_IN_THE_BLANKS",
+      "skillCategoryCode": "DIVMOD-PRIME-FACTOR",
+      "isQuestionCopyrighted": true,
+      "questionStatus": "PENDING_REVIEW",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>What is the sum of the two smallest prime factors of <img alt=\"$250$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/448b3c8f2596d1b93b4b3ef199f8b3241ced9da2.png\" style=\"vertical-align: -1px\" width=\"29\"/>?\n</span></p><p><img alt=\"$\\mathrm{(A)}\\ 2 \\qquad\\mathrm{(B)}\\ 5 \\qquad\\mathrm{(C)}\\ 7 \\qquad\\mathrm{(D)}\\ 10 \\qquad\\mathrm{(E)}\\ 12$\" class=\"latex\" height=\"18\" src=\"/assets/700-AMC/2007/e4e118d14f4851c455a89829caa34a5e3552cd2f.png\" style=\"vertical-align: -4px\" width=\"360\"/>\n</p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "content": "",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "zmnc"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "7"
+                  ]
+                ]
+              ],
+              "caseSensitive": false,
+              "ignoreSpaces": false,
+              "ignoreHyphens": false,
+              "ignoreCommas": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "questionNo": 3,
+      "moduleId": 4,
+      "sourceDetail": "AMC---AMC-8---2007---2007---G-1-2-3-4-5-6-7-8---ACTUAL---001",
+      "exerciseDesc": "A haunted house has six windows. In how many ways can Georgie the Ghost enter the house by one window and leave by a dif",
+      "rangeDesc": "",
+      "explanation": "STATIC",
+      "answerExplanation": "<div class='solution-block'><p class='solution-number'><span class=\"mw-headline\" id=\"Solution\">Solution</span></p><p><span class='audio-enabled'>Georgie can enter the haunted house through any of the six windows. Then, he can leave through any of the remaining five windows.\n</span></p><p><span class='audio-enabled'>So, Georgie has a total of <img alt=\"$6 \\cdot 5$\" class=\"latex\" height=\"12\" src=\"/assets/700-AMC/2007/573c9cf1b2d21773562e1043010bb61093ce8463.png\" width=\"30\"/> ways he can enter the house by one window and leave\nby a different window.\n</span></p><p><span class='audio-enabled'>Therefore, we have <img alt=\"$\\boxed{\\textbf{(D)}\\ 30}$\" class=\"latex\" height=\"28\" src=\"/assets/700-AMC/2007/7fc38e9b6f2d6c4263bd48804a9221fac4d57df9.png\" style=\"vertical-align: -10px\" width=\"65\"/> ways.\n</span></p></div>",
+      "highestNumberHandled": 0,
+      "focusFirstInput": true,
+      "variation": 1,
+      "twistiness": 0,
+      "questionType": "FILL_IN_THE_BLANKS",
+      "skillCategoryCode": "PERM-MULT-PRINCIPLE",
+      "isQuestionCopyrighted": true,
+      "questionStatus": "PENDING_REVIEW",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A haunted house has six windows. In how many ways can\nGeorgie the Ghost enter the house by one window and leave\nby a different window?\n</span></p><p><img alt=\"$\\mathrm{(A)}\\ 12 \\qquad\\mathrm{(B)}\\ 15 \\qquad\\mathrm{(C)}\\ 18 \\qquad\\mathrm{(D)}\\ 30 \\qquad\\mathrm{(E)}\\ 36$\" class=\"latex\" height=\"18\" src=\"/assets/700-AMC/2007/3ad0f3be6f4a6a9ce92fd5206a130c21c7af5aff.png\" style=\"vertical-align: -4px\" width=\"387\"/>\n</p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "content": "",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "4k0h"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "30"
+                  ]
+                ]
+              ],
+              "caseSensitive": false,
+              "ignoreSpaces": false,
+              "ignoreHyphens": false,
+              "ignoreCommas": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "questionNo": 4,
+      "moduleId": 4,
+      "sourceDetail": "AMC---AMC-8---2007---2007---G-1-2-3-4-5-6-7-8---ACTUAL---001",
+      "exerciseDesc": "Chandler wants to buy a dollar mountain bike. For his birthday, his grandparents send him dollars, his aunt sends him do",
+      "rangeDesc": "",
+      "explanation": "STATIC",
+      "answerExplanation": "<div class='solution-block'><p class='solution-number'><span class=\"mw-headline\" id=\"Solution\">Solution</span></p><p><span class='audio-enabled'>Let <img alt=\"$x$\" class=\"latex\" height=\"10\" src=\"/assets/700-AMC/2007/26eeb5258ca5099acf8fe96b2a1049c48c89a5e6.png\" style=\"vertical-align: -1px\" width=\"12\"/> be the number of weeks.\n</span></p><p><span class='audio-enabled'>Thus, we have the equation <img alt=\"$50 + 35 + 15 + 16x = 500$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/d8434fd1ea3ac97281cfa9846d10df885b75e46a.png\" style=\"vertical-align: -1px\" width=\"200\"/>.\n</span></p><p><span class='audio-enabled'>Simplify,\n</span></p><p><img alt=\"$100 + 16x = 500$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/6234c8b87edd9e0ebd6ee855377bed913042123e.png\" style=\"vertical-align: -1px\" width=\"129\"/>\n</p><p><img alt=\"$16x = 400$\" class=\"latex\" height=\"13\" src=\"/assets/700-AMC/2007/d7f7c1c26042f1dd263e2f73e006266508e8d2ea.png\" style=\"vertical-align: 0px\" width=\"79\"/>\n</p><p><img alt=\"$x = 25$\" class=\"latex\" height=\"12\" src=\"/assets/700-AMC/2007/327ab7cf6343ea0f45cbc5faaf029336b531f0b4.png\" width=\"52\"/>\n</p><p><span class='audio-enabled'>The answer is <img alt=\"$\\boxed{\\textbf{(B)}\\ 25}$\" class=\"latex\" height=\"28\" src=\"/assets/700-AMC/2007/16ee3ac3feaf0a603a95b83293fadb2847fb639a.png\" style=\"vertical-align: -10px\" width=\"64\"/>\n</span></p></div>",
+      "highestNumberHandled": 0,
+      "focusFirstInput": true,
+      "variation": 1,
+      "twistiness": 0,
+      "questionType": "FILL_IN_THE_BLANKS",
+      "skillCategoryCode": "SPEED-FIND-TIME",
+      "isQuestionCopyrighted": true,
+      "questionStatus": "PENDING_REVIEW",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Chandler wants to buy a <img alt=\"$500$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/a39b14023c98c943554d150561aacc188c4ce26d.png\" style=\"vertical-align: -1px\" width=\"29\"/> dollar mountain bike. For his birthday, his grandparents\nsend him <img alt=\"$50$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/906734e2f1010e9a171ffee8050cbc0649cea37c.png\" style=\"vertical-align: -1px\" width=\"20\"/> dollars, his aunt sends him <img alt=\"$35$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/8c7f6c79f2148f0cec592c9517b40ee1b82ef22e.png\" style=\"vertical-align: -1px\" width=\"20\"/> dollars and his cousin gives him <img alt=\"$15$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/f1965fae079a9ba2c0726c307070c2355dfcb213.png\" style=\"vertical-align: -1px\" width=\"20\"/> dollars. He earns\n<img alt=\"$16$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/9a5b4928c8fe50ce3c2428da3bee3505e891b788.png\" style=\"vertical-align: -1px\" width=\"20\"/> dollars per week for his paper route. He will use all of his birthday money and all\nof the money he earns from his paper route. In how many weeks will he be able\nto buy the mountain bike?\n</span></p><p><img alt=\"$\\mathrm{(A)}\\ 24 \\qquad\\mathrm{(B)}\\ 25 \\qquad\\mathrm{(C)}\\ 26 \\qquad\\mathrm{(D)}\\ 27 \\qquad\\mathrm{(E)}\\ 28$\" class=\"latex\" height=\"18\" src=\"/assets/700-AMC/2007/e351350776d601d92429ea0b4d5f1be5961e547d.png\" style=\"vertical-align: -4px\" width=\"387\"/>\n</p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "content": "",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "ai4z"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "B"
+                  ]
+                ]
+              ],
+              "caseSensitive": false,
+              "ignoreSpaces": false,
+              "ignoreHyphens": false,
+              "ignoreCommas": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "questionNo": 5,
+      "moduleId": 4,
+      "sourceDetail": "AMC---AMC-8---2007---2007---G-1-2-3-4-5-6-7-8---ACTUAL---001",
+      "exerciseDesc": "The average cost of a long-distance call in the USA in was cents per minute, and the average cost of a long-distance cal",
+      "rangeDesc": "",
+      "explanation": "STATIC",
+      "answerExplanation": "<div class='solution-block'><p class='solution-number'><span class=\"mw-headline\" id=\"Solution\">Solution</span></p><p><span class='audio-enabled'>The percent decrease is (the amount of decrease)/(original amount)\n</span></p><p><span class='audio-enabled'>the amount of decrease is <img alt=\"$41 - 7 = 34$\" class=\"latex\" height=\"13\" src=\"/assets/700-AMC/2007/578f615af243bab2c217636d246e858726bfad39.png\" style=\"vertical-align: 0px\" width=\"91\"/>\n</span></p><p><span class='audio-enabled'>so the percent decrease is <img alt=\"$\\frac{34}{41}$\" class=\"latex\" height=\"38\" src=\"/assets/700-AMC/2007/72ab788aecd5ae5028a4754b250955bb2f6b213f.png\" style=\"vertical-align: -13px\" width=\"20\"/> which is about <img alt=\"$\\boxed{\\textbf{(E)}\\ 80\\%}$\" class=\"latex\" height=\"29\" src=\"/assets/700-AMC/2007/2d04c53caaac0aabbc18d8bd46192bb0fd7f73c1.png\" style=\"vertical-align: -10px\" width=\"78\"/>\n</span></p></div>",
+      "highestNumberHandled": 0,
+      "focusFirstInput": true,
+      "variation": 1,
+      "twistiness": 0,
+      "questionType": "FILL_IN_THE_BLANKS",
+      "skillCategoryCode": "PERCENT-INCREASE-CALCULATE",
+      "isQuestionCopyrighted": true,
+      "questionStatus": "PENDING_REVIEW",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The average cost of a long-distance call in the USA in <img alt=\"$1985$\" class=\"latex\" height=\"13\" src=\"/assets/700-AMC/2007/0e84b93cdfb6fff7a9d090e34212e05e8bfe42b2.png\" style=\"vertical-align: 0px\" width=\"35\"/> was\n<img alt=\"$41$\" class=\"latex\" height=\"12\" src=\"/assets/700-AMC/2007/3ba6cdde56f366d628a7a35826f98523dbe58bd3.png\" style=\"vertical-align: 0px\" width=\"17\"/> cents per minute, and the average cost of a long-distance\ncall in the USA in <img alt=\"$2005$\" class=\"latex\" height=\"12\" src=\"/assets/700-AMC/2007/9f5b442c275b4324f100c365b774e872b6b21f1e.png\" width=\"35\"/> was <img alt=\"$7$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/e0a0db32027a732ac57d37ef2ae9bb150f65b108.png\" style=\"vertical-align: -1px\" width=\"11\"/> cents per minute. Find the\napproximate percent decrease in the cost per minute of a long-\ndistance call.\n</span></p><p><img alt=\"$\\mathrm{(A)}\\ 7 \\qquad\\mathrm{(B)}\\ 17 \\qquad\\mathrm{(C)}\\ 34 \\qquad\\mathrm{(D)}\\ 41 \\qquad\\mathrm{(E)}\\ 80$\" class=\"latex\" height=\"18\" src=\"/assets/700-AMC/2007/d5654575d650a2ac2e818b844b473523d9bdcaa7.png\" style=\"vertical-align: -4px\" width=\"378\"/>\n</p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "content": "",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "qkfn"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "E"
+                  ]
+                ]
+              ],
+              "caseSensitive": false,
+              "ignoreSpaces": false,
+              "ignoreHyphens": false,
+              "ignoreCommas": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "questionNo": 6,
+      "moduleId": 4,
+      "sourceDetail": "AMC---AMC-8---2007---2007---G-1-2-3-4-5-6-7-8---ACTUAL---001",
+      "exerciseDesc": "The average age of people in a room is years. An -year-old person leaves the room. What is the average age of the four r",
+      "rangeDesc": "",
+      "explanation": "STATIC",
+      "answerExplanation": "<div class='solution-block'><p class='solution-number'><span class=\"mw-headline\" id=\"Solution_1\">Solution 1</span></p><p><span class='audio-enabled'>Let <img alt=\"$x$\" class=\"latex\" height=\"10\" src=\"/assets/700-AMC/2007/26eeb5258ca5099acf8fe96b2a1049c48c89a5e6.png\" style=\"vertical-align: -1px\" width=\"12\"/> be the average of the remaining <img alt=\"$4$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/c7cab1a05e1e0c1d51a6a219d96577a16b7abf9d.png\" style=\"vertical-align: -1px\" width=\"11\"/> people.\n</span></p><p><span class='audio-enabled'>The equation we get is <img alt=\"$\\frac{4x + 18}{5} = 30$\" class=\"latex\" height=\"37\" src=\"/assets/700-AMC/2007/1e6ac9bbc4957a04342304373d8fc8e72b4a1750.png\" style=\"vertical-align: -12px\" width=\"105\"/>\n</span></p><p><span class='audio-enabled'>Simplify,\n</span></p><p><img alt=\"$4x + 18 = 150$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/c6c2b327f359dc443de706edb7faa1fc70212378.png\" style=\"vertical-align: -1px\" width=\"110\"/>\n</p><p><img alt=\"$4x = 132$\" class=\"latex\" height=\"13\" src=\"/assets/700-AMC/2007/cdf116f317a0e432ecdbeb86e60bb2882c5d3edd.png\" style=\"vertical-align: 0px\" width=\"70\"/>\n</p><p><img alt=\"$x = 33$\" class=\"latex\" height=\"12\" src=\"/assets/700-AMC/2007/d4ba8e0efc99ef0ab28ead10b1100d6532dabe4f.png\" width=\"52\"/>\n</p><p><span class='audio-enabled'>Therefore, the answer is <img alt=\"$\\boxed{\\textbf{(D)}\\ 33}$\" class=\"latex\" height=\"28\" src=\"/assets/700-AMC/2007/b3513d5e304d4629f78d0e67851069d312ecdd41.png\" style=\"vertical-align: -10px\" width=\"65\"/>\n</span></p></div><div class='solution-block'><p class='solution-number'><span class=\"mw-headline\" id=\"Solution_2\">Solution 2</span></p><p><span class='audio-enabled'>Since an <img alt=\"$18$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/5e7a1b6098a8c98b8e4adae526aeef4b91712620.png\" style=\"vertical-align: -1px\" width=\"20\"/> year old left from a group of people averaging <img alt=\"$30$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/651ba418a810d971dbc8a326d49a71fe1541fae0.png\" style=\"vertical-align: -1px\" width=\"20\"/>, The remaining people must total <img alt=\"$30 - 18 = 12$\" class=\"latex\" height=\"13\" src=\"/assets/700-AMC/2007/bc87ef9c13ef03a47ae1b7e44f78bb2392b276b6.png\" style=\"vertical-align: 0px\" width=\"100\"/> years older than <img alt=\"$30$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/651ba418a810d971dbc8a326d49a71fe1541fae0.png\" style=\"vertical-align: -1px\" width=\"20\"/>. Therefore, the average is <img alt=\"$\\dfrac{12}{4} = 3$\" class=\"latex\" height=\"38\" src=\"/assets/700-AMC/2007/ab678b0f2c15589644df6e0f00f9b5a26bcaa63e.png\" style=\"vertical-align: -13px\" width=\"57\"/> years over <img alt=\"$30$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/651ba418a810d971dbc8a326d49a71fe1541fae0.png\" style=\"vertical-align: -1px\" width=\"20\"/>. Giving us <img alt=\"$\\boxed{\\textbf{(D)}\\ 33}$\" class=\"latex\" height=\"28\" src=\"/assets/700-AMC/2007/b3513d5e304d4629f78d0e67851069d312ecdd41.png\" style=\"vertical-align: -10px\" width=\"65\"/>\n</span></p></div><div class='solution-block'><p class='solution-number'><span class=\"mw-headline\" id=\"Solution_3\">Solution 3</span></p><p><span class='audio-enabled'>The total ages would be <img alt=\"$30*5=150$\" class=\"latex\" height=\"13\" src=\"/assets/700-AMC/2007/171d4dada6bdd0c93697b1e1824e8b625825b1cc.png\" style=\"vertical-align: 0px\" width=\"95\"/>. Then, if one <img alt=\"$18$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/5e7a1b6098a8c98b8e4adae526aeef4b91712620.png\" style=\"vertical-align: -1px\" width=\"20\"/> year old leaves, we subtract <img alt=\"$18$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/5e7a1b6098a8c98b8e4adae526aeef4b91712620.png\" style=\"vertical-align: -1px\" width=\"20\"/> from <img alt=\"$150$\" class=\"latex\" height=\"13\" src=\"/assets/700-AMC/2007/f5e10e5f3aa7c766cb27c3ad319fa526f71588cd.png\" style=\"vertical-align: 0px\" width=\"26\"/> and get <img alt=\"$132$\" class=\"latex\" height=\"13\" src=\"/assets/700-AMC/2007/17531b756bc19a5c07c7f1ab8ce1cddf4bb4097c.png\" style=\"vertical-align: 0px\" width=\"26\"/>. Then, we divide <img alt=\"$132$\" class=\"latex\" height=\"13\" src=\"/assets/700-AMC/2007/17531b756bc19a5c07c7f1ab8ce1cddf4bb4097c.png\" style=\"vertical-align: 0px\" width=\"26\"/> by <img alt=\"$4$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/c7cab1a05e1e0c1d51a6a219d96577a16b7abf9d.png\" style=\"vertical-align: -1px\" width=\"11\"/> to get the new average, <img alt=\"$\\boxed{\\textbf{(D)}\\ 33}$\" class=\"latex\" height=\"28\" src=\"/assets/700-AMC/2007/b3513d5e304d4629f78d0e67851069d312ecdd41.png\" style=\"vertical-align: -10px\" width=\"65\"/>\n</span></p></div>",
+      "highestNumberHandled": 0,
+      "focusFirstInput": true,
+      "variation": 1,
+      "twistiness": 0,
+      "questionType": "FILL_IN_THE_BLANKS",
+      "skillCategoryCode": "BAR-AVERAGE-SHIFT",
+      "isQuestionCopyrighted": true,
+      "questionStatus": "PENDING_REVIEW",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The average age of <img alt=\"$5$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/79069377f91364c2f87a64e5f9f562a091c8a6c1.png\" style=\"vertical-align: -1px\" width=\"11\"/> people in a room is <img alt=\"$30$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/651ba418a810d971dbc8a326d49a71fe1541fae0.png\" style=\"vertical-align: -1px\" width=\"20\"/> years. An <img alt=\"$18$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/5e7a1b6098a8c98b8e4adae526aeef4b91712620.png\" style=\"vertical-align: -1px\" width=\"20\"/>-year-old person leaves\nthe room. What is the average age of the four remaining people?\n</span></p><p><img alt=\"$\\mathrm{(A)}\\ 25 \\qquad\\mathrm{(B)}\\ 26 \\qquad\\mathrm{(C)}\\ 29 \\qquad\\mathrm{(D)}\\ 33 \\qquad\\mathrm{(E)}\\ 36$\" class=\"latex\" height=\"20\" src=\"/assets/700-AMC/2007/ac39dc37e56393ddcfe00100dcb0cc92a441b307.png\" style=\"vertical-align: -5px\" width=\"390\"/>\n</p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "content": "",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "rf8c"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "33"
+                  ]
+                ]
+              ],
+              "caseSensitive": false,
+              "ignoreSpaces": false,
+              "ignoreHyphens": false,
+              "ignoreCommas": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "questionNo": 7,
+      "moduleId": 4,
+      "sourceDetail": "AMC---AMC-8---2007---2007---G-1-2-3-4-5-6-7-8---ACTUAL---001",
+      "exerciseDesc": "In trapezoid , is perpendicular to , , and . In addition, is on , and is parallel to . Find the area of .",
+      "rangeDesc": "",
+      "explanation": "STATIC",
+      "answerExplanation": "<div class='solution-block'><p class='solution-number'><span id=\"Solution_1_.28Area_Formula_for_Triangles.29\"></span><span class=\"mw-headline\" id=\"Solution_1_(Area_Formula_for_Triangles)\">Solution 1 (Area Formula for Triangles)</span></p><p><span class='audio-enabled'>Clearly, <img alt=\"$ABED$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/a68eca3ba7f3e3a5f5b07a373f664d66e17f9d91.png\" style=\"vertical-align: -1px\" width=\"60\"/> is a square with side<img alt=\"$3.$\" class=\"latex\" height=\"12\" src=\"/assets/700-AMC/2007/93032f1ab8b685d84a767a2fde0d9006a464b5e4.png\" width=\"12\"/> By segment subtraction, we have <img alt=\"$EC = DC - DE = 6 - 3 = 3.$\" class=\"latex\" height=\"16\" src=\"/assets/700-AMC/2007/779168c4a23c2187da8d018f8ab9a2bd8893163a.png\" style=\"vertical-align: -2px\" width=\"240\"/>\n</span></p><p><span class='audio-enabled'>The area of <img alt=\"$\\triangle BEC$\" class=\"latex\" height=\"13\" src=\"/assets/700-AMC/2007/97dd577dd14751b09771a1c83d880f5142b86181.png\" width=\"59\"/> is <img alt=\"\\[\\frac12\\cdot EC\\cdot BE = \\frac12\\cdot3\\cdot3 = \\boxed{\\textbf{(B)}\\ 4.5}.\\]\" class=\"latexcenter\" height=\"37\" src=\"/assets/700-AMC/2007/15e2685d98ebf59ef4397dfc6c5ea113770772fa.png\" width=\"273\"/></span></p></div><div class='solution-block'><p class='solution-number'><span id=\"Solution_2_.28Area_Subtraction.29\"></span><span class=\"mw-headline\" id=\"Solution_2_(Area_Subtraction)\">Solution 2 (Area Subtraction)</span></p><p><span class='audio-enabled'>Clearly, <img alt=\"$ABED$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/a68eca3ba7f3e3a5f5b07a373f664d66e17f9d91.png\" style=\"vertical-align: -1px\" width=\"60\"/> is a square with side<img alt=\"$3.$\" class=\"latex\" height=\"12\" src=\"/assets/700-AMC/2007/93032f1ab8b685d84a767a2fde0d9006a464b5e4.png\" width=\"12\"/>\n</span></p><p><span class='audio-enabled'>Let the brackets denote areas. We apply area subtraction to find the area of <img alt=\"$\\triangle BEC:$\" class=\"latex\" height=\"13\" src=\"/assets/700-AMC/2007/270456ee97e6101ec644796c05138b68263c3ecf.png\" width=\"68\"/>\n<img alt=\"\\begin{align*} [BEC]&amp;=[ABCD]-[ABED] \\\\ &amp;=\\frac{AB+CD}{2}\\cdot AD - AB^2 \\\\ &amp;=\\frac{3+6}{2}\\cdot 3 - 3^2 \\\\ &amp;=\\boxed{\\textbf{(B)}\\ 4.5}. \\end{align*}\" class=\"latexcenter\" height=\"141\" src=\"/assets/700-AMC/2007/98c91fef6cf3f20a4dd54765f0ea2b5c168f135d.png\" width=\"259\"/></span></p></div><div class='solution-block'><p class='solution-number'><span id=\"Solution_3_.28Cheese.2C_Don.27t_use_in_competition_unless_stuck.29\"></span><span class=\"mw-headline\" id=\"Solution_3_(Cheese,_Don't_use_in_competition_unless_stuck)\">Solution 3 (Cheese, Don't use in competition unless stuck)</span></p><p><span class='audio-enabled'><img alt=\"$4.5$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/0fbe18900c777778ad24c84cb3d99df7032b4fd3.png\" style=\"vertical-align: -1px\" width=\"25\"/> is the only one that isn't an integer, and is the odd one out. \n<img alt=\"\\begin{align*} &amp;\\boxed{\\textbf{(B)}\\ 4.5}. \\end{align*}\" class=\"latexcenter\" height=\"28\" src=\"/assets/700-AMC/2007/7025bf98b7087801d33543c2d810ddf6230695cf.png\" width=\"72\"/>\n</span></p></div>",
+      "highestNumberHandled": 0,
+      "focusFirstInput": true,
+      "variation": 1,
+      "twistiness": 0,
+      "questionType": "MULTIPLE_CHOICE",
+      "skillCategoryCode": "QUAD-AREA-TRAPEZIUM",
+      "isQuestionCopyrighted": true,
+      "questionStatus": "PENDING_REVIEW",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In trapezoid <img alt=\"$ABCD$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/f9efaf9474c5658c4089523e2aff4e11488f8603.png\" style=\"vertical-align: -1px\" width=\"60\"/>, <img alt=\"$\\overline{AD}$\" class=\"latex\" height=\"15\" src=\"/assets/700-AMC/2007/cfbb4c52e011ceed6e813118a7d59e931af444a2.png\" width=\"29\"/> is perpendicular to <img alt=\"$\\overline{DC}$\" class=\"latex\" height=\"18\" src=\"/assets/700-AMC/2007/63b7e5ec2db31e9aded4bb09881b42d1c439fce9.png\" style=\"vertical-align: -1px\" width=\"32\"/>,\n<img alt=\"$AD = AB = 3$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/9d913cd8ff4776162eee145a433b1e8dcb117309.png\" style=\"vertical-align: -1px\" width=\"117\"/>, and <img alt=\"$DC = 6$\" class=\"latex\" height=\"12\" src=\"/assets/700-AMC/2007/4772bd4c79b2b1b15acfc88d61cda5e9b88617c9.png\" width=\"62\"/>. In addition, <img alt=\"$E$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/fa2fa899f0afb05d6837885523503a2d4df434f9.png\" style=\"vertical-align: -1px\" width=\"16\"/> is on <img alt=\"$\\overline{DC}$\" class=\"latex\" height=\"18\" src=\"/assets/700-AMC/2007/63b7e5ec2db31e9aded4bb09881b42d1c439fce9.png\" style=\"vertical-align: -1px\" width=\"32\"/>, and <img alt=\"$\\overline{BE}$\" class=\"latex\" height=\"18\" src=\"/assets/700-AMC/2007/0f32db217d7630882c3441fa8821cd70a6958c3a.png\" style=\"vertical-align: -1px\" width=\"31\"/> is parallel to <img alt=\"$\\overline{AD}$\" class=\"latex\" height=\"15\" src=\"/assets/700-AMC/2007/cfbb4c52e011ceed6e813118a7d59e931af444a2.png\" width=\"29\"/>. Find the area of <img alt=\"$\\triangle BEC$\" class=\"latex\" height=\"13\" src=\"/assets/700-AMC/2007/97dd577dd14751b09771a1c83d880f5142b86181.png\" width=\"59\"/>.\n<img alt='[asy] defaultpen(linewidth(0.7)); pair A=(0,3), B=(3,3), C=(6,0), D=origin, E=(3,0); draw(E--B--C--D--A--B); draw(rightanglemark(A, D, C)); label(\"$A$\", A, NW); label(\"$B$\", B, NW); label(\"$C$\", C, SE); label(\"$D$\", D, SW); label(\"$E$\", E, NW); label(\"$3$\", A--D, W); label(\"$3$\", A--B, N); label(\"$6$\", E, S); [/asy]' class=\"latexcenter\" height=\"145\" src=\"/assets/700-AMC/2007/dccbcc1d762d975a6d3a54f56433f5da50a2502d.png\" width=\"252\"/>\n</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "content": "",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "gfno"
+              ],
+              "content": "<span class='audio-enabled'>3</span>",
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ],
+              "caseSensitive": false,
+              "ignoreSpaces": false,
+              "ignoreHyphens": false,
+              "ignoreCommas": false
+            },
+            {
+              "answerCodes": [
+                "zzh4"
+              ],
+              "content": "<span class='audio-enabled'>4.5</span>",
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "caseSensitive": false,
+              "ignoreSpaces": false,
+              "ignoreHyphens": false,
+              "ignoreCommas": false
+            },
+            {
+              "answerCodes": [
+                "ltf1"
+              ],
+              "content": "<span class='audio-enabled'>6</span>",
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ],
+              "caseSensitive": false,
+              "ignoreSpaces": false,
+              "ignoreHyphens": false,
+              "ignoreCommas": false
+            },
+            {
+              "answerCodes": [
+                "fq3a"
+              ],
+              "content": "<span class='audio-enabled'>9</span>",
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ],
+              "caseSensitive": false,
+              "ignoreSpaces": false,
+              "ignoreHyphens": false,
+              "ignoreCommas": false
+            },
+            {
+              "answerCodes": [
+                "ck1s"
+              ],
+              "content": "<span class='audio-enabled'>18</span>",
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ],
+              "caseSensitive": false,
+              "ignoreSpaces": false,
+              "ignoreHyphens": false,
+              "ignoreCommas": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "questionNo": 8,
+      "moduleId": 4,
+      "sourceDetail": "AMC---AMC-8---2007---2007---G-1-2-3-4-5-6-7-8---ACTUAL---001",
+      "exerciseDesc": "To complete the grid below, each of the digits 1 through 4 must occur once in each row and once in each column. What num",
+      "rangeDesc": "",
+      "explanation": "STATIC",
+      "answerExplanation": "<div class='solution-block'><p class='solution-number'><span class=\"mw-headline\" id=\"Solution\">Solution</span></p><p><span class='audio-enabled'>The number in the first row, last column must be a <img alt=\"$3$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/7cde695f2e4542fd01f860a89189f47a27143b66.png\" style=\"vertical-align: -1px\" width=\"11\"/> due to the fact if a <img alt=\"$3$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/7cde695f2e4542fd01f860a89189f47a27143b66.png\" style=\"vertical-align: -1px\" width=\"11\"/> was in the first row, second column, there would be two threes in that column. By the same reasoning, the number in the second row, last column has to be a <img alt=\"$1$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/dce34f4dfb2406144304ad0d6106c5382ddd1446.png\" style=\"vertical-align: -1px\" width=\"11\"/>. Therefore the number in the lower right<img alt=\"$\\boxed{\\textbf{(B)}\\ 2}$\" class=\"latex\" height=\"30\" src=\"/assets/700-AMC/2007/a431f8e7b0ff6fd392b75cce5c065035b6833bbf.png\" style=\"vertical-align: -11px\" width=\"56\"/>.\n</span></p></div><div class='solution-block'><p class='solution-number'><span class=\"mw-headline\" id=\"Solution_2\">Solution 2</span></p><p><span class='audio-enabled'>Note how the first and second row already contain a <img alt=\"$2$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/41c544263a265ff15498ee45f7392c5f86c6d151.png\" style=\"vertical-align: -1px\" width=\"11\"/>. Since the third row, last column already has a <img alt=\"$4$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/c7cab1a05e1e0c1d51a6a219d96577a16b7abf9d.png\" style=\"vertical-align: -1px\" width=\"11\"/>, the only possible place a <img alt=\"$2$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/41c544263a265ff15498ee45f7392c5f86c6d151.png\" style=\"vertical-align: -1px\" width=\"11\"/> could be in is the bottom right square. Thus our answer is <img alt=\"$\\boxed{\\textbf{(B)}\\ 2}$\" class=\"latex\" height=\"30\" src=\"/assets/700-AMC/2007/a431f8e7b0ff6fd392b75cce5c065035b6833bbf.png\" style=\"vertical-align: -11px\" width=\"56\"/>.\n</span></p></div>",
+      "highestNumberHandled": 0,
+      "focusFirstInput": true,
+      "variation": 1,
+      "twistiness": 0,
+      "questionType": "FILL_IN_THE_BLANKS",
+      "skillCategoryCode": "GRID-LATIN-SQUARE",
+      "isQuestionCopyrighted": true,
+      "questionStatus": "PENDING_REVIEW",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>To complete the grid below, each of the digits 1 through 4 must occur once\nin each row and once in each column. What number will occupy the lower\nright-hand square?\n</span></p><p><img alt=\"\\[\\begin{tabular}{|c|c|c|c|}\\hline 1 &amp; &amp; 2 &amp;\\\\ \\hline 2 &amp; 3 &amp; &amp;\\\\ \\hline &amp; &amp;&amp;4\\\\ \\hline &amp; &amp;&amp;\\\\ \\hline\\end{tabular}\\]\" class=\"latexcenter\" height=\"83\" src=\"/assets/700-AMC/2007/7906b7cd161b30f23457e7d33aa6f86c753371f3.png\" width=\"114\"/>\n</p><p><img alt=\"$\\mathrm{(A)}\\ 1 \\qquad \\mathrm{(B)}\\ 2 \\qquad \\mathrm{(C)}\\ 3 \\qquad \\mathrm{(D)}\\ 4 \\qquad\\textbf{(E)}\\ \\text{cannot be determined}$\" class=\"latex\" height=\"18\" src=\"/assets/700-AMC/2007/b16a027558bc235447b56d95a890bb243f1adb28.png\" style=\"vertical-align: -4px\" width=\"492\"/>\n</p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "content": "",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "q4yz"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "B"
+                  ]
+                ]
+              ],
+              "caseSensitive": false,
+              "ignoreSpaces": false,
+              "ignoreHyphens": false,
+              "ignoreCommas": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "questionNo": 9,
+      "moduleId": 4,
+      "sourceDetail": "AMC---AMC-8---2007---2007---G-1-2-3-4-5-6-7-8---ACTUAL---001",
+      "exerciseDesc": "For any positive integer , define to be the sum of the positive factors of . For example, . Find .",
+      "rangeDesc": "",
+      "explanation": "STATIC",
+      "answerExplanation": "<div class='solution-block'><p class='solution-number'><span class=\"mw-headline\" id=\"Solution\">Solution</span></p><p><span class='audio-enabled'>We have \n<img alt=\"\\begin{align*} \\boxed{\\boxed{11}}&amp;=\\boxed{1+11} \\\\ &amp;=\\boxed{12} \\\\ &amp;=1+2+3+4+6+12 \\\\ &amp;=28, \\end{align*}\" class=\"latexcenter\" height=\"112\" src=\"/assets/700-AMC/2007/0ca5bfc2d2eb71d5914255985f56b168d2a74e31.png\" width=\"239\"/>\nfrom which the answer is <img alt=\"$\\boxed{\\textbf{(D)}\\ 28}.$\" class=\"latex\" height=\"30\" src=\"/assets/700-AMC/2007/073fd252003bd86beb4a5c56abab492448505971.png\" style=\"vertical-align: -11px\" width=\"71\"/>\n</span></p></div>",
+      "highestNumberHandled": 0,
+      "focusFirstInput": true,
+      "variation": 1,
+      "twistiness": 0,
+      "questionType": "MULTIPLE_CHOICE",
+      "skillCategoryCode": "DIVMOD-FACTOR-SUM",
+      "isQuestionCopyrighted": true,
+      "questionStatus": "PENDING_REVIEW",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>For any positive integer <img alt=\"$n$\" class=\"latex\" height=\"10\" src=\"/assets/700-AMC/2007/174fadd07fd54c9afe288e96558c92e0c1da733a.png\" style=\"vertical-align: -1px\" width=\"13\"/>, define <img alt=\"$\\boxed{n}$\" class=\"latex\" height=\"19\" src=\"/assets/700-AMC/2007/f413c3ff7486b8b8d2ffb0d371589a265758c2ec.png\" style=\"vertical-align: -5px\" width=\"22\"/> to be the sum of the positive factors of <img alt=\"$n$\" class=\"latex\" height=\"10\" src=\"/assets/700-AMC/2007/174fadd07fd54c9afe288e96558c92e0c1da733a.png\" style=\"vertical-align: -1px\" width=\"13\"/>.\nFor example, <img alt=\"$\\boxed{6} = 1 + 2 + 3 + 6 = 12$\" class=\"latex\" height=\"23\" src=\"/assets/700-AMC/2007/4d4b83523fc9665d566cf0d543dc24aa33d03ee3.png\" style=\"vertical-align: -5px\" width=\"189\"/>. Find <img alt=\"$\\boxed{\\boxed{11}}$\" class=\"latex\" height=\"35\" src=\"/assets/700-AMC/2007/e381e483e21566ebdac68e08350f41506cd57fc3.png\" style=\"vertical-align: -11px\" width=\"41\"/> .\n</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "content": "",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "dvza"
+              ],
+              "content": "<span class='audio-enabled'>13</span>",
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ],
+              "caseSensitive": false,
+              "ignoreSpaces": false,
+              "ignoreHyphens": false,
+              "ignoreCommas": false
+            },
+            {
+              "answerCodes": [
+                "ajix"
+              ],
+              "content": "<span class='audio-enabled'>20</span>",
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ],
+              "caseSensitive": false,
+              "ignoreSpaces": false,
+              "ignoreHyphens": false,
+              "ignoreCommas": false
+            },
+            {
+              "answerCodes": [
+                "v907"
+              ],
+              "content": "<span class='audio-enabled'>24</span>",
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ],
+              "caseSensitive": false,
+              "ignoreSpaces": false,
+              "ignoreHyphens": false,
+              "ignoreCommas": false
+            },
+            {
+              "answerCodes": [
+                "rj2t"
+              ],
+              "content": "<span class='audio-enabled'>28</span>",
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "caseSensitive": false,
+              "ignoreSpaces": false,
+              "ignoreHyphens": false,
+              "ignoreCommas": false
+            },
+            {
+              "answerCodes": [
+                "m7u9"
+              ],
+              "content": "<span class='audio-enabled'>30</span>",
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ],
+              "caseSensitive": false,
+              "ignoreSpaces": false,
+              "ignoreHyphens": false,
+              "ignoreCommas": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "questionNo": 10,
+      "moduleId": 4,
+      "sourceDetail": "AMC---AMC-8---2007---2007---G-1-2-3-4-5-6-7-8---ACTUAL---001",
+      "exerciseDesc": "Tiles and are translated so one tile coincides with each of the rectangles and . In the final arrangement, the two numbe",
+      "rangeDesc": "",
+      "explanation": "STATIC",
+      "answerExplanation": "<div class='solution-block'><p class='solution-number'><span class=\"mw-headline\" id=\"Solution\">Solution</span></p><p><span class='audio-enabled'>We first notice that tile III has a <img alt=\"$0$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/bc1f9d9bf8a1b606a4188b5ce9a2af1809e27a89.png\" style=\"vertical-align: -1px\" width=\"11\"/> on the bottom and a <img alt=\"$5$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/79069377f91364c2f87a64e5f9f562a091c8a6c1.png\" style=\"vertical-align: -1px\" width=\"11\"/> on the right side. Since no other tile has a <img alt=\"$0$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/bc1f9d9bf8a1b606a4188b5ce9a2af1809e27a89.png\" style=\"vertical-align: -1px\" width=\"11\"/> or a <img alt=\"$5$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/79069377f91364c2f87a64e5f9f562a091c8a6c1.png\" style=\"vertical-align: -1px\" width=\"11\"/>, Tile III must be in rectangle <img alt=\"$D$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/9ffb448918db29f2a72f8f87f421b3b3cad18f95.png\" style=\"vertical-align: -1px\" width=\"17\"/>. Tile III also has a <img alt=\"$1$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/dce34f4dfb2406144304ad0d6106c5382ddd1446.png\" style=\"vertical-align: -1px\" width=\"11\"/> on the left, so Tile IV must be in Rectangle <img alt=\"$C$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/c3355896da590fc491a10150a50416687626d7cc.png\" style=\"vertical-align: -1px\" width=\"16\"/>.\n</span></p><p><span class='audio-enabled'>The answer is <img alt=\"$\\boxed{\\textbf{(D)}}$\" class=\"latex\" height=\"30\" src=\"/assets/700-AMC/2007/693c4044f8526a8179956e8ac7a3f2f9d61e2c1c.png\" style=\"vertical-align: -11px\" width=\"43\"/>\n</span></p><center><span class=\"mw-default-size\" typeof=\"mw:File\"><a class=\"mw-file-description\" href=\"/wiki/index.php?title=File:AMC8_2007_11S.png\"><img class=\"mw-file-element\" decoding=\"async\" height=\"282\" src=\"/assets/700-AMC/2007/AMC8_2007_11S.png\" width=\"284\"/></a></span></center></div>",
+      "highestNumberHandled": 0,
+      "focusFirstInput": true,
+      "variation": 1,
+      "twistiness": 0,
+      "questionType": "FILL_IN_THE_BLANKS",
+      "skillCategoryCode": "VIS2D-JIGSAW",
+      "isQuestionCopyrighted": true,
+      "questionStatus": "PENDING_REVIEW",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Tiles <img alt=\"$I, II, III$\" class=\"latex\" height=\"16\" src=\"/assets/700-AMC/2007/09e8e8646c9d6b54459ef7914ce0191d8a9e8aaf.png\" style=\"vertical-align: -3px\" width=\"73\"/> and <img alt=\"$IV$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/77937bd511ef606638c7ac4dc32e42f09545d8e1.png\" style=\"vertical-align: -1px\" width=\"26\"/> are translated so one tile coincides with each of the rectangles <img alt=\"$A, B, C$\" class=\"latex\" height=\"16\" src=\"/assets/700-AMC/2007/299ddf7c0f03ea46bf09f81f93adeea0756aa15c.png\" style=\"vertical-align: -3px\" width=\"58\"/> and <img alt=\"$D$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/9ffb448918db29f2a72f8f87f421b3b3cad18f95.png\" style=\"vertical-align: -1px\" width=\"17\"/>. In the final arrangement, the two numbers on any side common to two adjacent tiles must be the same. Which of the tiles is translated to Rectangle <img alt=\"$C$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/c3355896da590fc491a10150a50416687626d7cc.png\" style=\"vertical-align: -1px\" width=\"16\"/>?\n</span></p><p><img alt='[asy] size(400); defaultpen(linewidth(0.8)); path p=origin--(8,0)--(8,6)--(0,6)--cycle; draw(p^^shift(8.5,0)*p^^shift(8.5,10)*p^^shift(0,10)*p); draw(shift(20,2)*p^^shift(28,2)*p^^shift(20,8)*p^^shift(28,8)*p); label(\"8\", (4,6+10), S); label(\"6\", (4+8.5,6+10), S); label(\"7\", (4,6), S); label(\"2\", (4+8.5,6), S); label(\"I\", (4,6+10), N); label(\"II\", (4+8.5,6+10), N); label(\"III\", (4,6), N); label(\"IV\", (4+8.5,6), N); label(\"3\", (0,3+10), E); label(\"4\", (0+8.5,3+10), E); label(\"1\", (0,3), E); label(\"9\", (0+8.5,3), E); label(\"7\", (4,10), N); label(\"2\", (4+8.5,10), N); label(\"0\", (4,0), N); label(\"6\", (4+8.5,0), N); label(\"9\", (8,3+10), W); label(\"3\", (8+8.5,3+10), W); label(\"5\", (8,3), W); label(\"1\", (8+8.5,3), W); label(\"A\", (24,10), N); label(\"B\", (32,10), N); label(\"C\", (24,4), N); label(\"D\", (32,4), N);[/asy]' class=\"latexcenter\" height=\"322\" src=\"/assets/700-AMC/2007/7e7f71699fece62a1150cc80613baf59935980df.png\" width=\"668\"/>\n</p><p><span class='audio-enabled'><img alt=\"$\\mathrm{(A)}\\ I \\qquad \\mathrm{(B)}\\ II \\qquad \\mathrm{(C)}\\ III \\qquad \\mathrm{(D)}\\ IV \\qquad \\mathrm{(E)}$\" class=\"latex\" height=\"20\" src=\"/assets/700-AMC/2007/abfa9730b87de89c25ef163402f39ba9cbed3c33.png\" style=\"vertical-align: -5px\" width=\"374\"/> cannot be determined\n</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "content": "",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "3a6f"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "C"
+                  ]
+                ]
+              ],
+              "caseSensitive": false,
+              "ignoreSpaces": false,
+              "ignoreHyphens": false,
+              "ignoreCommas": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "questionNo": 11,
+      "moduleId": 4,
+      "sourceDetail": "AMC---AMC-8---2007---2007---G-1-2-3-4-5-6-7-8---ACTUAL---001",
+      "exerciseDesc": "A unit hexagram is composed of a regular hexagon of side length and its equilateral triangular extensions, as shown in t",
+      "rangeDesc": "",
+      "explanation": "STATIC",
+      "answerExplanation": "<div class='solution-block'><p class='solution-number'><span class=\"mw-headline\" id=\"Solution\">Solution</span></p><p><span class='audio-enabled'>The six equilateral triangular extensions fit perfectly into the hexagon meaning the answer is <img alt=\"$\\boxed{\\textbf{(A) }1:1}$\" class=\"latex\" height=\"28\" src=\"/assets/700-AMC/2007/59ff7b1146d6a53aa96cb3c917dd25a0f361b0b7.png\" style=\"vertical-align: -10px\" width=\"80\"/>\n</span></p></div><div class='solution-block'><p class='solution-number'><span class=\"mw-headline\" id=\"Solution_2\">Solution 2</span></p><p><span class='audio-enabled'>Split the hexagon into six small equilateral triangles. You will see that the six outer triangles can be folded to the hexagon, so the answer is <img alt=\"$\\boxed{\\textbf{(A) }1:1}.$\" class=\"latex\" height=\"30\" src=\"/assets/700-AMC/2007/c71bb069bfdaafb31f8a08a589cf528a621fb38c.png\" style=\"vertical-align: -11px\" width=\"87\"/>\n</span></p></div>",
+      "highestNumberHandled": 0,
+      "focusFirstInput": true,
+      "variation": 1,
+      "twistiness": 0,
+      "questionType": "FILL_IN_THE_BLANKS",
+      "skillCategoryCode": "COMPAREA-DECOMPOSE",
+      "isQuestionCopyrighted": true,
+      "questionStatus": "PENDING_REVIEW",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A unit hexagram is composed of a regular hexagon of side length <img alt=\"$1$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/dce34f4dfb2406144304ad0d6106c5382ddd1446.png\" style=\"vertical-align: -1px\" width=\"11\"/> and its <img alt=\"$6$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/601a7806cbfad68196c43a4665871f8c3186802e.png\" style=\"vertical-align: -1px\" width=\"11\"/>\nequilateral triangular extensions, as shown in the diagram. What is the ratio of\nthe area of the extensions to the area of the original hexagon?\n</span></p><p><img alt=\"[asy] defaultpen(linewidth(0.7)); draw(polygon(3)); pair D=origin+1*dir(270), E=origin+1*dir(150), F=1*dir(30); draw(D--E--F--cycle); [/asy]\" class=\"latexcenter\" height=\"252\" src=\"/assets/700-AMC/2007/b756761ed7ffb05e7be7328280ba353674aecaf6.png\" width=\"218\"/>\n</p><p><img alt=\"$\\mathrm{(A)}\\ 1:1 \\qquad \\mathrm{(B)}\\ 6:5  \\qquad \\mathrm{(C)}\\ 3:2 \\qquad \\mathrm{(D)}\\ 2:1 \\qquad \\mathrm{(E)}\\ 3:1$\" class=\"latex\" height=\"18\" src=\"/assets/700-AMC/2007/41ad93fe7b6626fddfb3eb3e08174469d182b5ef.png\" style=\"vertical-align: -4px\" width=\"462\"/>\n</p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "content": "",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "9qld"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "A"
+                  ]
+                ]
+              ],
+              "caseSensitive": false,
+              "ignoreSpaces": false,
+              "ignoreHyphens": false,
+              "ignoreCommas": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "questionNo": 12,
+      "moduleId": 4,
+      "sourceDetail": "AMC---AMC-8---2007---2007---G-1-2-3-4-5-6-7-8---ACTUAL---001",
+      "exerciseDesc": "Sets and , shown in the Venn diagram, have the same number of elements. Their union has elements and their intersection ",
+      "rangeDesc": "",
+      "explanation": "STATIC",
+      "answerExplanation": "<div class='solution-block'><p class='solution-number'><span class=\"mw-headline\" id=\"Solution\">Solution</span></p><p><span class='audio-enabled'>Let <img alt=\"$x$\" class=\"latex\" height=\"10\" src=\"/assets/700-AMC/2007/26eeb5258ca5099acf8fe96b2a1049c48c89a5e6.png\" style=\"vertical-align: -1px\" width=\"12\"/> be the number of elements in <img alt=\"$A$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/019e9892786e493964e145e7c5cf7b700314e53b.png\" style=\"vertical-align: -1px\" width=\"15\"/> and <img alt=\"$B$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/ff5fb3d775862e2123b007eb4373ff6cc1a34d4e.png\" style=\"vertical-align: -1px\" width=\"17\"/> which is equal. \n</span></p><p><span class='audio-enabled'>Then we could form equation \n<img alt=\"$2x-1001 = 2007$\" class=\"latex\" height=\"13\" src=\"/assets/700-AMC/2007/0b98109b6cb2c0bb260b0eaa953d965cbf2b62a7.png\" style=\"vertical-align: 0px\" width=\"138\"/>\n</span></p><p><img alt=\"$2x = 3008$\" class=\"latex\" height=\"12\" src=\"/assets/700-AMC/2007/359c2bfca2777ef0d952dfe9eeceec14b2652be7.png\" width=\"79\"/>\n</p><p><span class='audio-enabled'><img alt=\"$x = 1504$\" class=\"latex\" height=\"13\" src=\"/assets/700-AMC/2007/5fa0800d6bb850e262f9b51ea15b945901a7ff45.png\" style=\"vertical-align: 0px\" width=\"70\"/>. \n</span></p><p><span class='audio-enabled'>The answer is <img alt=\"$\\boxed{\\textbf{(C)}\\ 1504}$\" class=\"latex\" height=\"28\" src=\"/assets/700-AMC/2007/438a9c2d05f200155cfb50d22f7e7c515f70e72f.png\" style=\"vertical-align: -10px\" width=\"82\"/>\n</span></p></div><div class='solution-block'><p class='solution-number'><span class=\"mw-headline\" id=\"Solution_2\">Solution 2</span></p><p><span class='audio-enabled'>Let <img alt=\"$x$\" class=\"latex\" height=\"10\" src=\"/assets/700-AMC/2007/26eeb5258ca5099acf8fe96b2a1049c48c89a5e6.png\" style=\"vertical-align: -1px\" width=\"12\"/> be the number of elements in <img alt=\"$A$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/019e9892786e493964e145e7c5cf7b700314e53b.png\" style=\"vertical-align: -1px\" width=\"15\"/> not including the intersection. <img alt=\"$2007-1001=1006$\" class=\"latex\" height=\"15\" src=\"/assets/700-AMC/2007/c1b82ed0744065ee9470c630e7944378b0afbf2c.png\" style=\"vertical-align: -2px\" width=\"157\"/> total elements excluding the intersection. Since we know that <img alt=\"$A=B$\" class=\"latex\" height=\"13\" src=\"/assets/700-AMC/2007/3be115227b05ea0768ff45f7217aaf3c195892aa.png\" width=\"52\"/>, we can find that <img alt=\"$x=\\frac{1006}2=503$\" class=\"latex\" height=\"38\" src=\"/assets/700-AMC/2007/8dea67083982076b4bf8206f5d71925ce38df12c.png\" style=\"vertical-align: -13px\" width=\"128\"/>. Now we need to add the intersection. <img alt=\"$503+1001=\\boxed{\\textbf{(C)} 1504}$\" class=\"latex\" height=\"30\" src=\"/assets/700-AMC/2007/e2c9ce7f91752cde1117447f191b07968e94241e.png\" style=\"vertical-align: -11px\" width=\"188\"/>.\n</span></p></div>",
+      "highestNumberHandled": 0,
+      "focusFirstInput": true,
+      "variation": 1,
+      "twistiness": 0,
+      "questionType": "FILL_IN_THE_BLANKS",
+      "skillCategoryCode": "SET-CARDINAL-FORMULA-TWO",
+      "isQuestionCopyrighted": true,
+      "questionStatus": "PENDING_REVIEW",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Sets <img alt=\"$A$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/019e9892786e493964e145e7c5cf7b700314e53b.png\" style=\"vertical-align: -1px\" width=\"15\"/> and <img alt=\"$B$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/ff5fb3d775862e2123b007eb4373ff6cc1a34d4e.png\" style=\"vertical-align: -1px\" width=\"17\"/>, shown in the Venn diagram, have the same number of elements.\nTheir union has <img alt=\"$2007$\" class=\"latex\" height=\"12\" src=\"/assets/700-AMC/2007/b0db9f93bcba529c93ae151a1ac5c740eec7cca3.png\" width=\"36\"/> elements and their intersection has <img alt=\"$1001$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/888c508062c09735bab7ff0e11e7dc80cc7580db.png\" style=\"vertical-align: -1px\" width=\"38\"/> elements. Find\nthe number of elements in <img alt=\"$A$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/019e9892786e493964e145e7c5cf7b700314e53b.png\" style=\"vertical-align: -1px\" width=\"15\"/>.\n</span></p><p><img alt='[asy] defaultpen(linewidth(0.7)); draw(Circle(origin, 5)); draw(Circle((5,0), 5)); label(\"$A$\", (0,5), N); label(\"$B$\", (5,5), N); label(\"$1001$\", (2.5, -0.5), N);[/asy]' class=\"latexcenter\" height=\"192\" src=\"/assets/700-AMC/2007/bfdb09b66054973cff11a173317d646fe1d66de1.png\" width=\"252\"/>\n</p><p><img alt=\"$\\mathrm{(A)}\\ 503 \\qquad \\mathrm{(B)}\\ 1006 \\qquad \\mathrm{(C)}\\ 1504 \\qquad \\mathrm{(D)}\\ 1507 \\qquad \\mathrm{(E)}\\ 1510$\" class=\"latex\" height=\"18\" src=\"/assets/700-AMC/2007/1334902d6fadf3a87fc46289fe3c3807443a5606.png\" style=\"vertical-align: -4px\" width=\"469\"/>\n</p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "content": "",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "ko98"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "1504"
+                  ]
+                ]
+              ],
+              "caseSensitive": false,
+              "ignoreSpaces": false,
+              "ignoreHyphens": false,
+              "ignoreCommas": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "questionNo": 13,
+      "moduleId": 4,
+      "sourceDetail": "AMC---AMC-8---2007---2007---G-1-2-3-4-5-6-7-8---ACTUAL---001",
+      "exerciseDesc": "The base of isosceles is and its area is . What is the length of one of the congruent sides?",
+      "rangeDesc": "",
+      "explanation": "STATIC",
+      "answerExplanation": "<div class='solution-block'><p class='solution-number'><span class=\"mw-headline\" id=\"Solution_1\">Solution 1</span></p><p><span class='audio-enabled'>The area of a triangle is shown by <img alt=\"$\\frac{1}{2}bh$\" class=\"latex\" height=\"37\" src=\"/assets/700-AMC/2007/ddd1952ffb713991003b4c82e0150177396b8271.png\" style=\"vertical-align: -12px\" width=\"31\"/>. We set the base equal to <img alt=\"$24$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/e290f2cba0ba0e11c0b91630da15a408da2fcf1c.png\" style=\"vertical-align: -1px\" width=\"20\"/>, and the area equal to <img alt=\"$60$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/302e99c1c7cd91a6ae371139e5142ccef5977dca.png\" style=\"vertical-align: -1px\" width=\"20\"/>, and we get the triangle's height, or altitude, to be <img alt=\"$5$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/79069377f91364c2f87a64e5f9f562a091c8a6c1.png\" style=\"vertical-align: -1px\" width=\"11\"/>. In this isosceles triangle, the height bisects the base, so by using the Pythagorean Theorem, <img alt=\"$a^2+b^2=c^2$\" class=\"latex\" height=\"16\" src=\"/assets/700-AMC/2007/d86ee296c142d4b84c4e91927de035290e72c326.png\" style=\"vertical-align: -1px\" width=\"93\"/>, we can solve for one of the legs of the triangle (it will be the hypotenuse, <img alt=\"$c$\" class=\"latex\" height=\"10\" src=\"/assets/700-AMC/2007/3372c1cb6d68cf97c2d231acc0b47b95a9ed04cc.png\" style=\"vertical-align: -1px\" width=\"10\"/>).\n<img alt=\"$a = 12$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/7001c2abcd543a408faf753a9a022a14c4683ecf.png\" style=\"vertical-align: -1px\" width=\"54\"/>, <img alt=\"$b = 5$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/add0bf97955f4eedafea7db58ac66eb4a130baa2.png\" style=\"vertical-align: -1px\" width=\"43\"/>,\n<img alt=\"$c = 13$\" class=\"latex\" height=\"13\" src=\"/assets/700-AMC/2007/7c9fd57b20f51bc00b2c081b47d8c97981e082e6.png\" style=\"vertical-align: 0px\" width=\"49\"/>.\nThe answer is <img alt=\"$\\boxed{\\textbf{(C)}\\ 13}$\" class=\"latex\" height=\"28\" src=\"/assets/700-AMC/2007/67d301c258b5b38398012b4663015b5e9429e0bc.png\" style=\"vertical-align: -10px\" width=\"64\"/>.\n</span></p></div><div class='solution-block'><p class='solution-number'><span id=\"Solution_2_.28Heron.27s_Formula.29\"></span><span class=\"mw-headline\" id=\"Solution_2_(Heron's_Formula)\">Solution 2 (Heron's Formula)</span></p><p><span class='audio-enabled'>According to <a href=\"/wiki/index.php?title=Heron%27s_Formula\" title=\"Heron's Formula\">Heron's Formula</a>, setting side <img alt=\"$a$\" class=\"latex\" height=\"10\" src=\"/assets/700-AMC/2007/c7d457e388298246adb06c587bccd419ea67f7e8.png\" style=\"vertical-align: -1px\" width=\"11\"/> as <img alt=\"$24$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/e290f2cba0ba0e11c0b91630da15a408da2fcf1c.png\" style=\"vertical-align: -1px\" width=\"20\"/>, we have <img alt=\"\\[\\sqrt{s(s-24)(s-b)(s-c)}=60\\]\" class=\"latexcenter\" height=\"32\" src=\"/assets/700-AMC/2007/d64d36b1785366960c41603f5dc5f65ef11b3a09.png\" width=\"235\"/>\nwhere <img alt=\"$s$\" class=\"latex\" height=\"10\" src=\"/assets/700-AMC/2007/f37bba504894945c07a32f5496d74299a37aa51c.png\" style=\"vertical-align: -1px\" width=\"10\"/> is the triangle's semiperimeter (i.e. <img alt=\"$\\frac{a+b+c}{2}$\" class=\"latex\" height=\"39\" src=\"/assets/700-AMC/2007/a8a89d18bba1b98335766cb9c78d7a958fb128d8.png\" style=\"vertical-align: -13px\" width=\"76\"/>). Since the triangle is isosceles, <img alt=\"$b=c$\" class=\"latex\" height=\"12\" src=\"/assets/700-AMC/2007/ebda5306c70a24c574ef0107ed5b5152b5f594cf.png\" width=\"40\"/>, so we can rewrite <img alt=\"$s$\" class=\"latex\" height=\"10\" src=\"/assets/700-AMC/2007/f37bba504894945c07a32f5496d74299a37aa51c.png\" style=\"vertical-align: -1px\" width=\"10\"/> as <img alt=\"$\\frac{24+2b}{2}=12+b$\" class=\"latex\" height=\"39\" src=\"/assets/700-AMC/2007/7875186f0e52c5d6db2be08f23dac824f9799f3f.png\" style=\"vertical-align: -13px\" width=\"136\"/>. Substituting and solving the equation and taking the positive solution for <img alt=\"$b$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/8136a7ef6a03334a7246df9097e5bcc31ba33fd2.png\" style=\"vertical-align: -1px\" width=\"10\"/>, <img alt=\"\\[\\sqrt{(12+b)(-12+b)(12)(12)}=60\\]\" class=\"latexcenter\" height=\"32\" src=\"/assets/700-AMC/2007/dc6712389e4a9df732b4da6fe8eea2e044d2976f.png\" width=\"261\"/> <img alt=\"\\[\\sqrt{144(144-b^2)}=60\\]\" class=\"latexcenter\" height=\"32\" src=\"/assets/700-AMC/2007/d63353540fbddd35a64d0a7bc8527b239a7397a1.png\" width=\"164\"/> <img alt=\"\\[144(144-b^2)=3600\\]\" class=\"latexcenter\" height=\"20\" src=\"/assets/700-AMC/2007/cfefacf5a3e3fb613a42836fcb9652ea8b26195f.png\" width=\"164\"/> <img alt=\"\\[-b^2=-169\\]\" class=\"latexcenter\" height=\"15\" src=\"/assets/700-AMC/2007/caa081d12325431e64e4eedac47e2e04405bd95e.png\" width=\"92\"/> <img alt=\"\\[b=\\boxed{\\textbf{(C)}\\ 13}\\]\" class=\"latexcenter\" height=\"28\" src=\"/assets/700-AMC/2007/77dd75a7d588e0cc5ea54d12012682c0da83e624.png\" width=\"95\"/>\n</span></p></div>",
+      "highestNumberHandled": 0,
+      "focusFirstInput": true,
+      "variation": 1,
+      "twistiness": 0,
+      "questionType": "FILL_IN_THE_BLANKS",
+      "skillCategoryCode": "TRI-ISO-FIND-SIDES",
+      "isQuestionCopyrighted": true,
+      "questionStatus": "PENDING_REVIEW",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The base of isosceles <img alt=\"$\\triangle ABC$\" class=\"latex\" height=\"18\" src=\"/assets/700-AMC/2007/8c3a2d2224f7d163b46d702132425d47828bf538.png\" style=\"vertical-align: -4px\" width=\"61\"/> is <img alt=\"$24$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/e290f2cba0ba0e11c0b91630da15a408da2fcf1c.png\" style=\"vertical-align: -1px\" width=\"20\"/> and its area is <img alt=\"$60$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/302e99c1c7cd91a6ae371139e5142ccef5977dca.png\" style=\"vertical-align: -1px\" width=\"20\"/>. What is the length of one\nof the congruent sides?\n</span></p><p><img alt=\"$\\mathrm{(A)}\\ 5 \\qquad \\mathrm{(B)}\\ 8 \\qquad \\mathrm{(C)}\\ 13 \\qquad \\mathrm{(D)}\\ 14 \\qquad \\mathrm{(E)}\\ 18$\" class=\"latex\" height=\"18\" src=\"/assets/700-AMC/2007/b9ac46352f2b9c663336fcc37802aaa1a829d1dc.png\" style=\"vertical-align: -4px\" width=\"369\"/>\n</p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "content": "",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "ld9g"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "13"
+                  ]
+                ]
+              ],
+              "caseSensitive": false,
+              "ignoreSpaces": false,
+              "ignoreHyphens": false,
+              "ignoreCommas": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "questionNo": 14,
+      "moduleId": 4,
+      "sourceDetail": "AMC---AMC-8---2007---2007---G-1-2-3-4-5-6-7-8---ACTUAL---001",
+      "exerciseDesc": "Let and be numbers with . Which of the following is impossible?",
+      "rangeDesc": "",
+      "explanation": "STATIC",
+      "answerExplanation": "<div class='solution-block'><p class='solution-number'><span class=\"mw-headline\" id=\"Solution\">Solution</span></p><p><span class='audio-enabled'>According to the given rules, every number needs to be positive. Since <img alt=\"$c$\" class=\"latex\" height=\"10\" src=\"/assets/700-AMC/2007/3372c1cb6d68cf97c2d231acc0b47b95a9ed04cc.png\" style=\"vertical-align: -1px\" width=\"10\"/> is always greater than <img alt=\"$b$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/8136a7ef6a03334a7246df9097e5bcc31ba33fd2.png\" style=\"vertical-align: -1px\" width=\"10\"/>, adding a positive number (<img alt=\"$a$\" class=\"latex\" height=\"10\" src=\"/assets/700-AMC/2007/c7d457e388298246adb06c587bccd419ea67f7e8.png\" style=\"vertical-align: -1px\" width=\"11\"/>) to <img alt=\"$c$\" class=\"latex\" height=\"10\" src=\"/assets/700-AMC/2007/3372c1cb6d68cf97c2d231acc0b47b95a9ed04cc.png\" style=\"vertical-align: -1px\" width=\"10\"/> will always make it greater than <img alt=\"$b$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/8136a7ef6a03334a7246df9097e5bcc31ba33fd2.png\" style=\"vertical-align: -1px\" width=\"10\"/>.\n</span></p><p><span class='audio-enabled'>Therefore, the answer is <img alt=\"$\\boxed{\\textbf{(A)}\\ a+c&lt;b}$\" class=\"latex\" height=\"28\" src=\"/assets/700-AMC/2007/30da39d476ca8da0e88022c95d1a6610a68468c7.png\" style=\"vertical-align: -10px\" width=\"118\"/>\n</span></p><p><span class='audio-enabled'><br/>\n</span></p></div><div class='solution-block'><p class='solution-number'><span class=\"mw-headline\" id=\"Solution_2\">Solution 2</span></p><p><span class='audio-enabled'>We can test numbers into the inequality we’re given. The simplest is <img alt=\"$0&lt;1&lt;2&lt;3$\" class=\"latex\" height=\"15\" src=\"/assets/700-AMC/2007/4806b91af0755aee03adb914d558a35316731188.png\" style=\"vertical-align: -2px\" width=\"111\"/>. We can see that <img alt=\"$3+1&gt;2$\" class=\"latex\" height=\"15\" src=\"/assets/700-AMC/2007/ad74fccec605afd0773d122142c6f8e2fdbe6ba1.png\" style=\"vertical-align: -2px\" width=\"76\"/>, so <img alt=\"$\\boxed{\\textbf{(A) }a+c&lt;b}$\" class=\"latex\" height=\"30\" src=\"/assets/700-AMC/2007/ee49d0210311c2419a1dd415e31b2751a916f0ab.png\" style=\"vertical-align: -11px\" width=\"121\"/> is correct.\n</span></p><p><span class='audio-enabled'>—jason.ca\n</span></p></div>",
+      "highestNumberHandled": 0,
+      "focusFirstInput": true,
+      "variation": 1,
+      "twistiness": 0,
+      "questionType": "FILL_IN_THE_BLANKS",
+      "skillCategoryCode": "INTEGER-COMPARE-MIXED",
+      "isQuestionCopyrighted": true,
+      "questionStatus": "PENDING_REVIEW",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Let <img alt=\"$a, b$\" class=\"latex\" height=\"16\" src=\"/assets/700-AMC/2007/3834f0cef2a1f4d8524aa5bc8e3faca298550862.png\" style=\"vertical-align: -3px\" width=\"25\"/> and <img alt=\"$c$\" class=\"latex\" height=\"10\" src=\"/assets/700-AMC/2007/3372c1cb6d68cf97c2d231acc0b47b95a9ed04cc.png\" style=\"vertical-align: -1px\" width=\"10\"/> be numbers with <img alt=\"$0 &lt; a &lt; b &lt; c$\" class=\"latex\" height=\"13\" src=\"/assets/700-AMC/2007/6db1600435b04ba57839d3bfecd669fa3af058d0.png\" style=\"vertical-align: 0px\" width=\"107\"/>. Which of the following is\nimpossible?\n</span></p><p><img alt=\"$\\mathrm{(A)} \\ a + c &lt; b  \\qquad \\mathrm{(B)} \\ a \\cdot b &lt; c \\qquad \\mathrm{(C)} \\ a + b &lt; c \\qquad \\mathrm{(D)} \\ a \\cdot c &lt; b \\qquad \\mathrm{(E)}\\frac{b}{c} = a$\" class=\"latex\" height=\"37\" src=\"/assets/700-AMC/2007/090713e44c4393cd60bcb6840bb896d2c5b92dbc.png\" style=\"vertical-align: -12px\" width=\"606\"/>\n</p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "content": "",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "qz8h"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "A"
+                  ]
+                ]
+              ],
+              "caseSensitive": false,
+              "ignoreSpaces": false,
+              "ignoreHyphens": false,
+              "ignoreCommas": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "questionNo": 15,
+      "moduleId": 4,
+      "sourceDetail": "AMC---AMC-8---2007---2007---G-1-2-3-4-5-6-7-8---ACTUAL---001",
+      "exerciseDesc": "Amanda Reckonwith draws five circles with radii and . Then for each circle she plots the point , where is its circumfere",
+      "rangeDesc": "",
+      "explanation": "STATIC",
+      "answerExplanation": "<div class='solution-block'><p class='solution-number'><span class=\"mw-headline\" id=\"Solution\">Solution</span></p><p><span class='audio-enabled'>The circumference of a circle is obtained by simply multiplying the radius by <img alt=\"$2π$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/709acef3551b886e6754de72d59a88f00660f0d3.png\" style=\"vertical-align: -1px\" width=\"22\"/>. So, the C-coordinate (in this case, it is the x<img alt=\"$π$\" class=\"latex\" height=\"8\" src=\"/assets/700-AMC/2007/f2ca003a7da0de4994b4733e203b74ff52d42553.png\" width=\"10\"/>. Since squares do not increase in an evenly spaced arithmetic sequence, the increase in the A-coordinates (aka the y<img alt=\"$\\boxed{\\textbf{(A)}},$\" class=\"latex\" height=\"28\" src=\"/assets/700-AMC/2007/e461cc6b19dcfd9ec41c0d49d3975d601135358c.png\" style=\"vertical-align: -10px\" width=\"44\"/><img alt='[asy] size(75); pair A= (1.5,2) , B= (3,4) , C= (4.5,7) , D= (6,11) , E= (7.5,16) ; draw((0,-1)--(0,16)); draw((-1,0)--(16,0)); dot(A^^B^^C^^D^^E); label(\"$A$\", (0,8), W); label(\"$C$\", (8,0), S);[/asy]' class=\"latexcenter\" height=\"125\" src=\"/assets/700-AMC/2007/5441a586e3c38f07d4057cb9867265ca14fdeb6e.png\" width=\"125\"/>.</span></p></div>",
+      "highestNumberHandled": 0,
+      "focusFirstInput": true,
+      "variation": 1,
+      "twistiness": 0,
+      "questionType": "FILL_IN_THE_BLANKS",
+      "skillCategoryCode": "DATA-BAR-GRAPH",
+      "isQuestionCopyrighted": true,
+      "questionStatus": "PENDING_REVIEW",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Amanda Reckonwith draws five circles with radii <img alt=\"$1, 2, 3, 4$\" class=\"latex\" height=\"16\" src=\"/assets/700-AMC/2007/3ee053d9a8e7ad423615a57686481ea4bcf4cc28.png\" style=\"vertical-align: -3px\" width=\"60\"/> and <img alt=\"$5$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/79069377f91364c2f87a64e5f9f562a091c8a6c1.png\" style=\"vertical-align: -1px\" width=\"11\"/>. Then for each circle she plots the point <img alt=\"$(C,A)$\" class=\"latex\" height=\"18\" src=\"/assets/700-AMC/2007/1e960acdcdd31f194b058e2abb368d5f9f76d47a.png\" style=\"vertical-align: -4px\" width=\"47\"/>,\nwhere <img alt=\"$C$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/c3355896da590fc491a10150a50416687626d7cc.png\" style=\"vertical-align: -1px\" width=\"16\"/> is its circumference and <img alt=\"$A$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/019e9892786e493964e145e7c5cf7b700314e53b.png\" style=\"vertical-align: -1px\" width=\"15\"/> is its area. Which of the\nfollowing could be her graph?\n</span></p><p><span class='audio-enabled'><img alt=\"$\\textbf{(A)}$\" class=\"latex\" height=\"18\" src=\"/assets/700-AMC/2007/a46f6af01fcf3bb5f6cac2316bc4de9bb3906bec.png\" style=\"vertical-align: -5px\" width=\"31\"/>\n<img alt='[asy] size(75); pair A= (1.5,2) , B= (3,4) , C= (4.5,7) , D= (6,11) , E= (7.5,16) ; draw((0,-1)--(0,16)); draw((-1,0)--(16,0)); dot(A^^B^^C^^D^^E); label(\"$A$\", (0,8), W); label(\"$C$\", (8,0), S);[/asy]' class=\"latexcenter\" height=\"125\" src=\"/assets/700-AMC/2007/5441a586e3c38f07d4057cb9867265ca14fdeb6e.png\" width=\"125\"/>\n</span></p><p><span class='audio-enabled'><img alt=\"$\\textbf{(B)}$\" class=\"latex\" height=\"18\" src=\"/assets/700-AMC/2007/b7193f66028e13f331d53ff5e6942c4b05587465.png\" style=\"vertical-align: -5px\" width=\"30\"/>\n<img alt='[asy] size(75); pair A= (1.5,9) , B= (3,6) , C= (4.5,6) , D= (6,9) , E= (7.5,15) ; draw((0,-1)--(0,16)); draw((-1,0)--(16,0)); dot(A^^B^^C^^D^^E); label(\"$A$\", (0,8), W); label(\"$C$\", (8,0), S);[/asy]' class=\"latexcenter\" height=\"125\" src=\"/assets/700-AMC/2007/230f178f3cd06089682b3fe4a6a9ecf9580ef492.png\" width=\"125\"/>\n</span></p><p><span class='audio-enabled'><img alt=\"$\\textbf{(C)}$\" class=\"latex\" height=\"18\" src=\"/assets/700-AMC/2007/169b8d69bd74a91e72ec43123070d770633a340a.png\" style=\"vertical-align: -5px\" width=\"30\"/>\n<img alt='[asy] size(75); pair A= (1.5,2) , B= (3,6) , C= (4.5,8) , D= (6,6) , E= (7.5,2) ; draw((0,-1)--(0,16)); draw((-1,0)--(16,0)); dot(A^^B^^C^^D^^E); label(\"$A$\", (0,8), W); label(\"$C$\", (8,0), S);[/asy]' class=\"latexcenter\" height=\"125\" src=\"/assets/700-AMC/2007/95defaa77d8b1dd10283c438752810174f3e6d94.png\" width=\"125\"/>\n</span></p><p><span class='audio-enabled'><img alt=\"$\\textbf{(D)}$\" class=\"latex\" height=\"18\" src=\"/assets/700-AMC/2007/b305929a95b53f14a0ad53eba1d8560626e1f28b.png\" style=\"vertical-align: -5px\" width=\"31\"/>\n<img alt='[asy] size(75); pair A= (1.5,2) , B= (3,5) , C= (4.5,8) , D= (6,11) , E= (7.5,14) ; draw((0,-1)--(0,16)); draw((-1,0)--(16,0)); dot(A^^B^^C^^D^^E); label(\"$A$\", (0,8), W); label(\"$C$\", (8,0), S);[/asy]' class=\"latexcenter\" height=\"125\" src=\"/assets/700-AMC/2007/9d43329cbcfb1249b7fcf1fc15cd2b90bc666ef4.png\" width=\"125\"/>\n</span></p><p><span class='audio-enabled'><img alt=\"$\\textbf{(E)}$\" class=\"latex\" height=\"18\" src=\"/assets/700-AMC/2007/75e41e3cd48cee2c6866cfbb4386a8e99d3482f5.png\" style=\"vertical-align: -5px\" width=\"29\"/>\n<img alt='[asy] size(75); pair A= (1.5,15) , B= (3,10) , C= (4.5,6) , D= (6,3) , E= (7.5,1) ; draw((0,-1)--(0,16)); draw((-1,0)--(16,0)); dot(A^^B^^C^^D^^E); label(\"$A$\", (0,8), W); label(\"$C$\", (8,0), S);[/asy]' class=\"latexcenter\" height=\"125\" src=\"/assets/700-AMC/2007/57d2b3b4be42360bf68db966abbc090187b5cdb3.png\" width=\"125\"/>\n</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "content": "",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "kyxn"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "A"
+                  ]
+                ]
+              ],
+              "caseSensitive": false,
+              "ignoreSpaces": false,
+              "ignoreHyphens": false,
+              "ignoreCommas": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "questionNo": 16,
+      "moduleId": 4,
+      "sourceDetail": "AMC---AMC-8---2007---2007---G-1-2-3-4-5-6-7-8---ACTUAL---001",
+      "exerciseDesc": "A mixture of liters of paint is red tint, yellow tint and water. Five liters of yellow tint are added to the original mi",
+      "rangeDesc": "",
+      "explanation": "STATIC",
+      "answerExplanation": "<div class='solution-block'><p class='solution-number'><span class=\"mw-headline\" id=\"Solution\">Solution</span></p><p><span class='audio-enabled'>Since <img alt=\"$30\\%$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/32e5939a7bdd847ec86582225cd653c240b4abce.png\" style=\"vertical-align: -1px\" width=\"32\"/> of the original <img alt=\"$30$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/651ba418a810d971dbc8a326d49a71fe1541fae0.png\" style=\"vertical-align: -1px\" width=\"20\"/> liters of paint was yellow, and <img alt=\"$5$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/79069377f91364c2f87a64e5f9f562a091c8a6c1.png\" style=\"vertical-align: -1px\" width=\"11\"/> liters of yellow paint were added to make the new mixture, there are <img alt=\"$9+5=14$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/732f7ae74e47669eade42f863371def863374597.png\" style=\"vertical-align: -1px\" width=\"82\"/> liters of yellow tint in the new mixture. Since only <img alt=\"$5$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/79069377f91364c2f87a64e5f9f562a091c8a6c1.png\" style=\"vertical-align: -1px\" width=\"11\"/> liters of paint were added to the original <img alt=\"$30$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/651ba418a810d971dbc8a326d49a71fe1541fae0.png\" style=\"vertical-align: -1px\" width=\"20\"/>, there are a total of <img alt=\"$35$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/8c7f6c79f2148f0cec592c9517b40ee1b82ef22e.png\" style=\"vertical-align: -1px\" width=\"20\"/> liters of paint in the new mixture. This gives <img alt=\"$40\\%$\" class=\"latex\" height=\"16\" src=\"/assets/700-AMC/2007/f4e4e5c6d549ce47918b94180cad5c1644d9ea88.png\" style=\"vertical-align: -2px\" width=\"35\"/> of yellow tint in the new mixture, which is <img alt=\"$\\boxed{\\textbf{(C) 40}}$\" class=\"latex\" height=\"28\" src=\"/assets/700-AMC/2007/7f451a29d2eec8b2418fbbf2a66555c662596004.png\" style=\"vertical-align: -10px\" width=\"65\"/>.\n</span></p></div>",
+      "highestNumberHandled": 0,
+      "focusFirstInput": true,
+      "variation": 1,
+      "twistiness": 0,
+      "questionType": "FILL_IN_THE_BLANKS",
+      "skillCategoryCode": "PERCENT-WORD-INTERMEDIATE",
+      "isQuestionCopyrighted": true,
+      "questionStatus": "PENDING_REVIEW",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A mixture of <img alt=\"$30$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/651ba418a810d971dbc8a326d49a71fe1541fae0.png\" style=\"vertical-align: -1px\" width=\"20\"/> liters of paint is <img alt=\"$25\\%$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/96633b73a86b9d9110e1ff824fce08def96ca296.png\" style=\"vertical-align: -1px\" width=\"32\"/> red tint, <img alt=\"$30\\%$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/32e5939a7bdd847ec86582225cd653c240b4abce.png\" style=\"vertical-align: -1px\" width=\"32\"/> yellow\ntint and <img alt=\"$45\\%$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/00890d0beefe80ec2a7d63ca91aaa8b8056ba355.png\" style=\"vertical-align: -1px\" width=\"32\"/> water. Five liters of yellow tint are added to\nthe original mixture. What is the percent of yellow tint\nin the new mixture?\n</span></p><p><img alt=\"$\\mathrm{(A)}\\ 25 \\qquad \\mathrm{(B)}\\ 35 \\qquad \\mathrm{(C)}\\ 40 \\qquad \\mathrm{(D)}\\ 45 \\qquad \\mathrm{(E)}\\ 50$\" class=\"latex\" height=\"18\" src=\"/assets/700-AMC/2007/8699b4e8103cd2fbe7377dccea612736ef79e8bf.png\" style=\"vertical-align: -4px\" width=\"387\"/>\n</p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "content": "",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "p1kp"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "C"
+                  ]
+                ]
+              ],
+              "caseSensitive": false,
+              "ignoreSpaces": false,
+              "ignoreHyphens": false,
+              "ignoreCommas": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "questionNo": 17,
+      "moduleId": 4,
+      "sourceDetail": "AMC---AMC-8---2007---2007---G-1-2-3-4-5-6-7-8---ACTUAL---001",
+      "exerciseDesc": "The product of the two -digit numbers and has thousands digit and units digit . What is the sum of and ?",
+      "rangeDesc": "",
+      "explanation": "STATIC",
+      "answerExplanation": "<div class='solution-block'><p class='solution-number'><span class=\"mw-headline\" id=\"Solution\">Solution</span></p><p><span class='audio-enabled'>We can first make a small example to find out <img alt=\"$A$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/019e9892786e493964e145e7c5cf7b700314e53b.png\" style=\"vertical-align: -1px\" width=\"15\"/> and <img alt=\"$B$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/ff5fb3d775862e2123b007eb4373ff6cc1a34d4e.png\" style=\"vertical-align: -1px\" width=\"17\"/>. So, \n</span></p><p><img alt=\"$303\\times505=153015$\" class=\"latex\" height=\"13\" src=\"/assets/700-AMC/2007/03890a0097c404e405a2adadeec07d81186f7b46.png\" style=\"vertical-align: 0px\" width=\"154\"/>\n</p><p><span class='audio-enabled'>The ones digit plus thousands digit is <img alt=\"$5+3=8$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/ca37de60578e17f891939b7176e68bd4dc74e0e1.png\" style=\"vertical-align: -1px\" width=\"73\"/>.\n</span></p><p><span class='audio-enabled'>Note that the ones and thousands digits are, added together, <img alt=\"$8$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/8455f3b5cb3b4880b8c9d782a5c1f0334db819eb.png\" style=\"vertical-align: -1px\" width=\"11\"/>. (and so on...) So the answer is <img alt=\"$\\boxed{\\textbf{(D)}\\ 8}$\" class=\"latex\" height=\"28\" src=\"/assets/700-AMC/2007/114228a01e21efe5394aa489ccef5bb000ccd93d.png\" style=\"vertical-align: -10px\" width=\"55\"/>\nThis is a direct multiplication way.\n</span></p></div><div class='solution-block'><p class='solution-number'><span id=\"Solution_2_.28FASTER.21.29\"></span><span class=\"mw-headline\" id=\"Solution_2_(FASTER!)\">Solution 2 (FASTER!)</span></p><p><span class='audio-enabled'>Just solve it by hand to get <img alt=\"$153321489657825994162330498666835003171339507675844012180348516684853021189357525693862030198366534396228059891723555387219050882714546378210041873705537369201032864696528360192023855687519351183015$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/80039f0688239989d6e3f77d6be9f2611dc6017e.png\" style=\"vertical-align: -1px\" width=\"1802\"/>\n</span></p><p><span class='audio-enabled'>Then, the ones digit plus thousands digit is <img alt=\"$5+3=8$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/ca37de60578e17f891939b7176e68bd4dc74e0e1.png\" style=\"vertical-align: -1px\" width=\"73\"/>. So the answer is <img alt=\"$\\boxed{\\textbf{(D)}\\ 8}$\" class=\"latex\" height=\"28\" src=\"/assets/700-AMC/2007/114228a01e21efe5394aa489ccef5bb000ccd93d.png\" style=\"vertical-align: -10px\" width=\"55\"/>\n</span></p><p><span class='audio-enabled'><br/>\nfrfr best way this is what i did during the amc 8\nim that old call me unccccc\n</span></p></div>",
+      "highestNumberHandled": 0,
+      "focusFirstInput": true,
+      "variation": 1,
+      "twistiness": 0,
+      "questionType": "FILL_IN_THE_BLANKS",
+      "skillCategoryCode": "DIVMOD-LAST-DIGIT",
+      "isQuestionCopyrighted": true,
+      "questionStatus": "PENDING_REVIEW",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The product of the two <img alt=\"$99$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/a313bf06349648df7be807bee95b651604ce7a7e.png\" style=\"vertical-align: -1px\" width=\"20\"/>-digit numbers\n</span></p><p><span class='audio-enabled'><img alt=\"$303,030,303,...,030,303$\" class=\"latex\" height=\"16\" src=\"/assets/700-AMC/2007/bcfa983bfbf490e0320c80b07a9d1f835efa8093.png\" style=\"vertical-align: -3px\" width=\"191\"/> and <img alt=\"$505,050,505,...,050,505$\" class=\"latex\" height=\"16\" src=\"/assets/700-AMC/2007/1ee2cf7a6b3a3ec3d6612843cd5c46dd838b5ef8.png\" style=\"vertical-align: -3px\" width=\"191\"/>\n</span></p><p><span class='audio-enabled'>has thousands digit <img alt=\"$A$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/019e9892786e493964e145e7c5cf7b700314e53b.png\" style=\"vertical-align: -1px\" width=\"15\"/> and units digit <img alt=\"$B$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/ff5fb3d775862e2123b007eb4373ff6cc1a34d4e.png\" style=\"vertical-align: -1px\" width=\"17\"/>. What is the sum of <img alt=\"$A$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/019e9892786e493964e145e7c5cf7b700314e53b.png\" style=\"vertical-align: -1px\" width=\"15\"/> and <img alt=\"$B$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/ff5fb3d775862e2123b007eb4373ff6cc1a34d4e.png\" style=\"vertical-align: -1px\" width=\"17\"/>?\n</span></p><p><img alt=\"$\\mathrm{(A)}\\ 3 \\qquad \\mathrm{(B)}\\ 5 \\qquad \\mathrm{(C)}\\ 6 \\qquad \\mathrm{(D)}\\ 8 \\qquad \\mathrm{(E)}\\ 10$\" class=\"latex\" height=\"18\" src=\"/assets/700-AMC/2007/4445098e29af05e56ad524a7f22610797f8fe7bb.png\" style=\"vertical-align: -4px\" width=\"351\"/>\n</p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "content": "",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "jcmw"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "D"
+                  ]
+                ]
+              ],
+              "caseSensitive": false,
+              "ignoreSpaces": false,
+              "ignoreHyphens": false,
+              "ignoreCommas": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "questionNo": 18,
+      "moduleId": 4,
+      "sourceDetail": "AMC---AMC-8---2007---2007---G-1-2-3-4-5-6-7-8---ACTUAL---001",
+      "exerciseDesc": "Pick two consecutive positive integers whose sum is less than . Square both of those integers and then find the differen",
+      "rangeDesc": "",
+      "explanation": "STATIC",
+      "answerExplanation": "<div class='solution-block'><p class='solution-number'><span class=\"mw-headline\" id=\"Solution_1\">Solution 1</span></p><p><span class='audio-enabled'>Let the smaller of the two numbers be <img alt=\"$x$\" class=\"latex\" height=\"10\" src=\"/assets/700-AMC/2007/26eeb5258ca5099acf8fe96b2a1049c48c89a5e6.png\" style=\"vertical-align: -1px\" width=\"12\"/>. Then, the problem states that <img alt=\"$(x+1)+x&lt;100$\" class=\"latex\" height=\"18\" src=\"/assets/700-AMC/2007/9149f571dd11941b82b8a6ad5522dc0e75d31c13.png\" style=\"vertical-align: -4px\" width=\"139\"/>. <img alt=\"$(x+1)^2-x^2=x^2+2x+1-x^2=2x+1$\" class=\"latex\" height=\"19\" src=\"/assets/700-AMC/2007/39a3a7e3364ec09496e0fd45ea47c90dc4bdf4ea.png\" style=\"vertical-align: -4px\" width=\"332\"/>. <img alt=\"$2x+1$\" class=\"latex\" height=\"13\" src=\"/assets/700-AMC/2007/6f8fc82e121c01034fef87ac28f73e7d4c0b465c.png\" style=\"vertical-align: -1px\" width=\"49\"/> is obviously odd, so only answer choices C and E need to be considered.\n</span></p><p><span class='audio-enabled'><img alt=\"$2x+1=131$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/6c57f449781e577069173bcfa5bdd23845a29f08.png\" style=\"vertical-align: -1px\" width=\"101\"/> contradicts the fact that <img alt=\"$2x+1&lt;100$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/8fdeea759c5903d731683a87dbde06479040cf66.png\" style=\"vertical-align: -1px\" width=\"101\"/>, so the answer is <img alt=\"$\\boxed{\\mathrm{(C)} 79}$\" class=\"latex\" height=\"29\" src=\"/assets/700-AMC/2007/6856d39108a0530c83e14934369a8872e47cfd2f.png\" style=\"vertical-align: -10px\" width=\"57\"/>\n</span></p></div><div class='solution-block'><p class='solution-number'><span class=\"mw-headline\" id=\"Solution_2\">Solution 2</span></p><p><span class='audio-enabled'>Since for two consecutive numbers <img alt=\"$a$\" class=\"latex\" height=\"10\" src=\"/assets/700-AMC/2007/c7d457e388298246adb06c587bccd419ea67f7e8.png\" style=\"vertical-align: -1px\" width=\"11\"/> and <img alt=\"$b$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/8136a7ef6a03334a7246df9097e5bcc31ba33fd2.png\" style=\"vertical-align: -1px\" width=\"10\"/>, the difference between their squares is <img alt=\"$a^2-b^2=(a+b)(a-b)$\" class=\"latex\" height=\"19\" src=\"/assets/700-AMC/2007/f7e072be5f658cb9321a64197a8124a0fa8aa0a6.png\" style=\"vertical-align: -4px\" width=\"185\"/>, which equals to <img alt=\"$a+b$\" class=\"latex\" height=\"16\" src=\"/assets/700-AMC/2007/add2609af1bb7632cc22b68fd49fdd94de06b327.png\" style=\"vertical-align: -2px\" width=\"41\"/>, because <img alt=\"$a$\" class=\"latex\" height=\"10\" src=\"/assets/700-AMC/2007/c7d457e388298246adb06c587bccd419ea67f7e8.png\" style=\"vertical-align: -1px\" width=\"11\"/> and <img alt=\"$b$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/8136a7ef6a03334a7246df9097e5bcc31ba33fd2.png\" style=\"vertical-align: -1px\" width=\"10\"/> are consecutive. Because they are consecutive, one number must be even, and the other odd. Since the sum of an even and an odd number is always odd, and the sum of <img alt=\"$a$\" class=\"latex\" height=\"10\" src=\"/assets/700-AMC/2007/c7d457e388298246adb06c587bccd419ea67f7e8.png\" style=\"vertical-align: -1px\" width=\"11\"/> and <img alt=\"$b$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/8136a7ef6a03334a7246df9097e5bcc31ba33fd2.png\" style=\"vertical-align: -1px\" width=\"10\"/> is less than 100, you can eliminate all answers except for <img alt=\"$\\boxed{\\mathrm{(C)} 79}$\" class=\"latex\" height=\"29\" src=\"/assets/700-AMC/2007/6856d39108a0530c83e14934369a8872e47cfd2f.png\" style=\"vertical-align: -10px\" width=\"57\"/>.\n</span></p></div><div class='solution-block'><p class='solution-number'><span class=\"mw-headline\" id=\"Solution_3\">Solution 3</span></p><p><span class='audio-enabled'>From the question we can make <img alt=\"$a^2-b^2$\" class=\"latex\" height=\"15\" src=\"/assets/700-AMC/2007/ca58e74505495322c1df6ed367d7149a7cde0b73.png\" width=\"53\"/> and we can let <img alt=\"$a$\" class=\"latex\" height=\"10\" src=\"/assets/700-AMC/2007/c7d457e388298246adb06c587bccd419ea67f7e8.png\" style=\"vertical-align: -1px\" width=\"11\"/> be <img alt=\"$b-1$\" class=\"latex\" height=\"16\" src=\"/assets/700-AMC/2007/c3dcf0896441c33c0dcf7e4616e114e9326bb6b2.png\" style=\"vertical-align: -2px\" width=\"41\"/> where <img alt=\"$a+b&lt;100$\" class=\"latex\" height=\"16\" src=\"/assets/700-AMC/2007/47f63e32e27f26e66d6b918ef8cd469a92f3a47f.png\" style=\"vertical-align: -2px\" width=\"93\"/>. First we factor <img alt=\"$a^2-b^2$\" class=\"latex\" height=\"15\" src=\"/assets/700-AMC/2007/ca58e74505495322c1df6ed367d7149a7cde0b73.png\" width=\"53\"/> to <img alt=\"$(a+b)(a-b)$\" class=\"latex\" height=\"18\" src=\"/assets/700-AMC/2007/9f0fb6e96239ec6baf471889670377e0dbcf58d7.png\" style=\"vertical-align: -4px\" width=\"106\"/> and then plug in <img alt=\"$a=b-1$\" class=\"latex\" height=\"16\" src=\"/assets/700-AMC/2007/335645b3819e5f9c6aff352f6550f22a5e0ff637.png\" style=\"vertical-align: -2px\" width=\"75\"/> to have: <img alt=\"$(a+a+1)(a-a+1)=(2a+1)(1)=2a+1=a+b$\" class=\"latex\" height=\"20\" src=\"/assets/700-AMC/2007/26dfc414f69a4a9142a93eb1e18220479e60f057.png\" style=\"vertical-align: -5px\" width=\"425\"/>. since <img alt=\"$a+b$\" class=\"latex\" height=\"16\" src=\"/assets/700-AMC/2007/add2609af1bb7632cc22b68fd49fdd94de06b327.png\" style=\"vertical-align: -2px\" width=\"41\"/> will always be an odd number, we can narrow the answers down to (C) and (E). Since <img alt=\"$131$\" class=\"latex\" height=\"13\" src=\"/assets/700-AMC/2007/f52872b2faf29d4c2ac1245bffb6109fb0b8f83b.png\" style=\"vertical-align: 0px\" width=\"26\"/> would be too big for our range of <img alt=\"$a+b&lt;100$\" class=\"latex\" height=\"16\" src=\"/assets/700-AMC/2007/47f63e32e27f26e66d6b918ef8cd469a92f3a47f.png\" style=\"vertical-align: -2px\" width=\"93\"/>, we would choose <img alt=\"$\\boxed{\\mathrm{(C)} 79}$\" class=\"latex\" height=\"29\" src=\"/assets/700-AMC/2007/6856d39108a0530c83e14934369a8872e47cfd2f.png\" style=\"vertical-align: -10px\" width=\"57\"/>. note that this solution would be better if the question was asking for the values of a and b\n</span></p></div>",
+      "highestNumberHandled": 0,
+      "focusFirstInput": true,
+      "variation": 1,
+      "twistiness": 0,
+      "questionType": "FILL_IN_THE_BLANKS",
+      "skillCategoryCode": "GAUSS-MANUAL-CALC",
+      "isQuestionCopyrighted": true,
+      "questionStatus": "PENDING_REVIEW",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Pick two consecutive positive integers whose sum is less than <img alt=\"$100$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/e59e2c6e83eb78cca610a5fd4070ae01c8d4ae60.png\" style=\"vertical-align: -1px\" width=\"29\"/>. Square both\nof those integers and then find the difference of the squares. Which of the\nfollowing could be the difference?\n</span></p><p><img alt=\"$\\mathrm{(A)}\\ 2 \\qquad \\mathrm{(B)}\\ 64 \\qquad \\mathrm{(C)}\\ 79 \\qquad \\mathrm{(D)}\\ 96 \\qquad \\mathrm{(E)}\\ 131$\" class=\"latex\" height=\"20\" src=\"/assets/700-AMC/2007/84b1e916ef4f81e0fd2aadc7ce7b48f0bc6c6608.png\" style=\"vertical-align: -5px\" width=\"390\"/>\n</p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "content": "",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "xqf0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "C"
+                  ]
+                ]
+              ],
+              "caseSensitive": false,
+              "ignoreSpaces": false,
+              "ignoreHyphens": false,
+              "ignoreCommas": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "questionNo": 19,
+      "moduleId": 4,
+      "sourceDetail": "AMC---AMC-8---2007---2007---G-1-2-3-4-5-6-7-8---ACTUAL---001",
+      "exerciseDesc": "Before the district play, the Unicorns had won of their basketball games. During district play, they won six more games ",
+      "rangeDesc": "",
+      "explanation": "STATIC",
+      "answerExplanation": "<div class='solution-block'><p class='solution-number'><span class=\"mw-headline\" id=\"Solution_1\">Solution 1</span></p><p><span class='audio-enabled'>At the beginning of the problem, the Unicorns had played <img alt=\"$y$\" class=\"latex\" height=\"13\" src=\"/assets/700-AMC/2007/092e364e1d9d19ad5fffb0b46ef4cc7f2da02c1c.png\" style=\"vertical-align: -4px\" width=\"11\"/> games and they had won <img alt=\"$x$\" class=\"latex\" height=\"10\" src=\"/assets/700-AMC/2007/26eeb5258ca5099acf8fe96b2a1049c48c89a5e6.png\" style=\"vertical-align: -1px\" width=\"12\"/> of these games. From the information given in the problem, we can say that <img alt=\"$\\frac{x}{y}=0.45.$\" class=\"latex\" height=\"36\" src=\"/assets/700-AMC/2007/e8388be05801d6562f813fc6cd94b21f0be68771.png\" style=\"vertical-align: -16px\" width=\"74\"/> Next, the Unicorns win 6 more games and lose 2 more, for a total of <img alt=\"$6+2=8$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/63d73c3195400c13debe4c3062d29a6a1c2549b7.png\" style=\"vertical-align: -1px\" width=\"73\"/> games played during district play. We are told that they end the season having won half of their games, or <img alt=\"$0.5$\" class=\"latex\" height=\"12\" src=\"/assets/700-AMC/2007/192b4a258ee998961a99523fd0f0a029f9ea194a.png\" width=\"22\"/> of their games. We can write another equation: <img alt=\"$\\frac{x+6}{y+8}=0.5.$\" class=\"latex\" height=\"42\" src=\"/assets/700-AMC/2007/a88333d8a91f799d0884b7ef4baa1d0c448a920f.png\" style=\"vertical-align: -17px\" width=\"100\"/> This gives us a system of equations:\n<img alt=\"$\\frac{x}{y}=0.45$\" class=\"latex\" height=\"36\" src=\"/assets/700-AMC/2007/6ceab2dfef83f6d67de18f32f9c6ee94427b7d19.png\" style=\"vertical-align: -16px\" width=\"70\"/> and <img alt=\"$\\frac{x+6}{y+8}=0.5.$\" class=\"latex\" height=\"42\" src=\"/assets/700-AMC/2007/a88333d8a91f799d0884b7ef4baa1d0c448a920f.png\" style=\"vertical-align: -17px\" width=\"100\"/>\nWe first multiply both sides of the first equation by <img alt=\"$y$\" class=\"latex\" height=\"13\" src=\"/assets/700-AMC/2007/092e364e1d9d19ad5fffb0b46ef4cc7f2da02c1c.png\" style=\"vertical-align: -4px\" width=\"11\"/> to get <img alt=\"$x=0.45y.$\" class=\"latex\" height=\"16\" src=\"/assets/700-AMC/2007/162196910e27445254b6eb2fa312775f6f107731.png\" style=\"vertical-align: -3px\" width=\"80\"/> Then, we multiply both sides of the second equation by <img alt=\"$(y+8)$\" class=\"latex\" height=\"18\" src=\"/assets/700-AMC/2007/6f20c09ed436f7f7425c41b31c7e84a3eb7e497c.png\" style=\"vertical-align: -4px\" width=\"53\"/> to get <img alt=\"$x+6=0.5(y+8).$\" class=\"latex\" height=\"18\" src=\"/assets/700-AMC/2007/9a63005dc5da4068a28468183908533477dcf308.png\" style=\"vertical-align: -4px\" width=\"147\"/> Applying the Distributive Property gives yields <img alt=\"$x+6=0.5y+4.$\" class=\"latex\" height=\"16\" src=\"/assets/700-AMC/2007/15d3f7d53ef8b4cf68991472e6ae10e22d9e90f1.png\" style=\"vertical-align: -3px\" width=\"133\"/> Now we substitute <img alt=\"$0.45y$\" class=\"latex\" height=\"16\" src=\"/assets/700-AMC/2007/5bd9174b08f4a12c29a14d982019ec9718fc1ca0.png\" style=\"vertical-align: -3px\" width=\"41\"/> for <img alt=\"$x$\" class=\"latex\" height=\"10\" src=\"/assets/700-AMC/2007/26eeb5258ca5099acf8fe96b2a1049c48c89a5e6.png\" style=\"vertical-align: -1px\" width=\"12\"/> to get <img alt=\"$0.45y+6=0.5y+4.$\" class=\"latex\" height=\"16\" src=\"/assets/700-AMC/2007/68686d21201baad71859142eb5338f6b9df0754e.png\" style=\"vertical-align: -3px\" width=\"165\"/> Solving gives us <img alt=\"$y=40.$\" class=\"latex\" height=\"16\" src=\"/assets/700-AMC/2007/d04d626af72c90cbbd27b712f4e3f3b080600ea4.png\" style=\"vertical-align: -3px\" width=\"55\"/> Since the problem asks for the total number of games, we add on the last 8 games to get the solution <img alt=\"$\\boxed{\\textbf{(A)}\\ 48}$\" class=\"latex\" height=\"28\" src=\"/assets/700-AMC/2007/5b36470e66be9e798f9a64864745decb58c8a7bc.png\" style=\"vertical-align: -10px\" width=\"64\"/>.\n</span></p></div><div class='solution-block'><p class='solution-number'><span id=\"Solution_2_.28Answer_Choices.29\"></span><span class=\"mw-headline\" id=\"Solution_2_(Answer_Choices)\">Solution 2 (Answer Choices)</span></p><p><span class='audio-enabled'>We can check each answer choice from left to right to see which one is correct. Suppose the Unicorns played <img alt=\"$48$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/5afbad0b221f0ef70186fe70b08e6fc1efdd8dfa.png\" style=\"vertical-align: -1px\" width=\"20\"/> games in total. Then, after district play, they would have won <img alt=\"$24$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/e290f2cba0ba0e11c0b91630da15a408da2fcf1c.png\" style=\"vertical-align: -1px\" width=\"20\"/> games. Now, consider the situation before district play. The Unicorns would have won <img alt=\"$18$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/5e7a1b6098a8c98b8e4adae526aeef4b91712620.png\" style=\"vertical-align: -1px\" width=\"20\"/> games out of <img alt=\"$40$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/78792fe4680a164f537ea72a4f900e4471433c3b.png\" style=\"vertical-align: -1px\" width=\"20\"/>. Converting to a percentage, <img alt=\"$18/40 = 45\\%$\" class=\"latex\" height=\"20\" src=\"/assets/700-AMC/2007/c3ec4f05fc174cb91c8900517458956ce4a34804.png\" style=\"vertical-align: -5px\" width=\"105\"/>. Thus, the answer is <img alt=\"$\\boxed{\\textbf{(A)} 48}$\" class=\"latex\" height=\"30\" src=\"/assets/700-AMC/2007/1717aeedab5f79f259ae59a92d605e13246421bd.png\" style=\"vertical-align: -11px\" width=\"61\"/>.\n</span></p><p><span class='audio-enabled'>Note: If A didn't work, we would have similarly tested the other choices until we found one that did.\n</span></p></div><div class='solution-block'><p class='solution-number'><span id=\"Solution_3_.28Cheese.29\"></span><span class=\"mw-headline\" id=\"Solution_3_(Cheese)\">Solution 3 (Cheese)</span></p><p><span class='audio-enabled'>We know that <img alt=\"$45\\%=\\frac9{20}$\" class=\"latex\" height=\"38\" src=\"/assets/700-AMC/2007/01df53b60e80f73d3981f9b7e04cb395597f91df.png\" style=\"vertical-align: -13px\" width=\"82\"/>. Therefore, the number of games before district play must be a multiple of <img alt=\"$20$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/f8366cd6196dd8a9da6d38a3e9eafb109e99d53e.png\" style=\"vertical-align: -1px\" width=\"20\"/> in order for the number of games won to be an integer. The Unicorns played <img alt=\"$6+2=8$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/63d73c3195400c13debe4c3062d29a6a1c2549b7.png\" style=\"vertical-align: -1px\" width=\"73\"/> more games during district play. The only answer choice that is <img alt=\"$8$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/8455f3b5cb3b4880b8c9d782a5c1f0334db819eb.png\" style=\"vertical-align: -1px\" width=\"11\"/> more than a multiple of <img alt=\"$20$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/f8366cd6196dd8a9da6d38a3e9eafb109e99d53e.png\" style=\"vertical-align: -1px\" width=\"20\"/> is <img alt=\"$\\boxed{\\textbf{(A)} 48}$\" class=\"latex\" height=\"30\" src=\"/assets/700-AMC/2007/1717aeedab5f79f259ae59a92d605e13246421bd.png\" style=\"vertical-align: -11px\" width=\"61\"/>.\n</span></p></div>",
+      "highestNumberHandled": 0,
+      "focusFirstInput": true,
+      "variation": 1,
+      "twistiness": 0,
+      "questionType": "MULTIPLE_CHOICE",
+      "skillCategoryCode": "PERCENT-WORD-ADVANCED",
+      "isQuestionCopyrighted": true,
+      "questionStatus": "PENDING_REVIEW",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Before the district play, the Unicorns had won <img alt=\"$45\\%$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/00890d0beefe80ec2a7d63ca91aaa8b8056ba355.png\" style=\"vertical-align: -1px\" width=\"32\"/> of their basketball games. During district play, they won six more games and lost two, to finish the season having won half their games. How many games did the Unicorns play in all?\n</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "content": "",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "bnv4"
+              ],
+              "content": "<span class='audio-enabled'>48</span>",
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "caseSensitive": false,
+              "ignoreSpaces": false,
+              "ignoreHyphens": false,
+              "ignoreCommas": false
+            },
+            {
+              "answerCodes": [
+                "7fqo"
+              ],
+              "content": "<span class='audio-enabled'>50</span>",
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ],
+              "caseSensitive": false,
+              "ignoreSpaces": false,
+              "ignoreHyphens": false,
+              "ignoreCommas": false
+            },
+            {
+              "answerCodes": [
+                "xpsa"
+              ],
+              "content": "<span class='audio-enabled'>52</span>",
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ],
+              "caseSensitive": false,
+              "ignoreSpaces": false,
+              "ignoreHyphens": false,
+              "ignoreCommas": false
+            },
+            {
+              "answerCodes": [
+                "i8bj"
+              ],
+              "content": "<span class='audio-enabled'>54</span>",
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ],
+              "caseSensitive": false,
+              "ignoreSpaces": false,
+              "ignoreHyphens": false,
+              "ignoreCommas": false
+            },
+            {
+              "answerCodes": [
+                "53dh"
+              ],
+              "content": "<span class='audio-enabled'>60</span>",
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ],
+              "caseSensitive": false,
+              "ignoreSpaces": false,
+              "ignoreHyphens": false,
+              "ignoreCommas": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "questionNo": 20,
+      "moduleId": 4,
+      "sourceDetail": "AMC---AMC-8---2007---2007---G-1-2-3-4-5-6-7-8---ACTUAL---001",
+      "exerciseDesc": "Two cards are dealt from a deck of four red cards labeled , , , and four green cards labeled , , , . A winning pair is t",
+      "rangeDesc": "",
+      "explanation": "STATIC",
+      "answerExplanation": "<div class='solution-block'><p class='solution-number'><span class=\"mw-headline\" id=\"Solution_1\">Solution 1</span></p><p><span class='audio-enabled'>Notice that, no matter which first card you choose, there are exactly <img alt=\"$4$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/c7cab1a05e1e0c1d51a6a219d96577a16b7abf9d.png\" style=\"vertical-align: -1px\" width=\"11\"/> cards that either have the same color or letter as it. Since there are <img alt=\"$7$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/e0a0db32027a732ac57d37ef2ae9bb150f65b108.png\" style=\"vertical-align: -1px\" width=\"11\"/> cards left to choose from, the probability is <img alt=\"$\\boxed{\\textbf{(D)}\\frac47}$\" class=\"latex\" height=\"49\" src=\"/assets/700-AMC/2007/3f6fd57d1d3414ff8a3f340c59243ed8c080b39e.png\" style=\"vertical-align: -19px\" width=\"56\"/>.</span></p></div><div class='solution-block'><p class='solution-number'><span class=\"mw-headline\" id=\"Solution_2\">Solution 2</span></p><p><span class='audio-enabled'>We can use casework to solve this.\n</span></p><p><span class='audio-enabled'>Case <img alt=\"$1$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/dce34f4dfb2406144304ad0d6106c5382ddd1446.png\" style=\"vertical-align: -1px\" width=\"11\"/>: Same letter\n</span></p><p><span class='audio-enabled'>After choosing any letter, there are seven cards left, and only one of them will produce a winning pair. Therefore, the probability is <img alt=\"$\\frac17$\" class=\"latex\" height=\"37\" src=\"/assets/700-AMC/2007/4617fef1c77604327dec4fe6cf740bdae57e46a0.png\" style=\"vertical-align: -12px\" width=\"11\"/>.\n</span></p><p><span class='audio-enabled'><br/>\nCase <img alt=\"$2$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/41c544263a265ff15498ee45f7392c5f86c6d151.png\" style=\"vertical-align: -1px\" width=\"11\"/>: Same color\n</span></p><p><span class='audio-enabled'>After choosing any letter, there are seven cards left. Three of them will make a winning pair, so the probability is <img alt=\"$\\frac37$\" class=\"latex\" height=\"38\" src=\"/assets/700-AMC/2007/366e25c0ec03cd07cd6d55a50d4e78bb92c7ddcd.png\" style=\"vertical-align: -13px\" width=\"15\"/>.\n</span></p><p><span class='audio-enabled'>Now that we have the probability for both cases, we can add them: <img alt=\"$\\frac17+\\frac37=\\boxed{\\textbf{(D)} \\frac47}$\" class=\"latex\" height=\"49\" src=\"/assets/700-AMC/2007/ab5c75029732631f0fca1b49987d82d085f2c307.png\" style=\"vertical-align: -19px\" width=\"128\"/>.\n</span></p></div>",
+      "highestNumberHandled": 0,
+      "focusFirstInput": true,
+      "variation": 1,
+      "twistiness": 0,
+      "questionType": "MULTIPLE_CHOICE",
+      "skillCategoryCode": "PROB-WP-CALC-THEORETICAL-MULTIPLE",
+      "isQuestionCopyrighted": true,
+      "questionStatus": "PENDING_REVIEW",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Two cards are dealt from a deck of four red cards labeled <img alt=\"$A$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/019e9892786e493964e145e7c5cf7b700314e53b.png\" style=\"vertical-align: -1px\" width=\"15\"/>, <img alt=\"$B$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/ff5fb3d775862e2123b007eb4373ff6cc1a34d4e.png\" style=\"vertical-align: -1px\" width=\"17\"/>, <img alt=\"$C$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/c3355896da590fc491a10150a50416687626d7cc.png\" style=\"vertical-align: -1px\" width=\"16\"/>, <img alt=\"$D$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/9ffb448918db29f2a72f8f87f421b3b3cad18f95.png\" style=\"vertical-align: -1px\" width=\"17\"/> and four green cards labeled <img alt=\"$A$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/019e9892786e493964e145e7c5cf7b700314e53b.png\" style=\"vertical-align: -1px\" width=\"15\"/>, <img alt=\"$B$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/ff5fb3d775862e2123b007eb4373ff6cc1a34d4e.png\" style=\"vertical-align: -1px\" width=\"17\"/>, <img alt=\"$C$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/c3355896da590fc491a10150a50416687626d7cc.png\" style=\"vertical-align: -1px\" width=\"16\"/>, <img alt=\"$D$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/9ffb448918db29f2a72f8f87f421b3b3cad18f95.png\" style=\"vertical-align: -1px\" width=\"17\"/>. A winning pair is two of the same color or two of the same letter. What is the probability of drawing a winning pair?\n</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "content": "",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "anqg"
+              ],
+              "content": "<span class='audio-enabled'><math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"2/7\"><mstyle displaystyle=\"true\"><mfrac><mn>2</mn><mn>7</mn></mfrac></mstyle></math></span>",
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ],
+              "caseSensitive": false,
+              "ignoreSpaces": false,
+              "ignoreHyphens": false,
+              "ignoreCommas": false
+            },
+            {
+              "answerCodes": [
+                "kztf"
+              ],
+              "content": "<span class='audio-enabled'><math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"3/8\"><mstyle displaystyle=\"true\"><mfrac><mn>3</mn><mn>8</mn></mfrac></mstyle></math></span>",
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ],
+              "caseSensitive": false,
+              "ignoreSpaces": false,
+              "ignoreHyphens": false,
+              "ignoreCommas": false
+            },
+            {
+              "answerCodes": [
+                "0z8u"
+              ],
+              "content": "<span class='audio-enabled'><math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/2\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math></span>",
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ],
+              "caseSensitive": false,
+              "ignoreSpaces": false,
+              "ignoreHyphens": false,
+              "ignoreCommas": false
+            },
+            {
+              "answerCodes": [
+                "i6dg"
+              ],
+              "content": "<span class='audio-enabled'><math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"4/7\"><mstyle displaystyle=\"true\"><mfrac><mn>4</mn><mn>7</mn></mfrac></mstyle></math></span>",
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "caseSensitive": false,
+              "ignoreSpaces": false,
+              "ignoreHyphens": false,
+              "ignoreCommas": false
+            },
+            {
+              "answerCodes": [
+                "nozy"
+              ],
+              "content": "<span class='audio-enabled'><math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"5/8\"><mstyle displaystyle=\"true\"><mfrac><mn>5</mn><mn>8</mn></mfrac></mstyle></math></span>",
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ],
+              "caseSensitive": false,
+              "ignoreSpaces": false,
+              "ignoreHyphens": false,
+              "ignoreCommas": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "questionNo": 21,
+      "moduleId": 4,
+      "sourceDetail": "AMC---AMC-8---2007---2007---G-1-2-3-4-5-6-7-8---ACTUAL---001",
+      "exerciseDesc": "A lemming sits at a corner of a square with side length meters. The lemming runs meters along a diagonal toward the oppo",
+      "rangeDesc": "",
+      "explanation": "STATIC",
+      "answerExplanation": "<div class='solution-block'><p class='solution-number'><span class=\"mw-headline\" id=\"Solution_1\">Solution 1</span></p><p><span class='audio-enabled'>The shortest segments would be perpendicular to the square. The lemming went <img alt=\"$x$\" class=\"latex\" height=\"10\" src=\"/assets/700-AMC/2007/26eeb5258ca5099acf8fe96b2a1049c48c89a5e6.png\" style=\"vertical-align: -1px\" width=\"12\"/> meters horizontally and <img alt=\"$y$\" class=\"latex\" height=\"13\" src=\"/assets/700-AMC/2007/092e364e1d9d19ad5fffb0b46ef4cc7f2da02c1c.png\" style=\"vertical-align: -4px\" width=\"11\"/> meters vertically. No matter how much it went, the lemming would have been <img alt=\"$x$\" class=\"latex\" height=\"10\" src=\"/assets/700-AMC/2007/26eeb5258ca5099acf8fe96b2a1049c48c89a5e6.png\" style=\"vertical-align: -1px\" width=\"12\"/> and <img alt=\"$y$\" class=\"latex\" height=\"13\" src=\"/assets/700-AMC/2007/092e364e1d9d19ad5fffb0b46ef4cc7f2da02c1c.png\" style=\"vertical-align: -4px\" width=\"11\"/> meters from the sides and <img alt=\"$10-x$\" class=\"latex\" height=\"13\" src=\"/assets/700-AMC/2007/71e6fbfe5cabd11904ede67d17d5a76491b8f8d7.png\" style=\"vertical-align: 0px\" width=\"50\"/> and <img alt=\"$10-y$\" class=\"latex\" height=\"16\" src=\"/assets/700-AMC/2007/f81800172df0ec2a1fec438db5398e82c97d277e.png\" style=\"vertical-align: -3px\" width=\"49\"/> meters from the remaining two. To find the average, add the lengths of the four segments and divide by four: <img alt=\"$\\frac {\\cancel{x}+10-\\cancel{x}+\\cancel{y}+10-\\cancel{y}}{4} =$\" class=\"latex\" height=\"38\" src=\"/assets/700-AMC/2007/2119cccf3fab2c34c50173c86d315eb2457bcaea.png\" style=\"vertical-align: -13px\" width=\"211\"/> <img alt=\"$\\boxed{\\textbf{(C)}\\ 5}$\" class=\"latex\" height=\"28\" src=\"/assets/700-AMC/2007/f8d260a9a7112f522ac38809def477024784034c.png\" style=\"vertical-align: -10px\" width=\"55\"/>.\n</span></p><ul><li>Note that from any point in the square, the average distance from one side to the other is half of the square's side length.</li></ul></div><div class='solution-block'><p class='solution-number'><span class=\"mw-headline\" id=\"Solution_2\">Solution 2</span></p><p><span class='audio-enabled'>For any point in the square, the sum of its distance to the left edge and right edge is equal to <img alt=\"$10$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/fc606f7f1e530731ab4f1cc364c01dc64a4455ee.png\" style=\"vertical-align: -1px\" width=\"20\"/>, and the sum of its distance to the up edge and down edge is also equal to <img alt=\"$10$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/fc606f7f1e530731ab4f1cc364c01dc64a4455ee.png\" style=\"vertical-align: -1px\" width=\"20\"/>. Thus, the answer is <img alt=\"$\\boxed{\\textbf{(C)}\\ 5}$\" class=\"latex\" height=\"28\" src=\"/assets/700-AMC/2007/f8d260a9a7112f522ac38809def477024784034c.png\" style=\"vertical-align: -10px\" width=\"55\"/>, and the moving progress is misguide at all.\n</span></p></div>",
+      "highestNumberHandled": 0,
+      "focusFirstInput": true,
+      "variation": 1,
+      "twistiness": 0,
+      "questionType": "MULTIPLE_CHOICE",
+      "skillCategoryCode": "PYTH-FIND-LEG",
+      "isQuestionCopyrighted": true,
+      "questionStatus": "PENDING_REVIEW",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A lemming sits at a corner of a square with side length <img alt=\"$10$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/fc606f7f1e530731ab4f1cc364c01dc64a4455ee.png\" style=\"vertical-align: -1px\" width=\"20\"/> meters. The lemming runs <img alt=\"$6.2$\" class=\"latex\" height=\"12\" src=\"/assets/700-AMC/2007/289c63acd7cba8f71fb16a51b9f703285b62de15.png\" width=\"22\"/> meters along a diagonal toward the opposite corner. It stops, makes a <img alt=\"$90^{\\circ}$\" class=\"latex\" height=\"13\" src=\"/assets/700-AMC/2007/6a7dfa8a2a90d521b2b03f5b82a1fb9f85dce88c.png\" width=\"24\"/> right turn and runs <img alt=\"$2$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/41c544263a265ff15498ee45f7392c5f86c6d151.png\" style=\"vertical-align: -1px\" width=\"11\"/> more meters. A scientist measures the shortest distance between the lemming and each side of the square. What is the average of these four distances in meters?\n</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "content": "",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "oeu7"
+              ],
+              "content": "<span class='audio-enabled'>2</span>",
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ],
+              "caseSensitive": false,
+              "ignoreSpaces": false,
+              "ignoreHyphens": false,
+              "ignoreCommas": false
+            },
+            {
+              "answerCodes": [
+                "5do5"
+              ],
+              "content": "<span class='audio-enabled'>4.5</span>",
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ],
+              "caseSensitive": false,
+              "ignoreSpaces": false,
+              "ignoreHyphens": false,
+              "ignoreCommas": false
+            },
+            {
+              "answerCodes": [
+                "g97b"
+              ],
+              "content": "<span class='audio-enabled'>5</span>",
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "caseSensitive": false,
+              "ignoreSpaces": false,
+              "ignoreHyphens": false,
+              "ignoreCommas": false
+            },
+            {
+              "answerCodes": [
+                "c7ug"
+              ],
+              "content": "<span class='audio-enabled'>6.2</span>",
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ],
+              "caseSensitive": false,
+              "ignoreSpaces": false,
+              "ignoreHyphens": false,
+              "ignoreCommas": false
+            },
+            {
+              "answerCodes": [
+                "w5gh"
+              ],
+              "content": "<span class='audio-enabled'>7</span>",
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ],
+              "caseSensitive": false,
+              "ignoreSpaces": false,
+              "ignoreHyphens": false,
+              "ignoreCommas": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "questionNo": 22,
+      "moduleId": 4,
+      "sourceDetail": "AMC---AMC-8---2007---2007---G-1-2-3-4-5-6-7-8---ACTUAL---001",
+      "exerciseDesc": "What is the area of the shaded pinwheel shown in the grid?",
+      "rangeDesc": "",
+      "explanation": "STATIC",
+      "answerExplanation": "<div class='solution-block'><p class='solution-number'><span class=\"mw-headline\" id=\"Solution_1\">Solution 1</span></p><p><span class='audio-enabled'>The area of the square around the pinwheel is 25. The area of the pinwheel is equal to <img alt=\"$\\text{the square } - \\text{ the white space.}$\" class=\"latex\" height=\"15\" src=\"/assets/700-AMC/2007/99baa1cade6773911ed578663e2ceb3f22c34fc9.png\" style=\"vertical-align: -3px\" width=\"225\"/> Each of the four triangles have a base of 3 units and a height of 2.5 units, and so their combined area is 15 units squared. Then the unshaded space consists of the four triangles with total area of 15, and there are four white corner squares. Therefore the area of the pinwheel is <img alt=\"$25-(15+4)$\" class=\"latex\" height=\"18\" src=\"/assets/700-AMC/2007/07e7d36b2e4857fefa623b8398468d4ef10962b7.png\" style=\"vertical-align: -4px\" width=\"102\"/> which is <img alt=\"$\\boxed{\\textbf{(B) 6}}$\" class=\"latex\" height=\"28\" src=\"/assets/700-AMC/2007/51bccb30071539d94784913e99f0d07075447ebc.png\" style=\"vertical-align: -10px\" width=\"56\"/>\n</span></p></div><div class='solution-block'><p class='solution-number'><span class=\"mw-headline\" id=\"Solution_2\">Solution 2</span></p><p><span class='audio-enabled'>The pinwheel is composed of <img alt=\"$8$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/8455f3b5cb3b4880b8c9d782a5c1f0334db819eb.png\" style=\"vertical-align: -1px\" width=\"11\"/> congruent obtuse triangles whose base measures length <img alt=\"$1$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/dce34f4dfb2406144304ad0d6106c5382ddd1446.png\" style=\"vertical-align: -1px\" width=\"11\"/> and height measures length <img alt=\"$1.5$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/15788e198a53ced87268aea78fcde68a84de92c0.png\" style=\"vertical-align: -1px\" width=\"25\"/>. Using the area formula for triangles, the pinwheel has an area of\n<img alt=\"\\[8(\\frac12\\cdot1\\cdot1.5)=8(0.75)=\\boxed{\\textbf{(B) 6}}.\\]\" class=\"latexcenter\" height=\"37\" src=\"/assets/700-AMC/2007/d4b79b63d107849d97e03960860f1207ef5228d8.png\" width=\"257\"/>\n</span></p></div>",
+      "highestNumberHandled": 0,
+      "focusFirstInput": true,
+      "variation": 1,
+      "twistiness": 0,
+      "questionType": "MULTIPLE_CHOICE",
+      "skillCategoryCode": "COMPAREA-DECOMPOSE",
+      "isQuestionCopyrighted": true,
+      "questionStatus": "PENDING_REVIEW",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>What is the area of the shaded pinwheel shown in the <img alt=\"$5 \\times 5$\" class=\"latex\" height=\"15\" src=\"/assets/700-AMC/2007/197151a067f49bd4daa1952d1a4fac322409f0a6.png\" style=\"vertical-align: -2px\" width=\"42\"/> grid?\n</span></p><p><img alt=\"[asy] filldraw((2.5,2.5)--(0,1)--(1,1)--(1,0)--(2.5,2.5)--(4,0)--(4,1)--(5,1)--(2.5,2.5)--(5,4)--(4,4)--(4,5)--(2.5,2.5)--(1,5)--(1,4)--(0,4)--cycle, gray, black); int i; for(i=0; i&lt;6; i=i+1) { draw((i,0)--(i,5)); draw((0,i)--(5,i)); } [/asy]\" class=\"latexcenter\" height=\"252\" src=\"/assets/700-AMC/2007/bb1fcead3fb785c17349c43a31ed1e90bfc319e0.png\" width=\"252\"/>\n</p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "content": "",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "f622"
+              ],
+              "content": "<span class='audio-enabled'>: 4</span>",
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ],
+              "caseSensitive": false,
+              "ignoreSpaces": false,
+              "ignoreHyphens": false,
+              "ignoreCommas": false
+            },
+            {
+              "answerCodes": [
+                "52nw"
+              ],
+              "content": "<span class='audio-enabled'>: 6</span>",
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "caseSensitive": false,
+              "ignoreSpaces": false,
+              "ignoreHyphens": false,
+              "ignoreCommas": false
+            },
+            {
+              "answerCodes": [
+                "6f42"
+              ],
+              "content": "<span class='audio-enabled'>: 8</span>",
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ],
+              "caseSensitive": false,
+              "ignoreSpaces": false,
+              "ignoreHyphens": false,
+              "ignoreCommas": false
+            },
+            {
+              "answerCodes": [
+                "m6nq"
+              ],
+              "content": "<span class='audio-enabled'>: 10</span>",
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ],
+              "caseSensitive": false,
+              "ignoreSpaces": false,
+              "ignoreHyphens": false,
+              "ignoreCommas": false
+            },
+            {
+              "answerCodes": [
+                "iyev"
+              ],
+              "content": "<span class='audio-enabled'>: 12</span>",
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ],
+              "caseSensitive": false,
+              "ignoreSpaces": false,
+              "ignoreHyphens": false,
+              "ignoreCommas": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "questionNo": 23,
+      "moduleId": 4,
+      "sourceDetail": "AMC---AMC-8---2007---2007---G-1-2-3-4-5-6-7-8---ACTUAL---001",
+      "exerciseDesc": "A bag contains four pieces of paper, each labeled with one of the digits , , or , with no repeats. Three of these pieces",
+      "rangeDesc": "",
+      "explanation": "STATIC",
+      "answerExplanation": "<div class='solution-block'><p class='solution-number'><span class=\"mw-headline\" id=\"Solution_1\">Solution 1</span></p><p><span class='audio-enabled'>The number of ways to form a 3<img alt=\"$4 \\cdot 3 \\cdot 2 = 24$\" class=\"latex\" height=\"13\" src=\"/assets/700-AMC/2007/01aec74d74b41de5b336c1fc51095267b35912ca.png\" style=\"vertical-align: 0px\" width=\"96\"/>. The combination of digits that give us multiples of 3 are (1,2,3) and (2,3,4), as the integers in the subsets have a sum which is divisible by 3. The number of 3<img alt=\"$3! + 3! = 12$\" class=\"latex\" height=\"16\" src=\"/assets/700-AMC/2007/61b8e66390a0fd948eacf75bbc92a5f52cbbdf9d.png\" style=\"vertical-align: -2px\" width=\"95\"/>. \nTherefore, the probability is <img alt=\"$\\frac{12}{24} = \\boxed{\\frac{1}{2}}$\" class=\"latex\" height=\"49\" src=\"/assets/700-AMC/2007/5677393c6e1203116319536e3acad3e4ffbdd9bc.png\" style=\"vertical-align: -19px\" width=\"73\"/>.\n</span></p></div><div class='solution-block'><p class='solution-number'><span class=\"mw-headline\" id=\"Solution_2\">Solution 2</span></p><p><span class='audio-enabled'>Only (1,2,3) and (2,3,4) are possible combinations that sum to 3. The total ways to choose three numbers from the four numbers is 4 choose 3 which equals 4. The answer is <img alt=\"$\\frac{2}{4} = \\boxed{\\frac{1}{2}}$\" class=\"latex\" height=\"49\" src=\"/assets/700-AMC/2007/0881503412dea2228a6b722ce1743d568658b35e.png\" style=\"vertical-align: -19px\" width=\"64\"/>.\n</span></p></div>",
+      "highestNumberHandled": 0,
+      "focusFirstInput": true,
+      "variation": 1,
+      "twistiness": 0,
+      "questionType": "MULTIPLE_CHOICE",
+      "skillCategoryCode": "PROB-WP-CALC-THEORETICAL-MULTIPLE",
+      "isQuestionCopyrighted": true,
+      "questionStatus": "PENDING_REVIEW",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A bag contains four pieces of paper, each labeled with one of the digits <img alt=\"$1$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/dce34f4dfb2406144304ad0d6106c5382ddd1446.png\" style=\"vertical-align: -1px\" width=\"11\"/>, <img alt=\"$2$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/41c544263a265ff15498ee45f7392c5f86c6d151.png\" style=\"vertical-align: -1px\" width=\"11\"/>, <img alt=\"$3$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/7cde695f2e4542fd01f860a89189f47a27143b66.png\" style=\"vertical-align: -1px\" width=\"11\"/> or <img alt=\"$4$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/c7cab1a05e1e0c1d51a6a219d96577a16b7abf9d.png\" style=\"vertical-align: -1px\" width=\"11\"/>, with no repeats. Three of these pieces are drawn, one at a time without replacement, to construct a three-digit number. What is the probability that the three-digit number is a multiple of <img alt=\"$3$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/7cde695f2e4542fd01f860a89189f47a27143b66.png\" style=\"vertical-align: -1px\" width=\"11\"/>?\n<img alt=\"$\\textbf{(A)}\\ \\frac{1}{4}\\qquad\\textbf{(B)}\\ \\frac{1}{3}\\qquad\\textbf{(C)}\\ \\frac{1}{2}\\qquad\\textbf{(D)}\\ \\frac{2}{3}\\qquad\\textbf{(E)}\\ \\frac{3}{4}$\" class=\"latex\" height=\"38\" src=\"/assets/700-AMC/2007/bbb02fa636752c578cd93932b5fb9e3443bbdc53.png\" style=\"vertical-align: -13px\" width=\"367\"/>\n</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "content": "",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "sy94"
+              ],
+              "content": "<span class='audio-enabled'><math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/4\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>4</mn></mfrac></mstyle></math></span>",
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ],
+              "caseSensitive": false,
+              "ignoreSpaces": false,
+              "ignoreHyphens": false,
+              "ignoreCommas": false
+            },
+            {
+              "answerCodes": [
+                "25gi"
+              ],
+              "content": "<span class='audio-enabled'><math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/3\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>3</mn></mfrac></mstyle></math></span>",
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ],
+              "caseSensitive": false,
+              "ignoreSpaces": false,
+              "ignoreHyphens": false,
+              "ignoreCommas": false
+            },
+            {
+              "answerCodes": [
+                "3bco"
+              ],
+              "content": "<span class='audio-enabled'><math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/2\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math></span>",
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "caseSensitive": false,
+              "ignoreSpaces": false,
+              "ignoreHyphens": false,
+              "ignoreCommas": false
+            },
+            {
+              "answerCodes": [
+                "r2xs"
+              ],
+              "content": "<span class='audio-enabled'><math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"2/3\"><mstyle displaystyle=\"true\"><mfrac><mn>2</mn><mn>3</mn></mfrac></mstyle></math></span>",
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ],
+              "caseSensitive": false,
+              "ignoreSpaces": false,
+              "ignoreHyphens": false,
+              "ignoreCommas": false
+            },
+            {
+              "answerCodes": [
+                "y2vx"
+              ],
+              "content": "<span class='audio-enabled'><math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"3/4\"><mstyle displaystyle=\"true\"><mfrac><mn>3</mn><mn>4</mn></mfrac></mstyle></math></span>",
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ],
+              "caseSensitive": false,
+              "ignoreSpaces": false,
+              "ignoreHyphens": false,
+              "ignoreCommas": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "questionNo": 24,
+      "moduleId": 4,
+      "sourceDetail": "AMC---AMC-8---2007---2007---G-1-2-3-4-5-6-7-8---ACTUAL---001",
+      "exerciseDesc": "On the dart board shown in the figure below, the outer circle has radius and the inner circle has radius . Three radii d",
+      "rangeDesc": "",
+      "explanation": "STATIC",
+      "answerExplanation": "<div class='solution-block'><p class='solution-number'><span class=\"mw-headline\" id=\"Solution\">Solution</span></p><p><span class='audio-enabled'>To get an odd sum, we must add an even number and an odd number (a 1 and a 2). So we have a little casework to do. Before we do that, we also have to figure out some relative areas. You could either find the absolute areas (as is done below for completeness), or apply some proportional reasoning and symmetry to realize the relative areas (which is really all that matters).\n</span></p><p><span class='audio-enabled'><br/>\nThe area of this entire smaller circle is <img alt=\"$9π$\" class=\"latex\" height=\"12\" src=\"/assets/700-AMC/2007/f2eddbf4a36b15c84cd5a99fb11d9817bc2978d1.png\" width=\"19\"/>. The area of each smaller section then must be <img alt=\"$\\frac{9π}{3}$\" class=\"latex\" height=\"37\" src=\"/assets/700-AMC/2007/bf53a7b511ba16e5e09832546fa244a5aa17e0e6.png\" style=\"vertical-align: -12px\" width=\"22\"/> or <img alt=\"$3π$\" class=\"latex\" height=\"12\" src=\"/assets/700-AMC/2007/f5d4a39c601726949a5cfde4a9bbd8d30a64fb56.png\" width=\"19\"/>. The larger sections trisect a \"ring\" which is the difference of two circles, one with radius <img alt=\"$3$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/7cde695f2e4542fd01f860a89189f47a27143b66.png\" style=\"vertical-align: -1px\" width=\"11\"/>, the other radius <img alt=\"$6$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/601a7806cbfad68196c43a4665871f8c3186802e.png\" style=\"vertical-align: -1px\" width=\"11\"/>. So, the area of the ring (<i>annulus</i>) is <img alt=\"$36π - 9π$\" class=\"latex\" height=\"12\" src=\"/assets/700-AMC/2007/6e91a41e9b8e8ca059220e32da35ff85dcdd01b1.png\" width=\"71\"/> or <img alt=\"$27π$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/a16ef89b15165fe22390b5b7dc2800325558b9e4.png\" style=\"vertical-align: -1px\" width=\"31\"/>. The area of each larger section must be <img alt=\"$\\frac{27π}{3}$\" class=\"latex\" height=\"38\" src=\"/assets/700-AMC/2007/10e6ca03552bb30d4691847915fbc5b5dc9f4def.png\" style=\"vertical-align: -13px\" width=\"35\"/> or <img alt=\"$9π$\" class=\"latex\" height=\"12\" src=\"/assets/700-AMC/2007/f2eddbf4a36b15c84cd5a99fb11d9817bc2978d1.png\" width=\"19\"/>. Note that the area of the whole circle is <img alt=\"$36π$\" class=\"latex\" height=\"12\" src=\"/assets/700-AMC/2007/4a92749c42c6e49d5a5d470cedfde8ebc96252b4.png\" width=\"28\"/>.\n</span></p><p><span class='audio-enabled'><br/>\nOne smaller section and two larger sections contain an odd number (that is, 1). So the probability of throwing an odd number is <img alt=\"$3π + (2 \\cdot 9π) = 21π$\" class=\"latex\" height=\"18\" src=\"/assets/700-AMC/2007/f7b53601eeb27809c93a5cbddd784687bd82a724.png\" style=\"vertical-align: -4px\" width=\"151\"/>. Since the area of the whole circle is <img alt=\"$36π$\" class=\"latex\" height=\"12\" src=\"/assets/700-AMC/2007/4a92749c42c6e49d5a5d470cedfde8ebc96252b4.png\" width=\"28\"/>, the probability of getting an odd is <img alt=\"$\\frac{21π}{36π} = \\frac{21}{36} = \\frac{7}{12}$\" class=\"latex\" height=\"37\" src=\"/assets/700-AMC/2007/64facc0bfc0309df6d996397d69694cd3fab5ba4.png\" style=\"vertical-align: -13px\" width=\"124\"/>.\n</span></p><p><span class='audio-enabled'>Since the remaining sections contain even numbers (that is, 2), the probability of throwing an even is the complement, or <img alt=\"$1 - \\frac{7}{12} = \\frac{5}{12}$\" class=\"latex\" height=\"38\" src=\"/assets/700-AMC/2007/f9c2595a5f74557b5c50e3dc185be78aa91ac0b4.png\" style=\"vertical-align: -13px\" width=\"98\"/>.\n</span></p><p><span class='audio-enabled'><br/>\nNow, the two cases: You could either get an odd then an even, or an even then an odd.\n</span></p><p><span class='audio-enabled'><br/>\nCase 1: Odd, then even. \nMultiply the probabilities to get <img alt=\"$\\frac{7}{12} \\cdot \\frac{5}{12} = \\frac{35}{144}$\" class=\"latex\" height=\"38\" src=\"/assets/700-AMC/2007/a3cf9b9c1c43072dad05f8e8970972f6b4415e38.png\" style=\"vertical-align: -13px\" width=\"115\"/>.\n</span></p><p><span class='audio-enabled'><br/>\nCase 2: Even, then odd. \nMultiply the probabilities to get <img alt=\"$\\frac{5}{12} \\cdot \\frac{7}{12} = \\frac{35}{144}$\" class=\"latex\" height=\"38\" src=\"/assets/700-AMC/2007/fb133defbee4b1b5a446ada9567fd3fc06d06863.png\" style=\"vertical-align: -13px\" width=\"111\"/>. Notice that this is the same.\n</span></p><p><span class='audio-enabled'><br/>\nThus, the total probability of an odd sum is <img alt=\"$\\frac{35}{144} \\cdot \\frac{2}{1} = \\boxed{\\textbf{(B)} = \\frac{35}{72}}$\" class=\"latex\" height=\"48\" src=\"/assets/700-AMC/2007/09d38b63dd721732f57bd376f947d8229ced3441.png\" style=\"vertical-align: -18px\" width=\"168\"/>.\n</span></p></div>",
+      "highestNumberHandled": 0,
+      "focusFirstInput": true,
+      "variation": 1,
+      "twistiness": 0,
+      "questionType": "FILL_IN_THE_BLANKS",
+      "skillCategoryCode": "COMPAREA-DECOMPOSE",
+      "isQuestionCopyrighted": true,
+      "questionStatus": "PENDING_REVIEW",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>On the dart board shown in the figure below, the outer circle has radius <img alt=\"$6$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/601a7806cbfad68196c43a4665871f8c3186802e.png\" style=\"vertical-align: -1px\" width=\"11\"/> and the inner circle has radius <img alt=\"$3$\" class=\"latex\" height=\"14\" src=\"/assets/700-AMC/2007/7cde695f2e4542fd01f860a89189f47a27143b66.png\" style=\"vertical-align: -1px\" width=\"11\"/>. Three radii divide each circle into three congruent regions, with point values shown. The probability that a dart will hit a given region is proportional to the area of the region. When two darts hit this board, the score is the sum of the point values of the regions hit. What is the probability that the score is odd?\n</span></p><center><img alt=\"[asy] draw(circle((0,0),6)); draw(circle((0,0),3)); draw((0,0)--(0,6)); draw((0,0)--(rotate(120)*(0,6))); draw((0,0)--(rotate(-120)*(0,6))); label('1',(rotate(60)*(0,3/2))); label('2',(rotate(-60)*(0,3/2))); label('2',(0,-3/2)); label('2',(rotate(60)*(0,9/2))); label('1',(rotate(-60)*(0,9/2))); label('1',(0,-9/2)); [/asy]\" class=\"latexcenter\" height=\"252\" src=\"/assets/700-AMC/2007/5ff4beba8341f63918a7aa0b853b8350175a54fc.png\" width=\"252\"/></center><p><img alt=\"$\\mathrm{(A)} \\frac{17}{36} \\qquad \\mathrm{(B)} \\frac{35}{72} \\qquad \\mathrm{(C)} \\frac{1}{2} \\qquad \\mathrm{(D)} \\frac{37}{72} \\qquad \\mathrm{(E)} \\frac{19}{36}$\" class=\"latex\" height=\"37\" src=\"/assets/700-AMC/2007/4a211afe340c97b72a5a380273bf4535b71ea1ba.png\" style=\"vertical-align: -12px\" width=\"369\"/>\n</p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "content": "",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "huqb"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "D"
+                  ]
+                ]
+              ],
+              "caseSensitive": false,
+              "ignoreSpaces": false,
+              "ignoreHyphens": false,
+              "ignoreCommas": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

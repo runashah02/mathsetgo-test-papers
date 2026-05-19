@@ -1,0 +1,204 @@
+{
+  "paperTitle": "Set 10: Olympiad 4 (Division M), 2021–2022",
+  "contestCode": "division-m",
+  "paperYear": 2022,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": { "points": 1, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the sum of all prime numbers less than 100 which contain the digit 5",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "isStarQuestion": false,
+      "tags": ["prime-numbers", "sieve-of-eratosthenes", "digits", "sum"],
+      "skillCategoryCode": "DIVMOD-PRIME-FACTOR",
+      "rangeDesc": "",
+      "credit": "MOEMS Division M, 2021–2022, Olympiad 4, Problem 4A",
+      "isQuestionCopyrighted": true,
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Find the sum of all prime numbers less than 100, which contain the digit 5.</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false, "ignoreSpaces": true,
+              "answerCodes": ["4a01"],
+              "allowedAnswers": [[["117"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1</strong> <em>Strategy: List all of the prime numbers less than 100.</em></span></p><p><span class='audio-enabled'>Using the Sieve of Eratosthenes, by eliminating multiples of 2, 3, 5, and 7, we eliminate all composite numbers. By inspection, prime numbers less than 100 which contain the digit 5 are <strong>5</strong>, <strong>53</strong>, and <strong>59</strong>. Sum = 5 + 53 + 59 = <strong>117</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2</strong> <em>Strategy: Use number sense.</em></span></p><p><span class='audio-enabled'>Whole numbers with 5 in the ones place (5, 15, 25, 35, 45, 55, 65, 75, 85, 95) are all multiples of 5, so 5 is the only prime with 5 in the ones place. Whole numbers with 5 in the tens place: 50, 51, 52, 53, 54, 55, 56, 57, 58, 59. After eliminating multiples of 2, 3, 5, and 7, the primes remaining are 53 and 59. Sum = 5 + 53 + 59 = <strong>117</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 2, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Express ⁴√(³√2²⁴) as a whole number",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "isStarQuestion": false,
+      "tags": ["nested-radicals", "exponents", "powers", "algebraic-reasoning"],
+      "skillCategoryCode": "CHAIN-EVALUATE",
+      "rangeDesc": "",
+      "credit": "MOEMS Division M, 2021–2022, Olympiad 4, Problem 4B",
+      "isQuestionCopyrighted": true,
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'><math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"sqrt(16)=4\"><mstyle displaystyle=\"true\"><msqrt><mn>16</mn></msqrt></mstyle></math> = 4, because 4 &times; 4 = 16. By convention, &#x221A; refers to the positive square root.</span></p><p><span class='audio-enabled'><math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"cbrt(27)=3\"><mstyle displaystyle=\"true\"><mroot><mn>27</mn><mn>3</mn></mroot></mstyle></math> = 3, because 3 &times; 3 &times; 3 = 27.</span></p><p><span class='audio-enabled'><math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"4thrt(16)=2\"><mstyle displaystyle=\"true\"><mroot><mn>16</mn><mn>4</mn></mroot></mstyle></math> = 2, because 2 &times; 2 &times; 2 &times; 2 = 16.</span></p><p><span class='audio-enabled'>Express <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"4thrt(cbrt(2^24))\"><mstyle displaystyle=\"true\"><mroot><mroot><msup><mn>2</mn><mn>24</mn></msup><mn>3</mn></mroot><mn>4</mn></mroot></mstyle></math> as a whole number.</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false, "ignoreSpaces": true,
+              "answerCodes": ["4b01"],
+              "allowedAnswers": [[["2"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1</strong> <em>Strategy: Work backwards.</em></span></p><p><span class='audio-enabled'>Since 2<sup>24</sup> = 2 &times; 2 &times; &hellip; &times; 2 (24 times) = 2<sup>12</sup> &times; 2<sup>12</sup>, we have <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mroot><msup><mn>2</mn><mn>24</mn></mroot></mstyle></math> = 2<sup>12</sup>. Substituting: <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mroot><msup><mn>2</mn><mn>12</mn></mroot><mn>4</mn></mroot></mstyle></math>. Since 2<sup>12</sup> = 2<sup>4</sup> &times; 2<sup>4</sup> &times; 2<sup>4</sup>, we have <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mroot><msup><mn>2</mn><mn>12</mn></mroot><mn>3</mn></mroot></mstyle></math> = 2<sup>4</sup>. Then <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mroot><msup><mn>2</mn><mn>4</mn></mroot><mn>4</mn></mroot></mstyle></math> = 2 since 2<sup>4</sup> = 2 &times; 2 &times; 2 &times; 2 = 16, and the fourth root of 16 is 2. Therefore <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mroot><mroot><msup><mn>2</mn><mn>24</mn></msup><mn>3</mn></mroot><mn>4</mn></mroot></mstyle></math> = <strong>2</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2</strong> <em>Strategy: Reason algebraically.</em></span></p><p><span class='audio-enabled'>Let x = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mroot><mroot><msup><mn>2</mn><mn>24</mn></msup><mn>3</mn></mroot><mn>4</mn></mroot></mstyle></math>. Then x<sup>24</sup> = 2<sup>24</sup>, so x = <strong>2</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 3, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "6×8 rectangular array of identical small squares – how many squares can be traced along the lines?",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 7,
+      "isStarQuestion": false,
+      "tags": ["counting-squares", "grid", "organized-counting", "pattern"],
+      "skillCategoryCode": "CSHAPE-SQ-GRID-FORM",
+      "rangeDesc": "",
+      "credit": "MOEMS Division M, 2021–2022, Olympiad 4, Problem 4C",
+      "isQuestionCopyrighted": true,
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The 6 &times; 8 rectangular array shown is composed entirely of identical small squares.</span></p><img src='/assets/MOEMS/division-m/MOEMS---division-M---2021-2022---G-06-07-08---actual---004-Q03-001.svg' style='width:140px; height: auto;' class='mb-2' /><p><span class='audio-enabled'>How many squares can be traced along the lines in this diagram?</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false, "ignoreSpaces": true,
+              "answerCodes": ["4c01"],
+              "allowedAnswers": [[["133"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1</strong> <em>Strategy: Count in an organized way.</em></span></p><p><span class='audio-enabled'>Count squares systematically by size: 1&times;1: 8&times;6 = 48; 2&times;2: 7&times;5 = 35; 3&times;3: 6&times;4 = 24; 4&times;4: 5&times;3 = 15; 5&times;5: 4&times;2 = 8; 6&times;6: 3&times;1 = 3. Total = 48 + 35 + 24 + 15 + 8 + 3 = <strong>133</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2</strong> <em>Strategy: Solve a simpler related problem, build a table, and find a pattern.</em></span></p><p><span class='audio-enabled'>Working with smaller grids reveals a pattern. The total for a 6&times;8 grid is 48 + 35 + 24 + 15 + 8 + 3 = <strong>133</strong> squares that can be traced along the lines.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 4, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Cryptarithm ABCDE + EDCBA, no leading zeros – find least numeric value for the sum",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 8,
+      "isStarQuestion": true,
+      "tags": ["cryptarithm", "digits", "optimization", "minimization", "place-value"],
+      "skillCategoryCode": "CRYPT-ALPHA-ADD-3-PLUS-DIGIT",
+      "rangeDesc": "",
+      "credit": "MOEMS Division M, 2021–2022, Olympiad 4, Problem 4D",
+      "isQuestionCopyrighted": true,
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In the given cryptarithm, different letters represent different digits.</span></p><div class='scroller-h'><table style='font-family:monospace;font-size:1.1em;text-align:right;min-width:100px'><tr><td style='padding:2px 6px'>&nbsp;A</td><td style='padding:2px 6px'>B</td><td style='padding:2px 6px'>C</td><td style='padding:2px 6px'>D</td><td style='padding:2px 6px'>E</td></tr><tr><td style='padding:2px 6px'>+ E</td><td style='padding:2px 6px'>D</td><td style='padding:2px 6px'>C</td><td style='padding:2px 6px'>B</td><td style='padding:2px 6px'>A</td></tr><tr><td colspan='5' style='border-top:2px solid #333;padding:2px 6px'>&nbsp;</td></tr></table></div><p><span class='audio-enabled'>No leading letter can represent the digit 0.</span></p><p><span class='audio-enabled'>Find the least numeric value for the given sum.</span></p><p><span class='audio-enabled'><em>Note that digits in the sum can repeat.</em></span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false, "ignoreSpaces": true,
+              "answerCodes": ["4d01"],
+              "allowedAnswers": [[["33833"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Use number sense.</em></span></p><p><span class='audio-enabled'>To achieve the least possible sum, begin with A and E (highest place value, greatest impact). Neither A nor E can be 0. Set A = 1 and E = 2 (or vice versa). Digits available for B and D: set B = 0 and D = 3 (or vice versa). For C: set C = 4 (next smallest available).</span></p><p><span class='audio-enabled'>The cryptarithm becomes: 10432 + 23401 = <strong>33833</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 5, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Two identical squares sharing common side, intersecting rectangle ABCD (AB=11, BC=10) – combined area of squares",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 9,
+      "isStarQuestion": true,
+      "tags": ["geometry", "congruent-triangles", "Pythagorean-theorem", "area", "squares"],
+      "skillCategoryCode": "COMPAREA-SHADED",
+      "rangeDesc": "",
+      "credit": "MOEMS Division M, 2021–2022, Olympiad 4, Problem 4E",
+      "isQuestionCopyrighted": true,
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The diagram shows two identical squares (shaded), which share a common side.</span></p><img src='/assets/MOEMS/division-m/MOEMS---division-M---2021-2022---G-06-07-08---actual---004-Q05-001.svg' style='width:160px; height: auto;' class='mb-2' /><p><span class='audio-enabled'>The two squares intersect rectangle ABCD at four points, as shown.</span></p><p><span class='audio-enabled'>AB = 11 cm and BC = 10 cm.</span></p><p><span class='audio-enabled'>Find the number of square centimeters in the combined areas of the two squares.</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false, "ignoreSpaces": true,
+              "answerCodes": ["4e01"],
+              "allowedAnswers": [[["50"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Identify congruent triangles.</em></span></p><p><span class='audio-enabled'>Let &ang;AFE = &alpha;&deg;. The angle sum of triangle AEF gives &ang;AEF = (180 &minus; &alpha;)&deg;. Since EFJH is a square: &ang;FEH = 90&deg;, &ang;GEH = &alpha;&deg;, &ang;GHE = (180 &minus; &alpha;)&deg;. By the Angle-Angle-Side test, &Delta;AEF &cong; &Delta;GHE. There are 10 congruent triangles around the two squares. Since the triangles are congruent: x + 2y = 11 (length of AB) and 2x + y = 10 (length of AD). Solving: x + y = 7 (adding then subtracting), giving x = 3, y = 4.</span></p><p><span class='audio-enabled'><strong>METHOD 1: Subtract the triangles from the total area.</strong></span></p><p><span class='audio-enabled'>Area of ABCD = 11 &times; 10 = 110 cm<sup>2</sup>. Combining two triangles results in a 3 cm &times; 4 cm = 12 cm<sup>2</sup> rectangle. There are 5 pairs of triangles, with total area 5 &times; 12 = 60 cm<sup>2</sup>. The squares have area 110 &minus; 60 = <strong>50 cm<sup>2</sup></strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2: Use Pythagoras&rsquo; Theorem.</strong></span></p><p><span class='audio-enabled'>The side length z of each square satisfies z<sup>2</sup> = x<sup>2</sup> + y<sup>2</sup> = 3<sup>2</sup> + 4<sup>2</sup> = 9 + 16 = 25, so z<sup>2</sup> = 25 cm<sup>2</sup>. The combined areas of both squares = 2 &times; 25 = <strong>50 cm<sup>2</sup></strong>.</span></p>"
+    }
+  ]
+}

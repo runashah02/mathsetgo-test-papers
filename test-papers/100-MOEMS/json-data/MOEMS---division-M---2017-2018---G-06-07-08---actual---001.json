@@ -1,0 +1,304 @@
+{
+  "paperTitle": "Math Olympiad Contest Problems Volume 5 - Set 6: Olympiad 1",
+  "contestCode": "division-m",
+  "paperYear": 2017,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Count odd whole numbers from 1 to 2345",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 3,
+      "tags": [
+        "counting",
+        "odd-numbers",
+        "patterns",
+        "number-sense"
+      ],
+      "skillCategoryCode": "SYSCOUNT-CONSTRAINT",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>How many odd whole numbers are there from 1 to 2345, including 1 and 2345?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "1a01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "1173"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Use a small number.</em></span></p><p><span class='audio-enabled'>List the odd numbers from 1 to 9: 1, 3, 5, 7, 9.</span></p><p><span class='audio-enabled'>There are 5 numbers in the list.</span></p><p><span class='audio-enabled'>List the odd numbers from 1 to 19: 1, 3, 5, 7, 9, 11, 13, 15, 17, 19.</span></p><p><span class='audio-enabled'>There are 10 numbers in the list.</span></p><p><span class='audio-enabled'>We can see that, in both cases, the number of odd numbers can be found by adding 1 to the last number and then dividing by 2.</span></p><p><span class='audio-enabled'>Following this pattern, the number of odd numbers from 1 to 2345 can be found using (1 + 2345)/2 = <strong>1173</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Use the fact that about half the numbers from 1 to 2345 are odd.</em></span></p><p><span class='audio-enabled'>There are 2345 whole numbers from 1 to 2345.</span></p><p><span class='audio-enabled'>Half of 2345 is 1172½.</span></p><p><span class='audio-enabled'>Since both 1 and 2345 are odd there will be one more odd number than even numbers.</span></p><p><span class='audio-enabled'>Thus there are 1172 even numbers and <strong>1173</strong> odd numbers.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find least positive difference of two three-digit numbers XYX and YXY",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "algebra",
+        "place-value",
+        "digit-problems",
+        "minimization"
+      ],
+      "skillCategoryCode": "PLACE-VALUE-EXPANDED",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Two three-digit whole numbers are represented by <em>XYX</em> and <em>YXY</em>.</span></p><p><span class='audio-enabled'>Find their least positive difference, if digits <em>X</em> and <em>Y</em> are distinct and non-zero.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "1b01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "91"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Guess, check and refine.</em></span></p><p><span class='audio-enabled'>Let X = 8 and Y = 3. Then subtract to get 838 − 383 = 455.</span></p><p><span class='audio-enabled'>Try a different pair of numbers.</span></p><p><span class='audio-enabled'>Let X = 5 and Y = 3. Then subtract to get 535 − 353 = 182.</span></p><p><span class='audio-enabled'>Notice that when the numbers for X and Y are closer to each other the difference between XYX and YXY gets smaller.</span></p><p><span class='audio-enabled'>Let X = 4 and Y = 3. Then subtract to get 434 − 343 = 91.</span></p><p><span class='audio-enabled'>Verify that for any pair of consecutive numbers the difference will remain 91.</span></p><p><span class='audio-enabled'>Therefore the least difference is <strong>91</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Use algebra.</em></span></p><p><span class='audio-enabled'>Rewrite the numbers as (100X + 10Y + X) and (100Y + 10X + Y).</span></p><p><span class='audio-enabled'>(100X + 10Y + X) − (100Y + 10X + Y) = 100X + 10Y + X − 100Y − 10X − Y</span></p><p><span class='audio-enabled'>= 91X − 91Y</span></p><p><span class='audio-enabled'>= 91(X − Y).</span></p><p><span class='audio-enabled'>Therefore the difference must be a multiple of 91.</span></p><p><span class='audio-enabled'>Since X and Y are distinct, the least difference is 91 × 1 = <strong>91</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find least positive integer N such that 24/N < N",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "tags": [
+        "inequalities",
+        "algebra",
+        "number-sense",
+        "squares"
+      ],
+      "skillCategoryCode": "INEQ-BASIC-NUMBER-LINE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>What is the least positive integer <em>N</em> such that <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"24/N\"><mstyle displaystyle=\"true\"><mfrac><mn>24</mn><mi>N</mi></mfrac></mstyle></math> < <em>N</em>?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "1c01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "5"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Eliminate the fraction.</em></span></p><p><span class='audio-enabled'>To eliminate the fraction in the inequality, multiply each side of the inequality by the positive number N:</span></p><p><span class='audio-enabled'>N × <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"24/N\"><mstyle displaystyle=\"true\"><mfrac><mn>24</mn><mi>N</mi></mfrac></mstyle></math> < N × N</span></p><p><span class='audio-enabled'>24 < N²</span></p><p><span class='audio-enabled'>N² > 24</span></p><p><span class='audio-enabled'>The least positive value for N is <strong>5</strong> since 5² = 25, which is larger than 24.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Make a table.</em></span></p><div class='scroller-h'><table class='tbl-blue-grid'><tr><td>N</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>...</td></tr><tr><td>24 ÷ N</td><td>24</td><td>12</td><td>8</td><td>6</td><td>4.8</td><td>...</td></tr></table></div><p><span class='audio-enabled'><math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"24/N\"><mstyle displaystyle=\"true\"><mfrac><mn>24</mn><mi>N</mi></mfrac></mstyle></math> is the first number less than N, when N = <strong>5</strong>.</span></p><p><span class='audio-enabled'>[Note: <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"24/N\"><mstyle displaystyle=\"true\"><mfrac><mn>24</mn><mi>N</mi></mfrac></mstyle></math> does not have to be an integer, only N must be an integer.]</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Count vertices of truncated cube after slicing off corners",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "3D-geometry",
+        "vertices",
+        "truncated-cube",
+        "spatial-reasoning"
+      ],
+      "skillCategoryCode": "VIS3D-VERTICES-EDGES-FACES",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Beginning with a solid 4cm × 4cm × 4cm cube, each of the eight vertices is sliced off, leaving new triangular faces with edges of length 1 cm.</span></p><img src='/assets/MOEMS/division-m/MOEMS---division-M---2017-2018---G-06-07-08---actual---001-Q04-001.svg' style='width:200px; height: auto;' class='mb-2' /><p><span class='audio-enabled'>How many vertices does the new solid have?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "1d01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "24"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Consider the number of vertices on a cube.</em></span></p><p><span class='audio-enabled'>When each of the vertex corners of the cube is sliced off, it forms three new vertices.</span></p><p><span class='audio-enabled'>This will occur at each of the 8 vertices of the cube.</span></p><p><span class='audio-enabled'>Therefore, the resulting solid will have 8 × 3 = <strong>24</strong> vertices.</span></p><p><span class='audio-enabled'>[The final solid is called a truncated cube.]</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Count possible values of P where P and Q are primes and P + Q is a cube less than 100",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": [
+        "prime-numbers",
+        "cube-numbers",
+        "number-theory",
+        "counting"
+      ],
+      "skillCategoryCode": "NT-PRIME-FACTORIZATION",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'><em>P</em> and <em>Q</em> are two prime numbers such that <em>P</em> + <em>Q</em> is a cube number less than 100.</span></p><p><span class='audio-enabled'>How many different values are possible for <em>P</em>?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "1e01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "10"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Consider the cubes that are less than 100.</em></span></p><p><span class='audio-enabled'>The list of cube numbers less than 100 are 1³ = 1, 2³ = 8, 3³ = 27, and 4³ = 64.</span></p><p><span class='audio-enabled'>For each number in the list, find two primes whose sum is that number.</span></p><ul><li><span class='audio-enabled'>1 has no sums consisting of two prime numbers.</span></li><li><span class='audio-enabled'>8 = 5 + 3.</span></li><li><span class='audio-enabled'>27 has no solutions since one number must be even and the other odd. The only even prime is 2, but 25 is not prime.</span></li><li><span class='audio-enabled'>64 = 3 + 61 = 5 + 59 = 11 + 53 = 17 + 47 = 23 + 41.</span></li></ul><p><span class='audio-enabled'>These are the only sums consisting of two prime integers that equal a number in the list. Therefore, P could equal 3, 5, 11, 17, 23, 41, 47, 53, 59, or 61.</span></p><p><span class='audio-enabled'>There are <strong>10</strong> values for P.</span></p>"
+    }
+  ]
+}

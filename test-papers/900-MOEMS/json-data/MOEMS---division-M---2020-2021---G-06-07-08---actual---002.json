@@ -1,0 +1,254 @@
+{
+  "paperTitle": "Set 9: Olympiad 2 (Division M), 2020–2021",
+  "contestCode": "division-m",
+  "paperYear": 2021,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Tribonacci-like sequence – how many of the first 2021 terms are odd",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isStarQuestion": false,
+      "tags": ["sequences", "parity", "odd-even", "inductive-reasoning"],
+      "skillCategoryCode": "EVENODD-PARITY-OF-SUM",
+      "rangeDesc": "",
+      "credit": "MOEMS Division M, 2020–2021, Olympiad 2, Problem 2A",
+      "isQuestionCopyrighted": true,
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A sequence begins 1, 1, 1, 3, 5, 9, 17, 31, &hellip; .</span></p><p><span class='audio-enabled'>After the third term, each new term is the sum of the previous 3 terms.</span></p><p><span class='audio-enabled'>For example, the fourth term is 3 (because 1 + 1 + 1 = 3). The fifth term is 5 (because 1 + 1 + 3 = 5).</span></p><p><span class='audio-enabled'>How many of the first 2021 terms are odd?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["2a01"],
+              "allowedAnswers": [[["2021"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1</strong> <em>Strategy: Make an organized list, and find a pattern.</em></span></p><p><span class='audio-enabled'>The first 8 terms are 1, 1, 1, 3, 5, 9, 17, 31 &mdash; all odd. Since each term depends only on the preceding three terms, and we have listed 8 terms, it is reasonable to assume all 2021 terms will be odd. <strong>All 2021 terms are odd.</strong></span></p><p><span class='audio-enabled'><strong>METHOD 2</strong> <em>Strategy: Draw a diagram, and reason inductively.</em></span></p><p><span class='audio-enabled'>The sum of three odd numbers is always odd. Since the 1st, 2nd, and 3rd terms are all odd, the 4th term (their sum) is also odd. This means the 5th term is likewise odd, since the preceding three terms are odd. The pattern continues for every subsequent term. Therefore, <strong>all 2021 terms are odd.</strong></span></p><p><span class='audio-enabled'><strong>METHOD 3</strong> <em>Strategy: Reason algebraically.</em></span></p><p><span class='audio-enabled'>Odd numbers can be expressed in the form 2x + 1, where x is an integer. The sum of any three odd numbers is 2a + 1 + 2b + 1 + 2c + 1 = 2(a + b + c + 1) + 1 = 2k + 1, where k = a + b + c + 1 is an integer. So the sum of three odd numbers is odd. Therefore all 2021 terms are odd, giving an answer of <strong>2021</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Squares pattern – number of squares in the 2021st figure",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isStarQuestion": false,
+      "tags": ["pattern-recognition", "sequences", "linear-sequence", "nth-term"],
+      "skillCategoryCode": "PATTERN-NTH-ELEMENT",
+      "rangeDesc": "",
+      "credit": "MOEMS Division M, 2020–2021, Olympiad 2, Problem 2B",
+      "isQuestionCopyrighted": true,
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Each figure in the sequence shown is composed of identical squares.</span></p><img src='/assets/MOEMS/division-m/MOEMS---division-M---2020-2021---G-06-07-08---actual---002-Q02-001.svg' style='width:220px; height: auto;' class='mb-2' /><p><span class='audio-enabled'>If the pattern is continued, how many squares will there be in the 2021st figure?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["2b01"],
+              "allowedAnswers": [[["8081"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1</strong> <em>Strategy: See how the pattern grows.</em></span></p><p><span class='audio-enabled'>The number of squares in the first four figures is 1, 5, 9, 13, increasing by 4 each time. This makes sense because each subsequent figure has a new square attached at each of the 4 corners. The 1st figure has 1 square. The 2021st figure begins with this 1 square, and then has a new square added to each corner, 2020 times. There are 1 + 4 &times; 2020 = <strong>8081</strong> squares in the 2021st figure.</span></p><p><span class='audio-enabled'><strong>METHOD 2</strong> <em>Strategy: Graph values against term numbers.</em></span></p><p><span class='audio-enabled'>A straight line through the points (1,1), (2,5), (3,9), (4,13) has gradient 4 and y-intercept &minus;3, giving equation y = 4x &minus; 3. When x = 2021, y = 4(2021) &minus; 3 = <strong>8081</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find m (positive fraction) such that m² = 1/16 + 1/9; express in lowest terms",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "isStarQuestion": false,
+      "tags": ["fractions", "square-roots", "algebra", "lowest-terms"],
+      "skillCategoryCode": "CHAIN-EVALUATE",
+      "rangeDesc": "",
+      "credit": "MOEMS Division M, 2020–2021, Olympiad 2, Problem 2C",
+      "isQuestionCopyrighted": true,
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>m is a positive fraction such that m<sup>2</sup> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/16\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>16</mn></mfrac></mstyle></math> + <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/9\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>9</mn></mfrac></mstyle></math>.</span></p><p><span class='audio-enabled'>Express the value of m in lowest terms.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["2c01"],
+              "allowedAnswers": [[["5/12"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Perform the calculation.</em></span></p><p><span class='audio-enabled'>m<sup>2</sup> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/16\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>16</mn></mfrac></mstyle></math> + <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/9\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>9</mn></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"9/144\"><mstyle displaystyle=\"true\"><mfrac><mn>9</mn><mn>144</mn></mfrac></mstyle></math> + <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"16/144\"><mstyle displaystyle=\"true\"><mfrac><mn>16</mn><mn>144</mn></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"25/144\"><mstyle displaystyle=\"true\"><mfrac><mn>25</mn><mn>144</mn></mfrac></mstyle></math>. If m is a fraction, we can write m = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"a/b\"><mstyle displaystyle=\"true\"><mfrac><mi>a</mi><mi>b</mi></mfrac></mstyle></math>, so <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"(a/b)^2\"><mstyle displaystyle=\"true\"><msup><mfenced><mfrac><mi>a</mi><mi>b</mi></mfrac></mfenced><mn>2</mn></msup></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"25/144\"><mstyle displaystyle=\"true\"><mfrac><mn>25</mn><mn>144</mn></mfrac></mstyle></math>. Since <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"25/144\"><mstyle displaystyle=\"true\"><mfrac><mn>25</mn><mn>144</mn></mfrac></mstyle></math> has a perfect square in both numerator and denominator, it is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"5/12\"><mstyle displaystyle=\"true\"><mfrac><mn>5</mn><mn>12</mn></mfrac></mstyle></math> of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"5/12\"><mstyle displaystyle=\"true\"><mfrac><mn>5</mn><mn>12</mn></mfrac></mstyle></math>. Therefore, the value of m is <strong><math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"5/12\"><mstyle displaystyle=\"true\"><mfrac><mn>5</mn><mn>12</mn></mfrac></mstyle></math></strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Probability of rain 70% each day – find N% probability both days are rain free",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "isStarQuestion": false,
+      "tags": ["probability", "independent-events", "percentage", "tree-diagram"],
+      "skillCategoryCode": "PERM-PROBABILITY",
+      "rangeDesc": "",
+      "credit": "MOEMS Division M, 2020–2021, Olympiad 2, Problem 2D",
+      "isQuestionCopyrighted": true,
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A local weather app claims that the probability of rain on April 1st is 70%. For April 2nd it claims the probability of rain is also 70%. The probability that both days are rain-free is N%.</span></p><p><span class='audio-enabled'>Find the whole number N.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["2d01"],
+              "allowedAnswers": [[["9"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1</strong> <em>Strategy: Use an array representation.</em></span></p><p><span class='audio-enabled'>Represent the 70% probability of rain on April 1st as a bar where 70% is shaded. The unmarked region represents the probability that both days are rain-free. Since the unmarked region comprises <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"9/100\"><mstyle displaystyle=\"true\"><mfrac><mn>9</mn><mn>100</mn></mfrac></mstyle></math> of the entire region, the probability that both days are rain-free is 9%. Therefore, <strong>N = 9</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2</strong> <em>Strategy: Use a tree diagram representation.</em></span></p><p><span class='audio-enabled'>There are 7 &times; 7 = 49 ways to have 2 rain days; 7 &times; 3 = 21 ways to have rain then sun; 3 &times; 7 = 21 ways to have sun then rain; and 3 &times; 3 = 9 ways to have 2 sunny days. Of the 49 + 21 + 21 + 9 = 100 ways, there are 9 ways that are rain-free. There is a <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"9/100\"><mstyle displaystyle=\"true\"><mfrac><mn>9</mn><mn>100</mn></mfrac></mstyle></math>, or 9%, probability that both days are rain-free. Therefore, <strong>N = 9</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Square PQRS with midpoints M and N – find area of triangle MNS given area of MQN is 36",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 8,
+      "isStarQuestion": true,
+      "tags": ["geometry", "area", "triangles", "square", "midpoints"],
+      "skillCategoryCode": "COMPAREA-SHADED",
+      "rangeDesc": "",
+      "credit": "MOEMS Division M, 2020–2021, Olympiad 2, Problem 2E",
+      "isQuestionCopyrighted": true,
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In square PQRS, M is the midpoint of side PQ and N is the midpoint of side QR.</span></p><img src='/assets/MOEMS/division-m/MOEMS---division-M---2020-2021---G-06-07-08---actual---002-Q05-001.svg' style='width:130px; height: auto;' class='mb-2' /><p><span class='audio-enabled'>The area of &Delta;MQN is 36 square units.</span></p><p><span class='audio-enabled'>Find the number of square units in the area of &Delta;MNS.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["2e01"],
+              "allowedAnswers": [[["108"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1</strong> <em>Strategy: Find the area of PQRS.</em></span></p><p><span class='audio-enabled'>PQRS is a square, with M and N as the midpoints of PQ and QR. Since the area of &Delta;MQN is 36 square units, the area of square MQNO is 2 &times; 36 = 72 square units. So the area of PQRS is 4 &times; 72 = 288 square units. &Delta;MPS is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/4\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>4</mn></mfrac></mstyle></math> of PQRS = 72 sq units. &Delta;NRS is also <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/4\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>4</mn></mfrac></mstyle></math> of PQRS = 72 sq units. Therefore the area of &Delta;MNS = 288 &minus; 72 &minus; 72 &minus; 36 = <strong>108</strong> square units.</span></p><p><span class='audio-enabled'><strong>METHOD 2</strong> <em>Strategy: Tile &Delta;MNS using the area of &Delta;MQN.</em></span></p><p><span class='audio-enabled'>A copy of &Delta;MQN placed within &Delta;MNS won't fit unless cut and rearranged. When cut and rearranged, 3 copies of &Delta;MQN exactly tile &Delta;MNS. Therefore, the area of &Delta;MNS = 3 &times; 36 = <strong>108</strong> square units.</span></p>"
+    }
+  ]
+}

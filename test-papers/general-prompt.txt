@@ -1,0 +1,161 @@
+You are given a folder:
+
+./<folder-name>/docs/
+
+This folder contains one or more scanned PDF files of Olympiad papers.
+
+Your task is to convert each PDF into a corresponding JSON file with strict accuracy and no hallucination.
+
+OUTPUT REQUIREMENTS
+
+- For each PDF, create one JSON file
+- JSON filename must be exactly the same as the PDF filename
+- Save all JSON files in:
+
+./<folder-name>/json-data/
+
+JSON STRUCTURE (STRICT FORMAT)
+
+{
+  "paperTitle": "",
+  "contestCode": "",
+  "paperYear": "",
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": []
+}
+
+FIELD EXTRACTION RULES
+
+1. paperTitle
+- Extract exactly as written in the PDF (no paraphrasing)
+
+2. contestCode
+- Derived from PDF filename
+- Examples:
+  - "Div M" → "division-m"
+  - "Div E" → "division-e"
+
+3. paperYear
+- Extract from PDF title OR PDF filename
+- Must be a number (e.g., 2000)
+
+QUESTION EXTRACTION RULES (VERY STRICT)
+
+For each question:
+
+- Copy word-to-word exactly from the PDF
+- Do NOT:
+  - Rephrase
+  - Simplify
+  - Fix grammar
+  - Infer missing text
+
+Each question must include:
+- Question text
+- Options (if present)
+- Correct answer
+- Answer explanation (STRICTLY from PDF only)
+
+If explanation is not present, do NOT generate one.
+
+IMAGE HANDLING RULES (STRICT)
+
+- If the PDF contains images in questions or explanations, you MUST insert <img> tags at the exact relevant positions.
+- Assume images exist at:
+
+/assets/<folder-name>/<contest-code>/[file-name].svg
+
+- File naming convention:
+
+file-name = pdf-name + "-Q" + questionNo (2-digit) + "-" + imageIndex (3-digit)
+
+Examples:
+PDF name: SOF-2000-01-class-4-001
+
+If:
+- Question 3 has 1 image:
+  SOF-2000-01-class-4-001-Q03-001
+
+- Question 4 has 3 images:
+  SOF-2000-01-class-4-001-Q04-001
+  SOF-2000-01-class-4-001-Q04-002
+  SOF-2000-01-class-4-001-Q04-003
+
+<img> tag format:
+
+<img src='/assets/SOF/class-4/SOF-2000-01-class-4-001-Q03-001.svg' style='width:75px; height: auto;' class='mb-2' />
+<img src='/assets/SOF/class-4/SOF-2000-01-class-4-001-Q04-001.svg' style='width:75px; height: auto;' class='mb-2' />
+<img src='/assets/SOF/class-4/SOF-2000-01-class-4-001-Q04-002.svg' style='width:75px; height: auto;' class='mb-2' />
+<img src='/assets/SOF/class-4/SOF-2000-01-class-4-001-Q04-003.svg' style='width:75px; height: auto;' class='mb-2' />
+
+style attribute you better analyze by understanding reference JSON files
+- Insert image tags wherever images appear in the PDF.
+- Do NOT skip any image.
+
+TABLE HANDLING RULES
+
+- If tables are present, follow formatting from reference JSON files.
+- Wrap tables inside a container with class "scroller-h" for responsiveness.
+
+any hard to make structure other than table is an image. structure having less text or illustration or tree diagram or diagram or construction of geometry any thing that you think is hard to make by code is and image table structure is table... see the reference JSON files carefully they help a lot.
+if you see fractions any where than use this <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/3\">\n<mstyle displaystyle=\"true\">\n<mfrac>\n<mn>1</mn>\n<mn>3</mn>\n</mfrac>\n</mstyle>\n</math>
+to display fractions
+
+You can ignorre follow-ups texts in solutions
+REFERENCE FILES
+
+1. Structure Reference:
+./sample-test-papers/
+- Follow the same formatting style
+
+2. Schema Reference:
+./required-data/question.model.js
+- Use only allowed fields
+
+3. Utility Reference:
+./required-data/utility.js
+- Understand how question data is structured
+
+SKILL CATEGORY MAPPING (CRITICAL RULE)
+
+Use ONLY these files:
+
+./required-data/adv-challenges--nep-2020-default-in.json  
+./required-data/core-exercises--nep-2020-default-in.json
+
+Rules:
+1. Find exact match first
+2. If not found, choose closest possible match
+3. For the chosen skillCategoryCode, find its corresponding rangeDesc from the same element objects in the json file.
+4. If rangeDesc cell is empty, set rangeDesc to "".
+5. If the same skillCategoryCode appears in multiple rows with different rangeDesc values, pick the rangeDesc whose number range most closely matches the numbers used in the question. If none align clearly, set rangeDesc to "".
+6. NEVER:
+   - Create new skillCategoryCode
+   - Modify existing codes
+   - Guess randomly
+   - Create new rangeDesc
+7. NEVER use a rangeDesc value that does not exist in the json files. It must always come directly from the json row of the chosen skillCategoryCode, or be "".
+
+If no exact match exists, still pick the closest from given sheets only.
+
+STRICT CONSTRAINTS
+
+- No hallucination
+- No missing fields
+- No extra fields outside schema
+- No modification of original question text
+- No external knowledge usage
+
+MULTI-PDF HANDLING
+
+If multiple PDFs exist:
+
+paper1.pdf → paper1.json  
+paper2.pdf → paper2.json  
+
+Each JSON must contain only its corresponding paper's questions.
+
+GOAL
+
+Produce accurate, structured, and schema-compliant JSON files that exactly reflect the original PDFs.

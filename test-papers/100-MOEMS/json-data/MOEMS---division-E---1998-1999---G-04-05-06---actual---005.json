@@ -1,0 +1,154 @@
+{
+    "paperTitle": "Division E Olympiads – Set 4, Olympiad 5",
+    "contestCode": "division-e",
+    "paperYear": 1998,
+    "actualPaper": true,
+    "paperByConductingBody": true,
+    "questions": [
+        {
+            "scoringPolicy": {"points": 1, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Cryptarithmetic addition: 6B52 + 9C4 + A37D = 11111 – find A, B, C, D",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 2,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 4,
+            "tags": ["cryptarithmetic", "addition", "digits", "carrying", "column-by-column"],
+            "skillCategoryCode": "CRYPT-ADD-CARRY",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>In this addition different letters represents different digits. What digits do <em>A</em>, <em>B</em>, <em>C</em>, and <em>D</em> represent?</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---1998-1999---G-04-05-06---actual---005-Q01-001.svg' style='width:140px; height: auto;' class='mb-2' />",
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+                    "answerKeys": [{"caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["5a01"], "allowedAnswers": [[["A=3, B=7, C=8, D=5", "3, 7, 8, 5", "3785"]]]}]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Add from right to left, replacing the letters in order.</em></span></p><p><span class='audio-enabled'>The sum in each column is either 11 or 21.</span></p><p><span class='audio-enabled'>Ones&rsquo; column: 2 + 4 + <em>D</em> = 11, so <em>D</em> = 5.</span></p><p><span class='audio-enabled'>Tens&rsquo; column: 1 (carry from ones) + 5 + <em>C</em> + 7 = 21, so <em>C</em> = 8.</span></p><p><span class='audio-enabled'>Hundreds&rsquo; column: 2 (carry from tens) + <em>B</em> + 9 + 3 = 21, so <em>B</em> = 7.</span></p><p><span class='audio-enabled'>Thousands&rsquo; column: 2 (carry from hundreds) + 6 + <em>A</em> = 11, so <em>A</em> = 3.</span></p><p><span class='audio-enabled'>Therefore, <strong><em>A</em> = 3, <em>B</em> = 7, <em>C</em> = 8, <em>D</em> = 5</strong> (written in any order).</span></p>"
+        },
+        {
+            "scoringPolicy": {"points": 2, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "AB − BA = 54 and A + B = 10 – find both two-digit numbers AB and BA",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 4,
+            "tags": ["digit-reversal", "difference", "two-digit", "algebra", "cryptarithmetic"],
+            "skillCategoryCode": "CRYPT-ALPHA-ADD",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>Each of <em>AB</em> and <em>BA</em> represents a two-digit number having the same digits, but in reverse order. If the difference of the two numbers is 54 and <em>A</em> + <em>B</em> = 10, find both numbers, <em>AB</em> and <em>BA</em>.</span></p>",
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+                    "answerKeys": [{"caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["5b01"], "allowedAnswers": [[["82 and 28", "82, 28", "28 and 82"]]]}]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Make an organized list based upon A + B = 10.</em></span></p><p><span class='audio-enabled'>Let <em>AB</em> be larger than <em>BA</em>.</span></p><div class='scroller-h'><table class='number-tbl'><tr><th><em>AB</em> &minus; <em>BA</em></th><th>= Difference</th></tr><tr><td>91 &minus; 19</td><td>= 72</td></tr><tr><td>82 &minus; 28</td><td>= <strong>54</strong></td></tr><tr><td>73 &minus; 37</td><td>= 36</td></tr><tr><td>64 &minus; 46</td><td>= 18</td></tr><tr><td>55 &minus; 55</td><td>= 0</td></tr></table></div><p><span class='audio-enabled'><strong>The two numbers are 82 and 28.</strong></span></p>"
+        },
+        {
+            "scoringPolicy": {"points": 3, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Overlapping rectangles with given segment lengths – find sum of areas of shaded regions",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 5,
+            "tags": ["area", "overlapping-rectangles", "shaded-region", "subtract-overlap"],
+            "skillCategoryCode": "COMPAREA-OVERLAP",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>As shown, the length of each segment in the overlapping rectangles is given, in cm. Find the sum of the areas of the shaded regions, in sq cm.</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---1998-1999---G-04-05-06---actual---005-Q03-001.svg' style='width:200px; height: auto;' class='mb-2' />",
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+                    "answerKeys": [{"caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["5c01"], "allowedAnswers": [[["99"]]], "answerUnit": "sq cm"}]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Compute the missing lengths first and then compute each area.</em></span></p><p><span class='audio-enabled'>Unshaded rectangle: length = 5 &minus; 3 = 2, and width = 10 &minus; 6 = 4, so area = 2 &times; 4 = 8.</span></p><p><span class='audio-enabled'>Upper rectangle: area = 5 &times; 7 = 35. Shaded area = 35 &minus; 8 = 27.</span></p><p><span class='audio-enabled'>Lower rectangle: area = 10 &times; 8 = 80. Shaded area = 80 &minus; 8 = 72.</span></p><p><span class='audio-enabled'>Adding: 27 + 72 = <strong>99 sq cm.</strong></span></p><p><span class='audio-enabled'><strong>The sum of the areas of the shaded regions is 99 sq cm.</strong></span></p>"
+        },
+        {
+            "scoringPolicy": {"points": 4, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Count numbers less than 200 divisible by 6 or 9 or both (inclusion-exclusion)",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 6,
+            "tags": ["divisibility", "inclusion-exclusion", "LCM", "counting-multiples", "6-or-9"],
+            "skillCategoryCode": "QUEUE-OVERLAP-SET",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>How many different counting numbers less than 200 are exactly divisible by either 6 or 9 or by both?</span></p>",
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+                    "answerKeys": [{"caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["5d01"], "allowedAnswers": [[["44"]]]}]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Find the number of multiples of both 9 and 6, eliminating duplicates.</em></span></p><p><span class='audio-enabled'>200 &divide; 9 = 22<sup>+</sup>: the interval 1&ndash;200 contains 22 multiples of 9.</span></p><p><span class='audio-enabled'>200 &divide; 6 = 33<sup>+</sup>: the interval 1&ndash;200 contains 33 multiples of 6.</span></p><p><span class='audio-enabled'>The least common multiple of 9 and 6 is 18. Any multiple of 18 is also a multiple of 6 and of 9.</span></p><p><span class='audio-enabled'>Then 200 &divide; 18 = 11<sup>+</sup>: the interval 1&ndash;200 contains 11 multiples of 18. That is, 11 of the 22 multiples of 9 are also multiples of 6. They were counted twice. Thus, 22 + 33 &minus; 11 = <strong>44 numbers in the sequence are exactly divisible by either 6 or 9 or both.</strong></span></p>"
+        },
+        {
+            "scoringPolicy": {"points": 5, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Product of first 30 counting numbers (30!) – count terminal zeroes",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 2,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 6,
+            "tags": ["terminal-zeroes", "factorial", "factors-of-5", "prime-factorization", "counting"],
+            "skillCategoryCode": "DIVMOD-PATTERN-DIGIT",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>In the number 203,500, the last two zeroes are called <em>terminal zeroes</em>. The zero after the digit 2 is not a terminal zero. How many terminal zeroes does the product of the first 30 counting numbers (1 &times; 2 &times; 3 &times; &hellip; &times; 30) have?</span></p>",
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+                    "answerKeys": [{"caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["5e01"], "allowedAnswers": [[["7"]]]}]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Find the number of times 5 is a factor of the product.</em></span></p><p><span class='audio-enabled'>For every terminal zero in our product, we need to pair a factor of 5 with a factor of 2. In the product of the first 30 counting numbers, 5 appears as a factor 7 times: it appears once each as a factor of 5, 10, 15, 20, 25, and 30, and twice as a factor of 25. However, 2 appears as a factor of the product 26 times; it is a factor of 2, 4, 6, 8, 10, &hellip;, 30, appearing several times for numbers such as 16.</span></p><p><span class='audio-enabled'>Since each factor of 5 must be paired with a factor of 2, there are as many terminal zeros as there are factors of 5. To produce terminal zeroes, pair the 7 factors of 5 with 7 of the factors of 2: (5 &times; 5 &times; 5 &times; 5 &times; 5 &times; 5 &times; 5) &times; (2 &times; 2 &times; 2 &times; 2 &times; 2 &times; 2 &times; 2). Therefore, <strong>the product of the first 30 counting numbers has 7 terminal zeroes.</strong></span></p>"
+        }
+    ]
+}

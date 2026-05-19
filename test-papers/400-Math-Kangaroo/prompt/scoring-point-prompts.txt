@@ -1,0 +1,109 @@
+scroing policy for math kangaroo is 
+Easy: 3 points for each correct answer.
+Medium: 4 points for each correct answer.
+Hard: 5 points for each correct answer.
+Maximum Score: 120 points.
+see the pdf it have written properly which question come under 3 point, which come under 4 and which come under 5 points
+do not make mistake in scoring policy in math kangaroo test papers
+PDF options have the a ,b ,c d wriiten in options but we don't have to write it instead what we can do is that we can display options like this:
+STRICTLY NOT TO WRTIE (A), (B), (C), (D), (E) in OPTIONS WRITE... OPTIONS DIRECTLY
+make the answerExplanation for this as we don't have in the pdf but make sure its easy and understandible to students based on the paper level
+
+
+sample format for answerExplanation using answerKeys AND WRITING OPTIONS DIRECTLY NOT IN a, b, c, d style:
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Clock problem - calculate duration of play time",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "ELAPSED-TIME",
+      "tags": [
+        "clock",
+        "time",
+        "elapsed-time"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Reena went to play in the park at the time shown in clock P and came back home at the time shown in clock Q. Find the duration for which Reena was out to play.</span></p><img src='/assets/SOF/class-3/SOF-2024-25-class-3-001-Q01-001.svg' style='width:250px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 2,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "2 hours 45 minutes",
+              "answerCodes": [
+                "a1b2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "2 hours",
+              "answerCodes": [
+                "c3d4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "2 hours 30 minutes",
+              "answerCodes": [
+                "e5f6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span> </span></p><p><span class='audio-enabled'>Time at which Reena went to play = 4:15</span></p><p><span class='audio-enabled'>Time at which she came back home = 6:45</span></p><p><span class='audio-enabled'>So, duration of time to play = 2 hours 30 minutes</span></p>"
+            },
+            {
+              "content": "3 hours",
+              "answerCodes": [
+                "g7h8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+    },

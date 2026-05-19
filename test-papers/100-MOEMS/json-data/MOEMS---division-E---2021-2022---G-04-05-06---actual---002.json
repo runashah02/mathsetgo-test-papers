@@ -1,0 +1,304 @@
+{
+  "paperTitle": "Olympiad 2 (Div E), December 6, 2021",
+  "contestCode": "division-e",
+  "paperYear": 2021,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Evaluate sum of four 4-digit numbers with digit pattern",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 3,
+      "tags": [
+        "arithmetic",
+        "place-value",
+        "digit-patterns",
+        "addition"
+      ],
+      "skillCategoryCode": "PATTERN-DIGIT-BASED",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Evaluate 1357 + 3571 + 5713 + 7135.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "2a01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "17776",
+                    "17,776"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Discover a pattern in the place values.</em></span></p><p><span class='audio-enabled'>There are 7 + 1 + 3 + 5 ones. There are 5 + 7 + 1 + 3 tens. There are 3 + 5 + 7 + 1 hundreds. There are 1 + 3 + 5 + 7 thousands. These all have the same sum: 1 + 3 + 5 + 7 = 16 – in each of the place values. Therefore, 16 × 1111 = <strong>17,776</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Evaluate using the average of the four digits.</em></span></p><p><span class='audio-enabled'>Notice that each of the four digits appears once in each addend. Also notice that the average of the four digits is (1 + 3 + 5 + 7) ÷ 4 = 4. Therefore, 4444 × 4 = <strong>17,776</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find perimeter of shaded figure formed by four overlapping squares",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "perimeter",
+        "geometry",
+        "overlapping-squares",
+        "grid"
+      ],
+      "skillCategoryCode": "MENS-FIND-PERIMETER",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In the figure, four squares are placed on a grid whose small squares are each 1 × 1. What is the perimeter of the shaded figure?</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---2021-2022---G-04-05-06---actual---002-Q02-001.svg' style='width:200px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "2b01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "48"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Exchange equal perimeters while getting a simpler figure.</em></span></p><p><span class='audio-enabled'>Draw the lines of the smallest rectangle that could contain the shaded area. Notice that the perimeter of the shaded area contains the same exact number of horizontal and vertical <em>units</em> as the large rectangle, so they also have the same perimeter. Calculate the perimeter of the easier figure: P = 2 × (18 + 6) = 2 × 24 = <strong>48</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Add the perimeters of the smaller squares, then subtract overlapped inside edges of those squares.</em></span></p><p><span class='audio-enabled'>The perimeter of a square is four times the length of its side. So, the sum of the perimeters of the squares separately is (4 × 6) + (4 × 5) + (4 × 4) + (4 × 3) = 24 + 20 + 16 + 12 = 72. The overlaps have lengths 5, 4, and 3, and they need to each be removed twice (once for each square that they are a part of). From 72, subtract 2 × (5 + 4 + 3) = 24. The perimeter of the squares not including their interior overlaps is 72 − 24 = <strong>48</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Arithmetic sequence – find number of houses on Main Street",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "arithmetic-sequence",
+        "word-problem",
+        "number-patterns"
+      ],
+      "skillCategoryCode": "PAT-SKIP-COUNT",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>On Main Street in Springfield, the first house is numbered 13, and each house number is 4 more than the house right before it. Jenny lives in the last house on the street. Her house number is 221. How many houses are on Main Street?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "2c01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "53"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Use organized renumbering.</em></span></p><p><span class='audio-enabled'>Since house numbers increase by 4, consider that the first house number, 13, could be written as 9 + 4; the second house number, 17, would be 9 + 4 + 4 = 9 + 2(4); and the third house number, 21, would be 9 + 3(4). We want to find the house that would have the number 221. This means we need to find a number N such that 9 + N(4) = 221. Subtract 9 to get 4N = 212 and divide by 4 to get N = 53. That means that there are <strong>53</strong> houses on Main Street.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Estimate, then refine.</em></span></p><p><span class='audio-enabled'>The first house is numbered 13. To get to 221 is about 200 more, which would happen about 200 ÷ 4 = 50 houses later. Therefore, the fifty-first house is numbered 13 + (50 × 4) = 213. Count up from there so the fifty-second house is numbered 213 + 4 = 217 and the fifty-third house is numbered 217 + 4 = 221.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Age problem – find sum of ages given ratio conditions at two different times",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 7,
+      "tags": [
+        "age-problem",
+        "algebra",
+        "word-problem",
+        "ratios"
+      ],
+      "skillCategoryCode": "AGE-WORD-PROBLEM",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Exactly seven years ago, Sam was 5 times the age of Janet. Exactly two years ago, Sam was 3 times the age of Janet. What is the sum of their ages today?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "2d01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "44"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Create an organized table.</em></span></p><p><span class='audio-enabled'>Janet must be at least 8 years old.</span></p><div class='scroller-h'><table class='tbl-blue-grid'><tr><td>Janet now</td><td>8</td><td>9</td><td>10</td><td>11</td><td>12</td></tr><tr><td>Janet 2 years ago</td><td>8 − 2 = 6</td><td>9 − 2 = 7</td><td>10 − 2 = 8</td><td>11 − 2 = 9</td><td>12 − 2 = 10</td></tr><tr><td>Janet 7 years ago</td><td>8 − 7 = 1</td><td>9 − 7 = 2</td><td>10 − 7 = 3</td><td>11 − 7 = 4</td><td>12 − 7 = 5</td></tr><tr><td>Sam 7 years ago</td><td>1 × 5 = 5</td><td>2 × 5 = 10</td><td>3 × 5 = 15</td><td>4 × 5 = 20</td><td>5 × 5 = 25</td></tr><tr><td>Sam 2 years ago</td><td>5 + 5 = 10</td><td>10 + 5 = 15</td><td>15 + 5 = 20</td><td>20 + 5 = 25</td><td>25 + 5 = 30</td></tr><tr><td>Is S = 3 × J?</td><td>10 ≠ 3(6)</td><td>15 ≠ 3(7)</td><td>20 ≠ 3(8)</td><td>25 ≠ 3(9)</td><td>30 = 3(10)</td></tr></table></div><p><span class='audio-enabled'>So, using the current ages, the sum is 12 + 32 = <strong>44</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Use divisibility and remainders to restrict possibilities.</em></span></p><p><span class='audio-enabled'>For Sam's age two years ago to be 3 times Janet's age then, Sam's current age needs to have a remainder of 2 when divided by 3. Using similar reasoning, for Sam's age seven years ago to be 5 times Janet's age then, Sam's current age needs to have a remainder of 7 when divided by 5. Note: an additional whole group of 5 can be formed, so it is really a remainder of 2 when divided by 5. For <em>both</em> remainders to be 2, Sam's age two years ago was <em>both</em> a multiple of 3 and 5, or more simply stated, a multiple of 15 (their least common multiple). If Sam 2 years ago was 15, Janet would have been 5, but then Janet 7 years ago would be 0. If Sam 2 years ago was 30, Janet would have been 10. Then, Sam 7 years ago would have been 25 and Janet would have been 5. This matches the description. So today Sam is 32, Janet is 12, and the sum of their ages is <strong>44</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find greatest value of 4-digit number ABAB that is a multiple of 36",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 7,
+      "tags": [
+        "divisibility",
+        "number-theory",
+        "digit-constraints",
+        "multiples"
+      ],
+      "skillCategoryCode": "MF-DIVISIBILITY-RULES",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The counting number <em>ABAB</em> is a multiple of 36. If different letters represent different digits, what is the greatest value <em>ABAB</em> can have?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "2e01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "7272"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Use divisibility rules to restrict possibilities.</em></span></p><p><span class='audio-enabled'>Divisible by 36 means divisible both by 4 and by 9. For <em>ABAB</em> to be divisible by 4, the number formed by the last two digits, <em>AB</em>, must be divisible by 4. For <em>ABAB</em> to be divisible by 9, the sum of its digits, A + B + A + B, must be divisible by 9. Notice that A + B + A + B must also be even, so that sum must be 18, and so A + B = 9. The number 9090 doesn't work since it is not divisible by 4. The number 8181 doesn't work since it is odd. When we try 7272, we meet with success since 72 is divisible by 4 and the sum of the digits is a multiple of 9.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Factor ABAB.</em></span></p><p><span class='audio-enabled'>Notice that <em>ABAB</em> = 101 × <em>AB</em>. Since 101 is prime, the 2-digit number <em>AB</em> must be divisible by 36. The only choices for <em>AB</em> are 36 and 72. The only two numbers to satisfy the given conditions are 3636 and 7272. We are asked for the greatest value, so the answer is <strong>7272</strong>.</span></p>"
+    }
+  ]
+}

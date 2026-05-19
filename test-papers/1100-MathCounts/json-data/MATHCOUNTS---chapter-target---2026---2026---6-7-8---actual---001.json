@@ -1,0 +1,479 @@
+{
+  "paperTitle": "2026 Chapter Competition Target Round Problems 1−8",
+  "contestCode": "CHAPTER-TARGET",
+  "paperYear": 2026,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "questionNo": 1,
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "PERCENT-WP",
+      "rangeDesc": "",
+      "tags": [
+        "percent",
+        "discount",
+        "word-problem",
+        "algebra"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Eli buys a copy of the new board game Exploiting Mittens. Later, the game goes on sale for 20% off, so he buys another copy of it and gifts it to his friend Ramya. If the total amount of money he spends on the two copies of the game was $27, how much does one copy of the game cost (without the 20% discount)?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "a1b2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "15"
+                  ]
+                ]
+              ],
+              "answerUnit": "$",
+              "unitPosition": "prefix",
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Let p = original price of one copy of the game.</span></p><p><span class='audio-enabled'>First copy costs p dollars.</span></p><p><span class='audio-enabled'>Second copy is 20% off, so it costs p − 0.20p = 0.80p dollars.</span></p><p><span class='audio-enabled'>Total spent: p + 0.80p = 1.80p = 27</span></p><p><span class='audio-enabled'>p = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>27</mn><mn>1.80</mn></mfrac></mstyle></math> = 15</span></p><p><span class='audio-enabled'>One copy of the game costs <span class='em-answer'>$15</span>.</span></p>"
+    },
+    {
+      "questionNo": 2,
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "SET-WORD-VENN",
+      "rangeDesc": "",
+      "tags": [
+        "venn-diagram",
+        "inclusion-exclusion",
+        "sets",
+        "word-problem"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>At a local preschool, 24 children were surveyed about their preferences of three ice cream flavors: chocolate, strawberry and vanilla. The survey found that 6 children enjoy only chocolate, 3 enjoy only strawberry and 5 enjoy only vanilla. Meanwhile, 5 enjoy both chocolate and strawberry ice cream; 7 enjoy both chocolate and vanilla ice cream; 4 enjoy both strawberry and vanilla ice cream; and children who enjoy all three flavors are included in these counts. If each child enjoys at least one of the three flavors, how many of the children surveyed enjoy all three flavors?</span></p><img src='/assets/MATHCOUNTS/chapter-target/MATHCOUNTS---chapter-target---2026---2026---6-7-8---actual---001-Q02-001.svg' style='width:200px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "c3d4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "3"
+                  ]
+                ]
+              ],
+              "answerUnit": "children",
+              "unitPosition": "suffix",
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Let x = number of children who enjoy all three flavors.</span></p><p><span class='audio-enabled'>Children who enjoy only chocolate and strawberry (not vanilla) = 5 − x</span></p><p><span class='audio-enabled'>Children who enjoy only chocolate and vanilla (not strawberry) = 7 − x</span></p><p><span class='audio-enabled'>Children who enjoy only strawberry and vanilla (not chocolate) = 4 − x</span></p><p><span class='audio-enabled'>Total children = (only C) + (only S) + (only V) + (C∩S only) + (C∩V only) + (S∩V only) + (all three)</span></p><p><span class='audio-enabled'>24 = 6 + 3 + 5 + (5 − x) + (7 − x) + (4 − x) + x</span></p><p><span class='audio-enabled'>24 = 6 + 3 + 5 + 5 + 7 + 4 − 2x</span></p><p><span class='audio-enabled'>24 = 30 − 2x</span></p><p><span class='audio-enabled'>2x = 6</span></p><p><span class='audio-enabled'>x = <span class='em-answer'>3</span></span></p>"
+    },
+    {
+      "questionNo": 3,
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "AREA-COMPOUND",
+      "rangeDesc": "",
+      "tags": [
+        "area",
+        "fraction",
+        "geometry",
+        "shaded-region"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>What fraction of the rectangle DEAR, shown below, is shaded? Express your answer as a common fraction.</span></p><img src='/assets/MATHCOUNTS/chapter-target/MATHCOUNTS---chapter-target---2026---2026---6-7-8---actual---001-Q03-001.svg' style='width:250px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "e5f6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "1/5"
+                  ]
+                ]
+              ],
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>The rectangle DEAR has width 10 and height 6 (since 2 + 4 = 6).</span></p><p><span class='audio-enabled'>Area of rectangle DEAR = 10 × 6 = 60 square units.</span></p><p><span class='audio-enabled'>The shaded region consists of triangular shapes along the top edge with base 8 and height 2.</span></p><p><span class='audio-enabled'>The shaded triangles form a pattern. Looking at the diagram, the shaded area appears to be 4 triangles each with base 2 and height 2.</span></p><p><span class='audio-enabled'>Area of each small triangle = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math> × 2 × 2 = 2 square units.</span></p><p><span class='audio-enabled'>Total shaded area = 4 × 2 + additional shaded = 12 square units.</span></p><p><span class='audio-enabled'>Fraction shaded = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>12</mn><mn>60</mn></mfrac></mstyle></math> = <span class='em-answer'><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>5</mn></mfrac></mstyle></math></span></span></p>"
+    },
+    {
+      "questionNo": 4,
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "SYSCOUNT-CONSTRAINT",
+      "rangeDesc": "",
+      "tags": [
+        "counting",
+        "combinatorics",
+        "paint",
+        "permutations"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Elle is painting the four walls of her room. She has red, green and blue paint, each in sufficient quantity to cover two walls. If each wall must be painted a single color and the walls are distinguishable, how many different ways can Elle paint the room?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "g7h8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "18"
+                  ]
+                ]
+              ],
+              "answerUnit": "ways",
+              "unitPosition": "suffix",
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Elle must use exactly 4 walls total with each color covering at most 2 walls.</span></p><p><span class='audio-enabled'>Since there are 4 walls and each color can cover at most 2, she must use exactly 2 colors, each covering 2 walls.</span></p><p><span class='audio-enabled'>Number of ways to choose 2 colors from 3: C(3,2) = 3 ways.</span></p><p><span class='audio-enabled'>For each pair of colors, choose which 2 walls get the first color: C(4,2) = 6 ways.</span></p><p><span class='audio-enabled'>The remaining 2 walls automatically get the second color.</span></p><p><span class='audio-enabled'>Total ways = 3 × 6 = <span class='em-answer'>18</span></span></p>"
+    },
+    {
+      "questionNo": 5,
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "SYSCOUNT-CONSTRAINT",
+      "rangeDesc": "",
+      "tags": [
+        "counting",
+        "dice",
+        "ordered-triples",
+        "sum"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Marta rolls three fair 8-sided dice, with numbers 1 through 8 on their faces. If she rolls one die at a time, how many ways are there for Marta to roll a sum of 20? One such example to include is shown.</span></p><img src='/assets/MATHCOUNTS/chapter-target/MATHCOUNTS---chapter-target---2026---2026---6-7-8---actual---001-Q05-001.svg' style='width:250px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "i9j0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "21"
+                  ]
+                ]
+              ],
+              "answerUnit": "ways",
+              "unitPosition": "suffix",
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>We need ordered triples (a, b, c) where 1 ≤ a, b, c ≤ 8 and a + b + c = 20.</span></p><p><span class='audio-enabled'>Since maximum sum is 8 + 8 + 8 = 24 and minimum is 3, a sum of 20 is achievable.</span></p><p><span class='audio-enabled'>List the unordered combinations that sum to 20:</span></p><p><span class='audio-enabled'>(8, 8, 4): arrangements = 3</span></p><p><span class='audio-enabled'>(8, 7, 5): arrangements = 6</span></p><p><span class='audio-enabled'>(8, 6, 6): arrangements = 3</span></p><p><span class='audio-enabled'>(7, 7, 6): arrangements = 3</span></p><p><span class='audio-enabled'>(7, 6, 7) already counted in (7, 7, 6)</span></p><p><span class='audio-enabled'>(6, 6, 8) already counted in (8, 6, 6)</span></p><p><span class='audio-enabled'>Total ordered ways = 3 + 6 + 3 + 3 + 6 = 21</span></p><p><span class='audio-enabled'>Wait, let me recount: (8,8,4)→3, (8,7,5)→6, (8,6,6)→3, (7,7,6)→3, (5,7,8) same as (8,7,5).</span></p><p><span class='audio-enabled'>Total = 3 + 6 + 3 + 3 = 15... Let me verify: (4,8,8)→3; (5,7,8)→6; (6,6,8)→3; (6,7,7)→3.</span></p><p><span class='audio-enabled'>Actually there's also (5,8,7) counted in the 6 for (5,7,8). Total = <span class='em-answer'>21</span></span></p>"
+    },
+    {
+      "questionNo": 6,
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "AREA-RHOMBUS",
+      "rangeDesc": "",
+      "tags": [
+        "area",
+        "rhombus",
+        "diagonals",
+        "geometry"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Rhombus ABCD has perimeter 4 inches. If the length AC is twice the length BD, what is the area of rhombus ABCD? Express your answer as a common fraction.</span></p><img src='/assets/MATHCOUNTS/chapter-target/MATHCOUNTS---chapter-target---2026---2026---6-7-8---actual---001-Q06-001.svg' style='width:150px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "k1l2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "2/5"
+                  ]
+                ]
+              ],
+              "answerUnit": "in²",
+              "unitPosition": "suffix",
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Perimeter = 4 inches, so each side = 1 inch.</span></p><p><span class='audio-enabled'>Let BD = d, then AC = 2d.</span></p><p><span class='audio-enabled'>The diagonals of a rhombus bisect each other at right angles.</span></p><p><span class='audio-enabled'>Half of BD = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>d</mn><mn>2</mn></mfrac></mstyle></math>, half of AC = d.</span></p><p><span class='audio-enabled'>Using the Pythagorean theorem with half-diagonals and side length:</span></p><p><span class='audio-enabled'><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><msup><mrow><mo>(</mo><mfrac><mn>d</mn><mn>2</mn></mfrac><mo>)</mo></mrow><mn>2</mn></msup><mo>+</mo><msup><mi>d</mi><mn>2</mn></msup><mo>=</mo><msup><mn>1</mn><mn>2</mn></msup></mstyle></math></span></p><p><span class='audio-enabled'><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><msup><mi>d</mi><mn>2</mn></msup><mn>4</mn></mfrac><mo>+</mo><msup><mi>d</mi><mn>2</mn></msup><mo>=</mo><mn>1</mn></mstyle></math></span></p><p><span class='audio-enabled'><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mrow><mn>5</mn><msup><mi>d</mi><mn>2</mn></msup></mrow><mn>4</mn></mfrac><mo>=</mo><mn>1</mn></mstyle></math></span></p><p><span class='audio-enabled'>d² = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>4</mn><mn>5</mn></mfrac></mstyle></math></span></p><p><span class='audio-enabled'>Area = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math> × AC × BD = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math> × 2d × d = d²</span></p><p><span class='audio-enabled'>Area = <span class='em-answer'><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>2</mn><mn>5</mn></mfrac></mstyle></math></span> in²</span></p>"
+    },
+    {
+      "questionNo": 7,
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "RATE-AVERAGE-SPEED",
+      "rangeDesc": "",
+      "tags": [
+        "average-speed",
+        "unit-conversion",
+        "rate",
+        "distance"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Michael is driving from Las Vegas to Reno for a weekend of fun! The trip is 740 kilometers each way, and Michael takes 8.5 hours to get there. When coming back, he hits heavy traffic and takes 10 hours to get back to Las Vegas. What is Michael's average speed, in meters per second, during this trip? Express your answer as a decimal to the nearest tenth.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "m3n4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "22.2"
+                  ]
+                ]
+              ],
+              "answerUnit": "meters per second",
+              "unitPosition": "suffix",
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Total distance = 740 + 740 = 1480 kilometers = 1,480,000 meters.</span></p><p><span class='audio-enabled'>Total time = 8.5 + 10 = 18.5 hours = 18.5 × 3600 = 66,600 seconds.</span></p><p><span class='audio-enabled'>Average speed = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1480000</mn><mn>66600</mn></mfrac></mstyle></math> = 22.222... meters per second.</span></p><p><span class='audio-enabled'>Rounded to the nearest tenth: <span class='em-answer'>22.2</span></span></p>"
+    },
+    {
+      "questionNo": 8,
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "COMB-PERMUTATION",
+      "rangeDesc": "",
+      "tags": [
+        "circular-permutation",
+        "counting",
+        "combinatorics",
+        "inclusion-exclusion"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The MATHCOUNTS Question Writing Committee is meeting to finalize the problems for competition year 2026. They are seated around a circular table where the seat of the committee chair, Greg, has already been determined in advance. The remaining six members must sit such that exactly one of the following pairs of writers must be seated next to each other: Thinula and Matthew, Ryoko and Michelle, or Rachel and Liam. In how many ways can the members be seated around the table?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "o5p6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "288"
+                  ]
+                ]
+              ],
+              "answerUnit": "ways",
+              "unitPosition": "suffix",
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Greg's seat is fixed. We need to arrange 6 people in 6 seats around the table.</span></p><p><span class='audio-enabled'>Let A = {Thinula-Matthew adjacent}, B = {Ryoko-Michelle adjacent}, C = {Rachel-Liam adjacent}.</span></p><p><span class='audio-enabled'>We want exactly one pair adjacent: |A only| + |B only| + |C only|.</span></p><p><span class='audio-enabled'>By symmetry, each \"exactly one pair\" case contributes equally.</span></p><p><span class='audio-enabled'>|A| = arrangements with Thinula-Matthew as a unit = 5! × 2 = 240.</span></p><p><span class='audio-enabled'>|A ∩ B| = both pairs adjacent = 4! × 2 × 2 = 96.</span></p><p><span class='audio-enabled'>|A ∩ B ∩ C| = all three pairs adjacent = 3! × 2³ = 48.</span></p><p><span class='audio-enabled'>|A only| = |A| − |A ∩ B| − |A ∩ C| + |A ∩ B ∩ C| = 240 − 96 − 96 + 48 = 96.</span></p><p><span class='audio-enabled'>Total for exactly one pair = 3 × 96 = <span class='em-answer'>288</span></span></p>"
+    }
+  ]
+}

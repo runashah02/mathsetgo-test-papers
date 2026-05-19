@@ -1,0 +1,250 @@
+{
+  "paperTitle": "Olympiad 40",
+  "contestCode": "division-e",
+  "paperYear": 1986,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find what a slow clock shows when correct clock shows 10 PM",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["clocks", "time", "word-problem"],
+      "skillCategoryCode": "CLOCK-WRONG-RATE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A slow clock loses 3 minutes every hour. Suppose the slow clock and a correct clock both show the correct time at 9 A.M. What time will the slow clock show when the correct clock shows 10 o&rsquo;clock the evening of the same day?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["5a01"],
+              "allowedAnswers": [[["9:21", "9:21 PM", "21:21"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>There are 13 hours between 9 AM and 10 PM. Thus the slow clock will lose 13 &times; 3 or 39 minutes and show <span class='em-answer'>9:21</span> or 21:21 on a 24-hour clock.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Complete 4×4 magic square — find values of A and B",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["magic-square", "logic", "arithmetic"],
+      "skillCategoryCode": "MAGICSQ-4X4-FILL-FEW",
+      "rangeDesc": "4x4 and beyond",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The figure at the right is a &ldquo;magic square&rdquo; with missing entries. When complete, the sum of the four entries in each column, each row, and each diagonal is the same. Find the value of A and the value of B.</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---1986-1987---G-04-05-06---actual---005-Q02-001.svg' style='width:150px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["5b01"],
+              "allowedAnswers": [[["A=1, B=13", "A = 1, B = 13", "1 and 13"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>The sum of the 4 entries on the major diagonal is 34. Then the missing entry at the bottom of the third column should be 2. Calculating B produces B = 13. Similarly, A + 4 + 16 + 13 = 34, so A + 33 = 34. Therefore <span class='em-answer'>A = 1 and B = 13</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find original two-digit number when digit 3 is appended to form a new 3-digit number 372 more",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["digits", "number-puzzle", "algebra"],
+      "skillCategoryCode": "DIGNUM-HINTS",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The digit 3 is written at the right of a certain two-digit number thus forming a three-digit number. The new number is 372 more than the original two-digit number. What was the original two-digit number?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["5c01"],
+              "allowedAnswers": [[["41"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Suppose XY represents the original two-digit number. Then Y must be 1 in the units column and also in the tens column. So X must be 4. Therefore the original number XY is <span class='em-answer'>41</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find area of trapezoid AEFC where ABCD is a square with area 16 sq meters and E, F are midpoints",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["area", "trapezoid", "geometry", "midpoints"],
+      "skillCategoryCode": "COMPAREA-SHADED",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>ABCD is a square with area 16 sq. meters. E and F are midpoints of sides AB and BC, respectively. What is the area of trapezoid AEFC, the shaded region?</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---1986-1987---G-04-05-06---actual---005-Q04-001.svg' style='width:130px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["5d01"],
+              "allowedAnswers": [[["6"]]],
+              "answerUnit": "sq meters"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>Method 1:</strong> Area trapezoid AEFC = Area triangle ABC &minus; Area triangle EBF.</span></p><p><span class='audio-enabled'>Area &Delta;ABC = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/2\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math> &times; 4 &times; 4 = 8. Area &Delta;EBF = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/2\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math> &times; 2 &times; 2 = 2. Area AEFC = 8 &minus; 2 = <span class='em-answer'>6 sq meters</span>.</span></p><p><span class='audio-enabled'><strong>Method 2:</strong> Let G be the midpoint of AC. Draw EG and GF. Then &Delta;ABC is divided into four small congruent triangles. Since the area of &Delta;ABC = 8, the area of each small triangle is 2. Trapezoid AEFC has area 3 &times; 2 or 6 sq. meters.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find value of bicycle given Peter's work agreement and actual payment",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["algebra", "word-problem", "rate-pay"],
+      "skillCategoryCode": "TWOQ-EQUALIZE-ONE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Peter agreed to work after school for 8 weeks at a fixed weekly rate. But instead of being given only money, he was to be given $85 and a bicycle. However, Peter worked only 5 weeks at the fixed weekly rate and was given $25 and the bicycle. How much was the bicycle worth?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["5e01"],
+              "allowedAnswers": [[["75", "$75"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>When Peter worked 3 fewer weeks than the agreed period of 8 weeks, he received $60 less than the original amount. Therefore each week&rsquo;s work yielded $20. At this rate, he was entitled to $160 for 8 weeks. Since he was to receive $85 and a bicycle, the bicycle was worth 160 &minus; 85 = <span class='em-answer'>$75</span>.</span></p>"
+    }
+  ]
+}

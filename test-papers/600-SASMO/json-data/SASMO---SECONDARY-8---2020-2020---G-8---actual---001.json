@@ -1,0 +1,2279 @@
+{
+  "paperTitle": "SASMO 2020 Secondary 2 (Grade 8) Contest Questions",
+  "contestCode": "secondary",
+  "paperYear": 2020,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 1,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Evaluate arithmetic expression using factoring",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "GAUSS-PAIRING-METHOD",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "SASMO 2020, Secondary 2 (Grade 8)",
+      "tags": [
+        "arithmetic",
+        "factoring",
+        "simplification"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p>Find the value of the following.</p><p style='text-align:center;'>2020 &times; 20 &minus; 20 &times; 20 + 2020</p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 2,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "2020",
+              "answerCodes": [
+                "u1a"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "42020",
+              "answerCodes": [
+                "u1b"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p>2020 &times; 20 &minus; 20 &times; 20 + 2020 = 20(2020 &minus; 20) + 2020 = 20 &times; 2000 + 2020 = 40000 + 2020 = <strong>42020</strong>.</p>"
+            },
+            {
+              "content": "40000",
+              "answerCodes": [
+                "u1c"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "40202",
+              "answerCodes": [
+                "u1d"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "None of the above",
+              "answerCodes": [
+                "u1e"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 1,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Simplify product of odd powers of 3 multiplied by (1/3)^75",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "DIVMOD-PRIME-FACTOR",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "SASMO 2020, Secondary 2 (Grade 8)",
+      "tags": [
+        "exponents",
+        "laws of indices",
+        "simplification"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p>Simplify 3<sup>1</sup> &times; 3<sup>3</sup> &times; 3<sup>5</sup> &times; 3<sup>7</sup> &times; 3<sup>9</sup> &times; 3<sup>11</sup> &times; 3<sup>13</sup> &times; 3<sup>15</sup> &times; 3<sup>17</sup> &times; (1/3)<sup>75</sup>.</p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 2,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "27",
+              "answerCodes": [
+                "u2a"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "81",
+              "answerCodes": [
+                "u2b"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "243",
+              "answerCodes": [
+                "u2c"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "729",
+              "answerCodes": [
+                "u2d"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p>Sum of exponents: 1+3+5+7+9+11+13+15+17 = 81. Then 3<sup>81</sup> &times; 3<sup>&minus;75</sup> = 3<sup>6</sup> = <strong>729</strong>.</p>"
+            },
+            {
+              "content": "None of the above",
+              "answerCodes": [
+                "u2e"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 1,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Substitute expressions and simplify algebraic expression",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "CHAIN-ALGEBRA-EXPRESSIONS",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "SASMO 2020, Secondary 2 (Grade 8)",
+      "tags": [
+        "algebra",
+        "substitution",
+        "expressions"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p>Which of the following is equal to <em>ax</em> &minus; 2<em>by</em> + 3<em>c</em> if <em>x</em> = 3<em>a</em> &minus; 4<em>b</em><sup>2</sup>, <em>y</em> = 4<em>b</em> &minus; 3<em>c</em><sup>2</sup>, and <em>z</em> = &minus;2<em>bc</em>?</p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 2,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "3a<sup>2</sup> &minus; 4ab<sup>2</sup> &minus; 8b<sup>2</sup>",
+              "answerCodes": [
+                "u3a"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "3a<sup>2</sup> &minus; 4ab<sup>2</sup> &minus; 8b<sup>2</sup> + 12bc<sup>2</sup>",
+              "answerCodes": [
+                "u3b"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "3a<sup>2</sup> &minus; 4ab<sup>2</sup> &minus; 8b<sup>2</sup> &minus; 12bc<sup>2</sup>",
+              "answerCodes": [
+                "u3c"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "3a<sup>2</sup> &minus; 4ab<sup>2</sup> + 8b<sup>2</sup> + 12bc<sup>2</sup>",
+              "answerCodes": [
+                "u3d"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "None of the above",
+              "answerCodes": [
+                "u3e"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p>ax &minus; 2by + 3c = a(3a &minus; 4b<sup>2</sup>) &minus; 2b(4b &minus; 3c<sup>2</sup>) + 3c = 3a<sup>2</sup> &minus; 4ab<sup>2</sup> &minus; 8b<sup>2</sup> + 6bc<sup>2</sup> + 3c. None of the options matches (z is redundant information).</p>"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 1,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find N in an equation involving series sum",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "GAUSS-FORMULA",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "SASMO 2020, Secondary 2 (Grade 8)",
+      "tags": [
+        "Gauss sum",
+        "fractions",
+        "algebra"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p>Find the value of <em>N</em> in the equation below.</p><p style='text-align:center;'><math xmlns='http://www.w3.org/1998/Math/MathML' alttext='1 + 2 + 3 + &hellip; + 120/110'><mstyle displaystyle='true'><mfrac><mn>1 + 2 + 3 + &hellip; + 120</mn><mn>110</mn></mfrac></mstyle></math> = <math xmlns='http://www.w3.org/1998/Math/MathML' alttext='2 + 4 + 6 + N/2'><mstyle displaystyle='true'><mfrac><mn>2 + 4 + 6 + N</mn><mn>2</mn></mfrac></mstyle></math></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 2,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "232",
+              "answerCodes": [
+                "u4a"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "242",
+              "answerCodes": [
+                "u4b"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "252",
+              "answerCodes": [
+                "u4c"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "262",
+              "answerCodes": [
+                "u4d"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "None of the above",
+              "answerCodes": [
+                "u4e"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p>LHS = (120 &times; 121/2) / 110 = 7260/110 = 66. So (2 + 4 + 6 + N)/2 = 66 &Rightarrow; 12 + N = 132 &Rightarrow; N = 120. None of the given options equals 120.</p>"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 1,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find sum of areas of four missing rectangles in a 3x3 grid",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "COMPAREA-DECOMPOSE",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "SASMO 2020, Secondary 2 (Grade 8)",
+      "tags": [
+        "area",
+        "rectangles",
+        "algebra"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p>A large rectangle in the figure below is divided into nine smaller rectangles. The areas of five rectangles have been given. What is the sum of the areas of the remaining four rectangles?</p><img src='/assets/SASMO/secondary/SASMO---secondary---2020-2020---G-8---actual---001-Q05-001.svg' style='width:280px; height:auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 2,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "<math xmlns='http://www.w3.org/1998/Math/MathML' alttext='10/3'><mstyle displaystyle='true'><mfrac><mn>10</mn><mn>3</mn></mfrac></mstyle></math>",
+              "answerCodes": [
+                "u5a"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p>Label row heights D, E, F and column widths A, B, C. From the given areas, F = 2E, B = 2A, C = 3A. The four missing areas sum to 1/3 + 1 + 1/2 + 3/2 = <strong>10/3</strong>.</p>"
+            },
+            {
+              "content": "2",
+              "answerCodes": [
+                "u5b"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "3",
+              "answerCodes": [
+                "u5c"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "<math xmlns='http://www.w3.org/1998/Math/MathML' alttext='5/2'><mstyle displaystyle='true'><mfrac><mn>5</mn><mn>2</mn></mfrac></mstyle></math>",
+              "answerCodes": [
+                "u5d"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "None of the above",
+              "answerCodes": [
+                "u5e"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 1,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Evaluate a custom operation given sample outcomes",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "IQ-CUSTOM-OP",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "SASMO 2020, Secondary 2 (Grade 8)",
+      "tags": [
+        "custom operator",
+        "factorial-like",
+        "number theory"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p>Denote n&Delta;m = (n &minus; 1)(n &minus; 2) &hellip; (n &minus; m). For example, 5&Delta;3 = 4 &times; 3 &times; 2. If 8&Delta;x = 840, what is the value of x&Delta;(x &minus; 3)?</p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 2,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "6",
+              "answerCodes": [
+                "u6a"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "12",
+              "answerCodes": [
+                "u6b"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "24",
+              "answerCodes": [
+                "u6c"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "36",
+              "answerCodes": [
+                "u6d"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "None of the above",
+              "answerCodes": [
+                "u6e"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p>8&Delta;x = 7 &times; 6 &times; 5 &times; 4 = 840, so x = 4. Then x&Delta;(x&minus;3) = 4&Delta;1 = (4&minus;1) = 3. None of the given options equals 3.</p>"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 1,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Simplify a rational expression involving large numbers",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "CHAIN-ALGEBRA-EXPRESSIONS",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "SASMO 2020, Secondary 2 (Grade 8)",
+      "tags": [
+        "algebra",
+        "simplification",
+        "number theory"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p>The value of <math xmlns='http://www.w3.org/1998/Math/MathML' alttext='expr'><mstyle displaystyle='true'><mfrac><mn>2022<sup>3</sup> &minus; 2 &times; 2022<sup>2</sup> &minus; 2020</mn><mn>2021<sup>3</sup> + 2 &times; 2021<sup>2</sup> &minus; 2023</mn></mfrac></mstyle></math> can be written as a/b where HCF(a, b) = 1. What is the value of a + b?</p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 2,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "4039",
+              "answerCodes": [
+                "u7a"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "4041",
+              "answerCodes": [
+                "u7b"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "4043",
+              "answerCodes": [
+                "u7c"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p>Substituting n = 2021 and simplifying, the expression equals n/(n+1) = 2021/2022. So a + b = 2021 + 2022 = <strong>4043</strong>.</p>"
+            },
+            {
+              "content": "4045",
+              "answerCodes": [
+                "u7d"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "None of the above",
+              "answerCodes": [
+                "u7e"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 1,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Simplify expression with absolute value when x < -4",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "CHAIN-ALGEBRA-EXPRESSIONS",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "SASMO 2020, Secondary 2 (Grade 8)",
+      "tags": [
+        "absolute value",
+        "algebra",
+        "simplification"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p>If x &lt; &minus;4, simplify the expression |1 &minus; &radic;(x + 3)<sup>2</sup>|.</p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 2,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "x + 2",
+              "answerCodes": [
+                "u8a"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "&minus;x &minus; 2",
+              "answerCodes": [
+                "u8b"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "x + 4",
+              "answerCodes": [
+                "u8c"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "&minus;x &minus; 4",
+              "answerCodes": [
+                "u8d"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p>Since x &lt; &minus;4, we have x + 3 &lt; &minus;1, so |x + 3| = &minus;x &minus; 3. Then |1 &minus; |x+3|| = |1 &minus; (&minus;x&minus;3)| = |x + 4| = &minus;x &minus; 4 (since x &lt; &minus;4 means x + 4 &lt; 0).</p>"
+            },
+            {
+              "content": "None of the above",
+              "answerCodes": [
+                "u8e"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 1,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find angle E in a hexagonal figure with given angle conditions",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "COMPPERIM-MULTI",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "SASMO 2020, Secondary 2 (Grade 8)",
+      "tags": [
+        "angles",
+        "parallel lines",
+        "polygon"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p>In the figure below, <em>HE</em> is parallel to <em>DB</em>, <em>GE</em> is perpendicular to <em>BG</em>, and <em>DF</em> is also perpendicular to <em>HF</em>. If &angle;H = 138&deg;, and the measurement of &angle;B is 4 degrees more than the measurement of &angle;D, find the measurement of &angle;E.</p><img src='/assets/SASMO/secondary/SASMO---secondary---2020-2020---G-8---actual---001-Q09-001.svg' style='width:300px; height:auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 2,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "134&deg;",
+              "answerCodes": [
+                "u9a"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p>Drawing auxiliary line FX parallel to HE and DB: &angle;DFX = 90&deg; &minus; (180&deg; &minus; 138&deg;) = 48&deg;. So &angle;D = 180&deg; &minus; 48&deg; = 132&deg; and &angle;B = 136&deg;. Using interior angle sum of hexagon: &angle;E = 720&deg; &minus; 90&deg; &minus; 136&deg; &minus; 132&deg; &minus; 90&deg; &minus; 138&deg; = <strong>134&deg;</strong>.</p>"
+            },
+            {
+              "content": "44&deg;",
+              "answerCodes": [
+                "u9b"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "46&deg;",
+              "answerCodes": [
+                "u9c"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "138&deg;",
+              "answerCodes": [
+                "u9d"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "None of the above",
+              "answerCodes": [
+                "u9e"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 1,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Count fractions in simplest form from a list",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "DIVMOD-COMMON-FACTOR",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "SASMO 2020, Secondary 2 (Grade 8)",
+      "tags": [
+        "HCF",
+        "simplest form",
+        "counting"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p>In the list below, how many fractions are in their simplest form?</p><p style='text-align:center;'><math xmlns='http://www.w3.org/1998/Math/MathML' alttext='1/2020'><mstyle displaystyle='true'><mfrac><mn>1</mn><mn>2020</mn></mfrac></mstyle></math>, <math xmlns='http://www.w3.org/1998/Math/MathML' alttext='2/2020'><mstyle displaystyle='true'><mfrac><mn>2</mn><mn>2020</mn></mfrac></mstyle></math>, <math xmlns='http://www.w3.org/1998/Math/MathML' alttext='3/2020'><mstyle displaystyle='true'><mfrac><mn>3</mn><mn>2020</mn></mfrac></mstyle></math>, &hellip;, <math xmlns='http://www.w3.org/1998/Math/MathML' alttext='199/2020'><mstyle displaystyle='true'><mfrac><mn>199</mn><mn>2020</mn></mfrac></mstyle></math>, <math xmlns='http://www.w3.org/1998/Math/MathML' alttext='200/2020'><mstyle displaystyle='true'><mfrac><mn>200</mn><mn>2020</mn></mfrac></mstyle></math></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 2,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "121",
+              "answerCodes": [
+                "u10a"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "59",
+              "answerCodes": [
+                "u10b"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "79",
+              "answerCodes": [
+                "u10c"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p>2020 = 2<sup>2</sup> &times; 5 &times; 101. From 1 to 200: multiples of 2: 100, multiples of 5: 40, multiples of 10: 20, multiples of 101: 1 (which is 101). Fractions not in simplest form: 100 + 40 &minus; 20 + 1 = 121. So simplest form count = 200 &minus; 121 = <strong>79</strong>.</p>"
+            },
+            {
+              "content": "144",
+              "answerCodes": [
+                "u10d"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "None of the above",
+              "answerCodes": [
+                "u10e"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 1,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Count five-digit numbers with even digits in increasing order",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "SYSCOUNT-CONSTRAINT",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "SASMO 2020, Secondary 2 (Grade 8)",
+      "tags": [
+        "counting",
+        "permutations",
+        "constraints"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p>Boris wants to write all five-digit numbers using all the digits 1, 2, 3, 4 and 5. The numbers are such that the even digits are in increasing order from left to right, for example 32145 and 25341. How many numbers can Boris write?</p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 2,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "45",
+              "answerCodes": [
+                "u11a"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "52",
+              "answerCodes": [
+                "u11b"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "60",
+              "answerCodes": [
+                "u11c"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p>All 5! = 120 arrangements of 1,2,3,4,5 are possible. For each arrangement of the odd digits, exactly half will have the even digits 2 and 4 in increasing order. So the count = 120/2 = <strong>60</strong>.</p>"
+            },
+            {
+              "content": "64",
+              "answerCodes": [
+                "u11d"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "None of the above",
+              "answerCodes": [
+                "u11e"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 1,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Identify true relationship among areas in a divided quadrilateral",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "COMPAREA-SHADED",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "SASMO 2020, Secondary 2 (Grade 8)",
+      "tags": [
+        "area",
+        "quadrilateral",
+        "midpoints"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p>In quadrilateral <em>ABCD</em>, <em>M</em> and <em>N</em> are midpoints of sides <em>AB</em> and <em>DC</em>, respectively. The segments AN, BN, DM and CM divide the quadrilateral into 7 parts S<sub>1</sub>, S<sub>2</sub>, S<sub>3</sub>, S<sub>4</sub>, S<sub>5</sub>, S<sub>6</sub> and S<sub>7</sub> of different areas. Which of the following relationships is true?</p><img src='/assets/SASMO/secondary/SASMO---secondary---2020-2020---G-8---actual---001-Q12-001.svg' style='width:280px; height:auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 2,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "S<sub>2</sub> + S<sub>4</sub> = S<sub>6</sub>",
+              "answerCodes": [
+                "u12a"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "S<sub>1</sub> + S<sub>7</sub> = S<sub>4</sub>",
+              "answerCodes": [
+                "u12b"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p>Drawing perpendiculars from A, M, B to DC with heights h<sub>a</sub>, h<sub>m</sub>, h<sub>b</sub>: since M is the midpoint of AB, h<sub>m</sub> = (h<sub>a</sub>+h<sub>b</sub>)/2. Comparing areas Area(ADN) + Area(BNC) = Area(DMC), which gives <strong>S<sub>1</sub> + S<sub>7</sub> = S<sub>4</sub></strong>.</p>"
+            },
+            {
+              "content": "S<sub>2</sub> + S<sub>3</sub> = S<sub>4</sub>",
+              "answerCodes": [
+                "u12c"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "S<sub>1</sub> + S<sub>6</sub> = S<sub>4</sub>",
+              "answerCodes": [
+                "u12d"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "None of the above",
+              "answerCodes": [
+                "u12e"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 1,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find day of week 2^2020 days from Tuesday",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "DIVMOD-CALENDAR",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "SASMO 2020, Secondary 2 (Grade 8)",
+      "tags": [
+        "modular arithmetic",
+        "calendar",
+        "patterns"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p>If today is Tuesday, what day of the week will it be 2<sup>2020</sup> days from today?</p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 2,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "Wednesday",
+              "answerCodes": [
+                "u13a"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "Thursday",
+              "answerCodes": [
+                "u13b"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p>Powers of 2 modulo 7 cycle with period 3: 2<sup>1</sup>&equiv;2, 2<sup>2</sup>&equiv;4, 2<sup>3</sup>&equiv;1, 2<sup>4</sup>&equiv;2, &hellip; Since 2020 &equiv; 1 (mod 3), 2<sup>2020</sup> &equiv; 2 (mod 7). So the answer is 2 days after Tuesday = <strong>Thursday</strong>.</p>"
+            },
+            {
+              "content": "Friday",
+              "answerCodes": [
+                "u13c"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "Saturday",
+              "answerCodes": [
+                "u13d"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "None of the above",
+              "answerCodes": [
+                "u13e"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 1,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Identify who is the Secondary 3 student from Westwood Secondary School",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "LOGIC-MATCH-NEG",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "SASMO 2020, Secondary 2 (Grade 8)",
+      "tags": [
+        "logic",
+        "matching",
+        "elimination"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p>Ellie, Violet, Audrey, Tom and Chris are Secondary 1 or 3 students. They study in either Greenwich Secondary School or Westwood Secondary School. It is also given that:</p><ul><li>Tom and Chris are from different schools.</li><li>Ellie and Audrey go to the same school.</li><li>Three students go to Greenwich Secondary School and the other two are from Westwood Secondary School.</li><li>Violet and Chris are from the same grade.</li><li>Audrey and Tom study at different levels.</li><li>Three students study in Secondary 1 and the other two students in Secondary 3.</li></ul><p>If one of them is Secondary 3 student from Westwood Secondary School, who is that person?</p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 2,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "Ellie",
+              "answerCodes": [
+                "u14a"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "Violet",
+              "answerCodes": [
+                "u14b"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "Audrey",
+              "answerCodes": [
+                "u14c"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "Tom",
+              "answerCodes": [
+                "u14d"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p>Since Tom and Chris are from different schools and Ellie &amp; Audrey are together, Ellie &amp; Audrey must be at Greenwich. Violet and Chris are Secondary 1. Since Audrey and Tom study at different levels, Tom is Secondary 3. As Ellie &amp; Audrey are at Greenwich, Tom must be at Westwood. So <strong>Tom</strong> is the Secondary 3 student from Westwood.</p>"
+            },
+            {
+              "content": "None of the above",
+              "answerCodes": [
+                "u14e"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 1,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Count integers from 1 to 40 that cannot be number of trailing zeros in n!",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "DIVMOD-TRAILING-ZEROS",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "SASMO 2020, Secondary 2 (Grade 8)",
+      "tags": [
+        "factorial",
+        "trailing zeros",
+        "number theory"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p>In Mathematics, the product of the first <em>n</em> positive integers is written as <em>n</em>! = <em>n</em> &times; (<em>n</em> &minus; 1) &times; &hellip; 1. How many integers from 1 to 40 cannot be the number of consecutive digit &ldquo;0&rdquo;s at the end of <em>n</em>!, for some integer <em>n</em>?</p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 2,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "0",
+              "answerCodes": [
+                "u15a"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "6",
+              "answerCodes": [
+                "u15b"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "7",
+              "answerCodes": [
+                "u15c"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p>The number of trailing zeros in n! jumps by 2 when n crosses a multiple of 25. Values 5, 11, 17, 23, 29, 30, 36 from 1 to 40 are skipped. That gives <strong>7</strong> integers.</p>"
+            },
+            {
+              "content": "10",
+              "answerCodes": [
+                "u15d"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "None of the above",
+              "answerCodes": [
+                "u15e"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find number of students who answered correctly given total score",
+      "focusFirstInput": true,
+      "totalPoints": 4,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "CHICK-CONTEXT-NEGATIVE",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "SASMO 2020, Secondary 2 (Grade 8)",
+      "tags": [
+        "bar chart",
+        "scoring",
+        "algebra"
+      ],
+      "answerExplanation": "<p>Let each bar spacing = x students. Students choosing B (correct) = 7x. Others (wrong) choosing A, C, D, E = 3x + 5x + 8x + 4x = 20x. Total points = 14x &minus; 20x = &minus;6x = &minus;240, so x = 40. Number correct = 7x = <strong>280</strong>.</p>",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p>The following bar chart shows the responses made by all Secondary 2 students from Integrity Secondary School in a multiple-choice question. All the horizontal lines are equally spaced. The correct answer scores 2 points, 0 points for no response and &minus;1 point for the wrong answer. The total points scored by all the students is &minus;240. If the correct answer is B, how many students solved the question correctly?</p><img src='/assets/SASMO/secondary/SASMO---secondary---2020-2020---G-8---actual---001-Q16-001.svg' style='width:340px; height:auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "f16p1"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "280"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Count all squares in a composite figure of two overlapping 8x8 grids",
+      "focusFirstInput": true,
+      "totalPoints": 4,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "CSHAPE-SQ-GRID-FORM",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "SASMO 2020, Secondary 2 (Grade 8)",
+      "tags": [
+        "counting squares",
+        "grid",
+        "geometry"
+      ],
+      "answerExplanation": "<p>The figure is two overlapping 8&times;8 grids. Each 8&times;8 grid has 1<sup>2</sup>+2<sup>2</sup>+&hellip;+8<sup>2</sup> = 204 squares. Total for two: 408. In the 4-wide overlapping region, additional squares spanning the boundary line AB: 2&times;2: 3, 3&times;3: 4, 4&times;4: 3. Total = 408 + 10 = <strong>418</strong>.</p>",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p>How many squares are there in the figure below?</p><img src='/assets/SASMO/secondary/SASMO---secondary---2020-2020---G-8---actual---001-Q17-001.svg' style='width:280px; height:auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "f17p1"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "418"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find distance from cinema to home using speed and meeting time",
+      "focusFirstInput": true,
+      "totalPoints": 4,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "SPEED-MEET-OPP-FIND-WHERE",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "SASMO 2020, Secondary 2 (Grade 8)",
+      "tags": [
+        "speed",
+        "distance",
+        "meeting"
+      ],
+      "answerExplanation": "<p>Let Chloe&rsquo;s travel time to cinema = x min. At 12:10 (30 min after start), cousin covered 60&times;30 = 1800 m and Chloe returned 100(30&minus;x&minus;10) = (2000&minus;100x) m from cinema. Total = cinema distance: 1800 + 2000 &minus; 100x = 100x &Rightarrow; x = 19. Distance = 100&times;19 = <strong>1900</strong> metres.</p>",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p>Chloe and her cousin left home for the cinema at 11.40 a.m. Chloe walked at 100 metres/minute while her cousin walked at 60 m/min. Ten minutes after arriving at the cinema, Chloe realised she had forgot her wallet and so she walked back home. On her way home, Chloe met her cousin who was still on the way to cinema, at 12.10 p.m. How far away was Chloe&rsquo;s home from the cinema, in metres?</p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "f18p1"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "1900"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find sum of all positive integers n such that n^2+11n+52 is a perfect square",
+      "focusFirstInput": true,
+      "totalPoints": 4,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "CHAIN-INT-SOLVE",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "SASMO 2020, Secondary 2 (Grade 8)",
+      "tags": [
+        "perfect square",
+        "number theory",
+        "Diophantine"
+      ],
+      "answerExplanation": "<p>Setting n<sup>2</sup>+11n+52 = x<sup>2</sup> and completing the square: (2n+11)<sup>2</sup>+87=(2x)<sup>2</sup>. So (2x+2n+11)(2x&minus;2n&minus;11)=87. Factor pairs: (87,1) gives m=43, n=16; (29,3) gives m=13, n=1. Sum = 16+1 = <strong>17</strong>.</p>",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p>Find the sum of all positive integers <em>n</em> so that <em>n</em><sup>2</sup> + 11<em>n</em> + 52 is a perfect square.</p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "f19p1"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "17"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find digit A in a six-digit number divisible by 36 with prime digit B",
+      "focusFirstInput": true,
+      "totalPoints": 4,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "DIVMOD-RULE-COMBINE",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "SASMO 2020, Secondary 2 (Grade 8)",
+      "tags": [
+        "divisibility",
+        "digits",
+        "number theory"
+      ],
+      "answerExplanation": "<p>Divisibility by 4: last two digits B4 must be divisible by 4. With B prime, B = 2 works (24 &divide; 4 = 6). Divisibility by 9: 7 + A + 3 + 4 + 2 + 4 = 20 + A must be divisible by 9, so A = 7.</p>",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p>The six-digit number 7A34B4 is divisible by 36. If B is a prime number, find the value of A.</p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "f20p1"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "7"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Evaluate a custom operator applied to two numbers",
+      "focusFirstInput": true,
+      "totalPoints": 4,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "IQ-CUSTOM-OP",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "SASMO 2020, Secondary 2 (Grade 8)",
+      "tags": [
+        "custom operator",
+        "pattern",
+        "number theory"
+      ],
+      "answerExplanation": "<p>Pattern: a&and;b = [2(a+b)][3(b&minus;a)] (concatenated). So 7&and;8 = [2(7+8)][3(8&minus;7)] = [30][3] = <strong>303</strong>.</p>",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p>The operator &and; acts on two integers to give the following outcomes:<br/>4&and;8 = 2412<br/>5&and;9 = 2812<br/>1&and;7 = 1618<br/>2&and;3 = 103<br/>What is the value of 7&and;8?</p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "f21p1"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "303"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find minimum votes for candidate A to ensure election win",
+      "focusFirstInput": true,
+      "totalPoints": 4,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "IQ-WORST-CASE",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "SASMO 2020, Secondary 2 (Grade 8)",
+      "tags": [
+        "optimization",
+        "counting",
+        "worst-case"
+      ],
+      "answerExplanation": "<p>Remaining votes = 1400 &minus; 300 &minus; 154 &minus; 194 &minus; 281 &minus; 266 &minus; 9 = 196. Worst case: all remaining go to D (A&rsquo;s closest competitor, currently 19 behind). D needs 20 more than A from the 196 votes. So D gets (196+20)/2 = 108. A needs 300 + 196 &minus; 108 + 1 = <strong>389</strong>.</p>",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p>An election for the mayoralty post consists of 5 candidates: A, B, C, D, and E. There are 1400 eligible voters. In the middle of the manual count, A got 300 votes, B got 154 votes, C got 194 votes, D got 281 votes, and E got 266 votes. There were also 9 invalid votes. What is the least number of votes that A needs to get in order to ensure that he wins the mayoralty post?</p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "f22p1"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "389"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find 57 × AB² in a right-angled triangle with given ratio conditions",
+      "focusFirstInput": true,
+      "totalPoints": 4,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "PYTH-TRIPLES",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "SASMO 2020, Secondary 2 (Grade 8)",
+      "tags": [
+        "Pythagoras",
+        "right triangle",
+        "algebra"
+      ],
+      "answerExplanation": "<p>Let AC = 5x, BC = 5y. From Pythagoras: EC<sup>2</sup>+BC<sup>2</sup> = 4x<sup>2</sup>+25y<sup>2</sup> = 10 and AC<sup>2</sup>+DC<sup>2</sup> = 25x<sup>2</sup>+9y<sup>2</sup> = 16. Solving: x<sup>2</sup>=10/19, y<sup>2</sup>=6/19. AB<sup>2</sup> = 25(x<sup>2</sup>+y<sup>2</sup>) = 25&times;16/19 = 400/19. So 57&times;AB<sup>2</sup> = <strong>1200</strong>.</p>",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p>In the diagram, <em>ABC</em> is a right-angled triangle with &angle;C = 90&deg;. Points <em>D</em> and <em>E</em> are on the segments <em>BC</em> and <em>AC</em> such that BD:DC = 2:3, AE:EC = 3:2, AD = 4, and BE = &radic;10. Find the value of 57 &times; AB<sup>2</sup>.</p><img src='/assets/SASMO/secondary/SASMO---secondary---2020-2020---G-8---actual---001-Q23-001.svg' style='width:260px; height:auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "f23p1"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "1200"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find number of ways to travel between towns given road constraints",
+      "focusFirstInput": true,
+      "totalPoints": 4,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "PERM-MULT-PRINCIPLE",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "SASMO 2020, Secondary 2 (Grade 8)",
+      "tags": [
+        "counting paths",
+        "combinatorics",
+        "algebra"
+      ],
+      "answerExplanation": "<p>Let c = roads A&ndash;B, a = roads B&ndash;C, b = roads C&ndash;A. Then b + ca = 33 and a + bc = 23. Subtracting: (c&minus;1)(a&minus;b) = 10. Testing c = 6, a&minus;b = 2: from equation (1), b = 3, a = 5. Ways B to A = c + ab = 6 + 3&times;5 = <strong>21</strong>.</p>",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p>Two-way roads are constructed between Town A, Town B and Town C. It is given that the number of direct roads between any two of the towns is at least three and at most ten. One can go from Town A to Town C directly or via Town B in a total of 33 different ways. One can go from Town B to Town C directly or via Town A in a total of 23 different ways. In how many ways can one go from Town B to Town A?</p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "f24p1"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "21"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Solve a cryptarithm and find M+E+D+A+L",
+      "focusFirstInput": true,
+      "totalPoints": 4,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "CRYPT-ALPHA-ADD-MULTI-ADDEND",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "SASMO 2020, Secondary 2 (Grade 8)",
+      "tags": [
+        "cryptarithm",
+        "addition",
+        "digits"
+      ],
+      "answerExplanation": "<p>S = 5 (since S + 1 = M = 6 from carry). A = 9 (since A must carry 1 into S column). E = 0. With remaining digits {1,2,3,7,8}: O = 7, L = 1, I = 2, W = 8, D = 3. M+E+D+A+L = 6+0+3+9+1 = <strong>19</strong>.</p>",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p>In the following cryptarithm, all the different letters stand for different digits. If N = 4 and M = 6, find the value of the sum M + E + D + A + L.</p><table style='margin:auto;border-collapse:collapse;'><tr><td style='padding:2px 6px;'>&nbsp;</td><td>W</td><td>I</td><td>4</td></tr><tr><td>+</td><td>5</td><td>A</td><td>5</td><td>6</td><td>O</td></tr><tr><td colspan='6'><hr/></td></tr><tr><td>&nbsp;</td><td>6</td><td>E</td><td>D</td><td>A</td><td>L</td></tr></table>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "f25p1"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "19"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    }
+  ]
+}

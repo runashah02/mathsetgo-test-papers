@@ -1,0 +1,254 @@
+{
+  "paperTitle": "Set 9: Olympiad 4 (Division M), 2020–2021",
+  "contestCode": "division-m",
+  "paperYear": 2021,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Divide the cube root of 64 by the cube root of 8",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 3,
+      "isStarQuestion": false,
+      "tags": ["cube-roots", "computation", "division", "arithmetic"],
+      "skillCategoryCode": "CHAIN-EVALUATE",
+      "rangeDesc": "",
+      "credit": "MOEMS Division M, 2020–2021, Olympiad 4, Problem 4A",
+      "isQuestionCopyrighted": true,
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Divide the cube root of 64 by the cube root of 8.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["4a01"],
+              "allowedAnswers": [[["2"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1</strong> <em>Strategy: Make an organized list.</em></span></p><p><span class='audio-enabled'>By making a list of cube numbers: 1&times;1&times;1=1 (cube root 1); 2&times;2&times;2=8 (cube root 2); 3&times;3&times;3=27 (cube root 3); 4&times;4&times;4=64 (cube root 4). Dividing: &#x221B;64 &divide; &#x221B;8 = 4 &divide; 2 = <strong>2</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2</strong> <em>Strategy: Consider the problem algebraically.</em></span></p><p><span class='audio-enabled'>Let a = &#x221B;64 and b = &#x221B;8. We want <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"a/b\"><mstyle displaystyle=\"true\"><mfrac><mi>a</mi><mi>b</mi></mfrac></mstyle></math>. Since <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"a/b\"><mstyle displaystyle=\"true\"><mfrac><mi>a</mi><mi>b</mi></mfrac></mstyle></math> &times; <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"a/b\"><mstyle displaystyle=\"true\"><mfrac><mi>a</mi><mi>b</mi></mfrac></mstyle></math> &times; <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"a/b\"><mstyle displaystyle=\"true\"><mfrac><mi>a</mi><mi>b</mi></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"a^3/b^3\"><mstyle displaystyle=\"true\"><mfrac><msup><mi>a</mi><mn>3</mn></msup><msup><mi>b</mi><mn>3</mn></msup></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"64/8\"><mstyle displaystyle=\"true\"><mfrac><mn>64</mn><mn>8</mn></mfrac></mstyle></math> = 8, we can see that <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"a/b\"><mstyle displaystyle=\"true\"><mfrac><mi>a</mi><mi>b</mi></mfrac></mstyle></math> is actually the cube root of 8. Since 2 &times; 2 &times; 2 = 8, the cube root of 8 is <strong>2</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Jason's bowling average – find required average for next 2 matches to achieve overall 225",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isStarQuestion": false,
+      "tags": ["averages", "working-backwards", "total-points", "algebra"],
+      "skillCategoryCode": "WKBACK-WP-COMPLEX",
+      "rangeDesc": "",
+      "credit": "MOEMS Division M, 2020–2021, Olympiad 4, Problem 4B",
+      "isQuestionCopyrighted": true,
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In a bowling competition, Jason&rsquo;s average score was 223 per match for his first 12 matches.</span></p><p><span class='audio-enabled'>How much must Jason average for his next 2 matches in order to achieve an average score of 225 for the entire 14 match competition?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["4b01"],
+              "allowedAnswers": [[["237"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1</strong> <em>Strategy: Work backwards.</em></span></p><p><span class='audio-enabled'>Jason&rsquo;s total score for the first 12 matches is 12 &times; 223 = 2676. For Jason to average 225 after 14 matches, he needs a total of 14 &times; 225 = 3150. Jason must score 3150 &minus; 2676 = 474 in those final 2 matches. Jason must average 474 &divide; 2 = <strong>237</strong> in those final 2 matches.</span></p><p><span class='audio-enabled'><strong>METHOD 2</strong> <em>Strategy: Compensate for the earlier scores of 223.</em></span></p><p><span class='audio-enabled'>For each of the first 12 matches, Jason intended to achieve 2 further points (to reach 225). Jason has 2 more matches to play, and he needs an extra 2 points for each of the previous 12 matches. Jason needs to score (2 &times; 225) + (12 &times; 2) = 450 + 24 = 474 points in total for his last 2 matches. So he must average 474 &divide; 2 = <strong>237</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Count different sums from choosing 2 of 2175 consecutive integers (−153 to 2021)",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 8,
+      "isStarQuestion": true,
+      "tags": ["counting", "consecutive-integers", "sums", "number-range", "systematic-listing"],
+      "skillCategoryCode": "SYSCOUNT-LIST-ALL",
+      "rangeDesc": "",
+      "credit": "MOEMS Division M, 2020–2021, Olympiad 4, Problem 4C",
+      "isQuestionCopyrighted": true,
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Two different integers are chosen from this list of 2175 consecutive integers:</span></p><p><span class='audio-enabled'>&minus;153, &minus;152, &minus;151, &hellip;, &minus;1, 0, 1, &hellip;, 2019, 2020, 2021</span></p><p><span class='audio-enabled'>The two integers are then added together.</span></p><p><span class='audio-enabled'>How many different sums are possible?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["4c01"],
+              "allowedAnswers": [[["4347"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1</strong> <em>Strategy: Make an organized list.</em></span></p><p><span class='audio-enabled'>Every value from 1 to 2021 is possible (e.g. 0 + 1 = 1, &hellip;, 2021 + 2020 = 4041 gives 2021 + 2020 values). Similarly, every value from &minus;1 to &minus;305 is possible (153 + 152 values). Zero is possible since &minus;1 + 1 = 0. Therefore there are 2021 + 2020 + 153 + 152 + 1 = <strong>4347</strong> possible sums.</span></p><p><span class='audio-enabled'><strong>METHOD 2</strong> <em>Strategy: Determine the lowest and highest possible sums.</em></span></p><p><span class='audio-enabled'>The lowest possible sum is &minus;153 + (&minus;152) = &minus;305. The highest possible sum is 2021 + 2020 = 4041. Including 0, there are 305 + 4041 + 1 = <strong>4347</strong> possible sums.</span></p><p><span class='audio-enabled'><strong>METHOD 3</strong> <em>Strategy: Solve a simpler related problem.</em></span></p><p><span class='audio-enabled'>Shift the entire range up by 153, resulting in the range 0, &hellip;, 2174. The lowest sum is 0 + 1 = 1, the highest is 2174 + 2173 = 4347. There are <strong>4347</strong> whole numbers from 1 to 4347 inclusive.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Balanced seesaw with 80 kg and w kg – how many whole-number values for d + w",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "isStarQuestion": false,
+      "tags": ["balance", "factors", "algebra", "whole-numbers", "factor-pairs"],
+      "skillCategoryCode": "DIVMOD-FACTOR-PAIRS",
+      "rangeDesc": "",
+      "credit": "MOEMS Division M, 2020–2021, Olympiad 4, Problem 4D",
+      "isQuestionCopyrighted": true,
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A seesaw is in balance when a weight placed on one side times its distance from the fulcrum equals the weight placed on the other side times its distance from the fulcrum.</span></p><img src='/assets/MOEMS/division-m/MOEMS---division-M---2020-2021---G-06-07-08---actual---004-Q04-001.svg' style='width:220px; height: auto;' class='mb-2' /><p><span class='audio-enabled'>Using the balanced seesaw shown, how many different values are possible for d + w, where d and w are both whole numbers?</span></p><p><span class='audio-enabled'><em>( Note: Diagram not drawn to scale )</em></span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["4d01"],
+              "allowedAnswers": [[["6"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>For the seesaw to be in balance: 80 kg &times; 2 m = w kg &times; d m, so 160 = w &times; d, and d = 160 &divide; w.</span></p><p><span class='audio-enabled'><strong>METHOD 1</strong> <em>Strategy: Make an organized list.</em></span></p><p><span class='audio-enabled'>Working through whole-number values of w: w=1, d=160, d+w=161; w=2, d=80, d+w=82; w=4, d=40, d+w=44; w=5, d=32, d+w=37; w=8, d=20, d+w=28; w=10, d=16, d+w=26; w=16, d=10, d+w=26; w=20, d=8, d+w=28; etc. Since multiplication is commutative, we only need unique sums. The distinct values of d+w are: 161, 82, 44, 37, 28, 26. There are <strong>6</strong> possible values for d + w.</span></p><p><span class='audio-enabled'><strong>METHOD 2</strong> <em>Strategy: Consider prime factors.</em></span></p><p><span class='audio-enabled'>160 = 2<sup>5</sup> &times; 5. Using prime factors to list all factors: the factor pairs (w, d) give d+w values of: 1+160=161; 2+80=82; 4+40=44; 5+32=37; 8+20=28; 10+16=26. These are all the possible sums, giving <strong>6</strong> different values for d + w.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Square PQRS partitioned by intervals to midpoints A, B, C, D – find area of quadrilateral PAXD",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 9,
+      "isStarQuestion": true,
+      "tags": ["geometry", "area", "square", "quadrilateral", "midpoints", "simultaneous-equations"],
+      "skillCategoryCode": "COMPAREA-SHADED",
+      "rangeDesc": "",
+      "credit": "MOEMS Division M, 2020–2021, Olympiad 4, Problem 4E",
+      "isQuestionCopyrighted": true,
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In square PQRS, points A, B, C and D are midpoints of sides PQ, QR, RS, and SP respectively.</span></p><img src='/assets/MOEMS/division-m/MOEMS---division-M---2020-2021---G-06-07-08---actual---004-Q05-001.svg' style='width:140px; height: auto;' class='mb-2' /><p><span class='audio-enabled'>Intervals are drawn to connect the point X to the points A, B, C, and D. As a result, square PQRS is partitioned into four quadrilaterals. The number of square units in the areas of three of the four quadrilaterals is shown. Find the number of square units in the area of quadrilateral PAXD.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["4e01"],
+              "allowedAnswers": [[["27"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Divide a complex shape.</em></span></p><p><span class='audio-enabled'>Divide PQRS into eight triangles: &Delta;PAX, &Delta;AQX, &Delta;QBX, &Delta;BRX, &Delta;RCX, &Delta;CSX, &Delta;SDX, &Delta;DPX. Let Area(&Delta;CSX) = Area(&Delta;RCX) = a, Area(&Delta;QBX) = Area(&Delta;BRX) = b, Area(&Delta;PAX) = Area(&Delta;AQX) = c, Area(&Delta;SDX) = Area(&Delta;DPX) = d.</span></p><p><span class='audio-enabled'>So a + b = 45, b + c = 39, a + d = 33. We want to find c + d (area of PAXD).</span></p><p><span class='audio-enabled'><strong>METHOD 1: Substitution.</strong> From (b+c=39): c = 39&minus;b. From (a+d=33): d = 33&minus;a. c + d = (39&minus;b) + (33&minus;a) = 72 &minus; (a+b) = 72 &minus; 45 = <strong>27</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2: Elimination.</strong> (1)&minus;(2): a&minus;c = 6, so c = a&minus;6. (1)&minus;(3): b&minus;d = 12, so d = b&minus;12. c+d = (a&minus;6)+(b&minus;12) = (a+b)&minus;18 = 45&minus;18 = <strong>27</strong>. The area of PAXD is <strong>27</strong> square units.</span></p>"
+    }
+  ]
+}

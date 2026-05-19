@@ -1,0 +1,154 @@
+{
+    "paperTitle": "Division E Olympiads – Set 3, Olympiad 1",
+    "contestCode": "division-e",
+    "paperYear": 1997,
+    "actualPaper": true,
+    "paperByConductingBody": true,
+    "questions": [
+        {
+            "scoringPolicy": {"points": 1, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Find N: 82+18+83+17+84+16+85+15+71+N=500, group complementary pairs",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 0,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 3,
+            "tags": ["addition", "grouping", "complementary-pairs", "arithmetic"],
+            "skillCategoryCode": "GAUSS-PAIRING-ADD-SUB",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>If 82 + 18 + 83 + 17 + 84 + 16 + 85 + 15 + 71 + <em>N</em> = 500, what is the value of the counting number <em>N</em>?</span></p>",
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+                    "answerKeys": [{"caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["1a01"], "allowedAnswers": [[["29"]]]}]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Group for easier addition.</em></span></p><p><span class='audio-enabled'>Add the numbers left of the equals sign in pairs. Each of the first four pairs has a sum of 100: 82 + 18 = 100, 83 + 17 = 100, 84 + 16 = 100, and 85 + 15 = 100. So the sum of the four pairs is 400.</span></p><p><span class='audio-enabled'>Since the sum of all the numbers is 500, 71 + <em>N</em> = 500 &minus; 400 = 100. Therefore <strong>the value of the counting number <em>N</em> is 100 &minus; 71 = 29.</strong></span></p>"
+        },
+        {
+            "scoringPolicy": {"points": 2, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Magic circle – numbers 1 to 9, sum along any straight line equal – find number in circle A",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 5,
+            "tags": ["magic-circle", "sum-equal", "logical-reasoning", "numbers-1-to-9"],
+            "skillCategoryCode": "MAGIC-FILL-ONE",
+            "rangeDesc": "3x3",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>Each whole number from 1 to 9 is placed in a circle so that the sum of the three numbers along any straight line is the same as the sum along any other straight line. Which number must be in the circle marked <em>A</em>?</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---1997-1998---G-04-05-06---actual---001-Q02-001.svg' style='width:160px; height: auto;' class='mb-2' />",
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+                    "answerKeys": [{"caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["1b01"], "allowedAnswers": [[["8"]]]}]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Keep filling in boxes until A is determined.</em></span></p><p><span class='audio-enabled'>Since the sum of all the numbers from 1 to 9 is 45, the sum of the three numbers along any one line is 15. The positions of 3 and 7 places 5 in the center. Then the positions of 1 and 5 places 9 as shown. This leaves 2, 4, 6, or 8 as the corner numbers.</span></p><p><span class='audio-enabled'>Let <em>D</em> and <em>E</em> represent the numbers in the circles as shown. If <em>D</em> = 6 or 8, then <em>D</em> + 9 + <em>E</em> is more than 15. If <em>D</em> = 2, then <em>A</em> is 10, which is not a choice. Thus, <em>D</em> = 4, and <strong>the number in the circle marked <em>A</em> is 8.</strong></span></p>"
+        },
+        {
+            "scoringPolicy": {"points": 3, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Pat reads 1,2,3,...,7 pages Mon–Sun; on which day is page 100 read?",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 5,
+            "tags": ["triangular-numbers", "cumulative-reading", "days-of-week", "modular-arithmetic", "word-problem"],
+            "skillCategoryCode": "DIVMOD-CALENDAR",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>Pat reads 1 page of a certain novel every Monday, 2 pages every Tuesday, 3 pages every Wednesday, and so on up to 7 pages every Sunday. She reads every page exactly once and does not skip any days. Suppose Pat starts reading page 1 on a Monday and reads the pages in order. On which day of the week does she read page 100?</span></p>",
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+                    "answerKeys": [{"caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["1c01"], "allowedAnswers": [[["Saturday"]]]}]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Find the number of pages read per week and then &hellip;</em></span></p><p><span class='audio-enabled'>Each week Pat reads 1 + 2 = 3 pages by Tuesday, 3 + 3 = 6 pages by Wednesday, 6 + 4 = 10 pages by Thursday, 10 + 5 = 15 pages by Friday, 15 + 6 = 21 pages by Saturday, and 21 + 7 = 28 pages for the whole week.</span></p><p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: &hellip; count forwards from the end of the 3rd week.</em></span></p><p><span class='audio-enabled'>In 3 weeks Pat reads 3 &times; 28 = 84 pages, with 16 pages more to read. 15 of those pages (from page 85 to page 99) are read by Friday, as noted above. Therefore, <strong>page 100 is read on Saturday.</strong></span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: &hellip; count backwards from the end of the 4th week.</em></span></p><p><span class='audio-enabled'>In 4 weeks Pat reads 28 &times; 4 = 112 pages, finishing on a Sunday. The last page read on Saturday was 112 &minus; 7 = 105 and the last page read on Friday was 105 &minus; 6 = 99. Thus <strong>page 100 is read on Saturday.</strong></span></p>"
+        },
+        {
+            "scoringPolicy": {"points": 4, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Count numbers from 200 to 500 divisible by all of 2, 3, 4, 5, and 6",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 6,
+            "tags": ["LCM", "divisibility", "counting-multiples", "range"],
+            "skillCategoryCode": "SYSCOUNT-TABLE",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>In all, how many counting numbers from 200 to 500 are divisible by all of the following:</span></p><p><span class='audio-enabled'>2, 3, 4, 5, and 6?</span></p>",
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+                    "answerKeys": [{"caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["1d01"], "allowedAnswers": [[["5"]]]}]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Handle the divisors one at a time. Start from the largest.</em></span></p><p><span class='audio-enabled'>The Least Common Multiple (LCM) of 6 and 5 is 30, of 30 and 4 is 60, of 60 and 3 is 60, and of 60 and 2 is still 60. Therefore any number divisible by 2, 3, 4, 5, and 6 is divisible by 60.</span></p><p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Consider the number of multiples of 60.</em></span></p><p><span class='audio-enabled'>Since 200 &divide; 60 is 3<sup>+</sup> and 500 &divide; 60 is 8<sup>+</sup>, there are 3 multiples of 60 less than 200 and 8 multiples of 60 less than 500. Thus <strong>there are 8 &minus; 3 = 5 multiples of 60 between 200 and 500.</strong></span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: List the multiples of 60.</em></span></p><p><span class='audio-enabled'>The multiples of 60 are 60, 120, 180, <u>240</u>, <u>300</u>, <u>360</u>, <u>420</u>, <u>480</u>, 540, etc. There are <strong>5 multiples of 60</strong> (underlined) in the desired interval.</span></p>"
+        },
+        {
+            "scoringPolicy": {"points": 5, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Circle and triangle overlap – circle area = 3× triangle area, rest of circle is 14 sq cm more than rest of triangle – find complete triangle area",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 2,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 6,
+            "tags": ["area", "overlap", "circle", "triangle", "algebraic-reasoning"],
+            "skillCategoryCode": "COMPAREA-OVERLAP",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>A circle and a triangle overlap as shown. The area of the circle is three times the area of the triangle. If the common region is removed, then the area of the rest of the circle would be 14 square centimeters more than the area of the rest of the triangle. What is the area of the complete triangle, in sq cm?</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---1997-1998---G-04-05-06---actual---001-Q05-001.svg' style='width:140px; height: auto;' class='mb-2' />",
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+                    "answerKeys": [{"caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["1e01"], "allowedAnswers": [[["7"]]], "answerUnit": "sq cm"}]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Compare the areas of the two figures in two different ways.</em></span></p><p><span class='audio-enabled'>The difference in the areas of the two noncommon regions is given as 14. If the area of the common region is added to each figure, the difference is still 14. So the area of the completed circle is 14 more than the area of the completed triangle. But the area of the circle is given as three times the area of the triangle.</span></p><p><span class='audio-enabled'>We are expressing the same thing two different ways. Then three times the area of the triangle is equal to 14 more than the area of the triangle. Therefore twice the area of the triangle is 14, and <strong>the area of the complete triangle is 7 sq cm.</strong></span></p><p><span class='audio-enabled'>This can be visualized as follows, if each &Delta; represents the area of one triangle:</span></p><p><span class='audio-enabled'>&Delta; + &Delta; + &Delta; = &Delta; + 14</span></p><p><span class='audio-enabled'>&Delta; + &Delta; = 14</span></p><p><span class='audio-enabled'>&Delta; + &Delta; = 7 + 7</span></p><p><span class='audio-enabled'>&Delta; = 7</span></p>"
+        }
+    ]
+}

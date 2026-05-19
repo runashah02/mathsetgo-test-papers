@@ -1,0 +1,102 @@
+Missing Rule 1 — Answer Explanation Line Breaks:
+ANSWER EXPLANATION LINE STRUCTURE (CRITICAL)
+
+Each sentence or logical step in the answerExplanation MUST be wrapped 
+in its own <p><span class='audio-enabled'>...</span></p> tag.
+NEVER collapse multiple sentences into one <p><span> block.
+
+WRONG:
+<p><span class='audio-enabled'>This is the correct option. Ones place digit = 2 − 1 = 1. Tens place digit = 9. So, the number is 91.</span></p>
+
+CORRECT:
+<p><span class='audio-enabled'>This is the correct option.</span></p>
+<p><span class='audio-enabled'>Ones place digit = 2 − 1 = 1.</span></p>
+<p><span class='audio-enabled'>Tens place digit = 9, which is more than 8.</span></p>
+<p><span class='audio-enabled'>So, the number is 91.</span></p>
+
+Missing Rule 2 — No A./B./C./D. in option content:
+OPTION CONTENT FORMAT (CRITICAL)
+
+NEVER write "A.", "B.", "C.", "D.", "E." prefixes in option content.
+Write the option value directly.
+
+WRONG:
+"content": "A. 15"
+"content": "B. P and R"
+
+CORRECT:
+"content": "15"
+"content": "P and R"
+
+This applies to answerExplanation text as well — never reference 
+"Option A", "A.", "B." etc.
+
+Missing Rule 3 — Standalone image at end of sentence:
+NOTE: Even if an image appears at the END of a sentence, if it sits on 
+a new/separate line in the PDF (e.g. a diagram below question text), 
+it is STANDALONE — place it outside the <p><span> wrapper.
+
+
+INLINE vs STANDALONE IMAGE PLACEMENT (CRITICAL)
+
+When placing <img> tags in question content or answer explanations:
+
+INLINE (image is part of a sentence or flows with surrounding text):
+Place the <img> tag INSIDE the <span class='audio-enabled'> within the <p> tag.
+
+Example:
+<p><span class='audio-enabled'>If 1 <img src='...' style='width:30px; height: auto;' 
+class='mb-2' /> means 1 unit, then the toothbrush is _____ units long.</span></p>
+<img src='...' style='width:220px; height: auto;' class='mb-2' />
+
+NOTE: Even though the toothbrush image relates to the sentence, it appears on a 
+SEPARATE LINE in the PDF — so it is STANDALONE, not inline.
+
+STANDALONE (image is a separate illustration, diagram, or visual aid on its own line):
+Place the <img> tag OUTSIDE the <p> tag, as its own element.
+
+Example:
+<p><span class='audio-enabled'>Which of the following objects can roll but not slide?</span></p>
+<img src='...' style='width:180px; height: auto;' class='mb-2' />
+
+RULE:
+- INLINE: image replaces a noun/word mid-sentence 
+  (e.g. "[rabbit] is related to [carrot], in the same way as [monkey] is related to _____")
+- STANDALONE: image appears on its own line in the PDF, even if it 
+  illustrates the sentence above it.
+- When in doubt — if the image is on a new line in the PDF, it is STANDALONE.
+
+
+PER-OPTION ANSWER EXPLANATIONS
+
+When the PDF solution explains each individual option 
+(e.g. "Option A shows..., Option B shows..., Option C shows..."),
+give EACH option its own answerExplanation — including wrong ones.
+Do NOT bundle all option explanations into the correct option's explanation only.
+
+WRONG (all bundled into correct option):
+correct option → "Option A = 38. Option B = 37. Option C = 46. Option D = 48."
+
+CORRECT (each option gets its own):
+correct option   → "This is the correct option. This shows 3 tens 8 ones, i.e., 38."
+wrong option B   → "This shows 3 tens 7 ones, i.e., 37."
+wrong option C   → "This shows 4 tens 6 ones, i.e., 46."
+wrong option D   → "This shows 4 tens 8 ones, i.e., 48."
+
+WHEN TO APPLY: Any time the PDF solution page addresses each option individually 
+rather than just declaring the correct answer.
+
+INLINE IMAGES IN ANSWER EXPLANATION (CRITICAL)
+
+When the answer explanation refers to an object that appears as an image 
+in the question stem, embed that image INLINE inside the <span>:
+
+CORRECT:
+<p><span class='audio-enabled'>Number of <img src='/assets/SOF-IMO/class-1/...-Q27-003.svg' 
+style='width:35px; height: auto;' class='mb-2' /> in the farm = 8.</span></p>
+
+WRONG:
+<p><span class='audio-enabled'>Number of chickens in the farm = 8.</span></p>
+
+The image replaces the noun (the object's name) mid-sentence.
+This applies wherever the PDF solution uses a picture symbol instead of a word.

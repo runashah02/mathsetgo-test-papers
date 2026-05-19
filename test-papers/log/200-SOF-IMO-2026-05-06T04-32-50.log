@@ -1,0 +1,34 @@
+[04:32:50] ══════════════════════════════════════════════════════════════════════
+[04:32:50] STARTUP
+[04:32:50] ══════════════════════════════════════════════════════════════════════
+[04:32:50] ✅ Anthropic client initialized (model: claude-opus-4-5-20251101)
+[04:32:50] ✅ General prompt loaded: ./general-prompt.txt
+[04:32:50] ✅ Extra prompt loaded: .\200-SOF-IMO\prompt\sof-imo-specific-prompt.txt
+[04:32:50]   📄 Loaded reference: required-data\question.model.js
+[04:32:50]   📄 Loaded reference: required-data\utility.js
+[04:32:50]   📄 Loaded sample: sample-test-papers\2014-15--MOEMS-Olympiad--1--E.json
+[04:32:50]   📄 Loaded sample: sample-test-papers\2014-15--MOEMS-Olympiad--2--E.json
+[04:32:50]   📄 Loaded sample: sample-test-papers\2014-15--MOEMS-Olympiad--3--E.json
+[04:32:50]   📄 Loaded sample: sample-test-papers\2019-20--MOEMS-Olympiad--1--E.json
+[04:32:50]   📄 Loaded sample: sample-test-papers\2019-20--MOEMS-Olympiad--2--E.json
+[04:32:50]   📄 Loaded sample: sample-test-papers\2024-24--SOF-SET--A--CLASS-4.json
+[04:32:50] 📂 Found 84 PDF(s) in 200-SOF-IMO\docs
+[04:32:50]   ⏭️  Already processed (skipping): SOF-IMO---class-1---2020-2021---G-1---actual---001.pdf
+[04:32:50]   ⏭️  Already processed (skipping): SOF-IMO---class-1---2020-2021---G-1---actual---002.pdf
+[04:32:50]   ⏭️  Already processed (skipping): SOF-IMO---class-1---2021-2022---G-1---actual---001.pdf
+[04:32:50] 
+[04:32:50] [1/81] 🔄 PROCESSING: SOF-IMO---class-1---2021-2022---G-1---actual---002.pdf
+[04:32:50]   [1/81] PDF loaded (1424.2 KB base64)
+[04:32:50]     [1/81] API attempt 1/5...
+[04:32:52]     [1/81] ⚠️  Attempt 1 failed: Connection error.
+[04:32:56]     [1/81] API attempt 2/5...
+[04:32:58]     [1/81] ⚠️  Attempt 2 failed: Connection error.
+[04:33:06]     [1/81] API attempt 3/5...
+[04:33:07]     [1/81] ⚠️  Attempt 3 failed: Connection error.
+[04:33:23]     [1/81] API attempt 4/5...
+[04:37:42]     [1/81] ✅ API call successful (258721ms)
+[04:37:42]   [1/81] ✅ Written: 200-SOF-IMO\json-data\SOF-IMO---class-1---2021-2022---G-1---actual---002.json
+[04:37:42]   [1/81] paperTitle: SOF INTERNATIONAL MATHEMATICS OLYMPIAD 2021-22, CLASS 1, SET B
+[04:37:42]   [1/81] contestCode: class-1
+[04:37:42]   [1/81] paperYear: 2021
+[04:37:42]   [1/81] questions: 35

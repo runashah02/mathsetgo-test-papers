@@ -1,0 +1,312 @@
+{
+  "paperTitle": "Olympiad 2 (Div M), December, 2004",
+  "contestCode": "division-m",
+  "paperYear": 2004,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Remainder when product of 803 and 907 is divided by sum of 63 and 37",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 3,
+      "tags": [
+        "remainder",
+        "multiplication",
+        "divisibility",
+        "number-theory"
+      ],
+      "skillCategoryCode": "DIVMOD-2DIGIT-MULTI",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The product of 803 and 907 is divided by the sum of 63 and 37. What is the remainder?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "2a01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "21"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Use the standard multiplication algorithm.</em></span></p><p><span class='audio-enabled'>We could employ the algorithm fully, but it is faster and more efficient to use only those parts we need. When the product is divided by 63 + 37 = 100, the remainder will be the two rightmost digits of the product. Because the numbers being multiplied have zeros in the tens places, the two rightmost digits of the product are 21. <strong>The remainder is 21.</strong></span></p><img src='/assets/MOEMS/O2-4-5-Q1-M-EXPLANATION.svg' style='width:100px; height: auto;' class='mb-2' /><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Divide first.</em></span></p><p><span class='audio-enabled'>Each of ab &divide; 100, <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"A/100\">\n<mstyle displaystyle=\"true\">\n<mfrac>\n<mn>A</mn>\n<mn>100</mn>\n</mfrac>\n</mstyle>\n</math> &times; b, and a &times; <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"b/100\">\n<mstyle displaystyle=\"true\">\n<mfrac>\n<mn>b</mn>\n<mn>100</mn>\n</mfrac>\n</mstyle>\n</math> produce the same result. Therefore, divide either 803 or 907 by 100. The remainder will be the digits in the decimal portion of the product of 8.03 and 907 or of 803 and 9.07. The remainder is 21 because 3 &times; .07 = .03 &times; 7 = .21. <strong>The remainder is 21.</strong></span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Average of four consecutive even integers is 17 – find the largest",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "consecutive-even-integers",
+        "average",
+        "mean",
+        "algebra"
+      ],
+      "skillCategoryCode": "IQ-CONSEC-NUM",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The average of four consecutive even integers is 17. Find the largest of the four integers.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "2b01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "20"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Build up from any four consecutive even integers.</em></span></p><p><span class='audio-enabled'>If the average of four numbers is 17, the sum of those numbers is 4 &times; 17 = 68. Take any four consecutive even integers, say, 2, 4, 6, and 8. Their sum is 20. To increase the sum by 48 while keeping the common difference of 2, increase each number by 48 &divide; 4 = 12. The integers are then 2 + 12, 4 + 12, 6 + 12, and 8 + 12, or 14, 16, 18, and 20. <strong>The greatest of the 4 integers is 20.</strong></span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Count outward from the average.</em></span></p><p><span class='audio-enabled'>Average is defined as a measure of central tendency. The four even integers, being consecutive, center around 17. Thus, the four even integers, building outwards, are 16 and 18, and 14 and 20. Their average is 17, and the greatest of them is <strong>20</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 3:</strong> <em>Strategy: Use algebra.</em></span></p><p><span class='audio-enabled'>Let x = the least of the consecutive even integers. The others are x + 2, x + 4, and x + 6. Then [x + (x + 2) + (x + 4) + (x + 6)] &divide; 4 = 17. Solve to get x = 14. The integers are 14, 16, 18, and 20. The greatest is <strong>20</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find both values of digit n so that 3456n7 has remainder 5 when divided by 8",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": [
+        "divisibility-by-8",
+        "digits",
+        "remainder",
+        "number-theory"
+      ],
+      "skillCategoryCode": "DIVMOD-PATTERN-DIGIT",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>When the six-digit number 3456<em>n</em>7 is divided by 8, the remainder is 5. List <u>both</u> possible values of the digit <em>n</em>.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "2c01",
+                "2c02"
+              ],
+              "matchInAnyOrder": true,
+              "allowedAnswers": [
+                [
+                  [
+                    "3"
+                  ],
+                  [
+                    "7"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Use the test of divisibility for 8.</em></span></p><p><span class='audio-enabled'>Since 5 is the remainder, 3456<em>n</em>2 is a multiple of 8. If a number is divisible by 8, then the number formed by its last 3 digits is also divisible by 8. Thus, 6<em>n</em>2 is divisible by 8. Since 600 is divisible by 8, then the two-digit number <em>n</em>2 is divisible by 8. The last two digits are 32 or 72, and <strong><em>n</em> is 3 or 7</strong>. (The original number can be 345637 or 345677.)</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Perform the division.</em></span></p><p><span class='audio-enabled'>Divide 3456 by 8. Because the remainder is zero, the last two digits <em>n</em>2 form a multiple of 8. Proceed as in Method 1. <strong><em>n</em> is 3 or 7.</strong></span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Fewest meters of additional fencing for a 10×20 garden enlarged by 40 sq m",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": [
+        "area",
+        "perimeter",
+        "optimization",
+        "rectangle",
+        "fencing"
+      ],
+      "skillCategoryCode": "COMPAREA-WP",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A fenced rectangular garden is 10 m wide and 20 m long. When one side is moved outward and two other sides are increased in length, the area increases by 40 sq m. What is the fewest number of meters of <em>additional</em> fencing needed to form the larger rectangular garden?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "2d01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "4"
+                  ]
+                ]
+              ],
+              "answerUnit": "m"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Draw a picture.</em></span></p><img src='/assets/MOEMS/O2-4-5-Q4-M-EXPLANATION.svg' style='width:100px; height: auto;' class='mb-2' /><p><span class='audio-enabled'>There are two possibilities. In the first picture, the 10 m side has moved right. To enclose an extra 40 sq m, the two 20 m sides are each lengthened by 4 m. This requires an extra 8 m of fencing.</span></p><img src='/assets/MOEMS/O2-4-5-Q4-M-EXPLANATION-2.svg' style='width:100px; height: auto;' class='mb-2' /><p><span class='audio-enabled'>In the second picture, the 20 m side has moved down. To enclose an extra 40 sq m, the two 10 m sides are each lengthened by 2 m. This requires an extra 4 m of fencing. <strong>The least number of meters of additional fencing needed is 4 m.</strong></span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the 75th term of the sequence of numbers that are neither perfect squares nor perfect cubes",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 7,
+      "tags": [
+        "sequences",
+        "perfect-squares",
+        "perfect-cubes",
+        "exclusion",
+        "nth-term"
+      ],
+      "skillCategoryCode": "PATTERN-NTH-ELEMENT",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The sequence 2, 3, 5, 6, 7, 10, &hellip; consists of all counting numbers which are <em>neither</em> perfect squares <em>nor</em> perfect cubes. Find the 75<sup>th</sup> term of this sequence.</span></p><p><span class='audio-enabled'><em>(A perfect square is a number that can be written as the product of two equal factors. A perfect cube is a number that can be written as the product of three equal factors.)</em></span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "2e01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "86"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Determine which numbers do not belong on the list.</em></span></p><p><span class='audio-enabled'>The perfect squares: 1, 4, 9, 16, 25, 36, 49, 64, 81, 100, &hellip; </span></p><p><span class='audio-enabled'>The perfect cubes: 1, 8, 27, 64, 125, &hellip;</span></p><p><span class='audio-enabled'>Suppose the natural numbers from 1 through 75 are listed. Go through the list, and each time a square or cube is found, delete it and add the next consecutive integer at the end of the list. In this way the list will always contain 75 numbers.</span></p><table class='tbl-blue-grid'><tr><td>Delete</td><td>1</td><td>4</td><td>8</td><td>9</td><td>16</td><td>25</td><td>27</td><td>36</td><td>49</td><td>64</td><td><strong>81</strong></td></tr><tr><td>Add on</td><td>76</td><td>77</td><td>78</td><td>79</td><td>80</td><td><strong>81</strong></td><td>82</td><td>83</td><td>84</td><td>85</td><td><strong>86</strong></td></tr></table><p><span class='audio-enabled'>Note that 81 is added on and later deleted. <strong>The 75<sup>th</sup> term of the sequence is 86.</strong></span></p>"
+    }
+  ]
+}

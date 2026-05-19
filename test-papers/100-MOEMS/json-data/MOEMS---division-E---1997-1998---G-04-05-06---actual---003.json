@@ -1,0 +1,154 @@
+{
+    "paperTitle": "Division E Olympiads – Set 3, Olympiad 3",
+    "contestCode": "division-e",
+    "paperYear": 1997,
+    "actualPaper": true,
+    "paperByConductingBody": true,
+    "questions": [
+        {
+            "scoringPolicy": {"points": 1, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Four sisters, average age 9, all different whole numbers – oldest Lauren can be",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 4,
+            "tags": ["average", "age", "optimization", "word-problem", "consecutive"],
+            "skillCategoryCode": "AGE-SUM-PRESENT",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>Lauren is the youngest of four sisters. The average of their ages (all different whole numbers) is 9 years. What is the oldest that Lauren can be, in years?</span></p>",
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+                    "answerKeys": [{"caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["3a01"], "allowedAnswers": [[["7"]]], "answerUnit": "years"}]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Use the sum of their ages to consider four different ages.</em></span></p><p><span class='audio-enabled'>Their ages must add up to 4 &times; 9 = 36 years. Suppose Lauren is 8. Then the least sum of their ages is 8 + 9 + 10 + 11 = 38, which is too large. Suppose Lauren is 7. Then the least sum of their ages is 7 + 8 + 9 + 10 = 34. We need to add 2 years. Add that to either 10 [7 + 8 + 9 + 12] or 9 [7 + 8 + 11 + 10], or add 1 to both 9 and 10 [also 7 + 8 + 10 + 11]. In any case, <strong>the oldest that Lauren can be is 7 years.</strong></span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Construct an organized table.</em></span></p><p><span class='audio-enabled'>Assume the three youngest sisters are 1, 2, and 3 years old; then compute the age of the oldest sister. Next, increase the ages of the three youngest sisters gradually until the age of the oldest is at its least:</span></p><div class='scroller-h'><table class='number-tbl'><tr><td>36 = (1 + 2 + 3) + 30</td><td>36 = (5 + 6 + 7) + 18</td></tr><tr><td>36 = (2 + 3 + 4) + 27</td><td>36 = (6 + 7 + 8) + 15</td></tr><tr><td>36 = (3 + 4 + 5) + 24</td><td>36 = (7 + 8 + 9) + 12 [accept]</td></tr><tr><td>36 = (4 + 5 + 6) + 21</td><td>36 = (8 + 9 + 10) + 9 [reject]</td></tr></table></div>"
+        },
+        {
+            "scoringPolicy": {"points": 2, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Six-digit number 63X904 is even multiple of 27 – find digit X",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 5,
+            "tags": ["divisibility", "missing-digit", "multiple-of-27", "digit-sum"],
+            "skillCategoryCode": "DIVMOD-PATTERN-DIGIT",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>The six-digit number 63<em>X</em>904 is an even multiple of 27. What digit does <em>X</em> represent?</span></p>",
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+                    "answerKeys": [{"caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["3b01"], "allowedAnswers": [[["5"]]]}]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Use the test of divisibility by 9.</em></span></p><p><span class='audio-enabled'>Since the ones digit is 4, 63<em>X</em>904 is even. Any multiple of 27 is also a multiple of 9 and the sum of its digits is a multiple of 9. Because the sum of the digits is 22 + <em>X</em>, <strong><em>X</em> represents 5.</strong></span></p><p><span class='audio-enabled'>Checking: 635,904 &divide; 27 = 23,552, with a remainder of 0.</span></p>"
+        },
+        {
+            "scoringPolicy": {"points": 3, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Michelle's Number Recycling Machine: 1-digit→double, 2-digit→digit sum; start with 1; find 50th number",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 2,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 6,
+            "tags": ["sequence", "repeating-pattern", "rules", "period", "number-machine"],
+            "skillCategoryCode": "PATTERN-NOVEL",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>Michelle&rsquo;s Number Recycling Machine obeys exactly two rules:</span></p><p><span class='audio-enabled'><em>1. If an inserted number has exactly 1 digit, double the number.</em></span></p><p><span class='audio-enabled'><em>2. If an inserted number has exactly 2 digits, compute the sum of the digits.</em></span></p><p><span class='audio-enabled'>The first number Michelle inserts is 1. Then every answer she gets is inserted back into the machine until fifty numbers are inserted. What is the fiftieth number to be inserted?</span></p>",
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+                    "answerKeys": [{"caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["3c01"], "allowedAnswers": [[["16"]]]}]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Use the rules to generate the first numbers until a pattern appears.</em></span></p><p><span class='audio-enabled'>The first ten numbers are:</span></p><div class='scroller-h'><table class='number-tbl'><tr><td>1 (given)</td><td>7 (by rule 2)</td></tr><tr><td>2 (by rule 1)</td><td>14 (by rule 1)</td></tr><tr><td>4 (by rule 1)</td><td>5 (by rule 2)</td></tr><tr><td>8 (by rule 1)</td><td>10 (by rule 1)</td></tr><tr><td>16 (by rule 1)</td><td>1 (by rule 2)</td></tr></table></div><p><span class='audio-enabled'>Since the first and tenth numbers are the same, the machine repeats itself every 9 numbers. Thus the 10th, 19th, 28th, 37th, and 46th numbers each are 1. Similarly, the 5th and 50th numbers are the same number. <strong>The 50th number is 16.</strong></span></p>"
+        },
+        {
+            "scoringPolicy": {"points": 4, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Three consecutive numbers <100: smallest divisible by 6, next by 5, largest by 4",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 2,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 6,
+            "tags": ["consecutive-numbers", "divisibility", "LCM", "constraint-satisfaction"],
+            "skillCategoryCode": "DIVMOD-SMALLEST-R",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>Name three consecutive numbers, each less than 100, such that the smallest is divisible by 6, the next is divisible by 5 and the largest is divisible by 4.</span></p><p><span class='audio-enabled'>(<em>Note: Consecutive numbers are whole numbers that follow in order. An example is 4, 5, 6, 7, 8.</em>)</span></p>",
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+                    "answerKeys": [{"caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["3d01"], "allowedAnswers": [[["54, 55, 56", "54,55,56"]]]}]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Use the special distributive law.</em></span></p><p><span class='audio-enabled'>The least common multiple of 4, 5, and 6 is 60. If 60 is added to or subtracted from any multiple of 60, the result is another multiple of 60. If 6, 5, and 4 are each subtracted from 60, the results will be multiples of 6, 5, and 4 respectively. Therefore, <strong>the results 54, 55, and 56 are the three consecutive numbers that are divisible by 6, 5, and 4 in that order.</strong></span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Examine the properties of all multiples of 6 and of 5.</em></span></p><p><span class='audio-enabled'>The first number is divisible by 6, so it is even. Then the second number must be odd. It is also divisible by 5, so it ends in 5 (not 0). Thus the number divisible by 6 must end in 4. The only multiples of 6 less than 100 that end in 4 are 24, 54, and 84. 25, 55, and 85 are all divisible by 5, but of 26, 56, and 86, only 56 is divisible by 4. Therefore, <strong>54, 55, and 56</strong> are the three consecutive numbers.</span></p>"
+        },
+        {
+            "scoringPolicy": {"points": 5, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "5×5×5 cube painted orange, cut into 1×1×1 cubes – how many small cubes are NOT painted on any face?",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 6,
+            "tags": ["painted-cube", "3D-visualization", "counting", "faces", "geometry"],
+            "skillCategoryCode": "VIS3D-PAINT-CUBE",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>A large cube, 5 cm by 5 cm by 5 cm, is painted orange on all six faces. Then it is cut into 125 small cubes, each 1 cm by 1 cm by 1 cm. How many of the small cubes are <em>not</em> painted orange on any face?</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---1997-1998---G-04-05-06---actual---003-Q05-001.svg' style='width:140px; height: auto;' class='mb-2' />",
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+                    "answerKeys": [{"caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["3e01"], "allowedAnswers": [[["27"]]]}]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Work with the cubes you don&rsquo;t want (Back-Door Method).</em></span></p><p><span class='audio-enabled'>&ldquo;Unwrap&rdquo; the outside painted cubes from all six faces: left, right, top, bottom, front, and rear. The large cube that remains, all unpainted, is 3 by 3 by 3. <strong>27 small cubes are not painted orange on any face.</strong></span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Separate the problem into parts.</em></span></p><p><span class='audio-enabled'>Painted on 3 faces: 8 (all the corner cubes)</span></p><p><span class='audio-enabled'>Painted on 2 faces: 36 (3 cubes on each of the 12 edges)</span></p><p><span class='audio-enabled'>Painted on 1 face: + 54 (9 cubes on each of the 6 faces)</span></p><p><span class='audio-enabled'>98 (painted on one or more faces)</span></p><p><span class='audio-enabled'>Then 125 &minus; 98 = <strong>27 small cubes</strong> are not painted orange on any face.</span></p>"
+        }
+    ]
+}

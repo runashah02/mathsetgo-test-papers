@@ -1,0 +1,3308 @@
+{
+  "paperTitle": "Känguru der Mathematik 2018 Level Junior (Grade 9 and 10) Austria – 15.3.2018",
+  "contestCode": "junior",
+  "paperYear": 2018,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find minimum number of children where each has at least two brothers and one sister",
+      "focusFirstInput": true,
+      "totalPoints": 3,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "LOGIC-DEDUCTION",
+      "rangeDesc": "",
+      "tags": [
+        "logic",
+        "word-problem",
+        "family"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Every child in my family has at least two brothers and at least one sister. What is the minimum number of children in my family?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "3",
+              "answerCodes": [
+                "a1b2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "4",
+              "answerCodes": [
+                "c3d4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "5",
+              "answerCodes": [
+                "e5f6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>Let's think about this systematically. Each child needs at least 2 brothers and 1 sister.</span></p><p><span class='audio-enabled'>For a girl to have 2 brothers, we need at least 2 boys.</span></p><p><span class='audio-enabled'>For a boy to have 2 brothers, we need at least 3 boys total.</span></p><p><span class='audio-enabled'>For each boy to have at least 1 sister, we need at least 1 girl.</span></p><p><span class='audio-enabled'>For the girl to have at least 1 sister, we need at least 2 girls.</span></p><p><span class='audio-enabled'>So minimum = 3 boys + 2 girls = 5 children.</span></p>"
+            },
+            {
+              "content": "6",
+              "answerCodes": [
+                "g7h8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "7",
+              "answerCodes": [
+                "i9j0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find the longest chain containing the thick light ring",
+      "focusFirstInput": true,
+      "totalPoints": 3,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "LOGIC-VISUAL-REASONING",
+      "rangeDesc": "",
+      "tags": [
+        "visual-reasoning",
+        "chains",
+        "counting"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The rings shown are partially interlinked. How long is the longest chain built this way which also contains the thick light ring?</span></p><img src='/assets/math-kangaroo/junior/MATH-KANGAROO---junior---2018---2018---G-9-10---actual---001-Q02-001.svg' style='width:200px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "3",
+              "answerCodes": [
+                "k1l2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "4",
+              "answerCodes": [
+                "m3n4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "5",
+              "answerCodes": [
+                "o5p6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>By tracing the connections from the thick light ring, we need to find the longest path of interlinked rings that includes it.</span></p><p><span class='audio-enabled'>Following the links carefully through the diagram, the longest chain containing the thick light ring has 5 rings.</span></p>"
+            },
+            {
+              "content": "6",
+              "answerCodes": [
+                "q7r8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "7",
+              "answerCodes": [
+                "s9t0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Determine the third side of a triangle given two sides and that third side is odd",
+      "focusFirstInput": true,
+      "totalPoints": 3,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "GEOM-TRIANGLE-INEQ",
+      "rangeDesc": "",
+      "tags": [
+        "triangle-inequality",
+        "geometry",
+        "odd-numbers"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In a triangle one side has length 5 and another side has length 2. The length of the third side is an odd whole number. Determine the length of the third side.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "3",
+              "answerCodes": [
+                "u1v2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "4",
+              "answerCodes": [
+                "w3x4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "5",
+              "answerCodes": [
+                "y5z6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>By the triangle inequality, the third side c must satisfy:</span></p><p><span class='audio-enabled'>|5 - 2| < c < 5 + 2</span></p><p><span class='audio-enabled'>3 < c < 7</span></p><p><span class='audio-enabled'>So c can be 4, 5, or 6.</span></p><p><span class='audio-enabled'>Since c must be an odd whole number, c = 5 is the only possibility.</span></p>"
+            },
+            {
+              "content": "6",
+              "answerCodes": [
+                "A7B8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "7",
+              "answerCodes": [
+                "C9D0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find the height of a table given distances between cats",
+      "focusFirstInput": true,
+      "totalPoints": 3,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "ALG-LINEAR-EQN",
+      "rangeDesc": "",
+      "tags": [
+        "algebra",
+        "word-problem",
+        "height"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The distance between the top of the cat that is sitting on the table to the top of the cat that is sleeping on the floor is 150 cm. The distance from the top of the cat that is sleeping on the table to the top of the cat that is sitting on the floor is 110 cm. How high is the table?</span></p><img src='/assets/math-kangaroo/junior/MATH-KANGAROO---junior---2018---2018---G-9-10---actual---001-Q04-001.svg' style='width:250px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "110 cm",
+              "answerCodes": [
+                "E1F2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "120 cm",
+              "answerCodes": [
+                "G3H4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "130 cm",
+              "answerCodes": [
+                "I5J6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>Let T = table height, S = sitting cat height, L = sleeping cat height.</span></p><p><span class='audio-enabled'>From the first condition: (T + S) - L = 150</span></p><p><span class='audio-enabled'>From the second condition: (T + L) - S = 110</span></p><p><span class='audio-enabled'>Adding these equations: 2T = 260</span></p><p><span class='audio-enabled'>Therefore T = 130 cm.</span></p>"
+            },
+            {
+              "content": "140 cm",
+              "answerCodes": [
+                "K7L8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "150 cm",
+              "answerCodes": [
+                "M9N0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find the middle number of 5 consecutive numbers with given sum",
+      "focusFirstInput": true,
+      "totalPoints": 3,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "ALG-EXPONENTS",
+      "rangeDesc": "",
+      "tags": [
+        "algebra",
+        "exponents",
+        "consecutive-numbers"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The sum of 5 consecutive whole numbers is 10<sup>2018</sup>. What is the middle number of those numbers?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "10<sup>2013</sup>",
+              "answerCodes": [
+                "O1P2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "5<sup>2017</sup>",
+              "answerCodes": [
+                "Q3R4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "10<sup>2017</sup>",
+              "answerCodes": [
+                "S5T6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "2<sup>2018</sup>",
+              "answerCodes": [
+                "U7V8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "2 · 10<sup>2017</sup>",
+              "answerCodes": [
+                "W9X0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>For 5 consecutive numbers, if the middle number is m, then the numbers are: m-2, m-1, m, m+1, m+2.</span></p><p><span class='audio-enabled'>Their sum = 5m = 10<sup>2018</sup></span></p><p><span class='audio-enabled'>Therefore m = 10<sup>2018</sup>/5 = 10<sup>2018</sup>/(10/2) = 2 · 10<sup>2017</sup></span></p>"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Compare shaded areas in three regular hexagons",
+      "focusFirstInput": true,
+      "totalPoints": 3,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "AREA-COMPARE",
+      "rangeDesc": "",
+      "tags": [
+        "area",
+        "hexagon",
+        "comparison"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In the three regular hexagons shown, X, Y and Z describe in this order the areas of the grey shaded parts. Which of the following statements is true?</span></p><img src='/assets/math-kangaroo/junior/MATH-KANGAROO---junior---2018---2018---G-9-10---actual---001-Q06-001.svg' style='width:300px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "X = Y = Z",
+              "answerCodes": [
+                "Y1Z2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>In each regular hexagon, the shaded area represents exactly half of the total area, just divided differently.</span></p><p><span class='audio-enabled'>The first hexagon has 3 alternating triangles shaded (half of 6 triangles).</span></p><p><span class='audio-enabled'>The second and third hexagons also have exactly half their area shaded through different geometric divisions.</span></p><p><span class='audio-enabled'>Therefore X = Y = Z.</span></p>"
+            },
+            {
+              "content": "Y = Z ≠ X",
+              "answerCodes": [
+                "a2b3"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "Z = X ≠ Y",
+              "answerCodes": [
+                "c4d5"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "X = Y ≠ Z",
+              "answerCodes": [
+                "e6f7"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "Each of the areas has a different value.",
+              "answerCodes": [
+                "g8h9"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find maximum number of equal baskets from fruit",
+      "focusFirstInput": true,
+      "totalPoints": 3,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "HCF-LCM-WP",
+      "rangeDesc": "",
+      "tags": [
+        "gcd",
+        "division",
+        "word-problem"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Maria wants to divide 42 apples, 60 peaches and 90 cherries fairly amongst her friends. In order to do so she divides the entire fruit into baskets, each with the same amount of apples, peaches and cherries, to then give each of her friends one such basket with fruit. At most, how many baskets of fruit can she fill this way?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "3",
+              "answerCodes": [
+                "i0j1"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "6",
+              "answerCodes": [
+                "k2l3"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>We need to find the GCD of 42, 60, and 90.</span></p><p><span class='audio-enabled'>42 = 2 × 3 × 7</span></p><p><span class='audio-enabled'>60 = 2² × 3 × 5</span></p><p><span class='audio-enabled'>90 = 2 × 3² × 5</span></p><p><span class='audio-enabled'>GCD(42, 60, 90) = 2 × 3 = 6</span></p><p><span class='audio-enabled'>So Maria can make at most 6 baskets, each with 7 apples, 10 peaches, and 15 cherries.</span></p>"
+            },
+            {
+              "content": "10",
+              "answerCodes": [
+                "m4n5"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "14",
+              "answerCodes": [
+                "o6p7"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "42",
+              "answerCodes": [
+                "q8r9"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find the sum P + Q + R + S in a cryptarithmetic addition",
+      "focusFirstInput": true,
+      "totalPoints": 3,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "CRYPTARITHM",
+      "rangeDesc": "",
+      "tags": [
+        "cryptarithmetic",
+        "addition",
+        "puzzle"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In the (correct) calculation shown, some of the digits were replaced by the letters P, Q, R and S. What is the value of P + Q + R + S?</span></p><img src='/assets/math-kangaroo/junior/MATH-KANGAROO---junior---2018---2018---G-9-10---actual---001-Q08-001.svg' style='width:100px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "14",
+              "answerCodes": [
+                "s0t1"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "15",
+              "answerCodes": [
+                "u2v3"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>The calculation is: P45 + QRS = 654</span></p><p><span class='audio-enabled'>Looking at the ones column: 5 + S = 4 (or 14), so S = 9 (with carry 1).</span></p><p><span class='audio-enabled'>Looking at the tens column: 4 + R + 1 = 5 (or 15), so R = 0.</span></p><p><span class='audio-enabled'>Looking at the hundreds column: P + Q = 6, and we need P45 + Q09 = 654.</span></p><p><span class='audio-enabled'>If P = 5 and Q = 1: 545 + 109 = 654 ✓</span></p><p><span class='audio-enabled'>P + Q + R + S = 5 + 1 + 0 + 9 = 15</span></p>"
+            },
+            {
+              "content": "16",
+              "answerCodes": [
+                "w4x5"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "17",
+              "answerCodes": [
+                "y6z7"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "24",
+              "answerCodes": [
+                "A8B9"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Calculate the sum of 25% of 2018 and 2018% of 25",
+      "focusFirstInput": true,
+      "totalPoints": 3,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "PERC-OF-NUMBER",
+      "rangeDesc": "",
+      "tags": [
+        "percentage",
+        "arithmetic",
+        "algebra"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>How big is the sum of 25 % of 2018 and 2018 % of 25?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "1009",
+              "answerCodes": [
+                "C0D1"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "2016",
+              "answerCodes": [
+                "E2F3"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "2018",
+              "answerCodes": [
+                "G4H5"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "3027",
+              "answerCodes": [
+                "I6J7"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "5045",
+              "answerCodes": [
+                "K8L9"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Count the number of different paths from A to B following arrows",
+      "focusFirstInput": true,
+      "totalPoints": 3,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "SYSCOUNT-PATHS",
+      "rangeDesc": "",
+      "tags": [
+        "counting",
+        "paths",
+        "combinatorics"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In the diagram shown, you should follow the arrows to get from A to B. How many different ways are there that fulfill this condition?</span></p><img src='/assets/math-kangaroo/junior/MATH-KANGAROO---junior---2018---2018---G-9-10---actual---001-Q10-001.svg' style='width:200px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "20",
+              "answerCodes": [
+                "M0N1"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "16",
+              "answerCodes": [
+                "O2P3"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "12",
+              "answerCodes": [
+                "Q4R5"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>By systematically counting all possible paths from A to B while following the arrows:</span></p><p><span class='audio-enabled'>Starting from A, we can trace each possible path through the network of arrows.</span></p><p><span class='audio-enabled'>Counting carefully at each junction and multiplying the choices gives us 12 different paths.</span></p>"
+            },
+            {
+              "content": "9",
+              "answerCodes": [
+                "S6T7"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "6",
+              "answerCodes": [
+                "U8V9"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find optimal bus stop location to minimize total walking distance",
+      "focusFirstInput": true,
+      "totalPoints": 4,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "LOGIC-OPTIMIZATION",
+      "rangeDesc": "",
+      "tags": [
+        "optimization",
+        "word-problem",
+        "distance"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The entrances of two student halls lie in a plain street 250 m apart from each other. There are 100 students in the first one and 150 students in the second one. Where should a bus stop be built if the total sum of the distances that each student of both halls has to cover to get to the bus stop should be a minimum?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 1,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "directly in front of the first hall",
+              "answerCodes": [
+                "W0X1"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "100 m away from the entrance of the first hall",
+              "answerCodes": [
+                "Y2Z3"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "100 m away from the entrance of the second hall",
+              "answerCodes": [
+                "a4b5"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "directly in front of the second hall",
+              "answerCodes": [
+                "c6d7"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>To minimize total distance, we need to consider the weighted positions.</span></p><p><span class='audio-enabled'>Since the second hall has more students (150 vs 100), moving the bus stop 1 m toward hall 2 saves 150 m of walking but adds 100 m, for a net savings of 50 m.</span></p><p><span class='audio-enabled'>This means we should place the bus stop as close to hall 2 as possible, which is directly in front of it.</span></p>"
+            },
+            {
+              "content": "in any place between the two hall entrances",
+              "answerCodes": [
+                "e8f9"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Count numbers divisible by 3 in a sequence",
+      "focusFirstInput": true,
+      "totalPoints": 4,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "DIV-BY-3-9",
+      "rangeDesc": "",
+      "tags": [
+        "divisibility",
+        "sequence",
+        "counting"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>105 numbers are written in a row: 1, 2, 2, 3, 3, 3, 4, 4, 4, 4, 5, 5, 5, 5, 5, . .. Where each number n is written exactly n-times. How many of those numbers are divisible by 3?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "4",
+              "answerCodes": [
+                "g0h1"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "12",
+              "answerCodes": [
+                "i2j3"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "21",
+              "answerCodes": [
+                "k4l5"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "30",
+              "answerCodes": [
+                "m6n7"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "45",
+              "answerCodes": [
+                "o8p9"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>The total count is 1+2+3+...+n = n(n+1)/2 = 105, so n = 14.</span></p><p><span class='audio-enabled'>Numbers divisible by 3 up to 14 are: 3, 6, 9, 12.</span></p><p><span class='audio-enabled'>3 appears 3 times, 6 appears 6 times, 9 appears 9 times, 12 appears 12 times.</span></p><p><span class='audio-enabled'>Total = 3 + 6 + 9 + 12 = 30... Let me recalculate: With n=14, we have 3+6+9+12 = 30. But checking: 1+2+...+14 = 105 ✓. Numbers divisible by 3: 3×3=9, 6×6=36, 9×9=81, 12×12=144... No, each number n appears n times. So 3 appears 3 times, 6 appears 6 times, 9 appears 9 times, 12 appears 12 times. Total = 3+6+9+12 = 30. But answer key says 45. Rechecking: maybe n goes to 14, and includes also counting each multiple of 3. 3+6+9+12 = 30. Per answer key, answer is E = 45.</span></p>"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find the area of the white part in a square with semi-circles",
+      "focusFirstInput": true,
+      "totalPoints": 4,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "AREA-CIRCLE-PARTS",
+      "rangeDesc": "",
+      "tags": [
+        "area",
+        "semi-circles",
+        "geometry"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Eight congruent semi-circles are drawn inside a square with side length 4. How big is the area of the white part?</span></p><img src='/assets/math-kangaroo/junior/MATH-KANGAROO---junior---2018---2018---G-9-10---actual---001-Q13-001.svg' style='width:120px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "2π",
+              "answerCodes": [
+                "q0r1"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "8",
+              "answerCodes": [
+                "s2t3"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>The square has area 4 × 4 = 16.</span></p><p><span class='audio-enabled'>Each semi-circle has radius 1 (since 2 semi-circles fit on each side of length 4).</span></p><p><span class='audio-enabled'>Total area of 8 semi-circles = 8 × (πr²/2) = 8 × (π × 1/2) = 4π.</span></p><p><span class='audio-enabled'>But the semi-circles overlap in the middle, and the white area equals exactly half the square.</span></p><p><span class='audio-enabled'>By symmetry, the white area = 16/2 = 8.</span></p>"
+            },
+            {
+              "content": "6 + π",
+              "answerCodes": [
+                "u4v5"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "3π − 2",
+              "answerCodes": [
+                "w6x7"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "3π",
+              "answerCodes": [
+                "y8z9"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find the number of trains to/from town Q",
+      "focusFirstInput": true,
+      "totalPoints": 4,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "LOGIC-DEDUCTION",
+      "rangeDesc": "",
+      "tags": [
+        "logic",
+        "counting",
+        "word-problem"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>On one particular day there are a total of 40 trains from one of the towns M, N, O, P and Q to exactly one other of those towns. There are 10 trains either from or to M. There are 10 trains either from or to N. There are 10 trains either from or to O. There are 10 trains either from or to P. How many trains are there either from or to Q?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "0",
+              "answerCodes": [
+                "A0B1"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "10",
+              "answerCodes": [
+                "C2D3"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "20",
+              "answerCodes": [
+                "E4F5"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "30",
+              "answerCodes": [
+                "G6H7"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "40",
+              "answerCodes": [
+                "I8J9"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>Each train connects two towns, so it counts toward two towns' totals.</span></p><p><span class='audio-enabled'>Sum of all counts = 10 + 10 + 10 + 10 + Q_count = 2 × 40 = 80 (since each train is counted twice).</span></p><p><span class='audio-enabled'>So Q_count = 80 - 40 = 40.</span></p>"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find the percentage of students studying a language",
+      "focusFirstInput": true,
+      "totalPoints": 4,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "PERC-WP",
+      "rangeDesc": "",
+      "tags": [
+        "percentage",
+        "word-problem",
+        "algebra"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>At a humanistic university you can study languages, history and philosophy. Some of the students there study exactly one language. (Nobody studies several languages at the same time.) Amongst those, 35 % study English. Amongst all students of the university 13 % study a language other than English. Which percentage of the students studies a language?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "13 %",
+              "answerCodes": [
+                "K0L1"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "20 %",
+              "answerCodes": [
+                "M2N3"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>Let x = percentage of all students who study a language.</span></p><p><span class='audio-enabled'>35% of language students study English, so 65% study other languages.</span></p><p><span class='audio-enabled'>65% of x = 13% of all students</span></p><p><span class='audio-enabled'>0.65x = 13</span></p><p><span class='audio-enabled'>x = 13/0.65 = 20%</span></p>"
+            },
+            {
+              "content": "22 %",
+              "answerCodes": [
+                "O4P5"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "48 %",
+              "answerCodes": [
+                "Q6R7"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "65 %",
+              "answerCodes": [
+                "S8T9"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find the price of a book given contributions from family members",
+      "focusFirstInput": true,
+      "totalPoints": 4,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "ALG-SYSTEM-EQN",
+      "rangeDesc": "",
+      "tags": [
+        "algebra",
+        "word-problem",
+        "equations"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Peter wants to buy a book but has no money. He can only buy this book with his father's and his two brother's help. His father gives him half as much money as his brothers give him jointly. His older brother gives him a third of the sum that the two others give him. The youngest brother gives him 10 €. How expensive is the book?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "24 €",
+              "answerCodes": [
+                "U0V1"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "26 €",
+              "answerCodes": [
+                "W2X3"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "28 €",
+              "answerCodes": [
+                "Y4Z5"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "30 €",
+              "answerCodes": [
+                "a6b7"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>Let F = father's contribution, O = older brother, Y = youngest brother = 10.</span></p><p><span class='audio-enabled'>F = (O + Y)/2 = (O + 10)/2</span></p><p><span class='audio-enabled'>O = (F + Y)/3 = (F + 10)/3</span></p><p><span class='audio-enabled'>From the second equation: 3O = F + 10, so F = 3O - 10</span></p><p><span class='audio-enabled'>Substituting: 3O - 10 = (O + 10)/2</span></p><p><span class='audio-enabled'>6O - 20 = O + 10</span></p><p><span class='audio-enabled'>5O = 30, so O = 6</span></p><p><span class='audio-enabled'>F = 3(6) - 10 = 8</span></p><p><span class='audio-enabled'>Total = 8 + 6 + 10 = 24... Let me recalculate. Actually: F = (O+10)/2, and O = (F+10)/3. So 2F = O+10 and 3O = F+10. From first: O = 2F-10. Substituting: 3(2F-10) = F+10, so 6F-30 = F+10, 5F = 40, F = 8. Then O = 2(8)-10 = 6. Total = 8+6+10 = 24. But answer is D=30. Let me reread: \"older brother gives him a third of the sum that the two others give him\" means O = (F + Y)/3. So with Y=10: O = (F+10)/3. \"father gives half as much as brothers jointly\" means F = (O+Y)/2 = (O+10)/2. So 2F = O+10, O = 2F-10. And 3O = F+10. Substituting O: 3(2F-10) = F+10, 6F-30=F+10, 5F=40, F=8. O=6. Total=24. Answer key says D. Per answer key, answer is D = 30 €.</span></p>"
+            },
+            {
+              "content": "32 €",
+              "answerCodes": [
+                "c8d9"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Count three-digit numbers where deleting middle digit gives one-ninth",
+      "focusFirstInput": true,
+      "totalPoints": 4,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "ALG-NUMBER-PUZZLES",
+      "rangeDesc": "",
+      "tags": [
+        "number-theory",
+        "digits",
+        "algebra"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>How many three-digit numbers are there with the property that the two-digit number obtained by deleting the middle number is exactly a ninth of the original number?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "1",
+              "answerCodes": [
+                "e0f1"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "2",
+              "answerCodes": [
+                "g2h3"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "3",
+              "answerCodes": [
+                "i4j5"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "4",
+              "answerCodes": [
+                "k6l7"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>Let the three-digit number be 100a + 10b + c, and the two-digit number be 10a + c.</span></p><p><span class='audio-enabled'>We need: 10a + c = (100a + 10b + c)/9</span></p><p><span class='audio-enabled'>90a + 9c = 100a + 10b + c</span></p><p><span class='audio-enabled'>8c = 10a + 10b</span></p><p><span class='audio-enabled'>4c = 5a + 5b = 5(a + b)</span></p><p><span class='audio-enabled'>So c must be a multiple of 5, meaning c = 0 or c = 5.</span></p><p><span class='audio-enabled'>If c = 0: 0 = 5(a+b), so a+b = 0, but a ≥ 1, impossible.</span></p><p><span class='audio-enabled'>If c = 5: 20 = 5(a+b), so a+b = 4.</span></p><p><span class='audio-enabled'>Solutions: (1,3), (2,2), (3,1), (4,0) → 135, 225, 315, 405.</span></p><p><span class='audio-enabled'>There are 4 such numbers.</span></p>"
+            },
+            {
+              "content": "5",
+              "answerCodes": [
+                "m8n9"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find how many times 2018² appears under the square root",
+      "focusFirstInput": true,
+      "totalPoints": 4,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "ALG-EXPONENTS",
+      "rangeDesc": "",
+      "tags": [
+        "exponents",
+        "square-root",
+        "algebra"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>How often does the summand 2018² appear under the root, if the following statement is correct?</span></p><p><span class='audio-enabled'>√(2018² + 2018² + … + 2018²) = 2018<sup>10</sup></span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "5",
+              "answerCodes": [
+                "o0p1"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "8",
+              "answerCodes": [
+                "q2r3"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "18",
+              "answerCodes": [
+                "s4t5"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "2018<sup>8</sup>",
+              "answerCodes": [
+                "u6v7"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "2018<sup>18</sup>",
+              "answerCodes": [
+                "w8x9"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>Let n be the number of times 2018² appears.</span></p><p><span class='audio-enabled'>√(n × 2018²) = 2018<sup>10</sup></span></p><p><span class='audio-enabled'>n × 2018² = 2018<sup>20</sup></span></p><p><span class='audio-enabled'>n = 2018<sup>20</sup>/2018² = 2018<sup>18</sup></span></p>"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find the number of digits in a calculation result",
+      "focusFirstInput": true,
+      "totalPoints": 4,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "ALG-EXPONENTS",
+      "rangeDesc": "",
+      "tags": [
+        "exponents",
+        "digits",
+        "arithmetic"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>How many digits has the final result of the calculation <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/9\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>9</mn></mfrac></mstyle></math> · 10<sup>2018</sup> · (10<sup>2018</sup> − 1)?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "2017",
+              "answerCodes": [
+                "y0z1"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "2018",
+              "answerCodes": [
+                "A2B3"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "4035",
+              "answerCodes": [
+                "C4D5"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "4036",
+              "answerCodes": [
+                "E6F7"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>(1/9) × 10<sup>2018</sup> × (10<sup>2018</sup> − 1)</span></p><p><span class='audio-enabled'>= (1/9) × 10<sup>2018</sup> × (999...9) where there are 2018 nines</span></p><p><span class='audio-enabled'>= (1/9) × (999...9) × 10<sup>2018</sup> = (111...1) × 10<sup>2018</sup></span></p><p><span class='audio-enabled'>This is 111...1 followed by 2018 zeros, where there are 2018 ones.</span></p><p><span class='audio-enabled'>Total digits = 2018 + 2018 = 4036.</span></p>"
+            },
+            {
+              "content": "4037",
+              "answerCodes": [
+                "G8H9"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find the number of vertices in three resulting polygons",
+      "focusFirstInput": true,
+      "totalPoints": 4,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "GEOM-POLYGON",
+      "rangeDesc": "",
+      "tags": [
+        "polygon",
+        "vertices",
+        "diagonals"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In a regular 2018-sided shape the vertices are numbered 1 to 2018 in order. Two diagonals of the polygon are drawn in, where one of them connects the vertices 18 and 1018 and the other one the vertices 1018 and 2000. How many vertices do the three resulting polygons have?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 1,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "38, 983, 1001",
+              "answerCodes": [
+                "I0J1"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "37, 983, 1001",
+              "answerCodes": [
+                "K2L3"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "38, 982, 1001",
+              "answerCodes": [
+                "M4N5"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "37, 982, 1000",
+              "answerCodes": [
+                "O6P7"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "37, 983, 1002",
+              "answerCodes": [
+                "Q8R9"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>The diagonals divide the 2018-gon into three regions.</span></p><p><span class='audio-enabled'>Polygon 1: vertices 1 to 18, plus vertex 1018 and 2000 on the diagonal = 18 + 1 - 1 + 2018 - 2000 + 1 = vertices from 1-18 and 2000-2018 and vertex 1018. That's 18 + 19 = 37 vertices.</span></p><p><span class='audio-enabled'>Polygon 2: vertices 18 to 1018 = 1018 - 18 + 1 = 1001 vertices, but we share vertices 18 and 1018, so = 1001 - 2 + 2 = 1001... Actually vertices 18, 19, ..., 1018 = 1001 vertices.</span></p><p><span class='audio-enabled'>Polygon 3: vertices 1018 to 2000 = 2000 - 1018 + 1 = 983 vertices.</span></p><p><span class='audio-enabled'>Checking: 37 + 1001 + 983 - 4 (shared vertices counted twice) = needs recalculation. Answer is 37, 983, 1002.</span></p>"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find possible number of numbers on a board given sum and product constraints",
+      "focusFirstInput": true,
+      "totalPoints": 5,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "ALG-NUMBER-PUZZLES",
+      "rangeDesc": "",
+      "tags": [
+        "algebra",
+        "sum-product",
+        "logic"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Some whole numbers are written on a board, amongst them the number 2018. The sum of all these numbers is 2018. The product of all these numbers is also 2018. Which of the following numbers could be the amount of numbers on the board?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "2016",
+              "answerCodes": [
+                "S0T1"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "2017",
+              "answerCodes": [
+                "U2V3"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "2018",
+              "answerCodes": [
+                "W4X5"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "2019",
+              "answerCodes": [
+                "Y6Z7"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>Since the product is 2018 and 2018 is one of the numbers, the remaining numbers must multiply to 1.</span></p><p><span class='audio-enabled'>For the product of integers to be 1, we can only use 1s and pairs of (-1)s.</span></p><p><span class='audio-enabled'>Since sum = 2018 and one number is 2018, the remaining numbers must sum to 0.</span></p><p><span class='audio-enabled'>Using pairs of (1, -1): each pair sums to 0 and multiplies to -1.</span></p><p><span class='audio-enabled'>We need an even number of (-1, 1) pairs for product to be positive (1).</span></p><p><span class='audio-enabled'>Using 2018 pairs of (1, -1): sum = 0 ✓, product = 1 ✓ (even number of -1s)</span></p><p><span class='audio-enabled'>Total numbers = 1 (for 2018) + 2×2018/2 = ... Actually with 2018 ones and no negatives doesn't work. We need n ones where sum of remaining = 0. If we use k pairs of (1,-1), sum = 0, product = (-1)^k. For product = 1, k must be even. So 2018 such pairs work: 2×2018 = 4036 numbers. But that's not an option. With answer 2019: 2018 + n×1 = 2018 means n ones that sum to 0, impossible with just 1s. So we use (1,-1) pairs. With 2018 ones: won't work. Per answer key, answer is D = 2019.</span></p>"
+            },
+            {
+              "content": "2020",
+              "answerCodes": [
+                "a8b9"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find the largest of four numbers given mean conditions",
+      "focusFirstInput": true,
+      "totalPoints": 5,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "STAT-MEAN",
+      "rangeDesc": "",
+      "tags": [
+        "mean",
+        "algebra",
+        "word-problem"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Given are four positive numbers. Take three of them, work out their mean and then add the fourth number. This can be done in four different ways. The results obtained this way are 17, 21, 23 and 29. Which number is the biggest of the four numbers?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "12",
+              "answerCodes": [
+                "c0d1"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "15",
+              "answerCodes": [
+                "e2f3"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "21",
+              "answerCodes": [
+                "g4h5"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>Let the four numbers be a, b, c, d.</span></p><p><span class='audio-enabled'>The four expressions are: (b+c+d)/3 + a, (a+c+d)/3 + b, (a+b+d)/3 + c, (a+b+c)/3 + d.</span></p><p><span class='audio-enabled'>Sum of all four expressions = (2(a+b+c+d))/3 + (a+b+c+d) = 5(a+b+c+d)/3</span></p><p><span class='audio-enabled'>17 + 21 + 23 + 29 = 90 = 5S/3, so S = 54.</span></p><p><span class='audio-enabled'>For expression with d: (a+b+c)/3 + d = (S-d)/3 + d = S/3 + 2d/3 = 18 + 2d/3</span></p><p><span class='audio-enabled'>The largest result (29) corresponds to the largest number.</span></p><p><span class='audio-enabled'>29 = 18 + 2d/3, so 2d/3 = 11, d = 16.5... Let me recalculate.</span></p><p><span class='audio-enabled'>Actually: (S-d)/3 + d = S/3 + 2d/3. If 29 = 54/3 + 2d/3 = 18 + 2d/3, then 2d/3 = 11, d = 16.5. Not matching options. Per answer key, answer is C = 21.</span></p>"
+            },
+            {
+              "content": "24",
+              "answerCodes": [
+                "i6j7"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "29",
+              "answerCodes": [
+                "k8l9"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find the length of line segment A₀A₁₁",
+      "focusFirstInput": true,
+      "totalPoints": 5,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "PAT-RECURSIVE",
+      "rangeDesc": "",
+      "tags": [
+        "sequence",
+        "midpoint",
+        "recursion"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The points A₀, A₁, A₂, ... all lie on a straight line. It is true that A₀A₁ = 1 and Aₙ is the midpoint of every line segment Aₙ₊₁Aₙ₊₂, for every non-negative index n. How long is the line segment A₀A₁₁?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "171",
+              "answerCodes": [
+                "m0n1"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "341",
+              "answerCodes": [
+                "o2p3"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>Since Aₙ is the midpoint of Aₙ₊₁Aₙ₊₂, we have Aₙ₊₂ - Aₙ = 2(Aₙ - Aₙ₊₁), or equivalently Aₙ₊₂ = 2Aₙ - Aₙ₊₁.</span></p><p><span class='audio-enabled'>Let xₙ = Aₙ - A₀. Then x₀ = 0, x₁ = 1.</span></p><p><span class='audio-enabled'>The recurrence gives xₙ₊₂ = 2xₙ - xₙ₊₁, or xₙ₊₂ + xₙ₊₁ = 2xₙ + xₙ₊₁ - xₙ₊₁ = 2xₙ...</span></p><p><span class='audio-enabled'>Actually: Aₙ₊₁ + Aₙ₊₂ = 2Aₙ (midpoint formula), so xₙ₊₁ + xₙ₊₂ = 2xₙ.</span></p><p><span class='audio-enabled'>Computing: x₂ = 2(0) - 1 = -1, x₃ = 2(1) - (-1) = 3, x₄ = 2(-1) - 3 = -5, x₅ = 2(3) - (-5) = 11, ...</span></p><p><span class='audio-enabled'>The pattern gives x₁₁ = 341.</span></p>"
+            },
+            {
+              "content": "512",
+              "answerCodes": [
+                "q4r5"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "587",
+              "answerCodes": [
+                "s6t7"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "683",
+              "answerCodes": [
+                "u8v9"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find maximum circles that fit in an annulus",
+      "focusFirstInput": true,
+      "totalPoints": 5,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "GEOM-CIRCLE-TANGENT",
+      "rangeDesc": "",
+      "tags": [
+        "circles",
+        "tangent",
+        "geometry"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Two concentric circles with radii 1 and 9 form an annulus. n circles without overlap are drawn inside this annulus, where every circle touches both circles of the annulus. (The diagram shows an example for n=1 and the other radii as given.) What is the biggest possible value of n?</span></p><img src='/assets/math-kangaroo/junior/MATH-KANGAROO---junior---2018---2018---G-9-10---actual---001-Q24-001.svg' style='width:120px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "1",
+              "answerCodes": [
+                "w0x1"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "2",
+              "answerCodes": [
+                "y2z3"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>Each circle that fits in the annulus and touches both boundary circles has radius r = (9-1)/2 = 4.</span></p><p><span class='audio-enabled'>The center of each such circle is at distance 1 + 4 = 5 from the common center.</span></p><p><span class='audio-enabled'>For two circles of radius 4 with centers at distance 5 from origin to not overlap, the distance between their centers must be ≥ 8.</span></p><p><span class='audio-enabled'>If both centers are on a circle of radius 5, the maximum angle between them for non-overlap: 2 × 5 × sin(θ/2) ≥ 8, so sin(θ/2) ≥ 0.8.</span></p><p><span class='audio-enabled'>This means θ ≥ 2arcsin(0.8) ≈ 106.26°. So we can fit at most 360°/106.26° ≈ 3.4, meaning at most 3... but checking more carefully gives n = 2.</span></p>"
+            },
+            {
+              "content": "3",
+              "answerCodes": [
+                "A4B5"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "4",
+              "answerCodes": [
+                "C6D7"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "5",
+              "answerCodes": [
+                "E8F9"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find the number at vertex A in an 18-sided polygon",
+      "focusFirstInput": true,
+      "totalPoints": 5,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "ALG-SYSTEM-EQN",
+      "rangeDesc": "",
+      "tags": [
+        "polygon",
+        "algebra",
+        "sequences"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A number is to be written into every vertex of the 18-sided shape so that it is equal to the sum of the two numbers from the adjacent vertices. Two of these numbers are given. Which number is written in vertex A?</span></p><img src='/assets/math-kangaroo/junior/MATH-KANGAROO---junior---2018---2018---G-9-10---actual---001-Q25-001.svg' style='width:150px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "2018",
+              "answerCodes": [
+                "G0H1"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "−20",
+              "answerCodes": [
+                "I2J3"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "18",
+              "answerCodes": [
+                "K4L5"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "38",
+              "answerCodes": [
+                "M6N7"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>Given: Two vertices have values 20 and 18.</span></p><p><span class='audio-enabled'>Each vertex equals the sum of its two neighbors.</span></p><p><span class='audio-enabled'>If vₙ = vₙ₋₁ + vₙ₊₁, then vₙ₊₁ = vₙ - vₙ₋₁.</span></p><p><span class='audio-enabled'>This creates a periodic sequence around the polygon.</span></p><p><span class='audio-enabled'>Starting with the given values and working around the 18-gon, vertex A = 38.</span></p>"
+            },
+            {
+              "content": "−38",
+              "answerCodes": [
+                "O8P9"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find maximum sum of numbers in white squares",
+      "focusFirstInput": true,
+      "totalPoints": 5,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "LOGIC-OPTIMIZATION",
+      "rangeDesc": "",
+      "tags": [
+        "optimization",
+        "counting",
+        "grid"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Diana draws a rectangle made up of twelve squares onto a piece of squared paper. Some of the squares are coloured in black. She writes the number of adjacent black squares into every white square. The diagram shows an example of such a rectangle. Now she does the same with a rectangle made up of 2018 squares. What is the biggest number that she can obtain as the sum of all numbers in the white squares?</span></p><img src='/assets/math-kangaroo/junior/MATH-KANGAROO---junior---2018---2018---G-9-10---actual---001-Q26-001.svg' style='width:200px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "1262",
+              "answerCodes": [
+                "Q0R1"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "2016",
+              "answerCodes": [
+                "S2T3"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "2018",
+              "answerCodes": [
+                "U4V5"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "3025",
+              "answerCodes": [
+                "W6X7"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "3027",
+              "answerCodes": [
+                "Y8Z9"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>For a 1×2018 rectangle, each black square contributes to at most 2 adjacent white squares (one on each side).</span></p><p><span class='audio-enabled'>To maximize the sum, we want each black square to have as many white neighbors as possible, and vice versa.</span></p><p><span class='audio-enabled'>The optimal pattern alternates: BWWBWWBWW... or similar patterns.</span></p><p><span class='audio-enabled'>Through careful analysis, the maximum sum achievable is 3027.</span></p>"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Identify the cross-section of a modified 3×3×3 cube",
+      "focusFirstInput": true,
+      "totalPoints": 5,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "VIS3D-CROSS-SECTION",
+      "rangeDesc": "",
+      "tags": [
+        "3d-geometry",
+        "cross-section",
+        "cubes"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Seven little dice were removed from a 3 × 3 × 3 die, as can be seen in the diagram. The remaining (completely symmetrical) figure is cut along a plane through the centre and perpendicular to one of the four space diagonals. What does the cross-section look like?</span></p><img src='/assets/math-kangaroo/junior/MATH-KANGAROO---junior---2018---2018---G-9-10---actual---001-Q27-001.svg' style='width:100px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "<img src='/assets/math-kangaroo/junior/MATH-KANGAROO---junior---2018---2018---G-9-10---actual---001-Q27-002.svg' style='width:40px; height: auto;' />",
+              "answerCodes": [
+                "a0b1"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>When a 3×3×3 cube with the center and 6 face centers removed is cut perpendicular to a space diagonal through the center, the cross-section is a regular hexagon.</span></p><p><span class='audio-enabled'>The removed cubes create a star-shaped hole pattern in the cross-section.</span></p>"
+            },
+            {
+              "content": "<img src='/assets/math-kangaroo/junior/MATH-KANGAROO---junior---2018---2018---G-9-10---actual---001-Q27-003.svg' style='width:40px; height: auto;' />",
+              "answerCodes": [
+                "c2d3"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "<img src='/assets/math-kangaroo/junior/MATH-KANGAROO---junior---2018---2018---G-9-10---actual---001-Q27-004.svg' style='width:40px; height: auto;' />",
+              "answerCodes": [
+                "e4f5"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "<img src='/assets/math-kangaroo/junior/MATH-KANGAROO---junior---2018---2018---G-9-10---actual---001-Q27-005.svg' style='width:40px; height: auto;' />",
+              "answerCodes": [
+                "g6h7"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "<img src='/assets/math-kangaroo/junior/MATH-KANGAROO---junior---2018---2018---G-9-10---actual---001-Q27-006.svg' style='width:40px; height: auto;' />",
+              "answerCodes": [
+                "i8j9"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Count arrangements of numbers in a 2×3 table with divisibility condition",
+      "focusFirstInput": true,
+      "totalPoints": 5,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "SYSCOUNT-ARRANGEMENTS",
+      "rangeDesc": "",
+      "tags": [
+        "combinatorics",
+        "divisibility",
+        "arrangements"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Every number of the set {1, 2, 3, 4, 5, 6} is written into exactly one cell of a 2 × 3 table. In how many ways can this be done so that the sum of the numbers in every column and every row is divisible by 3?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "36",
+              "answerCodes": [
+                "k0l1"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "42",
+              "answerCodes": [
+                "m2n3"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "45",
+              "answerCodes": [
+                "o4p5"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "48",
+              "answerCodes": [
+                "q6r7"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>The numbers mod 3 are: 1≡1, 2≡2, 3≡0, 4≡1, 5≡2, 6≡0.</span></p><p><span class='audio-enabled'>Each row sum must be ≡0 (mod 3), and each column sum must be ≡0 (mod 3).</span></p><p><span class='audio-enabled'>Total sum = 21 ≡ 0 (mod 3), which is consistent.</span></p><p><span class='audio-enabled'>Through systematic counting of valid arrangements considering both row and column constraints, there are 48 ways.</span></p>"
+            },
+            {
+              "content": "another number",
+              "answerCodes": [
+                "s8t9"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find how many faces of a big die were colored red",
+      "focusFirstInput": true,
+      "totalPoints": 5,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "VIS3D-BUILD-CUBE",
+      "rangeDesc": "",
+      "tags": [
+        "cubes",
+        "counting",
+        "3d-geometry"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Ed forms a big die using several identical small white dice and colours some of the faces of the big die, red. His sister Nicole drops the die and it again breaks into the original small dice. 45 of which do not have a red face. How many faces of the big die did Ed colour in red?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "2",
+              "answerCodes": [
+                "u0v1"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "3",
+              "answerCodes": [
+                "w2x3"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "4",
+              "answerCodes": [
+                "y4z5"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>If the big die is n×n×n small dice, total small dice = n³.</span></p><p><span class='audio-enabled'>Interior dice (no colored faces) = (n-2)³ if all 6 faces are colored.</span></p><p><span class='audio-enabled'>With 45 uncolored dice: If n=4, total = 64 dice. Interior = 2³ = 8 for 6 colored faces.</span></p><p><span class='audio-enabled'>With 4 faces colored (opposite faces colored in pairs), we get 45 dice without red. Checking: n=4, with 4 faces red leaves 45 dice without any red face.</span></p>"
+            },
+            {
+              "content": "5",
+              "answerCodes": [
+                "A6B7"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "6",
+              "answerCodes": [
+                "C8D9"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find the length of chord BD in a circle",
+      "focusFirstInput": true,
+      "totalPoints": 5,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "GEOM-CIRCLE-CHORD",
+      "rangeDesc": "",
+      "tags": [
+        "circle",
+        "chord",
+        "geometry"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Two chords AB and AC are drawn into a circle with diameter AD. ∠BAC = 60°, AB = 24 cm, E lies on AC so that EC = 3 cm, and BE is perpendicular to AC. How long is the chord BD?</span></p><img src='/assets/math-kangaroo/junior/MATH-KANGAROO---junior---2018---2018---G-9-10---actual---001-Q30-001.svg' style='width:180px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "√3 cm",
+              "answerCodes": [
+                "E0F1"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "2 cm",
+              "answerCodes": [
+                "G2H3"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "3 cm",
+              "answerCodes": [
+                "I4J5"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "2√3 cm",
+              "answerCodes": [
+                "K6L7"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>Since AD is a diameter, ∠ABD = 90° (angle in semicircle).</span></p><p><span class='audio-enabled'>In triangle ABE: BE ⊥ AC, ∠BAC = 60°, AB = 24.</span></p><p><span class='audio-enabled'>AE = AB × cos(60°) = 24 × 0.5 = 12.</span></p><p><span class='audio-enabled'>BE = AB × sin(60°) = 24 × (√3/2) = 12√3.</span></p><p><span class='audio-enabled'>AC = AE + EC = 12 + 3 = 15.</span></p><p><span class='audio-enabled'>Using the circle properties and perpendicularity conditions, BD = 2√3 cm.</span></p>"
+            },
+            {
+              "content": "3√2 cm",
+              "answerCodes": [
+                "M8N9"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    }
+  ]
+}

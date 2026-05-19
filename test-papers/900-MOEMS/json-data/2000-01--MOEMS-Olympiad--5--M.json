@@ -1,0 +1,306 @@
+{
+  "paperTitle": "Olympiad 5 (Div M), March, 2001",
+  "contestCode": "division-m",
+  "paperYear": 2001,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Tank is 80% empty and contains 11 gallons – how many gallons can full tank hold",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "percentage",
+        "find-whole",
+        "word-problem",
+        "proportion"
+      ],
+      "skillCategoryCode": "PERCENT-FIND-WHOLE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>When a certain tank of water is 80% empty, it contains exactly 11 gallons. How many gallons can the full tank hold?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "5a01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "55"
+                  ]
+                ]
+              ],
+              "answerUnit": "gallons"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Match percent full to amount held.</em></span></p><img src='/assets/MOEMS/O5-0-1-Q1-M-EXPLANATION.svg' style='width:100px; height: auto;' class='mb-2' /><p><span class='audio-enabled'>A tank that is 80% empty must be 20% full. Since 20% of the tank holds 11 gallons, then 100% of the tank holds 5 times as much. Thus, <strong>the full tank holds 5 &times; 11 = 55 gallons.</strong></span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Ashley's machine: 1 digit → ×4; 2 digits → multiply digits; first number is 1; what is 100th number inserted",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": [
+        "pattern",
+        "repeating-sequence",
+        "machine-rules",
+        "systematic-counting"
+      ],
+      "skillCategoryCode": "IQ-REPEAT-PATTERN",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Ashley&rsquo;s computing machine obeys exactly two rules:</span></p><ol><li><span class='audio-enabled'><em>If an inserted number has one digit, multiply it by 4.</em></span></li><li><span class='audio-enabled'><em>If an inserted number has 2 digits, multiply the digits together.</em></span></li></ol><p><span class='audio-enabled'>The first number Ashley inserts is 1. Then the result of each computation is inserted back into the machine. What is the 100<sup>th</sup> number to be inserted?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "5b01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "6"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Follow the rules for smaller numbers and look for a pattern.</em></span></p><div class='scroller-h'><table class='tbl-blue-grid' style='text-align:center;'><tr><td>1. 1 given</td><td>6. 8 by Rule 2</td><td>11. 32 by Rule 1</td></tr><tr><td>2. 4 by Rule 1</td><td>7. 32 by Rule 1</td><td>12. 6 by Rule 2</td></tr><tr><td>3. 16 by Rule 1</td><td>8. 6 by Rule 2</td><td></td></tr><tr><td>4. 6 by Rule 2</td><td>9. 24 by Rule 1</td><td></td></tr><tr><td>5. 24 by Rule 1</td><td>10. 8 by Rule 2</td><td></td></tr></table></div><p><span class='audio-enabled'>The table contains Ashley&rsquo;s first 12 numbers. Notice that the numbers 24, 8, 32 and 6 in that order repeat themselves endlessly. Thus, the 4<sup>th</sup>, 8<sup>th</sup>, 12<sup>th</sup> and every fourth number after that has a value of 6. Since 100 is a multiple of 4, <strong>the 100<sup>th</sup> number to be inserted is 6.</strong></span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Large circle contains 3 touching congruent circles; each small circle area = 4π; large circle area = Nπ – find N",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "circles",
+        "radii",
+        "area",
+        "geometry"
+      ],
+      "skillCategoryCode": "MENS-AREA-CIRCLE-FIND",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>As shown, the large circle contains three touching congruent circles whose centers all lie on the diameter of the large circle. The area of each small circle is 4&pi;. If <em>N</em>&pi; represents the area of the large circle, what number does <em>N</em> represent?</span></p><img src='/assets/MOEMS/O5-0-1-Q3-M.svg' style='width:100px; height:auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "5c01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "36"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Relate the radii of the small circles to that of the large circle.</em></span></p><img src='/assets/MOEMS/O5-0-1-Q3-M-EXPLANATION.svg' style='width:100px; height: auto;' class='mb-2' /><p><span class='audio-enabled'>Since the area of each small circle is 4&pi;, the radius of each small circle is 2. Then the diameter of the large circle is 12 and its radius is 6. Thus the area of the large circle is 36&pi;, and since <em>N</em>&pi; represents 36&pi;, <strong><em>N</em> represents 36.</strong></span></p><p><span class='audio-enabled'><em>(Note: The answer of 36&pi; did not receive credit since its value is about 113.10, not 36.)</em></span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Sarah saves 30¢/day; Josh saves 1, 2, 3, … cents each day; after how many days will they have saved same total",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 7,
+      "tags": [
+        "arithmetic-sequence",
+        "gauss",
+        "algebra",
+        "savings"
+      ],
+      "skillCategoryCode": "GAUSS-WP",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Sarah and Josh each start saving today. Sarah saves 30 cents every day. Josh saves 1 cent on the first day, 2 cents on the second day, 3 cents on the third day, and so on, saving one cent more each day than on the day before. At the end of how many days will they have saved the same total amounts?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "5d01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "59"
+                  ]
+                ]
+              ],
+              "answerUnit": "days"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Compare the differences in their daily amounts.</em></span></p><p><span class='audio-enabled'>On Day 1, Josh saves 29 cents less than Sarah. On Day 2, Josh saves 28 cents less than Sarah. On Day 3, Josh saves 27 cents less than Sarah. Therefore, for the first 29 days, Josh saves 29 + 28 + 27 + &hellip; + 1 cents less than Sarah. Then, on Day 30, both people save the same amount. Finally, during the next 29 days, Josh saves 1 + 2 + 3 + &hellip; + 29 cents <em>more</em> than Sarah. Therefore, the deficit Josh accumulates during the first 29 days equals the surplus he accumulates during the last 29 days. <strong>At the end of the 29 + 1 + 29 = 59 days they will have saved the same total amounts.</strong></span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Use Gauss&rsquo;s method, and algebra.</em></span></p><p><span class='audio-enabled'>Sarah saves 30&cent; a day for <em>n</em> days, for a total of 30<em>n</em> cents. Josh saves 1 + 2 + 3 + &hellip; + (<em>n</em> &minus; 2) + (<em>n</em> &minus; 1) + (<em>n</em>) cents, in <em>n</em> days. </span></p><p><span class='audio-enabled'>Add them together in pairs, as shown: </span></p><img src='/assets/MOEMS/O5-0-1-Q4-M-EXPLANATION.svg' style='width:200px; height: auto;' class='mb-2' /><p><span class='audio-enabled'>There are <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mi>n</mi><mn>2</mn></mfrac></mstyle></math> pairs, each with a sum of <em>n</em> + 1, for a total of <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mi>n</mi><mn>2</mn></mfrac><mo>(</mo><mi>n</mi><mo>+</mo><mn>1</mn><mo>)</mo></mstyle></math> cents. </span></p><p><span class='audio-enabled'>Thus Josh saves <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mi>n</mi><mn>2</mn></mfrac><mo>(</mo><mi>n</mi><mo>+</mo><mn>1</mn><mo>)</mo></mstyle></math> cents and Sarah saves 30<em>n</em> cents. </span></p><p><span class='audio-enabled'>After <em>n</em> days, Sarah and Josh have saved the same amount in cents: </span></p><p><span class='audio-enabled'><math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mi>n</mi><mn>2</mn></mfrac><mo>(</mo><mi>n</mi><mo>+</mo><mn>1</mn><mo>)</mo><mo>=</mo><mn>30</mn><mi>n</mi></mstyle></math> [Double both sides of the equation]</span></p><p><span class='audio-enabled'><em>n</em>(<em>n</em> + 1) = 60<em>n</em> [Divide both sides of the equation by number n]</span></p><p><span class='audio-enabled'><em>n</em> + 1 = 60 [subtract 1 from both the sides of the equation.]</span></p><p><span class='audio-enabled'><em>n</em> = 59. At the end of Day 59, they have saved the same amount.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Smallest positive number divisible by 3 but not 4, by 5 but not 6, and by 7 but not 8",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "LCM",
+        "divisibility",
+        "odd-even",
+        "number-theory"
+      ],
+      "skillCategoryCode": "MF-LCM-MEANING",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>What is the smallest positive number that is divisible by 3 but not 4, by 5 but not 6, and by 7 but not 8?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "5e01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "105"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Compute the least common multiple (LCM) of the three numbers.</em></span></p><p><span class='audio-enabled'>The Least Common Multiple (LCM) of 3, 5, and 7 is 105. Since an odd number is never divisible by an even number, 105 is not divisible by 4, 6, or 8. Then <strong>the least such number is 105.</strong></span></p>"
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+    "paperTitle": "Division E Olympiads – Set 2, Olympiad 1",
+    "contestCode": "division-e",
+    "paperYear": 1996,
+    "actualPaper": true,
+    "paperByConductingBody": true,
+    "questions": [
+        {
+            "scoringPolicy": {"points": 1, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Find the sum by grouping consecutive complementary pairs: 9+91+18+82+27+73+36+64+45+55",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 0,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 3,
+            "tags": ["addition", "complementary-pairs", "grouping", "arithmetic"],
+            "skillCategoryCode": "GAUSS-PAIRING-ADD-SUB",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>What is the value of the following?</span></p><p><span class='audio-enabled'>9 + 91 + 18 + 82 + 27 + 73 + 36 + 64 + 45 + 55</span></p>",
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+                    "answerKeys": [{"caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["1a01"], "allowedAnswers": [[["500"]]]}]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Group consecutive pairs of numbers.</em></span></p><p><span class='audio-enabled'>9 + 91 = 100<br/>18 + 82 = 100<br/>27 + 73 = 100<br/>36 + 64 = 100<br/>45 + 55 = 100</span></p><p><span class='audio-enabled'><strong>Sum = 500</strong></span></p>"
+        },
+        {
+            "scoringPolicy": {"points": 2, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Count total cubes in a 3D stairway with hidden cubes",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 4,
+            "tags": ["3D-visualization", "cube-counting", "stairway", "hidden-cubes"],
+            "skillCategoryCode": "VIS3D-CUBE-COUNT",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>The stairway at the right is made by placing identical cubes on top of each other. Not all cubes are visible. How many cubes does this stairway contain?</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---1996-1997---G-04-05-06---actual---001-Q02-001.svg' style='width:180px; height: auto;' class='mb-2' />",
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+                    "answerKeys": [{"caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["1b01"], "allowedAnswers": [[["50"]]]}]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Examine the stairway from each of the three dimensions.</em></span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---1996-1997---G-04-05-06---actual---001-Q02-EXPLANATION-001.svg' style='width:380px; height: auto;' class='mb-2' /><p><span class='audio-enabled'>The end &ldquo;slice&rdquo; on the right has 1 + 2 + 3 + 4 = 10 cubes. 5 such slices = <strong>50 cubes.</strong></span></p><p><span class='audio-enabled'>Adding the four stacks: 5 + 10 + 15 + 20 = 50. Adding the four layers: 20 + 15 + 10 + 5 = 50.</span></p>"
+        },
+        {
+            "scoringPolicy": {"points": 3, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Compare crayon prices: ToyWorld 4 for 25¢ vs GameLand 5 for 30¢ – GameLand saves 5 cents for 20 crayons",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 5,
+            "tags": ["unit-cost", "comparison", "price", "word-problem", "money"],
+            "skillCategoryCode": "EXCESS-DIFF",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>Linda wants to buy 20 crayons. <em>ToyWorld</em> sells crayons at 4 for 25 cents, and <em>GameLand</em> sells crayons at 5 for 30 cents. Which of the two stores sells 20 crayons for less, and by how many cents less?</span></p>",
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+                    "answerKeys": [{"caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["1c01"], "allowedAnswers": [[["5"]]], "answerUnit": "cents less (GameLand)"}]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Treat each purchase as a single entity.</em></span></p><p><span class='audio-enabled'>ToyWorld: At 4 crayons for 25&cent;, 5 purchases buy 20 for $1.25.</span></p><p><span class='audio-enabled'>GameLand: At 5 crayons for 30&cent;, 4 purchases buy 20 for $1.20.</span></p><p><span class='audio-enabled'>Therefore, <strong>GameLand charges 5&cent; less for 20 crayons.</strong></span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Compare unit costs.</em></span></p><p><span class='audio-enabled'>ToyWorld: 1 crayon costs 25 &divide; 4 = 6<sup>1</sup>&frasl;<sub>4</sub>&cent; each.</span></p><p><span class='audio-enabled'>GameLand: 1 crayon costs 30 &divide; 5 = 6&cent; each.</span></p><p><span class='audio-enabled'>Thus, for each crayon, GameLand charges <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/4\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>4</mn></mfrac></mstyle></math>&cent; less. For 20 crayons, GameLand charges 20 &times; <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/4\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>4</mn></mfrac></mstyle></math>&cent; = <strong>5&cent; less than ToyWorld.</strong></span></p>"
+        },
+        {
+            "scoringPolicy": {"points": 4, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Venn diagram: 26 students, 15 like vanilla, 16 like chocolate, 3 like neither – how many like both?",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 5,
+            "tags": ["Venn-diagram", "sets", "overlap", "ice-cream", "word-problem"],
+            "skillCategoryCode": "QUEUE-OVERLAP-SET",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>In a class of 26 students, 15 like vanilla ice cream and 16 like chocolate ice cream. However, 3 do not like either flavor. How many students like both vanilla and chocolate ice cream?</span></p>",
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+                    "answerKeys": [{"caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["1d01"], "allowedAnswers": [[["8"]]]}]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Determine how many students were counted twice.</em></span></p><p><span class='audio-enabled'>Since 3 students do not like either flavor, exactly 23 like one or both flavors. Since 15 like Vanilla and 16 like Chocolate, a total of 31 have been counted. So 31 &minus; 23 = 8 students must have been counted twice, once for each flavor. Thus, <strong>8 students like both flavors.</strong></span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Use a Venn Diagram.</em></span></p><p><span class='audio-enabled'>Region <em>N</em> has 3 students, so <em>V</em> + <em>C</em> + <em>B</em> has 26 &minus; 3 = 23 students. But circle <em>C</em> + <em>B</em> is given as 16 (all the Chocolate Lovers), so <em>V</em> alone must have 23 &minus; 16 = 7 students (Vanilla only). Since <em>V</em> + <em>B</em> is given as 15 (all the Vanilla lovers), <em>B</em> must have 15 &minus; 7 = <strong>8 students.</strong></span></p>"
+        },
+        {
+            "scoringPolicy": {"points": 5, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Todd (112 lbs) joins a group, raising average from 100 to 102 lbs – find original group size",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 5,
+            "tags": ["average", "weight", "word-problem", "group-size", "mean"],
+            "skillCategoryCode": "GAUSS-WP",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>The average weight of a group of children is 100 pounds. Todd, who weighs 112 pounds, then joins the group. This raises the average weight of the group to 102 pounds. How many children were in the original group?</span></p>",
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+                    "answerKeys": [{"caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["1e01"], "allowedAnswers": [[["5"]]]}]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: &ldquo;Spread&rdquo; Todd&rsquo;s 12 extra pounds among the group.</em></span></p><p><span class='audio-enabled'>Todd weighs 12 pounds more than the average of the original group. This raises the average by 2 pounds, from 100 to 102. It is convenient to pretend that the 12 pounds could be distributed equally among all the children, 2 lbs each. Divide the 12 lb total by the 2 lb per child to get 6 children in the new group, including Todd. Thus, <strong>there were 5 children in the original group.</strong></span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Compare Todd&rsquo;s weight to the old average weight.</em></span></p><p><span class='audio-enabled'>Since Todd&rsquo;s weight exceeds the new average weight by 10 pounds, the 10 pounds will raise the original group&rsquo;s average of 100 to 102. There must be 10 &divide; 2 = <strong>5 children</strong> in the original group.</span></p>"
+        }
+    ]
+}

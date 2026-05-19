@@ -1,0 +1,164 @@
+{
+  "paperTitle": "Olympiad 57",
+  "contestCode": "division-e",
+  "paperYear": 1990,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": { "points": 1, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Stamp collector buy/sell transactions — net profit or loss",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 3,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["money", "profit-loss", "word-problem"],
+      "skillCategoryCode": "WKBACK-WP-MONEY",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A stamp collector bought a rare stamp for $30, sold it for $42, bought it back for $50, and finally sold it for $48. Did the stamp collector make or lose money and how many dollars were made or lost?</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["La01"], "allowedAnswers": [[["made $10", "$10 profit", "10"]]] }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>The stamp collector spent $30 + $50 or $80, and received $42 + $48 or $90. The stamp collector <span class='em-answer'>made $10</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 2, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find smallest value of (M×N)/(M−N) where M,N from 1–25, M>N",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["fractions", "optimization", "number-theory"],
+      "skillCategoryCode": "CHAIN-EVALUATE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The numbers M and N are different numbers selected from the first twenty-five counting numbers: 1, 2, 3, 4, &hellip;, 24, 25. If M is larger than N, what is the smallest value that the expression <math xmlns='http://www.w3.org/1998/Math/MathML' alttext='M×N / M−N'><mstyle displaystyle='true'><mfrac><mrow><mi>M</mi><mo>&times;</mo><mi>N</mi></mrow><mrow><mi>M</mi><mo>&minus;</mo><mi>N</mi></mrow></mfrac></mstyle></math> can have?</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Lb01"], "allowedAnswers": [[["25/24"]]] }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Make the denominator as large as possible. This will occur when M = 25 and N = 1. Then <math xmlns='http://www.w3.org/1998/Math/MathML' alttext='M×N/M−N = 25×1/25−1 = 25/24'><mstyle displaystyle='true'><mfrac><mrow><mn>25</mn><mo>&times;</mo><mn>1</mn></mrow><mrow><mn>25</mn><mo>&minus;</mo><mn>1</mn></mrow></mfrac><mo>=</mo><mfrac><mn>25</mn><mn>24</mn></mfrac></mstyle></math>. The smallest value is <span class='em-answer'>25/24</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 3, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find area of triangle ACE inside square ABCD of area 36, E is midpoint of AD",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["geometry", "area", "triangle"],
+      "skillCategoryCode": "COMPAREA-SHADED",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>ABCD is a square which contains nine small congruent squares as shown. The area of square ABCD is 36 square units. What is the area of triangle ACE in square units?</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---1990-1991---G-04-05-06---actual---002-Q03-001.svg' style='width:130px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Lc01"], "allowedAnswers": [[["12"]]],  "answerUnit": "sq units" }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>Method 1:</strong> Area &Delta;ACE = <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math>(base &times; height) = <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math>(AE &times; CD) = <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math>(4 &times; 6) = <span class='em-answer'>12 square units</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 4, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find largest prime P such that 9 × P < 400",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["primes", "inequality", "number-theory"],
+      "skillCategoryCode": "DIVMOD-PERFECT-SQUARE-FACTORS",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A prime number is a whole number, greater than 1, that is divisible only by itself and 1. Some examples of prime numbers are 2, 3, 5, 7, 11, and 13. What is the largest prime number, P, such that 9 times P is less than 400?</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Ld01"], "allowedAnswers": [[["43"]]] }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Divide 400 by 9: 400/9 = 44<sup>+</sup>. The largest prime number less than 44 is <span class='em-answer'>43</span>. Check: 9 &times; 43 = 387 &lt; 400 &check;; 9 &times; 47 = 423 &gt; 400 &cross;.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 5, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find correct change when cashier swaps D dollars C cents to C dollars D cents returning $4.88",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["money", "logic", "word-problem"],
+      "skillCategoryCode": "WKBACK-MULTI-STEP",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A person made a purchase for D dollars and C cents, and gave the cashier a $20 bill. The cashier incorrectly charged the person C dollars and D cents, and returned $4.88 in change. If the cashier had charged the correct price, what would the correct change have been?</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Le01"], "allowedAnswers": [[["$7.85", "7.85"]]] }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>To find the incorrect charge, subtract $4.88 from $20.00. The incorrect charge is $15.12, which represents C dollars and D cents. Therefore the correct charge is $12.15. To get the correct change, subtract $12.15 from $20.00. The correct change is <span class='em-answer'>$7.85</span>.</span></p>"
+    }
+  ]
+}

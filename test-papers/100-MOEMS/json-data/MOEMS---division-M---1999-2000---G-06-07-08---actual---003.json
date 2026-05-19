@@ -1,0 +1,307 @@
+{
+  "paperTitle": "Olympiad 3 (Div M), Set 12",
+  "contestCode": "division-m",
+  "paperYear": 1999,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Count the largest number of acute angles in a triangle with altitude",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 3,
+      "tags": [
+        "geometry",
+        "angles",
+        "acute-angles",
+        "triangle"
+      ],
+      "skillCategoryCode": "GEOM-ANGLE-TYPES",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The three angles of triangle <em>ABC</em> (shown at right) are all acute angles. Without adding any new line segments, what is the largest number of acute angles that can be found in this diagram? <em>(Note: An acute angle is any angle whose measure is between 0° and 90°.)</em></span></p><img src='/assets/MOEMS/division-m/MOEMS---division-M---1999-2000---G-06-07-08---actual---003-Q01-001.svg' style='width:150px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "3a01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "10"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>Strategy:</strong> <em>Count in groups of similar angles.</em></span></p><p><span class='audio-enabled'>Ten acute angles can be found:</span></p><p><span class='audio-enabled'>1) ∠B, ∠ADE, ∠AED, ∠C;</span></p><p><span class='audio-enabled'>2) ∠BAD, ∠DAE, ∠EAC;</span></p><p><span class='audio-enabled'>3) ∠BAE, ∠CAD; and</span></p><p><span class='audio-enabled'>4) ∠BAC.</span></p><img src='/assets/MOEMS/division-m/MOEMS---division-M---1999-2000---G-06-07-08---actual---003-Q01-002.svg' style='width:400px; height: auto;' class='mb-2' />"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find two-digit numbers with consecutive digits that are products of consecutive numbers",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "tags": [
+        "number-theory",
+        "consecutive-numbers",
+        "products",
+        "two-digit-numbers"
+      ],
+      "skillCategoryCode": "MF-FACTORS-MEANING",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>List all two-digit numbers that satisfy both of the following:</span></p><p><span class='audio-enabled'>1. The tens and ones digits are consecutive numbers, and</span></p><p><span class='audio-enabled'>2. The number itself is the product of two consecutive numbers.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "3b01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "12 and 56",
+                    "12, 56",
+                    "56 and 12",
+                    "56, 12"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>Strategy:</strong> <em>Consider one condition at a time.</em></span></p><p><span class='audio-enabled'>According to the second condition, the least possibility that produces two digits is 3 × 4 and the greatest possibility is 8 × 9. Then <strong>the numbers are 12</strong> = 3 × 4 <strong>and 56</strong> = 7 × 8, each of which satisfy both conditions. In the product 90 (from 9 × 10), 9 and 0 are not consecutive integers.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Solve for N in a fraction equation involving reciprocals",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "tags": [
+        "fractions",
+        "algebra",
+        "reciprocals",
+        "equation"
+      ],
+      "skillCategoryCode": "FRAC-ADD-UNLIKE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>What is the value of <em>N</em>?</span></p><p><span class='audio-enabled'><math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/5\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>5</mn></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/6\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>6</mn></mfrac></mstyle></math> + <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/N\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mi>N</mi></mfrac></mstyle></math></span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "3c01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "30"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>Strategy:</strong> <em>Solve for the reciprocal of N and then for N itself.</em></span></p><p><span class='audio-enabled'><math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/5\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>5</mn></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/6\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>6</mn></mfrac></mstyle></math> + <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/N\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mi>N</mi></mfrac></mstyle></math></span></p><p><span class='audio-enabled'><math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/5\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>5</mn></mfrac></mstyle></math> − <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/6\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>6</mn></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/N\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mi>N</mi></mfrac></mstyle></math></span></p><p><span class='audio-enabled'><math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/30\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>30</mn></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/N\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mi>N</mi></mfrac></mstyle></math></span></p><p><span class='audio-enabled'><math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/N\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mi>N</mi></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/30\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>30</mn></mfrac></mstyle></math></span></p><p><span class='audio-enabled'><strong>The value of <em>N</em> is 30.</strong></span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Clock loses time - find when it will next show correct time",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "clock",
+        "time",
+        "rate-problems",
+        "logic"
+      ],
+      "skillCategoryCode": "ELAPSED-TIME",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The clock shown at the right loses twelve minutes every hour. It shows the correct time now. In how many hours will it next show the correct time?</span></p><img src='/assets/MOEMS/division-m/MOEMS---division-M---1999-2000---G-06-07-08---actual---003-Q04-001.svg' style='width:100px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "3d01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "60"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>Strategy:</strong> <em>Calculate the number of minutes to be lost.</em></span></p><p><span class='audio-enabled'>To be again correct, the clock must lose a total of 12 hours, which equals 720 minutes. At 12 minutes lost per hour, <strong>60 hours must elapse</strong>.</span></p><p><span class='audio-enabled'><em>(Note: The question asks for hours. Answers such as 2½ days or 2 days, 12 hours are not correct.)</em></span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Count paths spelling OLYMPIAD in a letter diagram",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 7,
+      "tags": [
+        "counting",
+        "paths",
+        "combinatorics",
+        "patterns"
+      ],
+      "skillCategoryCode": "SYSCOUNT-PATH",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In this diagram, each \"path\" spells the word OLYMPIAD correctly. How many different paths exist in the diagram?</span></p><img src='/assets/MOEMS/division-m/MOEMS---division-M---1999-2000---G-06-07-08---actual---003-Q05-001.svg' style='width:100px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "3e01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "48"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>Strategy:</strong> <em>Count paths to each letter separately.</em></span></p><p><span class='audio-enabled'>1) From O there are 2 paths to L.</span></p><p><span class='audio-enabled'>2) From each L there are 2 paths that lead to a Y (Think L₁Y₁ and L₁Y₂). Then from O to Y there is a total of 2 × 2 = 4 paths.</span></p><p><span class='audio-enabled'>3) From each Y there is one path to M. Then from O to M there is a total of 4 × 1 = 4 paths.</span></p><p><span class='audio-enabled'>4) From each M there are 2 paths that lead to a P. Then from O to P there is a total of 4 × 2 = 8 paths.</span></p><p><span class='audio-enabled'>5) From each P there are 3 paths that lead to an I. Then from O to I there is a total of 8 × 3 = 24 paths.</span></p><p><span class='audio-enabled'>6) From each I there are 2 paths that lead to an A. Then from O to A there is a total of 24 × 2 = 48 paths.</span></p><p><span class='audio-enabled'>7) From each A there is only 1 path that leads to the D. Thus from O to D <strong>there is a total of 48 × 1 = 48 paths</strong>.</span></p>"
+    }
+  ]
+}

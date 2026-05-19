@@ -1,0 +1,309 @@
+{
+    "paperTitle": "Olympiad 1 (Div M), November, 2004",
+    "contestCode": "division-m",
+    "paperYear": 2004,
+    "actualPaper": true,
+    "paperByConductingBody": true,
+    "questions": [
+        {
+            "scoringPolicy": {
+                "points": 1,
+                "negativePoints": 0,
+                "unansweredPenalty": 0,
+                "allowPartialScoring": 0
+            },
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Find weight of empty box from full and half-full weights",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 0,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 3,
+            "tags": [
+                "weight",
+                "half",
+                "working-backwards",
+                "word-problem"
+            ],
+            "skillCategoryCode": "WKBACK-WP-SIMPLE",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>A box of tacks weighs 120 grams when full and 70 grams when half full. How many grams does the box weigh when empty?</span></p>",
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": [
+                        {
+                            "caseSensitive": false,
+                            "ignoreSpaces": true,
+                            "answerCodes": [
+                                "1a01"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        "20"
+                                    ]
+                                ]
+                            ],
+                            "answerUnit": "grams"
+                        }
+                    ]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Find the weight of the tacks.</em></span></p><p><span class='audio-enabled'>The difference, 120 &minus; 70, represents half the weight of the tacks. The tacks in a full box weigh 100 g, so the box weighs 120 &minus; 100 = <strong>20 g</strong> when empty.</span></p>"
+        },
+        {
+            "scoringPolicy": {
+                "points": 2,
+                "negativePoints": 0,
+                "unansweredPenalty": 0,
+                "allowPartialScoring": 0
+            },
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Greatest number of school days without repeating a pair of 6 club members",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 5,
+            "tags": [
+                "combinations",
+                "pairs",
+                "counting",
+                "combinatorics"
+            ],
+            "skillCategoryCode": "PERM-COMB-LIST",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>A school&rsquo;s service club has six members. Two of them help in the Main Office each school day. What is the greatest number of school days that can pass without repeating the same pair of students?</span></p>",
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": [
+                        {
+                            "caseSensitive": false,
+                            "ignoreSpaces": true,
+                            "answerUnit": "days",
+                            "answerCodes": [
+                                "1b01"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        "15"
+                                    ]
+                                ]
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Count the pairs that each member belongs to.</em></span></p><p><span class='audio-enabled'>Call the members A, B, C, D, E, and F. A can be paired with each of the others, a total of 5 pairs containing A. Similarly, there are 5 pairs containing each of the other members. This would give a list of 6 &times; 5 or 30 pairs. This list, however, contains each pair twice. For example AB is listed as a pair containing A and again as a pair containing B. There are therefore 30 &divide; 2 or 15 distinct pairs. <strong>The greatest number of school days that can pass without repeating the same pair of students is 15.</strong></span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: List the pairs in an organized way.</em></span></p><p><span class='audio-enabled'>The pairs could be written as: </span></p><table style='border-collapse:collapse;'><tr><td style='padding:2px 5px;'>AB</td><td style='padding:2px 5px;'>AC</td><td style='padding:2px 5px;'>AD</td><td style='padding:2px 5px;'>AE</td><td style='padding:2px 5px;'>AF</td></tr><tr><td style='padding:2px 5px;'></td><td style='padding:2px 5px;'>BC</td><td style='padding:2px 5px;'>BD</td><td style='padding:2px 5px;'>BE</td><td style='padding:2px 5px;'>BF</td></tr><tr><td style='padding:2px 5px;'></td><td style='padding:2px 5px;'></td><td style='padding:2px 5px;'>CD</td><td style='padding:2px 5px;'>CE</td><td style='padding:2px 5px;'>CF</td></tr><tr><td style='padding:2px 5px;'></td><td style='padding:2px 5px;'></td><td style='padding:2px 5px;'></td><td style='padding:2px 5px;'>DE</td><td style='padding:2px 5px;'>DF</td></tr><tr><td style='padding:2px 5px;'></td><td style='padding:2px 5px;'></td><td style='padding:2px 5px;'></td><td style='padding:2px 5px;'></td><td style='padding:2px 5px;'>EF</td></tr></table><p><span class='audio-enabled'>There are 5 + 4 + 3 + 2 + 1 or 15 pairs and therefore <strong>15 days</strong> that can pass without repeating the same pair of students.</span></p>"
+        },
+        {
+            "scoringPolicy": {
+                "points": 3,
+                "negativePoints": 0,
+                "unansweredPenalty": 0,
+                "allowPartialScoring": 0
+            },
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Cryptarithmetic – find 4-digit product AB × BA",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 5,
+            "tags": [
+                "cryptarithmetic",
+                "multiplication",
+                "digits",
+                "systematic-search"
+            ],
+            "skillCategoryCode": "CRYPT-MULT",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>In the multiplication example at the right, <em>A</em> and <em>B</em> represent different digits. What 4-digit number is the product?</span></p><img src='/assets/MOEMS/O1-4-5-Q3-M.svg' style='width:100px; height: auto;' class='mb-2' />",
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": [
+                        {
+                            "caseSensitive": false,
+                            "ignoreSpaces": true,
+                            "answerCodes": [
+                                "1c01"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        "1008"
+                                    ]
+                                ]
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Narrow the possibilities, one condition at a time.</em></span></p><table class='tbl-blue-grid'><tr><td><strong>Condition</strong></td><td><strong>Possible values of AB</strong></td></tr><tr><td>1. B &times; A ends in an 8.</td><td>18, 81; 24, 42; 29, 92; 36, 63; 47, 74; 68, 86</td></tr><tr><td>2. 1st partial product has 2 digits.</td><td>18, 24, 29</td></tr><tr><td>3. 2nd partial product has 2 digits.</td><td>24</td></tr></table><img src='/assets/MOEMS/O1-4-5-Q3-M-EXPLANATION.svg' style='width:200px; height: auto;' class='mb-2' /><p><span class='audio-enabled'>Then the four-digit product is <strong>1008</strong> because 24 &times; 42 = 1008.</span></p>"
+        },
+        {
+            "scoringPolicy": {
+                "points": 4,
+                "negativePoints": 0,
+                "unansweredPenalty": 0,
+                "allowPartialScoring": 0
+            },
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Distance traveled by center of circle rolling inside a 6×10 rectangle",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 2,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 6,
+            "tags": [
+                "circle",
+                "rolling",
+                "perimeter",
+                "rectangle",
+                "geometry"
+            ],
+            "skillCategoryCode": "COMPPERIM-WP",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>A circle with radius 1 cm is inside a rectangle that is 6 cm by 10 cm. The circle rolls once around the rectangle without slipping, always touching at least one side until it returns to its starting point. Find the distance traveled by the center of the circle, in centimeters.</span></p><img src='/assets/MOEMS/O1-4-5-Q4-M.svg' style='width:100px; height: auto;' class='mb-2' />",
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": [
+                        {
+                            "caseSensitive": false,
+                            "ignoreSpaces": true,
+                            "answerCodes": [
+                                "1d01"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        "24"
+                                    ]
+                                ]
+                            ],
+                            "answerUnit": "cm"
+                        }
+                    ]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Draw a picture.</em></span></p><p><span class='audio-enabled'>As the circle rolls around the inside of the rectangle, its center traces out the perimeter of a smaller rectangle inside the larger one. Since the center is always 1 cm from the side of the larger rectangle, the smaller rectangle is 4 cm wide by 8 cm long. Hence <strong>the center of the circle travels 24 cm</strong>.</span></p><img src='/assets/MOEMS/O1-4-5-Q4-M-EXPLANATION.svg' style='width:100px; height: auto;' class='mb-2' />"
+        },
+        {
+            "scoringPolicy": {
+                "points": 5,
+                "negativePoints": 0,
+                "unansweredPenalty": 0,
+                "allowPartialScoring": 0
+            },
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Two runners on circular track in opposite directions – find Rose's lap time",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 2,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 6,
+            "tags": [
+                "circular-track",
+                "speed",
+                "opposite-directions",
+                "fraction-of-lap"
+            ],
+            "skillCategoryCode": "SPEED-OPPOSITE",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>Sadie and Rose run around a circular track in opposite directions. They each run at a constant rate and pass each other every 30 seconds. Sadie requires 45 seconds to go around the track once. How many seconds does it take for Rose to complete one lap?</span></p>",
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": [
+                        {
+                            "caseSensitive": false,
+                            "ignoreSpaces": true,
+                            "answerCodes": [
+                                "1e01"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        "90"
+                                    ]
+                                ]
+                            ],
+                            "answerUnit": "seconds"
+                        }
+                    ]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Determine the fractional part of a lap covered by each between meetings.</em></span></p><p><span class='audio-enabled'>Sadie requires 45 seconds to go around the track. In the 30 seconds between two successive meetings, Sadie completes 30/45 = 2/3 of a lap. Then the diagram shows that Rose completes 1/3 of a lap in those 30 seconds. Therefore Rose takes 3 &times; 30 or <strong>90 seconds to complete one lap.</strong></span></p><img src='/assets/MOEMS/O1-4-5-Q5-M.svg' style='width:100px; height: auto;' class='mb-2' />"
+        }
+    ]
+}

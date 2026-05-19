@@ -1,0 +1,164 @@
+{
+  "paperTitle": "Olympiad 55",
+  "contestCode": "division-e",
+  "paperYear": 1989,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": { "points": 1, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find three-digit number ABC when ABC × D = 1673",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["cryptarithm", "multiplication", "digit-substitution"],
+      "skillCategoryCode": "CRYPT-ALPHA-MUL-BY-1-DIGIT",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In the multiplication problem at the right, A, B, C, and D represent different digits. ABC is a three-digit number, and * means multiplication. What three-digit number does ABC represent?</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---1989-1990---G-04-05-06---actual---005-Q01-001.svg' style='width:100px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Ja01"], "allowedAnswers": [[["239"]]] }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Find D first, and then find ABC by dividing 1673 by D. Possible values for D are 1, 2, 3, 4, 5, 6, 7, 8, or 9. Clearly D can&rsquo;t be 1; otherwise the product would be the three-digit number ABC. D can&rsquo;t be 2, 4, 6, or 8; otherwise the product would be an even number. D can&rsquo;t be 5; otherwise the product would have to end in 5 or 0. D can&rsquo;t be 3; otherwise the sum of the digits of the product 1673 would have to be a multiple of 3. Similarly, D can&rsquo;t be 9; otherwise the sum of the digits of the product would have to be a multiple of 9.</span></p><p><span class='audio-enabled'>The only digit that remains is 7. Then D = 7 and ABC = 1673 / 7 = <span class='em-answer'>239</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 2, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Count different rectangles traceable in given grid figure with 8 regions",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["counting", "rectangles", "combinatorics"],
+      "skillCategoryCode": "CSHAPE-RECT-GRID-OBS",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Different rectangles can be traced using the lines in the figure given at the right. How many different rectangles can be traced?</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---1989-1990---G-04-05-06---actual---005-Q02-001.svg' style='width:130px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Jb01"], "allowedAnswers": [[["18"]]] }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Notice that the rectangle contains 8 separate regions: a, b, c, d, e, f, g, and h. Some of these regions are rectangles. Other rectangles can be formed by combining two or more regions.</span></p><div class='scroller-h'><table class='number-tbl'><tr><th>Size</th><th>Regions forming a rectangle</th><th>Count</th></tr><tr><td>1 region</td><td>(a), (b), (c), (d)</td><td>4</td></tr><tr><td>2 regions</td><td>(a,b), (b,c), (c,d), (d,a), (a,f), (b,g), (c,h), (d,e)</td><td>8</td></tr><tr><td>4 regions</td><td>(f,a,b,g), (e,d,c,h), (f,a,d,e), (g,b,c,h), (a,b,c,d)</td><td>5</td></tr><tr><td>8 regions</td><td>(a,b,c,d,e,f,g,h)</td><td>1</td></tr><tr><td colspan='2'>Total</td><td><span class='em-answer'>18</span></td></tr></table></div>"
+    },
+    {
+      "scoringPolicy": { "points": 3, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find greatest number of days 4 volunteers can work in pairs with no pair repeating",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["combinations", "counting", "scheduling"],
+      "skillCategoryCode": "GAUSSWP-HANDSHAKE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Two students are needed to work in the school store during the lunch hour every day, and four students volunteer for this work. What is the greatest number of days that can be arranged in which no pair of the four students works together more than once?</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Jc01"], "allowedAnswers": [[["6"]]],  "answerUnit": "days" }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>The answer to this problem is the number of different pairs that can be formed with the four students. Denote the different students by A, B, C, and D. Then the different pairs are: AB, AC, AD, BC, BD, and CD. Since there are 6 different pairs, then there are <span class='em-answer'>6 days</span> when it can be arranged that the same pair of students do not work together. (Note that AB and BA stand for the same pair; AB and BC are different pairs.)</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 4, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find largest area rectangle with prime-number sides and perimeter 36",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["primes", "area", "perimeter", "optimization"],
+      "skillCategoryCode": "IQ-PERIMETER",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>2, 3, 5, 7, 11, &hellip; are examples of prime numbers; each number has only itself and 1 as factors. Suppose the number of units in each of the length and width of a rectangle are prime numbers and the perimeter is 36 units. What is the largest number of square units the area could have?</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Jd01"], "allowedAnswers": [[["77"]]],  "answerUnit": "sq units" }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>The sum of the width and length (together they form the &ldquo;semiperimeter&rdquo;) is 18. We need to find two primes to represent the width (W) and the length (L) with sum 18.</span></p><div class='scroller-h'><table class='number-tbl'><tr><th>W</th><th>L</th><th>Area</th></tr><tr><td>5</td><td>13</td><td>65</td></tr><tr><td>7</td><td>11</td><td>77</td></tr></table></div><p><span class='audio-enabled'>The largest area the rectangle could have is <span class='em-answer'>77 sq. units</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 5, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find by how many meters Robert beats Sam after Paul finishes 60m race",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["speed", "ratio", "word-problem"],
+      "skillCategoryCode": "SPEED-RATIO",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>When Paul crossed the finish line of a 60 meter race, he was ahead of Robert by 10 meters and ahead of Sam by 20 meters. Suppose Robert and Sam continue to race to the finish line without changing their rates of speed. By how many meters will Robert beat Sam?</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Je01"], "allowedAnswers": [[["12"]]],  "answerUnit": "meters" }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>When Paul finished the 60 meter race, Robert was at the 50-meter mark and Sam was at the 40-meter mark. This means that for every 5 meters that Robert runs, Sam runs 4 meters; or, for every 10 meters that Robert runs, Sam runs 8 meters.</span></p><p><span class='audio-enabled'>So when Robert ran 10 meters to complete the race, Sam ran 8 meters to be at the 48-meter mark. Robert beats Sam by <span class='em-answer'>12 meters</span>.</span></p>"
+    }
+  ]
+}

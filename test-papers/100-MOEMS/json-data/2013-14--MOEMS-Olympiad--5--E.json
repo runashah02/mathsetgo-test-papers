@@ -1,0 +1,303 @@
+{
+  "paperTitle": "Olympiad 5 (Div E), March 11, 2014",
+  "contestCode": "division-e",
+  "paperYear": 2014,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Maximizing pencils in last box with distinct counts",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 3,
+      "tags": [
+        "optimization",
+        "minimize-maximize",
+        "word-problem"
+      ],
+      "skillCategoryCode": "IQ-DISTRIBUTE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Julio has 23 pencils. He puts the pencils into six boxes. Each box has at least one pencil. There is a different number of pencils in each box. He puts as many pencils as he can into the last box. How many pencils are in the last box?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "5a01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "8"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><b>Strategy:</b> To maximize one number, minimize another.</span></p><p><span class='audio-enabled'>Since we want the greatest number of pencils in the last box place the smallest possible numbers in the first five boxes. This results in boxes containing 1, 2, 3, 4, and 5 pencils for a total of 15. <b>Since Julio has 23 pencils, 23 − 15 = <span class='em-answer'>8</span> pencils can be placed in the sixth box.</b></span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Solving fraction equation 1/5 = 1/6 + 1/N",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "tags": [
+        "fractions",
+        "equations",
+        "LCD"
+      ],
+      "skillCategoryCode": "FRAC-COMPLEX-WP",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Find the value of N for which <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"2/3\">\n<mstyle displaystyle=\"true\">\n<mfrac>\n<mn>1</mn>\n<mn>5</mn>\n</mfrac>\n</mstyle>\n</math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"2/3\">\n<mstyle displaystyle=\"true\">\n<mfrac>\n<mn>1</mn>\n<mn>6</mn>\n</mfrac>\n</mstyle>\n</math> + <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"2/3\">\n<mstyle displaystyle=\"true\">\n<mfrac>\n<mn>1</mn>\n<mn>N</mn>\n</mfrac>\n</mstyle>\n</math>.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "5b01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "30"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><b>METHOD 1: Strategy: Eliminate the fractions.</b></span></p><p><span class='audio-enabled'>Subtract 1/6 from both sides of the equation to result in <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"2/3\">\n<mstyle displaystyle=\"true\">\n<mfrac>\n<mn>1</mn>\n<mn>N</mn>\n</mfrac>\n</mstyle>\n</math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"2/3\">\n<mstyle displaystyle=\"true\">\n<mfrac>\n<mn>1</mn>\n<mn>5</mn>\n</mfrac>\n</mstyle>\n</math> − <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"2/3\">\n<mstyle displaystyle=\"true\">\n<mfrac>\n<mn>1</mn>\n<mn>6</mn>\n</mfrac>\n</mstyle>\n</math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"2/3\">\n<mstyle displaystyle=\"true\">\n<mfrac>\n<mn>6</mn>\n<mn>30</mn>\n</mfrac>\n</mstyle>\n</math> − <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"2/3\">\n<mstyle displaystyle=\"true\">\n<mfrac>\n<mn>6</mn>\n<mn>30</mn>\n</mfrac>\n</mstyle>\n</math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"2/3\">\n<mstyle displaystyle=\"true\">\n<mfrac>\n<mn>1</mn>\n<mn>30</mn>\n</mfrac>\n</mstyle>\n</math>. Now invert both fractions. <b>The value of N that satisfies the equation is <span class='em-answer'>30</span>.</b></span></p><p><span class='audio-enabled'><b>METHOD 2: Strategy: Eliminate the fractions.</b></span></p><p><span class='audio-enabled'>In any equation we can eliminate the denominators of fractions by multiplying by a common denominator. The LCD is 30N. If we multiply each term by this expression we get 6N = 5N + 30 so N = 30.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Area of shaded quadrilateral EXFB in a square",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": [
+        "area",
+        "square",
+        "triangles",
+        "fractions-of-sides",
+        "geometry"
+      ],
+      "skillCategoryCode": "COMPAREA-SHADED",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>E is one-quarter of the way from A to B. F is one-quarter of the way from B to C. ABCD is a square with an area of 64 and has center X. What is the area of the shaded region (EXFB)?</span></p><img src='/assets/MOEMS/O5-13-14-Q3.svg' style='width:200px; height: auto;' class='mb-2 mt-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "5c01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "16"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><b>METHOD 1: Strategy: Draw some lines.</b></span></p><p><span class='audio-enabled'>Draw XB to divide the shaded region into two triangles. Then draw lines from X perpendicular to sides AB and BC. Since the area of the given square is 64 each side is 8 and BE = 6 while BF = 2. The length of the perpendicular segments (altitudes of △XEB and △XBF) is 4. The area of the shaded region is the sum of the areas of △XEB and △XBF = (0.5)(4)(6) + (0.5)(4)(2) = <span class='em-answer'>16</span>.</span></p><p><span class='audio-enabled'><b>METHOD 2: Strategy: Draw different lines.</b></span></p><p><span class='audio-enabled'>Draw AX and BX. Notice that △AXE and △BXF are the same size and shape (congruent) so they have the same area. The area of the shaded region will be the same as the area of △AXB which is 1/4 the area of the original square or (1/4)(64) = 16.</span></p><p><span class='audio-enabled'><b>METHOD 3: Strategy: Subtract areas.</b></span></p><img src='/assets/MOEMS/O5-13-14-Q3-EXPLANATION.svg' style='width:200px; height: auto;' class='mb-2 MT-2' /><p><span class='audio-enabled'>Create a rectangle around the shaded region with a length of 6 and a width of 4. The area of this rectangle is 6 × 4 = 24. Find the area of the two triangles in the rectangle but outside the shaded region. Both triangles are right triangles and have the same area. Each area is (0.5)(4)(2) = 4. Therefore the area of the shaded quadrilateral is 24 − (4 + 4) = 16.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Fewest total candy pieces with fractional relationships",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": [
+        "LCM",
+        "fractions",
+        "optimization",
+        "word-problem"
+      ],
+      "skillCategoryCode": "FRAC-BODMAS",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Person A has some number of pieces of candy.</span></p><p><span class='audio-enabled'> Person B has exactly one-half as many as Person A.</span></p><p><span class='audio-enabled'>Person C has exactly one-third as many as Person A.</span></p><p><span class='audio-enabled'>Person D has exactly one-quarter as many as Person A.</span></p><p><span class='audio-enabled'>If D has at least 4 pieces of candy, what is the fewest number of pieces of candy that the four have all together?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "5d01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "50"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><b>METHOD 1: Strategy: Find the common multiples of 2, 3, and 4.</b></span></p><p><span class='audio-enabled'>The number of pieces that person A has must be divisible by 2, 3, and 4. The least common multiple of those numbers is 12. But, person D would have 1/4 of 12, which would be fewer than 4 pieces. The next larger common multiple is 24; so person A would have 24, Person B would have 12, Person C would have 8 and Person D would have 6. <b>Therefore there are 24 + 12 + 8 + 6 = <span class='em-answer'>50</span> pieces.</b></span></p><p><span class='audio-enabled'><b>METHOD 2: Strategy: Work backwards from D's minimum 4 pieces.</b></span></p><p><span class='audio-enabled'>If D has 4 then A has 16, B has 8, and C would not have a whole number of pieces.</span></p><p><span class='audio-enabled'>If D has 5 then A has 20, B has 10, and C would not have a whole number of pieces.</span></p><p><span class='audio-enabled'>If D has 6 then A has 24, B has 12, and C has 8. Together they have 50 pieces.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Finding club size from average change when new member joins",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": [
+        "average",
+        "mean",
+        "algebra",
+        "word-problem"
+      ],
+      "skillCategoryCode": "GAUSS-ANALYZE-WP",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In the Marble Club, the average number of marbles the members have is 100. When Person X joins the club with his 80 marbles, the average number of marbles per member becomes 96. How many people, including Person X, are in the Marble Club?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "5e01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "5"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><b>METHOD 1: Strategy: Apply the concept of average.</b></span></p><p><span class='audio-enabled'>For the average to fall to 96 when Person X joins the group, each of the current members must give 4 of their own marbles to Person X. Since he started with 80, he needs to receive 16 marbles to arrive at the average number of 96. Therefore, he must receive a total of 16 marbles. <b>Since he receives 4 from each child there must be 4 other children or <span class='em-answer'>5</span> counting Person X.</b></span></p><p><span class='audio-enabled'><b>METHOD 2: Strategy: Construct a table.</b></span></p><p><span class='audio-enabled'>Construct a table that keeps track of how many people there could be:</span></p><table class='tbl-blue-grid'><tr><td>Number of People (without X)</td><td>2</td><td>3</td><td>4</td></tr><tr><td>Total number of marbles</td><td>200</td><td>300</td><td>400</td></tr><tr><td>Add 80 marbles from person X</td><td>280</td><td>380</td><td>480</td></tr><tr><td>Average with person X</td><td>280/3 = 93.3</td><td>380/4 = 95</td><td>480/5 = 96</td></tr></table><p><span class='audio-enabled'>Notice that the only possibility is 4 people plus person X or a total of 5 people.</span></p>"
+    }
+  ]
+}

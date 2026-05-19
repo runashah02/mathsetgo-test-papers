@@ -1,0 +1,154 @@
+{
+    "paperTitle": "Division E Olympiads – Set 4, Olympiad 4",
+    "contestCode": "division-e",
+    "paperYear": 1998,
+    "actualPaper": true,
+    "paperByConductingBody": true,
+    "questions": [
+        {
+            "scoringPolicy": {"points": 1, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "PQ × RS: digits 6,7,8,9 each used once – find greatest possible product",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 4,
+            "tags": ["maximize-product", "two-digit", "digit-arrangement", "multiplication"],
+            "skillCategoryCode": "SYSCOUNT-CASES",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>Each of <em>PQ</em> and <em>RS</em> represents a 2-digit number. Different letters represent different digits, chosen from 6, 7, 8, and 9. What is the greatest product that <em>PQ</em> &times; <em>RS</em> can have?</span></p>",
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+                    "answerKeys": [{"caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["4a01"], "allowedAnswers": [[["8352"]]]}]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Put the greatest digits in the places with the greatest place value.</em></span></p><p><span class='audio-enabled'>To form the greatest product, the tens digits must be 9 and 8. That leaves 7 and 6 for the ones place. Test each arrangement: 97 &times; 86 = 8342; 96 &times; 87 = 8352. <strong>The greatest product is 8352.</strong></span></p>"
+        },
+        {
+            "scoringPolicy": {"points": 2, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Gina has disks 2 and 8; Monique has 7 and 9 from disks 1–10; find largest possible sum for Gina",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 4,
+            "tags": ["maximize-sum", "disks", "constraint", "selection", "word-problem"],
+            "skillCategoryCode": "TWOQ-SUM-DIFF",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>Exactly 10 disks are in a bowl. Each is marked with a different counting number selected from 1 through 10. Gina and Monique each selects 5 disks. Two of Gina&rsquo;s disks are marked 2 and 8. Two of Monique&rsquo;s disks are marked 7 and 9. What is the largest sum that Gina&rsquo;s disks can have?</span></p>",
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+                    "answerKeys": [{"caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["4b01"], "allowedAnswers": [[["31"]]]}]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Select the highest available values for Gina&rsquo;s disks.</em></span></p><p><span class='audio-enabled'>Gina must draw 10, 6, and 5, and Monique must draw 4, 3, and 1. <strong>The greatest sum that Gina&rsquo;s disks can have is 2 + 8 + 10 + 6 + 5 = 31.</strong></span></p><p><span class='audio-enabled'>The least sum that Monique&rsquo;s disks can have is 7 + 9 + 4 + 3 + 1 = 24.</span></p>"
+        },
+        {
+            "scoringPolicy": {"points": 3, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Fast clock gains 8 min/hour; set at 10AM; shows 11AM when correct = 10:52AM – find correct time when fast shows 3:30PM",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 2,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 5,
+            "tags": ["fast-clock", "rate", "proportional", "time", "elapsed"],
+            "skillCategoryCode": "CLOCK-WRONG-RATE",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>A &ldquo;fast&rdquo; clock gains time at the same rate every hour. It is set to the correct time at 10 AM. When the fast clock shows 11 AM the same day, the correct time is 10:52 AM. When the fast clock shows 3:30 PM that day, what is the correct time?</span></p>",
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+                    "answerKeys": [{"caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["4c01"], "allowedAnswers": [[["2:46 PM", "2:46"]]]}]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Compare the elapsed times proportionally.</em></span></p><p><span class='audio-enabled'>At 11 AM (fast clock time), the fast clock has gained 8 minutes. From 10 AM to 3:30 PM (fast clock time), the fast clock shows 5<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/2\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math> hours of elapsed time. Therefore, at 3:30 PM (fast clock time), the fast clock has gained 5<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/2\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math> hours &times; 8 minutes per hour = 44 minutes. Then: <strong>The correct time is 3:30 &minus; 0:44 = 2:46 PM.</strong></span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Construct a table and note the differences in times.</em></span></p><div class='scroller-h'><table class='number-tbl'><tr><th>Fast Clock</th><th>Correct Time</th></tr><tr><td>10 AM</td><td>10:00 AM</td></tr><tr><td>11 AM</td><td>10:52 AM &nbsp; (&gt; +52 min)</td></tr><tr><td>12 Noon</td><td>11:44 AM &nbsp; (&gt; +52 min)</td></tr><tr><td>1 PM</td><td>12:36 PM &nbsp; (&gt; +52 min)</td></tr><tr><td>2 PM</td><td>1:28 PM &nbsp; (&gt; +52 min)</td></tr><tr><td>3 PM</td><td>2:20 PM &nbsp; (&gt; +52 min)</td></tr><tr><td>3:30 PM</td><td><strong>2:46 PM</strong> &nbsp; (&gt; +26 min for half-hour)</td></tr></table></div>"
+        },
+        {
+            "scoringPolicy": {"points": 4, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Counting numbers in triangular rows (row n ends at n²) – find first number in 13th row",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 6,
+            "tags": ["triangular-pattern", "perfect-square", "sequence", "nth-term", "rows"],
+            "skillCategoryCode": "PATTERN-QUADRATIC",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>All counting numbers are arranged in the triangular pattern as shown by the first four rows. What is the first number in the 13<sup>th</sup> row?</span></p><p><span class='audio-enabled'>1<br/>2 &nbsp; 3 &nbsp; 4<br/>5 &nbsp; 6 &nbsp; 7 &nbsp; 8 &nbsp; 9<br/>10 &nbsp; 11 &nbsp; 12 &nbsp; 13 &nbsp; 14 &nbsp; 15 &nbsp; 16<br/>&hellip;<em>and so on.</em></span></p>",
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+                    "answerKeys": [{"caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["4d01"], "allowedAnswers": [[["145"]]]}]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Look for a pattern and then extend it.</em></span></p><p><span class='audio-enabled'>Look at the last number in each row. It is a perfect square: the last number in row 1 is 1 = 1 &times; 1; the last number in row 2 is 4 = 2 &times; 2; the last number in row 3 is 9 = 3 &times; 3; and so on. The last number in each row is the square of the row number, so the last number in row 12 is 12 &times; 12 = 144. <strong>Then the first number in the 13<sup>th</sup> row is 145.</strong></span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Look for a pattern and then extend it.</em></span></p><p><span class='audio-enabled'>Look at the first number in each row: 1, 2, 5, 10, 17, &hellip; Their differences are 1, 3, 5, 7, &hellip;</span></p><p><span class='audio-enabled'>To the first number add the sum of the 12 differences: (1) + (1 + 3 + 5 + 7 + 9 + 11 + 13 + 15 + 17 + 19 + 21 + 23) = 1 + 144 = <strong>145.</strong></span></p>"
+        },
+        {
+            "scoringPolicy": {"points": 5, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "14-digit N = 87937937937938 – find remainder when N is divided by 7",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 2,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 6,
+            "tags": ["remainder", "divisibility", "repeating-digits", "pattern", "modular"],
+            "skillCategoryCode": "DIVMOD-PATTERN-DIGIT",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>A 14-digit number <em>N</em> is created by writing 8 as both the first and last digits and then placing the 3-digit number 793 between the two 8s four times. What is the remainder when <em>N</em> is divided by 7?</span></p>",
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+                    "answerKeys": [{"caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["4e01"], "allowedAnswers": [[["4"]]]}]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Examine remainders for a pattern after dividing each 793 by 7.</em></span></p><p><span class='audio-enabled'>7 ) 8 <sup>1</sup>7 <sup>3</sup>9 <sup>4</sup>3 <sup>1</sup>7 <sup>3</sup>9 <sup>4</sup>3 <sup>1</sup>7 <sup>3</sup>9 <sup>4</sup>3 <sup>1</sup>7 <sup>3</sup>9 <sup>4</sup>3 <sup>1</sup>8</span></p><p><span class='audio-enabled'>The remainders after division are shown. Note that the remainders 1, 3, 4 will repeat because of the repeated division of 7, 9, and 3 by 7. After each &ldquo;793&rdquo; is divided by 7, the remainder is 1. Then the last division is 18 &divide; 7, and the last remainder is 4. Hence, <strong>when <em>N</em> is divided by 7, the remainder is 4.</strong></span></p>"
+        }
+    ]
+}

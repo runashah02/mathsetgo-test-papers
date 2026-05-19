@@ -1,0 +1,164 @@
+{
+  "paperTitle": "Olympiad 49",
+  "contestCode": "division-e",
+  "paperYear": 1988,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": { "points": 1, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find largest 3-digit number divisible by both 7 and 8",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["LCM", "divisibility", "largest-number"],
+      "skillCategoryCode": "DIVMOD-COMMON-MULTIPLE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>There are many three-digit numbers that are each divisible by 7 and also by 8 without remainder in each case. What is the largest of these three-digit numbers?</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Da01"], "allowedAnswers": [[["952"]]] }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>If the number is divisible by both 7 and 8, it is also divisible by 56. Divide 56 into 999, the largest three-digit number. Then 999 &minus; 47 = 952 (or 56 &times; 17 = 952) is the required number.</span></p><p><span class='audio-enabled'>The largest three-digit number divisible by both 7 and 8 is <span class='em-answer'>952</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 2, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find largest possible area of rectangular garden fenced by 24 metres",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["area", "perimeter", "optimization"],
+      "skillCategoryCode": "IQ-PERIMETER",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Twenty-four meters of fencing is used to fence a rectangular garden. Let M represent the number of square meters in the area of the garden. What is the largest value that M could have?</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Db01"], "allowedAnswers": [[["36"]]],  "answerUnit": "sq meters" }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>The semiperimeter of the rectangle is 12 meters. The largest area is 36. For a given perimeter, the rectangle of largest area is always a square.</span></p><p><span class='audio-enabled'>The largest value of M is <span class='em-answer'>36 square meters</span>, achieved when the garden is a 6 &times; 6 square.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 3, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find N when N divided by 3 equals N decreased by 8",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["algebra", "equation-solving"],
+      "skillCategoryCode": "CHAIN-TWO-STEP",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>When a certain number N is divided by 3, the result is the same as when N is decreased by 8. What is the number N?</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Dc01"], "allowedAnswers": [[["12"]]] }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>N / 3 is obtained by subtracting 2/3 of N or 8 from N itself. So 2/3 of the number must be 8. It follows that 1/3 of the number must be 4. Then the number must be <span class='em-answer'>12</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 4, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find weight of package given shipping cost structure",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["algebra", "word-problem", "work-backwards"],
+      "skillCategoryCode": "WKBACK-MULTI-STEP",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A package weighs P pounds, P being a whole number. To ship this package by express costs $1.65 for the first five pounds and 12&cent; for each additional pound. The total shipping cost was $3.45. How many pounds did the package weigh?</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Dd01"], "allowedAnswers": [[["20"]]],  "answerUnit": "pounds" }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Total charge: $3.45. Charge for first five pounds: $1.65. Charge for remaining pounds: $1.80.</span></p><p><span class='audio-enabled'>Since the charge for each of the remaining pounds is 12&cent; per pound, the number of remaining pounds is 180 / 12 = 15. The total number of pounds in the package is 15 + 5 = <span class='em-answer'>20 pounds</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 5, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find decimal A.BC equal to the sum 1/2 + .1/2 + 1/.2",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["fractions", "decimals", "arithmetic"],
+      "skillCategoryCode": "CHAIN-EVALUATE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The sum <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/2\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math> + <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\".1/2\"><mstyle displaystyle=\"true\"><mfrac><mn>.1</mn><mn>2</mn></mfrac></mstyle></math> + <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/.2\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>.2</mn></mfrac></mstyle></math> is equal to the decimal A.BC where A, B, and C may be the same or different digits. What number does A.BC represent?</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["De01"], "allowedAnswers": [[["5.55"]]] }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>Method 1:</strong> Change each fraction to a decimal equivalent. <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/2\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math> = 0.5; <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\".1/2\"><mstyle displaystyle=\"true\"><mfrac><mn>.1</mn><mn>2</mn></mfrac></mstyle></math> = 0.05; <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/.2\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>.2</mn></mfrac></mstyle></math> = 5. Sum = <span class='em-answer'>5.55</span>.</span></p>"
+    }
+  ]
+}

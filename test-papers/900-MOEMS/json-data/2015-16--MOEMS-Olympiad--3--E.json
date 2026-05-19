@@ -1,0 +1,305 @@
+{
+  "paperTitle": "Olympiad 3 (Div E), January 12, 2016",
+  "contestCode": "division-e",
+  "paperYear": 2016,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Difference in area between a 5×5 and 4×4 square",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "tags": [
+        "area",
+        "squares",
+        "difference",
+        "geometry"
+      ],
+      "skillCategoryCode": "COMPAREA-ADD",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>How many square units bigger is a 5 &times; 5 square than a 4 &times; 4 square?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "3a01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "9"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Find the area of each square and find the difference.</em></span></p><p><span class='audio-enabled'>The area of the larger square is 5 &times; 5 = 25 square units. </span></p><p><span class='audio-enabled'>The area of the smaller square is 4 &times; 4 = 16 square units. </span></p><p><span class='audio-enabled'>The difference of the two areas is 25 &minus; 16 = <strong>9 square units</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Draw the smaller square inside the larger square.</em></span></p><p><span class='audio-enabled'>Find the number of squares outside the smaller square but inside the larger square. There are <strong>9</strong> square units not shaded.</span></p><img src='/assets/MOEMS/O3-15-16-Q1-EXPLANATION.svg' style='width:150px; height: auto;' class='mb-2' />"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Bicyclist speed – miles traveled in 1 hour at given rate",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "tags": [
+        "speed",
+        "rate",
+        "distance",
+        "unit-conversion"
+      ],
+      "skillCategoryCode": "SPEED-FIND-DIST",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A bicyclist takes 2 minutes, 30 seconds to travel a distance of 1 mile. At this rate, how many miles will the bicyclist travel in 1 hour?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "3b01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "24"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Simplify the time it takes to bike 2 miles.</em></span></p><p><span class='audio-enabled'>2 min 30 sec + 2 min 30 sec = 5 minutes. </span></p><p><span class='audio-enabled'>5 minutes &rarr; bike 2 miles. 10 minutes &rarr; bike 4 miles. </span></p><p><span class='audio-enabled'>30 minutes &rarr; bike 12 miles. </span></p><p><span class='audio-enabled'>60 minutes &rarr; bike <strong>24 miles</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Convert all the times to minutes and use a number line.</em></span></p><p><span class='audio-enabled'>The cyclist traveled 12 miles in 30 minutes or 24 miles in 60 minutes which is 1 hour. The answer is <strong>24 miles</strong>.</span></p><img src='/assets/MOEMS/O3-15-16-Q2-EXPLANATION.svg' style='width:300px; height: auto;' class='mb-2' /><p><span class='audio-enabled'><strong>METHOD 3:</strong> <em>Strategy: Simplify the time it takes to bike 2 miles.</em></span></p><p><span class='audio-enabled'>There are 120 seconds in 2 minutes, so the bicyclist takes (120 + 30 = 150) 150 seconds to travel 1 mile. There are 3600 seconds in 1 hour (60 sec/min &times; 60 min = 3600 sec). </span></p><p><span class='audio-enabled'>Let x = the number of miles traveled in 3600 seconds so the proportion is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"x/3600\">\n<mstyle displaystyle=\"true\">\n<mfrac>\n<mn>x</mn>\n<mn>3600</mn>\n</mfrac>\n</mstyle>\n</math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/150\">\n<mstyle displaystyle=\"true\">\n<mfrac>\n<mn>1</mn>\n<mn>150</mn>\n</mfrac>\n</mstyle>\n</math>. </span></p><p><span class='audio-enabled'>Multiply both sides of the equation by 3600, hence, x = 3600/150 = <strong>24 miles</strong> in 1 hour.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Parking lot Venn – count blue Fords from given totals",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "Venn-diagram",
+        "table",
+        "set-logic",
+        "word-problem"
+      ],
+      "skillCategoryCode": "SET-WORD-VENN",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In a parking lot are 60 cars, all of which are black or blue and all of which are Fords or Dodges. There are 25 black Dodges. There are 18 blue cars. There are 25 Fords. How many blue Fords are there?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "3c01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "8"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Use the process of elimination.</em></span></p><p><span class='audio-enabled'>If there are 60 cars and 18 are blue, 60 &minus; 18 = 42 are black. Twenty-five of the 42 are Dodges so 42 &minus; 25 = 17 are black Fords. If 17 of the 25 Fords are black, then 25 &minus; 17 = 8 must be blue. There are <strong>8 blue Fords</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Complete a table.</em></span></p><p><span class='audio-enabled'>Create a table of the four posible cars:</span></p><table class='tbl-blue-grid' style='text-align:center;'><tr><td></td><td><strong>Black</strong></td><td><strong>Blue</strong></td><td><strong>Total</strong></td></tr><tr><td>Dodge</td><td><strong>25</strong></td><td>10</td><td>35</td></tr><tr><td>Ford</td><td></td><td>8</td><td><strong>25</strong></td></tr><tr><td>Total</td><td></td><td><strong>18</strong></td><td><strong>60</strong></td></tr></table><p><span class='audio-enabled'>The bold numbers in the table are the given values. </span></p><p><span class='audio-enabled'>The italicized numbers were found in the following order: 35, 10, 8. The answer is <strong>8</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "A,B,C,D are 2,4,6,8 with equal fraction condition – find (A×B)+(C×D)",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 7,
+      "tags": [
+        "algebra",
+        "fractions",
+        "reciprocals",
+        "commutative-property"
+      ],
+      "skillCategoryCode": "CHAIN-COMPARE-EQ",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'><em>A</em>, <em>B</em>, <em>C</em>, and <em>D</em> represent the numbers 2, 4, 6, and 8, in some order.</span></p><p><span class='audio-enabled'>We also know that <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"2/3\">\n<mstyle displaystyle=\"true\">\n<mfrac>\n<mn>A + B</mn>\n<mn>C + D</mn>\n</mfrac>\n</mstyle>\n</math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"2/3\">\n<mstyle displaystyle=\"true\">\n<mfrac>\n<mn>D + C</mn>\n<mn>B + A</mn>\n</mfrac>\n</mstyle>\n</math>.</span></p><p><span class='audio-enabled'>Find the value (<em>A</em> &times; <em>B</em>) + (<em>C</em> &times; <em>D</em>).</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "3d01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "40"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Apply the commutative property of addition.</em></span></p><p><span class='audio-enabled'>Recognize that A + B = B + A and C + D = D + C. Therefore the two equal fractions are reciprocals of each other. The only number that equals its reciprocal is 1. Thus A + B = C + D. The only arrangement of the four given numbers is 2 + 8 = 4 + 6 = 10 and therefore 2 &times; 8 = 16 and 4 &times; 6 = 24 so (A &times; B) + (C &times; D) = <strong>40</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Surface area of L-shaped object formed by two Super-Bricks",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 7,
+      "tags": [
+        "surface-area",
+        "3D-geometry",
+        "L-shape",
+        "composite-solid"
+      ],
+      "skillCategoryCode": "VIS3D-PAINT-CUBE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A Super-Brick is formed by arranging nine 1 cm &times; 1 cm &times; 1 cm cubes into a 3 cm &times; 3 cm layer, 1 cm thick. Two Super-Bricks are glued together into the L-shape shown. All faces of the L-shape are completely painted. What is the area of the painted surface in square centimeters?</span></p><img src='/assets/MOEMS/O3-15-16-Q5.svg' style='width:200px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "3e01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "54"
+                  ]
+                ]
+              ],
+              "answerUnit": "sq cm"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Find the surface area of a Super-Brick and subtract the areas of the glued sides.</em></span></p><p><span class='audio-enabled'>The surface area of each Super-Brick is the sum of the areas of the 6 faces. </span></p><p><span class='audio-enabled'>Area of the front = area of the back = 3 &times; 3 = 9 sq cm. </span></p><p><span class='audio-enabled'>Area of the top = area of the bottom = 1 &times; 3 = 3 sq cm. </span></p><p><span class='audio-enabled'>Area of left side = area of right side = 1 &times; 3 = 3 sq cm. </span></p><img src='/assets/MOEMS/O3-15-16-Q5-EXPLANATION.svg' style='width:100px; height: auto;' class='mb-2' /><p><span class='audio-enabled'>The sum of all 6 faces = 2 &times; (9 + 3 + 3) = 30 sq cm. Since there are 2 bricks the total surface area is 60 sq cm. One 1 &times; 3 face is hidden on each brick, so the visible area is 60 &minus; (3 + 3) = <strong>54 sq cm</strong>.</span></p>"
+    }
+  ]
+}

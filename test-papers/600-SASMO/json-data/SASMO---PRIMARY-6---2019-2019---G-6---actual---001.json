@@ -1,0 +1,2279 @@
+{
+    "paperTitle": "SASMO 2019, Primary 6 (Grade 6) Contest Questions",
+    "contestCode": "primary",
+    "paperYear": 2019,
+    "actualPaper": true,
+    "paperByConductingBody": true,
+    "questions": [
+        {
+            "scoringPolicy": {
+                "points": 2,
+                "negativePoints": 1,
+                "unansweredPenalty": 0,
+                "allowPartialScoring": 0
+            },
+            "questionType": "MULTIPLE_CHOICE",
+            "exerciseDesc": "Find digit sum of product using factorisation",
+            "focusFirstInput": true,
+            "totalPoints": 2,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "skillCategoryCode": "DIGNUM-DIGIT-SUM",
+            "rangeDesc": "",
+            "isQuestionCopyrighted": true,
+            "credit": "SASMO 2019, Primary 6",
+            "tags": [
+                "digit-sum",
+                "multiplication",
+                "factorisation"
+            ],
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>Find the sum of all digits of the following product</span></p><p><span class='audio-enabled'>693 &times; 333</span></p>",
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeysPerRow": 2,
+                    "shuffleAnswerChoices": false,
+                    "answerKeys": [
+                        {
+                            "content": "230769",
+                            "answerCodes": [
+                                "u1a"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "229669",
+                            "answerCodes": [
+                                "u1b"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "27",
+                            "answerCodes": [
+                                "u1c"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        1
+                                    ]
+                                ]
+                            ],
+                            "answerExplanation": "<p><span class='audio-enabled'>693 &times; 333 = 231 &times; 999 = 231 &times; (1000 &minus; 1) = 231000 &minus; 231 = 230769.</span></p><p><span class='audio-enabled'>The sum of the digits is 2 + 3 + 0 + 7 + 6 + 9 = <strong>27</strong>.</span></p>"
+                        },
+                        {
+                            "content": "34",
+                            "answerCodes": [
+                                "u1d"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "None of the above",
+                            "answerCodes": [
+                                "u1e"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "explanation": "STATIC"
+        },
+        {
+            "scoringPolicy": {
+                "points": 2,
+                "negativePoints": 1,
+                "unansweredPenalty": 0,
+                "allowPartialScoring": 0
+            },
+            "questionType": "MULTIPLE_CHOICE",
+            "exerciseDesc": "Find students receiving both vouchers using inclusion-exclusion",
+            "focusFirstInput": true,
+            "totalPoints": 2,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "skillCategoryCode": "LOGIC-VENN-COUNT",
+            "rangeDesc": "",
+            "isQuestionCopyrighted": true,
+            "credit": "SASMO 2019, Primary 6",
+            "tags": [
+                "venn-diagram",
+                "inclusion-exclusion",
+                "sets"
+            ],
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>In a school, 52 students were given vouchers for a bookstore or cafeteria. Twenty of them received bookstore vouchers and 39 students received cafeteria vouchers. How many students received both vouchers?</span></p>",
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeysPerRow": 2,
+                    "shuffleAnswerChoices": false,
+                    "answerKeys": [
+                        {
+                            "content": "8",
+                            "answerCodes": [
+                                "u2a"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "9",
+                            "answerCodes": [
+                                "u2b"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "10",
+                            "answerCodes": [
+                                "u2c"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "11",
+                            "answerCodes": [
+                                "u2d"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "None of the above",
+                            "answerCodes": [
+                                "u2e"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        1
+                                    ]
+                                ]
+                            ],
+                            "answerExplanation": "<p><span class='audio-enabled'>20 + 39 = 59 vouchers were given out.</span></p><p><span class='audio-enabled'>59 &minus; 52 = <strong>7</strong> students received both vouchers.</span></p>"
+                        }
+                    ]
+                }
+            ],
+            "explanation": "STATIC"
+        },
+        {
+            "scoringPolicy": {
+                "points": 2,
+                "negativePoints": 1,
+                "unansweredPenalty": 0,
+                "allowPartialScoring": 0
+            },
+            "questionType": "MULTIPLE_CHOICE",
+            "exerciseDesc": "Count edges of dodecahedron using face-edge relationship",
+            "focusFirstInput": true,
+            "totalPoints": 2,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "skillCategoryCode": "VIS3D-VIEWS",
+            "rangeDesc": "",
+            "isQuestionCopyrighted": true,
+            "credit": "SASMO 2019, Primary 6",
+            "tags": [
+                "3D-shapes",
+                "edges",
+                "faces"
+            ],
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>A cube is a solid consisting of identical squares. A cube has 6 faces. A &ldquo;dodecahedron&rdquo; is a solid consisting of identical pentagons (5-sided shapes), as illustrated below. If a dodecahedron has 12 faces, how many edges does it have?</span></p><img src='/assets/SASMO/-PRIMARY/SASMO---primary---2019-2019---G-6---actual---001-Q03-001.svg' style='width:300px; height:auto;' class='mb-2' /><img src='/assets/SASMO/-PRIMARY/SASMO---primary---2019-2019---G-6---actual---001-Q03-002.svg' style='width:200px; height:auto;' class='mb-2' />",
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeysPerRow": 2,
+                    "shuffleAnswerChoices": false,
+                    "answerKeys": [
+                        {
+                            "content": "5",
+                            "answerCodes": [
+                                "u3a"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "20",
+                            "answerCodes": [
+                                "u3b"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "12",
+                            "answerCodes": [
+                                "u3c"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "30",
+                            "answerCodes": [
+                                "u3d"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        1
+                                    ]
+                                ]
+                            ],
+                            "answerExplanation": "<p><span class='audio-enabled'>Each face has 5 edges. Then 12 faces &times; 5 edges = 60 edges.</span></p><p><span class='audio-enabled'>However, every edge is shared by 2 faces, so a dodecahedron has 60 &divide; 2 = <strong>30</strong> edges.</span></p>"
+                        },
+                        {
+                            "content": "None of the above",
+                            "answerCodes": [
+                                "u3e"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "explanation": "STATIC"
+        },
+        {
+            "scoringPolicy": {
+                "points": 2,
+                "negativePoints": 1,
+                "unansweredPenalty": 0,
+                "allowPartialScoring": 0
+            },
+            "questionType": "MULTIPLE_CHOICE",
+            "exerciseDesc": "Count arrangements of 3 books with adjacency constraint",
+            "focusFirstInput": true,
+            "totalPoints": 2,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "skillCategoryCode": "PERM-RESTRICT",
+            "rangeDesc": "",
+            "isQuestionCopyrighted": true,
+            "credit": "SASMO 2019, Primary 6",
+            "tags": [
+                "arrangements",
+                "permutation",
+                "constraint"
+            ],
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>William has 3 books: Charlotte&rsquo;s Web, Little Prince and Hobbit. How many ways can he arrange these books in a row such that Hobbit and Charlotte&rsquo;s Web are next to each other?</span></p>",
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeysPerRow": 2,
+                    "shuffleAnswerChoices": false,
+                    "answerKeys": [
+                        {
+                            "content": "6",
+                            "answerCodes": [
+                                "u4a"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "2",
+                            "answerCodes": [
+                                "u4b"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "4",
+                            "answerCodes": [
+                                "u4c"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        1
+                                    ]
+                                ]
+                            ],
+                            "answerExplanation": "<p><span class='audio-enabled'>There are 4 ways of arrangement as shown below:</span></p><p><span class='audio-enabled'>(1) Hobbit &ndash; Charlotte&rsquo;s Web &ndash; Little Prince</span></p><p><span class='audio-enabled'>(2) Charlotte&rsquo;s Web &ndash; Hobbit &ndash; Little Prince</span></p><p><span class='audio-enabled'>(3) Little Prince &ndash; Hobbit &ndash; Charlotte&rsquo;s Web</span></p><p><span class='audio-enabled'>(4) Little Prince &ndash; Charlotte&rsquo;s Web &ndash; Hobbit</span></p>"
+                        },
+                        {
+                            "content": "12",
+                            "answerCodes": [
+                                "u4d"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "None of the above",
+                            "answerCodes": [
+                                "u4e"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "explanation": "STATIC"
+        },
+        {
+            "scoringPolicy": {
+                "points": 2,
+                "negativePoints": 1,
+                "unansweredPenalty": 0,
+                "allowPartialScoring": 0
+            },
+            "questionType": "MULTIPLE_CHOICE",
+            "exerciseDesc": "Find percentage of baseball cards given away",
+            "focusFirstInput": true,
+            "totalPoints": 2,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "skillCategoryCode": "PERCENT-CALC-PERCENT-WP",
+            "rangeDesc": "",
+            "isQuestionCopyrighted": true,
+            "credit": "SASMO 2019, Primary 6",
+            "tags": [
+                "percentage",
+                "word-problem",
+                "subtraction"
+            ],
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>Clayton gave 77 baseball cards to his friend and 112 baseball cards to his brother. In the end, Clayton is left with 441 baseball cards. What percentage of his original number of cards did Clayton give away?</span></p>",
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeysPerRow": 2,
+                    "shuffleAnswerChoices": false,
+                    "answerKeys": [
+                        {
+                            "content": "70%",
+                            "answerCodes": [
+                                "u5a"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "60%",
+                            "answerCodes": [
+                                "u5b"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "40%",
+                            "answerCodes": [
+                                "u5c"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "30%",
+                            "answerCodes": [
+                                "u5d"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        1
+                                    ]
+                                ]
+                            ],
+                            "answerExplanation": "<p><span class='audio-enabled'>The number of cards Clayton gave away is 77 + 112 = 189.</span></p><p><span class='audio-enabled'>His original number of cards was 189 + 441 = 630.</span></p><p><span class='audio-enabled'>Hence the percentage is 189 &divide; 630 &times; 100 = <strong>30%</strong>.</span></p>"
+                        },
+                        {
+                            "content": "None of the above",
+                            "answerCodes": [
+                                "u5e"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "explanation": "STATIC"
+        },
+        {
+            "scoringPolicy": {
+                "points": 2,
+                "negativePoints": 1,
+                "unansweredPenalty": 0,
+                "allowPartialScoring": 0
+            },
+            "questionType": "MULTIPLE_CHOICE",
+            "exerciseDesc": "Find angle EAC using properties of squares and equilateral triangle",
+            "focusFirstInput": true,
+            "totalPoints": 2,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "skillCategoryCode": "TRI-ISO-FIND-ANGLES",
+            "rangeDesc": "",
+            "isQuestionCopyrighted": true,
+            "credit": "SASMO 2019, Primary 6",
+            "tags": [
+                "angles",
+                "isosceles-triangle",
+                "squares"
+            ],
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>In the diagram, <em>ABCD</em> and <em>CEFG</em> are squares, and <em>CED</em> is an equilateral triangle. Find the measurement (in degrees) of the angle &ang;EAC.</span></p><img src='/assets/SASMO/-PRIMARY/SASMO---primary---2019-2019---G-6---actual---001-Q06-001.svg' style='width:280px; height:auto;' class='mb-2' />",
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeysPerRow": 2,
+                    "shuffleAnswerChoices": false,
+                    "answerKeys": [
+                        {
+                            "content": "45&deg;",
+                            "answerCodes": [
+                                "u6a"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "36&deg;",
+                            "answerCodes": [
+                                "u6b"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "32&deg;",
+                            "answerCodes": [
+                                "u6c"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "30&deg;",
+                            "answerCodes": [
+                                "u6d"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        1
+                                    ]
+                                ]
+                            ],
+                            "answerExplanation": "<p><span class='audio-enabled'>It is given that &ang;CDA = 90&deg; and &ang;CDE = 60&deg;, then</span></p><p><span class='audio-enabled'>&ang;ADE = &ang;CDA + &ang;CDE = 90&deg; + 60&deg; = 150&deg;</span></p><p><span class='audio-enabled'>Triangle ADE is isosceles since AD = DC = DE. Hence</span></p><p><span class='audio-enabled'>&ang;EAD = &ang;AED = (180&deg; &minus; &ang;ADE) &divide; 2 = (180&deg; &minus; 150&deg;) &divide; 2 = 15&deg;</span></p><p><span class='audio-enabled'>&ang;EAC = &ang;CAD &minus; &ang;EAD = 45&deg; &minus; 15&deg; = <strong>30&deg;</strong>.</span></p>"
+                        },
+                        {
+                            "content": "None of the above",
+                            "answerCodes": [
+                                "u6e"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "explanation": "STATIC"
+        },
+        {
+            "scoringPolicy": {
+                "points": 2,
+                "negativePoints": 1,
+                "unansweredPenalty": 0,
+                "allowPartialScoring": 0
+            },
+            "questionType": "MULTIPLE_CHOICE",
+            "exerciseDesc": "Find total gold coins using system of linear equations",
+            "focusFirstInput": true,
+            "totalPoints": 2,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "skillCategoryCode": "CHAIN-WP",
+            "rangeDesc": "",
+            "isQuestionCopyrighted": true,
+            "credit": "SASMO 2019, Primary 6",
+            "tags": [
+                "algebra",
+                "simultaneous-equations",
+                "averages"
+            ],
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>Annabelle, Betty, Cynthia and Dora are playing a new video game. After the first round of the game:</span></p><ul><li><span class='audio-enabled'>Cynthia&rsquo;s number of gold coins is equal to the average number of gold coins Annabelle and Betty have.</span></li><li><span class='audio-enabled'>Annabelle&rsquo;s number of gold coins is half of Betty&rsquo;s.</span></li><li><span class='audio-enabled'>Betty and Dora got the same number of gold coins.</span></li><li><span class='audio-enabled'>Dora got 10 more gold coins than Cynthia.</span></li></ul><p><span class='audio-enabled'>What is their total number of gold coins after the first round?</span></p>",
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeysPerRow": 2,
+                    "shuffleAnswerChoices": false,
+                    "answerKeys": [
+                        {
+                            "content": "140",
+                            "answerCodes": [
+                                "u7a"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "130",
+                            "answerCodes": [
+                                "u7b"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        1
+                                    ]
+                                ]
+                            ],
+                            "answerExplanation": "<p><span class='audio-enabled'>Let Betty&rsquo;s number of gold coins be 2 units. Then Dora has 2 units and Annabelle has 1 unit.</span></p><p><span class='audio-enabled'>The average of Annabelle and Betty is (1 + 2) &divide; 2 = 1.5 units, so Cynthia has 1.5 units.</span></p><p><span class='audio-enabled'>Dora &minus; Cynthia = 2 &minus; 1.5 = 0.5 unit = 10, so 1 unit = 20.</span></p><p><span class='audio-enabled'>Total = (1 + 2 + 1.5 + 2) &times; 20 = 6.5 &times; 20 = <strong>130</strong>.</span></p>"
+                        },
+                        {
+                            "content": "70",
+                            "answerCodes": [
+                                "u7c"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "Insufficient data",
+                            "answerCodes": [
+                                "u7d"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "None of the above",
+                            "answerCodes": [
+                                "u7e"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "explanation": "STATIC"
+        },
+        {
+            "scoringPolicy": {
+                "points": 2,
+                "negativePoints": 1,
+                "unansweredPenalty": 0,
+                "allowPartialScoring": 0
+            },
+            "questionType": "MULTIPLE_CHOICE",
+            "exerciseDesc": "Find digit sum of cyclic even number divisible by 9",
+            "focusFirstInput": true,
+            "totalPoints": 2,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "skillCategoryCode": "MF-DIVISIBILITY-RULES",
+            "rangeDesc": "",
+            "isQuestionCopyrighted": true,
+            "credit": "SASMO 2019, Primary 6",
+            "tags": [
+                "divisibility",
+                "even-numbers",
+                "digit-sum"
+            ],
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>Each of the 3-digit numbers <em>ABC</em>, <em>BCA</em> and <em>CAB</em> is even and divisible by 9. If A, B and C are different digits, find the value of A + B + C.</span></p>",
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeysPerRow": 2,
+                    "shuffleAnswerChoices": false,
+                    "answerKeys": [
+                        {
+                            "content": "18",
+                            "answerCodes": [
+                                "u8a"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        1
+                                    ]
+                                ]
+                            ],
+                            "answerExplanation": "<p><span class='audio-enabled'>The digits A, B and C are all even since ABC, BCA and CAB are all even.</span></p><p><span class='audio-enabled'>Using the divisibility test for 9, the sum A + B + C is divisible by 9.</span></p><p><span class='audio-enabled'>Since all digits are even, A + B + C = <strong>18</strong>.</span></p>"
+                        },
+                        {
+                            "content": "9",
+                            "answerCodes": [
+                                "u8b"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "20",
+                            "answerCodes": [
+                                "u8c"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "12",
+                            "answerCodes": [
+                                "u8d"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "None of the above",
+                            "answerCodes": [
+                                "u8e"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "explanation": "STATIC"
+        },
+        {
+            "scoringPolicy": {
+                "points": 2,
+                "negativePoints": 1,
+                "unansweredPenalty": 0,
+                "allowPartialScoring": 0
+            },
+            "questionType": "MULTIPLE_CHOICE",
+            "exerciseDesc": "Identify false statement about whole numbers from 1 to 50",
+            "focusFirstInput": true,
+            "totalPoints": 2,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "skillCategoryCode": "DIGNUM-MULTIPLES",
+            "rangeDesc": "",
+            "isQuestionCopyrighted": true,
+            "credit": "SASMO 2019, Primary 6",
+            "tags": [
+                "multiples",
+                "counting",
+                "true-false"
+            ],
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>Consider all the whole numbers from 1 to 50. Which of the following is NOT true about them?</span></p>",
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeysPerRow": 2,
+                    "shuffleAnswerChoices": false,
+                    "answerKeys": [
+                        {
+                            "content": "The number of even numbers is the same as the number of odd numbers.",
+                            "answerCodes": [
+                                "u9a"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "Writing all the digits, the digit &ldquo;0&rdquo; is the least occurring digit.",
+                            "answerCodes": [
+                                "u9b"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "There are more 2-digit numbers than 1-digit numbers.",
+                            "answerCodes": [
+                                "u9c"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "The number of multiples of 5 is the same as the number of multiples of 7.",
+                            "answerCodes": [
+                                "u9d"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        1
+                                    ]
+                                ]
+                            ],
+                            "answerExplanation": "<p><span class='audio-enabled'>A. True &mdash; there are 25 even and 25 odd numbers.</span></p><p><span class='audio-enabled'>B. True &mdash; the digit &ldquo;0&rdquo; appears only 5 times.</span></p><p><span class='audio-enabled'>C. True &mdash; there are nine 1-digit numbers and 41 2-digit numbers.</span></p><p><span class='audio-enabled'>D. NOT True &mdash; there are 10 multiples of 5 but only 7 multiples of 7.</span></p><p><span class='audio-enabled'>E. True &mdash; the average is 25.5, which is not a whole number.</span></p>"
+                        },
+                        {
+                            "content": "The average of the 50 numbers is not a whole number.",
+                            "answerCodes": [
+                                "u9e"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "explanation": "STATIC"
+        },
+        {
+            "scoringPolicy": {
+                "points": 2,
+                "negativePoints": 1,
+                "unansweredPenalty": 0,
+                "allowPartialScoring": 0
+            },
+            "questionType": "MULTIPLE_CHOICE",
+            "exerciseDesc": "Find time for tank leakage to empty full tank",
+            "focusFirstInput": true,
+            "totalPoints": 2,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "skillCategoryCode": "EXCESSSHORTAGE-DIRECT",
+            "rangeDesc": "",
+            "isQuestionCopyrighted": true,
+            "credit": "SASMO 2019, Primary 6",
+            "tags": [
+                "rates",
+                "fractions",
+                "work-problem"
+            ],
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>A pipe can fill up an empty tank with water in 4 hours. However, due to the leakage in the tank, the pipe fills the empty tank in 12 hours. If the tank is full of water and the pipe is removed, how long will the leakage take to empty the full tank?</span></p>",
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeysPerRow": 2,
+                    "shuffleAnswerChoices": false,
+                    "answerKeys": [
+                        {
+                            "content": "6 hours",
+                            "answerCodes": [
+                                "u10a"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        1
+                                    ]
+                                ]
+                            ],
+                            "answerExplanation": "<p><span class='audio-enabled'>In 1 hour, the pipe can fill <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/4\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>4</mn></mfrac></mstyle></math> of the tank.</span></p><p><span class='audio-enabled'>Due to leakage, the pipe only fills <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/12\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>12</mn></mfrac></mstyle></math> of the tank per hour.</span></p><p><span class='audio-enabled'>Therefore, the leakage empties <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/4\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>4</mn></mfrac></mstyle></math> &minus; <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/12\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>12</mn></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/6\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>6</mn></mfrac></mstyle></math> of the tank per hour.</span></p><p><span class='audio-enabled'>So the leakage takes <strong>6 hours</strong> to empty the full tank.</span></p>"
+                        },
+                        {
+                            "content": "8 hours",
+                            "answerCodes": [
+                                "u10b"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "9 hours",
+                            "answerCodes": [
+                                "u10c"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "16 hours",
+                            "answerCodes": [
+                                "u10d"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "None of the above",
+                            "answerCodes": [
+                                "u10e"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "explanation": "STATIC"
+        },
+        {
+            "scoringPolicy": {
+                "points": 2,
+                "negativePoints": 1,
+                "unansweredPenalty": 0,
+                "allowPartialScoring": 0
+            },
+            "questionType": "MULTIPLE_CHOICE",
+            "exerciseDesc": "Find day of week using modular arithmetic on days",
+            "focusFirstInput": true,
+            "totalPoints": 2,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "skillCategoryCode": "DIVMOD-CALENDAR",
+            "rangeDesc": "",
+            "isQuestionCopyrighted": true,
+            "credit": "SASMO 2019, Primary 6",
+            "tags": [
+                "days-of-week",
+                "modular-arithmetic",
+                "calendar"
+            ],
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>Seventy days after the day before yesterday is Friday. Which day of the week is tomorrow?</span></p>",
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeysPerRow": 2,
+                    "shuffleAnswerChoices": false,
+                    "answerKeys": [
+                        {
+                            "content": "Friday",
+                            "answerCodes": [
+                                "u11a"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "Saturday",
+                            "answerCodes": [
+                                "u11b"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "Sunday",
+                            "answerCodes": [
+                                "u11c"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "Thursday",
+                            "answerCodes": [
+                                "u11d"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "None of the above",
+                            "answerCodes": [
+                                "u11e"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        1
+                                    ]
+                                ]
+                            ],
+                            "answerExplanation": "<p><span class='audio-enabled'>70 days is exactly 10 weeks. So 10 weeks after the day before yesterday is Friday.</span></p><p><span class='audio-enabled'>Hence the day before yesterday is Friday, yesterday is Saturday, today is Sunday, and tomorrow is <strong>Monday</strong>.</span></p>"
+                        }
+                    ]
+                }
+            ],
+            "explanation": "STATIC"
+        },
+        {
+            "scoringPolicy": {
+                "points": 2,
+                "negativePoints": 1,
+                "unansweredPenalty": 0,
+                "allowPartialScoring": 0
+            },
+            "questionType": "MULTIPLE_CHOICE",
+            "exerciseDesc": "Find exact time when clock hands coincide between 6 and 7 pm",
+            "focusFirstInput": true,
+            "totalPoints": 2,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "skillCategoryCode": "CLOCK-OVERLAP",
+            "rangeDesc": "",
+            "isQuestionCopyrighted": true,
+            "credit": "SASMO 2019, Primary 6",
+            "tags": [
+                "clock",
+                "fractions",
+                "algebra"
+            ],
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>At 12 p.m., the hour and minute hand point in the same direction. What is the exact time between 6 p.m. and 7 p.m. when the hour and minute hand point in the same direction?</span></p>",
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeysPerRow": 2,
+                    "shuffleAnswerChoices": false,
+                    "answerKeys": [
+                        {
+                            "content": "6:30 p.m.",
+                            "answerCodes": [
+                                "u12a"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "6:32 <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"8/11\"><mstyle displaystyle=\"true\"><mfrac><mn>8</mn><mn>11</mn></mfrac></mstyle></math> p.m.",
+                            "answerCodes": [
+                                "u12b"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        1
+                                    ]
+                                ]
+                            ],
+                            "answerExplanation": "<p><span class='audio-enabled'>Let x be the number of minutes after 6 p.m. when the hands coincide.</span></p><p><span class='audio-enabled'>The hour hand is at 180&deg; + 0.5x and the minute hand is at 6x.</span></p><p><span class='audio-enabled'>Setting equal: 180 + 0.5x = 6x &rArr; 180 = 5.5x &rArr; x = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"360/11\"><mstyle displaystyle=\"true\"><mfrac><mn>360</mn><mn>11</mn></mfrac></mstyle></math> = 32<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"8/11\"><mstyle displaystyle=\"true\"><mfrac><mn>8</mn><mn>11</mn></mfrac></mstyle></math>.</span></p><p><span class='audio-enabled'>The time is <strong>6:32 <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"8/11\"><mstyle displaystyle=\"true\"><mfrac><mn>8</mn><mn>11</mn></mfrac></mstyle></math> p.m.</strong></span></p>"
+                        },
+                        {
+                            "content": "6:33 <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"3/11\"><mstyle displaystyle=\"true\"><mfrac><mn>3</mn><mn>11</mn></mfrac></mstyle></math> p.m.",
+                            "answerCodes": [
+                                "u12c"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "6:32 <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"7/11\"><mstyle displaystyle=\"true\"><mfrac><mn>7</mn><mn>11</mn></mfrac></mstyle></math> p.m.",
+                            "answerCodes": [
+                                "u12d"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "None of the above",
+                            "answerCodes": [
+                                "u12e"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "explanation": "STATIC"
+        },
+        {
+            "scoringPolicy": {
+                "points": 2,
+                "negativePoints": 1,
+                "unansweredPenalty": 0,
+                "allowPartialScoring": 0
+            },
+            "questionType": "MULTIPLE_CHOICE",
+            "exerciseDesc": "Identify slowest runner when exactly 3 of 4 statements are true",
+            "focusFirstInput": true,
+            "totalPoints": 2,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "skillCategoryCode": "LOGIC-TRUTH-LIE",
+            "rangeDesc": "",
+            "isQuestionCopyrighted": true,
+            "credit": "SASMO 2019, Primary 6",
+            "tags": [
+                "logic",
+                "truth-lie",
+                "deduction"
+            ],
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>Four athletes run in a marathon, and made the following statements:</span></p><p><span class='audio-enabled'>Tom: I&rsquo;m the fastest.</span></p><p><span class='audio-enabled'>Jack: I&rsquo;m the slowest.</span></p><p><span class='audio-enabled'>Lionel: I&rsquo;m neither the slowest nor the fastest.</span></p><p><span class='audio-enabled'>Robert: I&rsquo;m not the fastest.</span></p><p><span class='audio-enabled'>If exactly 3 of them are telling the truth, who is the slowest?</span></p>",
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeysPerRow": 2,
+                    "shuffleAnswerChoices": false,
+                    "answerKeys": [
+                        {
+                            "content": "Tom",
+                            "answerCodes": [
+                                "u13a"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "Jack",
+                            "answerCodes": [
+                                "u13b"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "Lionel",
+                            "answerCodes": [
+                                "u13c"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "Robert",
+                            "answerCodes": [
+                                "u13d"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        1
+                                    ]
+                                ]
+                            ],
+                            "answerExplanation": "<p><span class='audio-enabled'>Exactly 3 tell the truth, meaning only one lied.</span></p><p><span class='audio-enabled'>If Jack lied, then he is not the slowest. Tom is fastest (true), Lionel is middle (true), Robert is not fastest (true). Jack, Tom, and Lionel are not the slowest, so <strong>Robert</strong> is the slowest.</span></p>"
+                        },
+                        {
+                            "content": "Insufficient data",
+                            "answerCodes": [
+                                "u13e"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "explanation": "STATIC"
+        },
+        {
+            "scoringPolicy": {
+                "points": 2,
+                "negativePoints": 1,
+                "unansweredPenalty": 0,
+                "allowPartialScoring": 0
+            },
+            "questionType": "MULTIPLE_CHOICE",
+            "exerciseDesc": "Find least M such that product 2 to M is multiple of 1365",
+            "focusFirstInput": true,
+            "totalPoints": 2,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "skillCategoryCode": "MF-COMMON-FACTORS",
+            "rangeDesc": "",
+            "isQuestionCopyrighted": true,
+            "credit": "SASMO 2019, Primary 6",
+            "tags": [
+                "prime-factorisation",
+                "multiples",
+                "factors"
+            ],
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>The product of all whole numbers from 2 to M is a multiple of 1365. What is the least possible value of M?</span></p>",
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeysPerRow": 2,
+                    "shuffleAnswerChoices": false,
+                    "answerKeys": [
+                        {
+                            "content": "13",
+                            "answerCodes": [
+                                "u14a"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        1
+                                    ]
+                                ]
+                            ],
+                            "answerExplanation": "<p><span class='audio-enabled'>1365 = 3 &times; 5 &times; 7 &times; 13.</span></p><p><span class='audio-enabled'>Since 13 is the highest prime factor of 1365, M must be at least 13 for the product 2 &times; 3 &times; &hellip; &times; M to contain all prime factors of 1365.</span></p>"
+                        },
+                        {
+                            "content": "15",
+                            "answerCodes": [
+                                "u14b"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "65",
+                            "answerCodes": [
+                                "u14c"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "1365",
+                            "answerCodes": [
+                                "u14d"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "None of the above",
+                            "answerCodes": [
+                                "u14e"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "explanation": "STATIC"
+        },
+        {
+            "scoringPolicy": {
+                "points": 2,
+                "negativePoints": 1,
+                "unansweredPenalty": 0,
+                "allowPartialScoring": 0
+            },
+            "questionType": "MULTIPLE_CHOICE",
+            "exerciseDesc": "Find missing figure using triangle orientation pattern rules",
+            "focusFirstInput": true,
+            "totalPoints": 2,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "skillCategoryCode": "PATTERN-NOVEL",
+            "rangeDesc": "",
+            "isQuestionCopyrighted": true,
+            "credit": "SASMO 2019, Primary 6",
+            "tags": [
+                "pattern",
+                "visual",
+                "triangles"
+            ],
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>Find the missing figure in the diagram below.</span></p><img src='/assets/SASMO/-PRIMARY/SASMO---primary---2019-2019---G-6---actual---001-Q15-001.svg' style='width:380px; height:auto;' class='mb-2' />",
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeysPerRow": 2,
+                    "shuffleAnswerChoices": false,
+                    "answerKeys": [
+                        {
+                            "content": "<div style='text-align:center'><img src='/assets/SASMO/-PRIMARY/SASMO---primary---2019-2019---G-6---actual---001-Q15-002.svg' style='width:120px; height:auto;' class='mb-1' /><br/>A</div>",
+                            "answerCodes": [
+                                "u15a"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "<div style='text-align:center'><img src='/assets/SASMO/-PRIMARY/SASMO---primary---2019-2019---G-6---actual---001-Q15-003.svg' style='width:120px; height:auto;' class='mb-1' /><br/>B</div>",
+                            "answerCodes": [
+                                "u15b"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "<div style='text-align:center'><img src='/assets/SASMO/-PRIMARY/SASMO---primary---2019-2019---G-6---actual---001-Q15-004.svg' style='width:120px; height:auto;' class='mb-1' /><br/>C</div>",
+                            "answerCodes": [
+                                "u15c"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "<div style='text-align:center'><img src='/assets/SASMO/-PRIMARY/SASMO---primary---2019-2019---G-6---actual---001-Q15-005.svg' style='width:120px; height:auto;' class='mb-1' /><br/>D</div>",
+                            "answerCodes": [
+                                "u15d"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        1
+                                    ]
+                                ]
+                            ],
+                            "answerExplanation": "<p><span class='audio-enabled'>The pattern in every column follows three rules:</span></p><p><span class='audio-enabled'>Rule 1: If 2 triangles in the same position face the same direction &rarr; result faces the opposite direction.</span></p><p><span class='audio-enabled'>Rule 2: If 2 triangles face different directions &rarr; no triangle in that position.</span></p><p><span class='audio-enabled'>Rule 3: If only 1 triangle is in the position &rarr; that triangle appears unchanged.</span></p><p><span class='audio-enabled'>Applying these rules to the third column gives <strong>Option D</strong>.</span></p>"
+                        },
+                        {
+                            "content": "<div style='text-align:center'><img src='/assets/SASMO/-PRIMARY/SASMO---primary---2019-2019---G-6---actual---001-Q15-006.svg' style='width:120px; height:auto;' class='mb-1' /><br/>E</div>",
+                            "answerCodes": [
+                                "u15e"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "explanation": "STATIC"
+        },
+        {
+            "scoringPolicy": {
+                "points": 4,
+                "negativePoints": 0,
+                "unansweredPenalty": 0,
+                "allowPartialScoring": 0
+            },
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Count triangles in diagram by size",
+            "focusFirstInput": true,
+            "totalPoints": 4,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "skillCategoryCode": "CSHAPE-TRI-LAYER-FORM",
+            "rangeDesc": "",
+            "isQuestionCopyrighted": true,
+            "credit": "",
+            "tags": [
+                "counting-shapes",
+                "triangles",
+                "systematic"
+            ],
+            "answerExplanation": "<p><span class='audio-enabled'>The following are the numbers of triangles by type:</span></p><p><span class='audio-enabled'>1-part triangles: 19</span></p><p><span class='audio-enabled'>4-part triangles: 10</span></p><p><span class='audio-enabled'>9-part triangles: 3</span></p><p><span class='audio-enabled'>Total = 19 + 10 + 3 = <strong>32</strong> triangles.</span></p>",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>How many triangles are there in the diagram?</span></p><img src='/assets/SASMO/-PRIMARY/SASMO---primary---2019-2019---G-6---actual---001-Q16-001.svg' style='width:380px; height:auto;' class='mb-2' />",
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": [
+                        {
+                            "caseSensitive": false,
+                            "ignoreSpaces": true,
+                            "answerCodes": [
+                                "f19p93810"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        "32"
+                                    ]
+                                ]
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "explanation": "STATIC"
+        },
+        {
+            "scoringPolicy": {
+                "points": 4,
+                "negativePoints": 0,
+                "unansweredPenalty": 0,
+                "allowPartialScoring": 0
+            },
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Find numerator of geometric series sum in simplest form",
+            "focusFirstInput": true,
+            "totalPoints": 4,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "skillCategoryCode": "GAUSS-TELESCOPING-SUMS",
+            "rangeDesc": "",
+            "isQuestionCopyrighted": true,
+            "credit": "",
+            "tags": [
+                "fractions",
+                "geometric-series",
+                "pattern"
+            ],
+            "answerExplanation": "<p><span class='audio-enabled'>Observe the following pattern:</span></p><p><span class='audio-enabled'><math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/2\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math> + <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/4\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>4</mn></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"3/4\"><mstyle displaystyle=\"true\"><mfrac><mn>3</mn><mn>4</mn></mfrac></mstyle></math></span></p><p><span class='audio-enabled'><math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"3/4\"><mstyle displaystyle=\"true\"><mfrac><mn>3</mn><mn>4</mn></mfrac></mstyle></math> + <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/8\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>8</mn></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"7/8\"><mstyle displaystyle=\"true\"><mfrac><mn>7</mn><mn>8</mn></mfrac></mstyle></math></span></p><p><span class='audio-enabled'><math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"7/8\"><mstyle displaystyle=\"true\"><mfrac><mn>7</mn><mn>8</mn></mfrac></mstyle></math> + <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/16\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>16</mn></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"15/16\"><mstyle displaystyle=\"true\"><mfrac><mn>15</mn><mn>16</mn></mfrac></mstyle></math></span></p><p><span class='audio-enabled'>The numerator is always 1 less than the denominator. Thus:</span></p><p><span class='audio-enabled'><math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/2\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math> + <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/4\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>4</mn></mfrac></mstyle></math> + &hellip; + <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/128\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>128</mn></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"127/128\"><mstyle displaystyle=\"true\"><mfrac><mn>127</mn><mn>128</mn></mfrac></mstyle></math>.</span></p><p><span class='audio-enabled'>The numerator is <strong>127</strong>.</span></p>",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>Find the numerator of the following sum in its simplest form.</span></p><p><math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/2\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math> + <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/4\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>4</mn></mfrac></mstyle></math> + <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/8\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>8</mn></mfrac></mstyle></math> + &hellip; + <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/128\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>128</mn></mfrac></mstyle></math></p>",
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": [
+                        {
+                            "caseSensitive": false,
+                            "ignoreSpaces": true,
+                            "answerCodes": [
+                                "f19p24592"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        "127"
+                                    ]
+                                ]
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "explanation": "STATIC"
+        },
+        {
+            "scoringPolicy": {
+                "points": 4,
+                "negativePoints": 0,
+                "unansweredPenalty": 0,
+                "allowPartialScoring": 0
+            },
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Find total phone usage given constant percentage decrease",
+            "focusFirstInput": true,
+            "totalPoints": 4,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "skillCategoryCode": "PERCENT-CALC-PERCENT-WP",
+            "rangeDesc": "",
+            "isQuestionCopyrighted": true,
+            "credit": "",
+            "tags": [
+                "percentage",
+                "bar-chart",
+                "arithmetic"
+            ],
+            "answerExplanation": "<p><span class='audio-enabled'>The percentage decrease from September to October is (300 &minus; 240) &divide; 300 &times; 100 = 20%.</span></p><p><span class='audio-enabled'>November usage = 240 &times; 80% = 192 hours.</span></p><p><span class='audio-enabled'>December usage = 192 &times; 80% = 153.6 hours.</span></p><p><span class='audio-enabled'>Total = 300 + 240 + 192 + 153.6 = 885.6 &asymp; <strong>886</strong> hours.</span></p>",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>The following bar chart shows Nicki&rsquo;s usage time of her phone in four months. The percentage decrease in the amount of usage time remains the same every following month. Find Nicki&rsquo;s total number of usage time, in hours, during these four months. Round off your answer to the nearest whole number.</span></p><img src='/assets/SASMO/-PRIMARY/SASMO---primary---2019-2019---G-6---actual---001-Q18-001.svg' style='width:380px; height:auto;' class='mb-2' />",
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": [
+                        {
+                            "caseSensitive": false,
+                            "ignoreSpaces": true,
+                            "answerCodes": [
+                                "f19p13278"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        "886"
+                                    ]
+                                ]
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "explanation": "STATIC"
+        },
+        {
+            "scoringPolicy": {
+                "points": 4,
+                "negativePoints": 0,
+                "unansweredPenalty": 0,
+                "allowPartialScoring": 0
+            },
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Find missing number in sequence representing days in months",
+            "focusFirstInput": true,
+            "totalPoints": 4,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "skillCategoryCode": "PATTERN-INTERWOVEN",
+            "rangeDesc": "",
+            "isQuestionCopyrighted": true,
+            "credit": "",
+            "tags": [
+                "sequence",
+                "calendar",
+                "months"
+            ],
+            "answerExplanation": "<p><span class='audio-enabled'>The pattern represents the number of days in each month followed by the month number:</span></p><p><span class='audio-enabled'>January (31 days) &rarr; 131, February (28 days) &rarr; 228, March (31) &rarr; 331, &hellip;</span></p><p><span class='audio-enabled'>The missing number represents August, which has 31 days &rarr; <strong>831</strong>.</span></p>",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>What is the missing number in the sequence below?</span></p><p><span class='audio-enabled'>131, 228, 331, 430, 531, 630, 731, ?, 930</span></p>",
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": [
+                        {
+                            "caseSensitive": false,
+                            "ignoreSpaces": true,
+                            "answerCodes": [
+                                "f19p46048"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        "831"
+                                    ]
+                                ]
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "explanation": "STATIC"
+        },
+        {
+            "scoringPolicy": {
+                "points": 4,
+                "negativePoints": 0,
+                "unansweredPenalty": 0,
+                "allowPartialScoring": 0
+            },
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Find total candies given ratio and difference constraints",
+            "focusFirstInput": true,
+            "totalPoints": 4,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "skillCategoryCode": "RATIO-DIRECT-SOLVE",
+            "rangeDesc": "",
+            "isQuestionCopyrighted": true,
+            "credit": "",
+            "tags": [
+                "ratio",
+                "word-problem",
+                "simultaneous"
+            ],
+            "answerExplanation": "<p><span class='audio-enabled'>A:B+C+D = 1:3, B:A+C+D = 1:4, C:A+B+D = 2:5.</span></p><p><span class='audio-enabled'>Equalising the totals: A = 35 units, B = 28 units, C = 40 units, D = 140 &minus; 35 &minus; 28 &minus; 40 = 37 units.</span></p><p><span class='audio-enabled'>Since Drake bought 3 less than Cassie: 40 &minus; 37 = 3 units = 3 candies &rArr; 1 unit = 1 candy.</span></p><p><span class='audio-enabled'>Total = 140 units = <strong>140</strong> candies.</span></p>",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>Andrew, Barry, Cassie and Drake bought some candies from a grocery shop. The number of candies Andrew bought is equal to <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/3\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>3</mn></mfrac></mstyle></math> of the total number of candies of Barry, Cassie and Drake. Barry&rsquo;s number of candies is equal to 25% of the total number of candies of Andrew, Cassie and Drake. The ratio of Cassie&rsquo;s candies to the total number of candies of the other three is 2:5. Drake bought 3 candies less than Cassie. How many candies did four of them buy altogether?</span></p>",
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": [
+                        {
+                            "caseSensitive": false,
+                            "ignoreSpaces": true,
+                            "answerCodes": [
+                                "f19p42098"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        "140"
+                                    ]
+                                ]
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "explanation": "STATIC"
+        },
+        {
+            "scoringPolicy": {
+                "points": 4,
+                "negativePoints": 0,
+                "unansweredPenalty": 0,
+                "allowPartialScoring": 0
+            },
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Find least sum of 30 numbers with even product of any 11",
+            "focusFirstInput": true,
+            "totalPoints": 4,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "skillCategoryCode": "EVENODD-PROVE-SUM-IMPOSSIBLE",
+            "rangeDesc": "",
+            "isQuestionCopyrighted": true,
+            "credit": "",
+            "tags": [
+                "odd-even",
+                "parity",
+                "optimisation"
+            ],
+            "answerExplanation": "<p><span class='audio-enabled'>For the product of any 11 numbers to be even, there must be at most 10 odd numbers among the 30.</span></p><p><span class='audio-enabled'>If there are exactly 10 odd numbers, the sum of those 10 odd numbers is even, making the total sum even &mdash; contradicting the odd sum requirement. So there are at most 9 odd numbers.</span></p><p><span class='audio-enabled'>With 9 odd numbers and 21 even numbers, the least possible sum is:</span></p><p><span class='audio-enabled'>1 + 3 + 5 + 7 + 9 + 11 + 13 + 15 + 17 + 2 + 4 + 6 + 8 + 10 + 12 + 14 + 16 + 18 + 20 + 22 + &hellip; + 42 = <strong>543</strong>.</span></p>",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>Tom selected 30 different whole numbers such that the product of any 11 numbers is always even. The sum of the 30 numbers is an odd number. Find the least possible sum of these numbers.</span></p>",
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": [
+                        {
+                            "caseSensitive": false,
+                            "ignoreSpaces": true,
+                            "answerCodes": [
+                                "f19p39256"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        "543"
+                                    ]
+                                ]
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "explanation": "STATIC"
+        },
+        {
+            "scoringPolicy": {
+                "points": 4,
+                "negativePoints": 0,
+                "unansweredPenalty": 0,
+                "allowPartialScoring": 0
+            },
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Find time for two runners to first meet at starting point (LCM)",
+            "focusFirstInput": true,
+            "totalPoints": 4,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "skillCategoryCode": "MF-COMMON-MULT",
+            "rangeDesc": "",
+            "isQuestionCopyrighted": true,
+            "credit": "",
+            "tags": [
+                "LCM",
+                "running",
+                "time"
+            ],
+            "answerExplanation": "<p><span class='audio-enabled'>Matt completes one lap in 168 &divide; 3 = 56 seconds.</span></p><p><span class='audio-enabled'>Jack completes one lap in 168 &divide; 7 = 24 seconds.</span></p><p><span class='audio-enabled'>They first meet at point A after LCM(56, 24) = <strong>168</strong> seconds.</span></p>",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>The diagram below shows triangular tracks <em>ABC</em> and <em>ABD</em> from above. Triangles ABC and ABD are equilateral, and the perimeter of the triangular track ABC is 168 metres. Matt runs around the track in the direction A &rarr; B &rarr; C &rarr; A at 3 m/s. Jack runs around the track in the direction A &rarr; B &rarr; D &rarr; A at 7 m/s. If Matt and Jack start running from point A at the same time, how many seconds later will they meet each other for the first time at point A?</span></p><img src='/assets/SASMO/-PRIMARY/SASMO---primary---2019-2019---G-6---actual---001-Q22-001.svg' style='width:320px; height:auto;' class='mb-2' />",
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": [
+                        {
+                            "caseSensitive": false,
+                            "ignoreSpaces": true,
+                            "answerCodes": [
+                                "f19p28289"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        "168"
+                                    ]
+                                ]
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "explanation": "STATIC"
+        },
+        {
+            "scoringPolicy": {
+                "points": 4,
+                "negativePoints": 0,
+                "unansweredPenalty": 0,
+                "allowPartialScoring": 0
+            },
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Find area of shaded quadrilateral formed by two squares",
+            "focusFirstInput": true,
+            "totalPoints": 4,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "skillCategoryCode": "COMPAREA-SHADED",
+            "rangeDesc": "",
+            "isQuestionCopyrighted": true,
+            "credit": "",
+            "tags": [
+                "area",
+                "quadrilateral",
+                "geometry"
+            ],
+            "answerExplanation": "<p><span class='audio-enabled'>Let H be the intersection of BE and AG, and I be the intersection of CF and AG.</span></p><p><span class='audio-enabled'>Area(CEF) = &frac12; &times; (CD + DE) &times; EF = &frac12; &times; 14 &times; 5 = 35</span></p><p><span class='audio-enabled'>Area(ECB) = &frac12; &times; (CD + DE) &times; BC = &frac12; &times; 14 &times; 9 = 63</span></p><p><span class='audio-enabled'>Area(IEF) = &frac12; &times; DE &times; EF = &frac12; &times; 5 &times; 5 = 12.5</span></p><p><span class='audio-enabled'>Area(HCB) = &frac12; &times; DC &times; BC = &frac12; &times; 9 &times; 9 = 40.5</span></p><p><span class='audio-enabled'>Area(CHEI) = 35 + 63 &minus; 12.5 &minus; 40.5 = <strong>45</strong> cm&sup2;.</span></p>",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>In the diagram, <em>ABCD</em> and <em>DEFG</em> are squares with AB = 9 cm and DE = 5 cm. If &ang;CDG = 90&deg;, find the area (in cm&sup2;) of the shaded quadrilateral.</span></p><img src='/assets/SASMO/-PRIMARY/SASMO---primary---2019-2019---G-6---actual---001-Q23-001.svg' style='width:320px; height:auto;' class='mb-2' />",
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": [
+                        {
+                            "caseSensitive": false,
+                            "ignoreSpaces": true,
+                            "answerCodes": [
+                                "f19p23434"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        "45"
+                                    ]
+                                ]
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "explanation": "STATIC"
+        },
+        {
+            "scoringPolicy": {
+                "points": 4,
+                "negativePoints": 0,
+                "unansweredPenalty": 0,
+                "allowPartialScoring": 0
+            },
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Solve cryptarithm GOOD + DOG = DGDA, find O+D+A+G",
+            "focusFirstInput": true,
+            "totalPoints": 4,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "skillCategoryCode": "CRYPT-ALPHA-ADD-3-PLUS-DIGIT",
+            "rangeDesc": "",
+            "isQuestionCopyrighted": true,
+            "credit": "",
+            "tags": [
+                "cryptarithm",
+                "addition",
+                "digits"
+            ],
+            "answerExplanation": "<p><span class='audio-enabled'>From the thousands column, D = G + 1.</span></p><p><span class='audio-enabled'>In the hundreds column, the ones digit of D + O is G, so O can only be 8 or 9.</span></p><p><span class='audio-enabled'>Case O = 9 leads to a contradiction. Case O = 8:</span></p><p><span class='audio-enabled'>In the tens column, D = 7 (since O + O + 1 = 17), G = 6, A = 3.</span></p><p><span class='audio-enabled'>The sum O + D + A + G = 8 + 7 + 3 + 6 = <strong>24</strong>.</span></p>",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>In the following cryptarithm, all the different letters stand for different digits. What is the value of the sum O + D + A + G?</span></p><div class='scroller-h'><table class='tbl-blue' style='text-align:right; width:auto; margin:auto'><tr><td>G</td><td>O</td><td>O</td><td>D</td></tr><tr><td style='border-top:1px solid'>+</td><td></td><td>D</td><td>O</td><td>G</td></tr><tr><td colspan='5'><hr style='margin:2px 0'/></td></tr><tr><td>D</td><td>G</td><td>D</td><td>A</td></tr></table></div>",
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": [
+                        {
+                            "caseSensitive": false,
+                            "ignoreSpaces": true,
+                            "answerCodes": [
+                                "f19p98696"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        "24"
+                                    ]
+                                ]
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "explanation": "STATIC"
+        },
+        {
+            "scoringPolicy": {
+                "points": 4,
+                "negativePoints": 0,
+                "unansweredPenalty": 0,
+                "allowPartialScoring": 0
+            },
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Count digit 1 in all 8-digit dates of year 2019",
+            "focusFirstInput": true,
+            "totalPoints": 4,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "skillCategoryCode": "IQ-DIGIT-COUNT",
+            "rangeDesc": "",
+            "isQuestionCopyrighted": true,
+            "credit": "",
+            "tags": [
+                "digit-counting",
+                "calendar",
+                "systematic"
+            ],
+            "answerExplanation": "<p><span class='audio-enabled'>Each date&rsquo;s year part &ldquo;2019&rdquo; contains one &ldquo;1&rdquo;, giving 365 ones from the year part.</span></p><p><span class='audio-enabled'>Counting &ldquo;1&rdquo;s in the day and month parts month by month:</span></p><p><span class='audio-enabled'>Months 01,03,05,07,08,10,12 (31-day months): 14 &lsquo;1&rsquo;s in day + 31 in month = 45 each (for Jan, Oct, Dec) or 14 each (for Mar, May, Jul, Aug).</span></p><p><span class='audio-enabled'>Month 11 (November): 13 in day + 60 in month = 73.</span></p><p><span class='audio-enabled'>Total from day/month parts = 13 &times; 4 + 14 &times; 4 + 45 &times; 3 + 73 = 316.</span></p><p><span class='audio-enabled'>Grand total = 365 + 316 = <strong>681</strong>.</span></p>",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>January 23, 2019 can be written as 8-digit date format 23/01/2019. September 2, 2019 can be written as 8-digit date format 02/09/2019. How many digit &ldquo;1&rdquo; are there in all 8-digit dates of the year 2019? (For example, the date 25/01/2019 consists two &ldquo;1&rdquo; digits)</span></p>",
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": [
+                        {
+                            "caseSensitive": false,
+                            "ignoreSpaces": true,
+                            "answerCodes": [
+                                "f19p81482"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        "681"
+                                    ]
+                                ]
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "explanation": "STATIC"
+        }
+    ]
+}

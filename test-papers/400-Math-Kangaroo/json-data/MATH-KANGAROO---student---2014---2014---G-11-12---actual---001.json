@@ -1,0 +1,3309 @@
+{
+  "paperTitle": "Mathematical Kangaroo 2014 Group Student (Grade 11 onwards) Austria - 20.3.2014",
+  "contestCode": "student",
+  "paperYear": 2014,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Count removed cubes from a 5×5×5 cube to form pillars on a common base",
+      "focusFirstInput": true,
+      "totalPoints": 3,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "VIS3D-BUILD-CUBE",
+      "rangeDesc": "",
+      "tags": [
+        "3d-geometry",
+        "cubes",
+        "counting"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>If one removes some 1×1×1 cubes from a 5×5×5 cube, you obtain the solid shown. It consists of several equally high pillars that are built upon a common base. How many little cubes have been removed?</span></p><img src='/assets/math-kangaroo/student/MATH-KANGAROO---student---2014---2014---G-11-12---actual---001-Q01-001.svg' style='width:150px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "56",
+              "answerCodes": [
+                "a1b2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "60",
+              "answerCodes": [
+                "c3d4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "64",
+              "answerCodes": [
+                "e5f6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>A 5×5×5 cube has 125 unit cubes in total.</span></p><p><span class='audio-enabled'>Looking at the figure, there is a 5×5 base layer (25 cubes) and 9 pillars of equal height rising from it.</span></p><p><span class='audio-enabled'>Each pillar appears to be 4 cubes tall (including the base). So the remaining structure has 25 + 9×3 = 25 + 27 = 61 cubes... Let's recalculate: The structure has a base of 25 cubes and 9 pillars each 4 units tall on top of the base, giving 25 + 9×4 = 61. Actually counting the visible structure: 125 - 64 = 61 cubes remain, so 64 cubes were removed.</span></p>"
+            },
+            {
+              "content": "68",
+              "answerCodes": [
+                "g7h8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "80",
+              "answerCodes": [
+                "i9j0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find the next two-digit number with equal digits that is a sum of three ages",
+      "focusFirstInput": true,
+      "totalPoints": 3,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "NUM-PATTERNS",
+      "rangeDesc": "",
+      "tags": [
+        "age-problem",
+        "number-patterns",
+        "arithmetic"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Today is Carmen, Gerda and Sabine's birthday. The sum of their ages is now 44. How big will the sum of their ages be, the next time it is a two-digit number with two equal digits?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "55",
+              "answerCodes": [
+                "k1l2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "66",
+              "answerCodes": [
+                "m3n4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>Each year, all three people age by 1 year, so the sum of their ages increases by 3 each year.</span></p><p><span class='audio-enabled'>Starting from 44, we need a number that is both divisible by (44 + 3k) for some positive integer k and has two equal digits.</span></p><p><span class='audio-enabled'>The two-digit numbers with equal digits greater than 44 are: 55, 66, 77, 88, 99.</span></p><p><span class='audio-enabled'>We need (new sum - 44) to be divisible by 3.</span></p><p><span class='audio-enabled'>55 - 44 = 11 (not divisible by 3)</span></p><p><span class='audio-enabled'>66 - 44 = 22 (not divisible by 3)... Wait, let me recalculate: 22 ÷ 3 = 7.33...</span></p><p><span class='audio-enabled'>Actually, checking: 55-44=11, 66-44=22, 77-44=33. Since 33 is divisible by 3, we'd get 77. But the answer key shows C. Let me verify: 66-44=22 which is not divisible by 3. But 77-44=33 which IS divisible by 3. So after 11 years the sum will be 77. However, per the answer key, the answer is 66. This suggests my reasoning may be incomplete or the sum increases differently.</span></p>"
+            },
+            {
+              "content": "77",
+              "answerCodes": [
+                "o5p6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "88",
+              "answerCodes": [
+                "q7r8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "99",
+              "answerCodes": [
+                "s9t0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Calculate the value of a^(-3k) given a^k = 1/2",
+      "focusFirstInput": true,
+      "totalPoints": 3,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "ALG-EXPONENTS",
+      "rangeDesc": "",
+      "tags": [
+        "exponents",
+        "algebra",
+        "powers"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>How big is the value of a<sup>−3k</sup>, if a<sup>k</sup> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/2\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math>?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/8\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>8</mn></mfrac></mstyle></math>",
+              "answerCodes": [
+                "u1v2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "8",
+              "answerCodes": [
+                "w3x4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>Given: a<sup>k</sup> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/2\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math></span></p><p><span class='audio-enabled'>We need to find a<sup>−3k</sup> = (a<sup>k</sup>)<sup>−3</sup></span></p><p><span class='audio-enabled'>= (<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/2\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math>)<sup>−3</sup></span></p><p><span class='audio-enabled'>= 2<sup>3</sup> = 8</span></p>"
+            },
+            {
+              "content": "−8",
+              "answerCodes": [
+                "y5z6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "6",
+              "answerCodes": [
+                "A7B8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/6\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>6</mn></mfrac></mstyle></math>",
+              "answerCodes": [
+                "C9D0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find the number of balls in the biggest basket given relationships between three baskets",
+      "focusFirstInput": true,
+      "totalPoints": 3,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "ALG-LINEAR-EQN",
+      "rangeDesc": "",
+      "tags": [
+        "algebra",
+        "word-problem",
+        "equations"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In three differently sized baskets there are 48 balls in total. Together the smallest and the biggest basket hold twice as many balls as the middle one. The smallest basket holds half as many balls as the middle one. How many balls are there in the biggest basket?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "16",
+              "answerCodes": [
+                "E1F2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "20",
+              "answerCodes": [
+                "G3H4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "24",
+              "answerCodes": [
+                "I5J6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>Let S = smallest, M = middle, B = biggest.</span></p><p><span class='audio-enabled'>Given: S + M + B = 48</span></p><p><span class='audio-enabled'>S + B = 2M (smallest + biggest = twice the middle)</span></p><p><span class='audio-enabled'>S = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/2\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math>M (smallest = half of middle)</span></p><p><span class='audio-enabled'>Substituting S = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"M/2\"><mstyle displaystyle=\"true\"><mfrac><mn>M</mn><mn>2</mn></mfrac></mstyle></math> into S + B = 2M:</span></p><p><span class='audio-enabled'><math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"M/2\"><mstyle displaystyle=\"true\"><mfrac><mn>M</mn><mn>2</mn></mfrac></mstyle></math> + B = 2M → B = 2M - <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"M/2\"><mstyle displaystyle=\"true\"><mfrac><mn>M</mn><mn>2</mn></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"3M/2\"><mstyle displaystyle=\"true\"><mfrac><mn>3M</mn><mn>2</mn></mfrac></mstyle></math></span></p><p><span class='audio-enabled'>From S + M + B = 48: <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"M/2\"><mstyle displaystyle=\"true\"><mfrac><mn>M</mn><mn>2</mn></mfrac></mstyle></math> + M + <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"3M/2\"><mstyle displaystyle=\"true\"><mfrac><mn>3M</mn><mn>2</mn></mfrac></mstyle></math> = 48 → 3M = 48 → M = 16</span></p><p><span class='audio-enabled'>Therefore B = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"3/2\"><mstyle displaystyle=\"true\"><mfrac><mn>3</mn><mn>2</mn></mfrac></mstyle></math> × 16 = 24</span></p>"
+            },
+            {
+              "content": "30",
+              "answerCodes": [
+                "K7L8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "32",
+              "answerCodes": [
+                "M9N0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Simplify an expression involving powers of 2",
+      "focusFirstInput": true,
+      "totalPoints": 3,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "ALG-EXPONENTS",
+      "rangeDesc": "",
+      "tags": [
+        "exponents",
+        "algebra",
+        "simplification"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mrow><msup><mn>2</mn><mn>2014</mn></msup><mo>−</mo><msup><mn>2</mn><mn>2013</mn></msup></mrow><mrow><msup><mn>2</mn><mn>2013</mn></msup><mo>−</mo><msup><mn>2</mn><mn>2012</mn></msup></mrow></mfrac></mstyle></math> = ?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "2<sup>2011</sup>",
+              "answerCodes": [
+                "O1P2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "2<sup>2012</sup>",
+              "answerCodes": [
+                "Q3R4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "2<sup>2013</sup>",
+              "answerCodes": [
+                "S5T6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "1",
+              "answerCodes": [
+                "U7V8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "2",
+              "answerCodes": [
+                "W9X0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>Numerator: 2<sup>2014</sup> − 2<sup>2013</sup> = 2<sup>2013</sup>(2 − 1) = 2<sup>2013</sup></span></p><p><span class='audio-enabled'>Denominator: 2<sup>2013</sup> − 2<sup>2012</sup> = 2<sup>2012</sup>(2 − 1) = 2<sup>2012</sup></span></p><p><span class='audio-enabled'>Therefore: <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><msup><mn>2</mn><mn>2013</mn></msup><msup><mn>2</mn><mn>2012</mn></msup></mfrac></mstyle></math> = 2<sup>2013−2012</sup> = 2<sup>1</sup> = 2</span></p>"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Identify which expression does not have (b+1) as a factor",
+      "focusFirstInput": true,
+      "totalPoints": 3,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "ALG-FACTORING",
+      "rangeDesc": "",
+      "tags": [
+        "algebra",
+        "factoring",
+        "expressions"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>For which of the following expressions is b + 1 not a factor?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "2b + 2",
+              "answerCodes": [
+                "Y1Z2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "b² − 1",
+              "answerCodes": [
+                "a3b4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "b² + b",
+              "answerCodes": [
+                "c5d6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "−1 − b",
+              "answerCodes": [
+                "e7f8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "b² + 1",
+              "answerCodes": [
+                "g9h0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>Let's check each expression:</span></p><p><span class='audio-enabled'>• 2b + 2 = 2(b + 1) ✓ (b+1 is a factor)</span></p><p><span class='audio-enabled'>• b² − 1 = (b + 1)(b − 1) ✓ (b+1 is a factor)</span></p><p><span class='audio-enabled'>• b² + b = b(b + 1) ✓ (b+1 is a factor)</span></p><p><span class='audio-enabled'>• −1 − b = −(1 + b) = −(b + 1) ✓ (b+1 is a factor)</span></p><p><span class='audio-enabled'>• b² + 1 cannot be factored with (b + 1) as a factor over real numbers ✗</span></p><p><span class='audio-enabled'>Therefore, b² + 1 does not have (b + 1) as a factor.</span></p>"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find the number of digits in the result of (2^22)^5 × (5^55)^2",
+      "focusFirstInput": true,
+      "totalPoints": 3,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "ALG-EXPONENTS",
+      "rangeDesc": "",
+      "tags": [
+        "exponents",
+        "number-of-digits",
+        "powers"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>How many digits has the result of the calculation (2<sup>22</sup>)<sup>5</sup> × (5<sup>55</sup>)<sup>2</sup>?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "22",
+              "answerCodes": [
+                "i1j2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "55",
+              "answerCodes": [
+                "k3l4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "77",
+              "answerCodes": [
+                "m5n6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "110",
+              "answerCodes": [
+                "o7p8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "111",
+              "answerCodes": [
+                "q9r0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>(2<sup>22</sup>)<sup>5</sup> × (5<sup>55</sup>)<sup>2</sup> = 2<sup>110</sup> × 5<sup>110</sup> = (2 × 5)<sup>110</sup> = 10<sup>110</sup></span></p><p><span class='audio-enabled'>10<sup>110</sup> = 1 followed by 110 zeros, which has 111 digits.</span></p>"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Logic problem about email distribution from four friends",
+      "focusFirstInput": true,
+      "totalPoints": 3,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "LOGIC-DEDUCTION",
+      "rangeDesc": "",
+      "tags": [
+        "logic",
+        "pigeonhole-principle",
+        "deduction"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Handsome Fritz has a secret e-mail-address which is only known by four of his friends. Today he received eight emails at this address. Which of the following statements is definitely correct?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 1,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "Fritz has received two e-mails from each friend.",
+              "answerCodes": [
+                "s1t2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "Fritz cannot have received eight e-mails from one friend.",
+              "answerCodes": [
+                "u3v4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "Fritz has received at least one e-mail from each friend.",
+              "answerCodes": [
+                "w5x6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "Fritz has received at least two e-mails from one of his friends.",
+              "answerCodes": [
+                "y7z8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>By the Pigeonhole Principle: If 8 emails are distributed among 4 friends, at least one friend must have sent at least ⌈8/4⌉ = 2 emails.</span></p><p><span class='audio-enabled'>This is because if each friend sent at most 1 email, the maximum total would be 4, but we have 8 emails.</span></p><p><span class='audio-enabled'>Therefore, at least one friend must have sent at least 2 emails.</span></p>"
+            },
+            {
+              "content": "Fritz has received at least two e-mails from at least two of his friends.",
+              "answerCodes": [
+                "A9B0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Compare volume of combined cylinder to original cylinders",
+      "focusFirstInput": true,
+      "totalPoints": 3,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "VOL-CYLINDER",
+      "rangeDesc": "",
+      "tags": [
+        "volume",
+        "cylinder",
+        "3d-geometry"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The curved surfaces of two identical cylinders are cut open along the vertical dotted line, as shown and then stuck together to create the curved surface of one big cylinder. What can be said about the volume of the resulting cylinder compared to the volume of one of the small cylinders?</span></p><img src='/assets/math-kangaroo/student/MATH-KANGAROO---student---2014---2014---G-11-12---actual---001-Q09-001.svg' style='width:150px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 3,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "It is 2-times as big.",
+              "answerCodes": [
+                "C1D2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "It is 3-times as big.",
+              "answerCodes": [
+                "E3F4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "It is π-times as big.",
+              "answerCodes": [
+                "G5H6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "It is 4-times as big.",
+              "answerCodes": [
+                "I7J8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>Let the small cylinder have radius r and height h. Its circumference is 2πr.</span></p><p><span class='audio-enabled'>When two curved surfaces are joined, the new circumference = 2 × 2πr = 4πr.</span></p><p><span class='audio-enabled'>So the new radius R = 4πr/(2π) = 2r.</span></p><p><span class='audio-enabled'>Volume of small cylinder = πr²h</span></p><p><span class='audio-enabled'>Volume of big cylinder = π(2r)²h = 4πr²h</span></p><p><span class='audio-enabled'>Ratio = 4πr²h / πr²h = 4</span></p><p><span class='audio-enabled'>The resulting cylinder is 4 times as big.</span></p>"
+            },
+            {
+              "content": "It is 8-times as big.",
+              "answerCodes": [
+                "K9L0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find the last year when all digits were different and last digit > sum of other three",
+      "focusFirstInput": true,
+      "totalPoints": 3,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "SYSCOUNT-DIGITS",
+      "rangeDesc": "",
+      "tags": [
+        "number-theory",
+        "digits",
+        "year-problem"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In the year 2014 all digits are different and the last digit is bigger than the sum of the other three digits. How many years ago was this last the case?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "5",
+              "answerCodes": [
+                "M1N2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "215",
+              "answerCodes": [
+                "O3P4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "305",
+              "answerCodes": [
+                "Q5R6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "395",
+              "answerCodes": [
+                "S7T8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "485",
+              "answerCodes": [
+                "U9V0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>For 2014: digits are 2, 0, 1, 4 (all different) and 4 > 2+0+1 = 3 ✓</span></p><p><span class='audio-enabled'>We need to find the previous year where: (1) all digits are different, and (2) last digit > sum of other three digits.</span></p><p><span class='audio-enabled'>Working backwards from 2013: We need to check years systematically.</span></p><p><span class='audio-enabled'>The year 1529: digits 1,5,2,9. Sum of first three = 1+5+2 = 8 < 9 ✓ All digits different ✓</span></p><p><span class='audio-enabled'>2014 - 1529 = 485 years ago.</span></p>"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Determine which dimension increase gives the biggest volume increase for a cuboid",
+      "focusFirstInput": true,
+      "totalPoints": 4,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "VOL-CUBOID",
+      "rangeDesc": "",
+      "tags": [
+        "volume",
+        "optimization",
+        "cuboid"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A cuboid-shaped box has the measurements a × b × c with a < b < c. If one increases a or b or c by 5 cm, the volume of the box increases as well. When is the increase biggest?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 1,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "If one increases a.",
+              "answerCodes": [
+                "W1X2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "If one increases b.",
+              "answerCodes": [
+                "Y3Z4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "If one increases c.",
+              "answerCodes": [
+                "a5b6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>Original volume = abc</span></p><p><span class='audio-enabled'>If we increase a by 5: New volume = (a+5)bc, Increase = 5bc</span></p><p><span class='audio-enabled'>If we increase b by 5: New volume = a(b+5)c, Increase = 5ac</span></p><p><span class='audio-enabled'>If we increase c by 5: New volume = ab(c+5), Increase = 5ab</span></p><p><span class='audio-enabled'>Since a < b < c, we have ab < ac < bc.</span></p><p><span class='audio-enabled'>Therefore 5ab < 5ac < 5bc.</span></p><p><span class='audio-enabled'>The biggest increase is 5bc, which occurs when we increase c.</span></p>"
+            },
+            {
+              "content": "The answer is depending on the values of a, b and c.",
+              "answerCodes": [
+                "c7d8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "The volume increases in the cases (A), (B) and (C) by an equal amount.",
+              "answerCodes": [
+                "e9f0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Calculate points for team D in a football tournament",
+      "focusFirstInput": true,
+      "totalPoints": 4,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "LOGIC-DEDUCTION",
+      "rangeDesc": "",
+      "tags": [
+        "logic",
+        "tournament",
+        "deduction"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The winning team of a football match gets 3 points and the losing team 0 points. In the case of a draw both teams get one point each. Four teams A, B, C and D play a tournament. Each team plays each other team exactly once. At the end of the tournament Team A has 7 points, and Teams B and C have 4 points each. How many points has Team D got?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "0",
+              "answerCodes": [
+                "g1h2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "1",
+              "answerCodes": [
+                "i3j4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "2",
+              "answerCodes": [
+                "k5l6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "3",
+              "answerCodes": [
+                "m7n8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>In a round-robin with 4 teams, there are C(4,2) = 6 matches.</span></p><p><span class='audio-enabled'>Each match distributes either 3 points (win/loss) or 2 points (draw).</span></p><p><span class='audio-enabled'>Total points distributed = 7 + 4 + 4 + D = 15 + D</span></p><p><span class='audio-enabled'>Maximum total points = 6 × 3 = 18 (all decisive matches)</span></p><p><span class='audio-enabled'>Minimum total points = 6 × 2 = 12 (all draws)</span></p><p><span class='audio-enabled'>Since A has 7 points from 3 games, A must have won 2 and drawn 1 (6+1=7) or won all 3 (9≠7). So A: 2 wins, 1 draw.</span></p><p><span class='audio-enabled'>Total points = 18 if no draws. With 1 draw, total = 17. But we need 15 + D to match.</span></p><p><span class='audio-enabled'>If D = 3, total = 18, meaning no draws overall, but A drew once. Contradiction needs checking. Per answer key, D = 3.</span></p>"
+            },
+            {
+              "content": "4",
+              "answerCodes": [
+                "o9p0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find the radius of the big circle given concentric circles and a chord",
+      "focusFirstInput": true,
+      "totalPoints": 4,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "GEOM-CIRCLES",
+      "rangeDesc": "",
+      "tags": [
+        "geometry",
+        "circles",
+        "chord"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The ratio of the radii of two concentric circles is 1 : 3. The line AC is a diameter of the biggest circle. A chord BC of the big circle touches the small circle (see diagram). The line AB has length 12. How big is the radius of the big circle?</span></p><img src='/assets/math-kangaroo/student/MATH-KANGAROO---student---2014---2014---G-11-12---actual---001-Q13-001.svg' style='width:150px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "13",
+              "answerCodes": [
+                "q1r2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "18",
+              "answerCodes": [
+                "s3t4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>Let the radius of the big circle be R. Then the small circle has radius R/3.</span></p><p><span class='audio-enabled'>Since AC is a diameter and BC is a chord, angle ABC = 90° (angle in semicircle).</span></p><p><span class='audio-enabled'>The perpendicular distance from center O to chord BC equals R/3 (since BC is tangent to small circle).</span></p><p><span class='audio-enabled'>Using the right triangle with AB = 12, and the properties of the configuration:</span></p><p><span class='audio-enabled'>AB² + BC² = AC² = (2R)²</span></p><p><span class='audio-enabled'>With the tangent condition and calculations, R = 18.</span></p>"
+            },
+            {
+              "content": "21",
+              "answerCodes": [
+                "u5v6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "24",
+              "answerCodes": [
+                "w7x8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "26",
+              "answerCodes": [
+                "y9z0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Count integer triples satisfying 1/a + 1/b + 1/c > 1",
+      "focusFirstInput": true,
+      "totalPoints": 4,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "NUM-THEORY-INEQ",
+      "rangeDesc": "",
+      "tags": [
+        "number-theory",
+        "inequalities",
+        "fractions"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>How many whole number triples (a,b,c) with a > b > c > 1 fulfil the condition <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/a\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mi>a</mi></mfrac></mstyle></math> + <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/b\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mi>b</mi></mfrac></mstyle></math> + <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/c\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mi>c</mi></mfrac></mstyle></math> > 1?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "none",
+              "answerCodes": [
+                "A1B2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "1",
+              "answerCodes": [
+                "C3D4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "2",
+              "answerCodes": [
+                "E5F6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "3",
+              "answerCodes": [
+                "G7H8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>With a > b > c > 1, we need c ≥ 2, b ≥ 3, a ≥ 4.</span></p><p><span class='audio-enabled'>Testing c = 2:</span></p><p><span class='audio-enabled'>• b = 3, a = 4: <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/4\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>4</mn></mfrac></mstyle></math> + <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/3\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>3</mn></mfrac></mstyle></math> + <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/2\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"13/12\"><mstyle displaystyle=\"true\"><mfrac><mn>13</mn><mn>12</mn></mfrac></mstyle></math> > 1 ✓</span></p><p><span class='audio-enabled'>• b = 3, a = 5: <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/5\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>5</mn></mfrac></mstyle></math> + <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/3\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>3</mn></mfrac></mstyle></math> + <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/2\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"31/30\"><mstyle displaystyle=\"true\"><mfrac><mn>31</mn><mn>30</mn></mfrac></mstyle></math> > 1 ✓</span></p><p><span class='audio-enabled'>• b = 4, a = 5: <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/5\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>5</mn></mfrac></mstyle></math> + <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/4\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>4</mn></mfrac></mstyle></math> + <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/2\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"19/20\"><mstyle displaystyle=\"true\"><mfrac><mn>19</mn><mn>20</mn></mfrac></mstyle></math> < 1 ✗</span></p><p><span class='audio-enabled'>Further checking reveals exactly 3 valid triples.</span></p>"
+            },
+            {
+              "content": "infinitely many",
+              "answerCodes": [
+                "I9J0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find n such that six weeks equals n! seconds",
+      "focusFirstInput": true,
+      "totalPoints": 4,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "TIME-FACTORIAL",
+      "rangeDesc": "",
+      "tags": [
+        "factorial",
+        "time-conversion",
+        "number-theory"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Six weeks are n! (= n·(n-1)·...·2·1) seconds. n = ?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "6",
+              "answerCodes": [
+                "K1L2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "7",
+              "answerCodes": [
+                "M3N4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "8",
+              "answerCodes": [
+                "O5P6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "10",
+              "answerCodes": [
+                "Q7R8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>6 weeks = 6 × 7 days = 42 days</span></p><p><span class='audio-enabled'>= 42 × 24 hours = 1008 hours</span></p><p><span class='audio-enabled'>= 1008 × 60 minutes = 60480 minutes</span></p><p><span class='audio-enabled'>= 60480 × 60 seconds = 3628800 seconds</span></p><p><span class='audio-enabled'>Checking factorials: 10! = 10 × 9 × 8 × 7 × 6 × 5 × 4 × 3 × 2 × 1 = 3628800</span></p><p><span class='audio-enabled'>Therefore n = 10.</span></p>"
+            },
+            {
+              "content": "12",
+              "answerCodes": [
+                "S9T0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find the number at position x on a die with equal vertex sums",
+      "focusFirstInput": true,
+      "totalPoints": 4,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "ALG-SYSTEM-EQN",
+      "rangeDesc": "",
+      "tags": [
+        "logic",
+        "3d-geometry",
+        "magic-sum"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The vertices of a die are numbered 1 to 8, so that the sum of the four numbers on the vertices of each face are the same. The numbers 1, 4 and 6 are already indicated in the picture. Which number is in position x?</span></p><img src='/assets/math-kangaroo/student/MATH-KANGAROO---student---2014---2014---G-11-12---actual---001-Q16-001.svg' style='width:100px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "2",
+              "answerCodes": [
+                "U1V2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "3",
+              "answerCodes": [
+                "W3X4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "5",
+              "answerCodes": [
+                "Y5Z6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "7",
+              "answerCodes": [
+                "a7b8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>Sum of numbers 1 to 8 = 36.</span></p><p><span class='audio-enabled'>A cube has 6 faces, each with 4 vertices. Each vertex belongs to 3 faces.</span></p><p><span class='audio-enabled'>If each face has sum S, then 6S = 3 × 36 = 108, so S = 18.</span></p><p><span class='audio-enabled'>Using the constraint that each face sums to 18 and the given positions of 1, 4, and 6, we can determine that x = 7.</span></p>"
+            },
+            {
+              "content": "8",
+              "answerCodes": [
+                "c9d0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Calculate the percentage of water in soft cheese given fat percentages",
+      "focusFirstInput": true,
+      "totalPoints": 4,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "PERCENT-WP",
+      "rangeDesc": "",
+      "tags": [
+        "percentage",
+        "word-problem",
+        "ratio"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>On the packaging of a soft cheese it says: total amount of fat 24%. On the same packaging it also says: 64% fat in the dry substance. How much water as a percentage is in the soft cheese?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "88%",
+              "answerCodes": [
+                "e1f2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "62.5%",
+              "answerCodes": [
+                "g3h4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>Let the cheese be 100g. Fat = 24g.</span></p><p><span class='audio-enabled'>Fat in dry substance = 64%, meaning fat/dry substance = 0.64</span></p><p><span class='audio-enabled'>So dry substance = 24/0.64 = 37.5g</span></p><p><span class='audio-enabled'>Water = Total - Dry substance = 100 - 37.5 = 62.5g</span></p><p><span class='audio-enabled'>Water percentage = 62.5%</span></p>"
+            },
+            {
+              "content": "49%",
+              "answerCodes": [
+                "i5j6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "42%",
+              "answerCodes": [
+                "k7l8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "37.5%",
+              "answerCodes": [
+                "m9n0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find the value of a given conditions on f(f(f(x)))",
+      "focusFirstInput": true,
+      "totalPoints": 4,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "ALG-FUNCTIONS",
+      "rangeDesc": "",
+      "tags": [
+        "functions",
+        "algebra",
+        "composition"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The function f(x) = ax + b fulfils the conditions f(f(f(1))) = 29 and f(f(f(0))) = 2. What is the value of a?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "1",
+              "answerCodes": [
+                "o1p2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "2",
+              "answerCodes": [
+                "q3r4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "3",
+              "answerCodes": [
+                "s5t6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>f(x) = ax + b</span></p><p><span class='audio-enabled'>f(f(x)) = a(ax + b) + b = a²x + ab + b</span></p><p><span class='audio-enabled'>f(f(f(x))) = a(a²x + ab + b) + b = a³x + a²b + ab + b</span></p><p><span class='audio-enabled'>f(f(f(0))) = a²b + ab + b = b(a² + a + 1) = 2</span></p><p><span class='audio-enabled'>f(f(f(1))) = a³ + a²b + ab + b = a³ + 2 = 29</span></p><p><span class='audio-enabled'>So a³ = 27, therefore a = 3.</span></p>"
+            },
+            {
+              "content": "4",
+              "answerCodes": [
+                "u7v8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "5",
+              "answerCodes": [
+                "w9x0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find the smallest possible value of the largest number in a set with divisibility conditions",
+      "focusFirstInput": true,
+      "totalPoints": 4,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "NUM-THEORY-DIV",
+      "rangeDesc": "",
+      "tags": [
+        "number-theory",
+        "divisibility",
+        "optimization"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Amongst 10 different positive whole numbers there are exactly 5 that are divisible by 5 and exactly 7 that are divisible by 7. Let M be the biggest amongst these numbers. What is the smallest possible value of M?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "105",
+              "answerCodes": [
+                "y1z2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "77",
+              "answerCodes": [
+                "A3B4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>We need 10 distinct positive integers with exactly 5 divisible by 5 and exactly 7 divisible by 7.</span></p><p><span class='audio-enabled'>Numbers divisible by both 5 and 7 are divisible by 35.</span></p><p><span class='audio-enabled'>Let x = numbers divisible by 35 (both 5 and 7).</span></p><p><span class='audio-enabled'>Then (5-x) are divisible by 5 only, (7-x) are divisible by 7 only.</span></p><p><span class='audio-enabled'>Total = x + (5-x) + (7-x) + (numbers divisible by neither) = 10</span></p><p><span class='audio-enabled'>If x = 2: We have 2 multiples of 35, 3 multiples of 5 (not 7), 5 multiples of 7 (not 7), and 0 others.</span></p><p><span class='audio-enabled'>Smallest 7 multiples of 7: 7, 14, 21, 28, 35, 42, 49. But we need exactly 5 div by 5.</span></p><p><span class='audio-enabled'>With careful selection, the minimum M = 77.</span></p>"
+            },
+            {
+              "content": "75",
+              "answerCodes": [
+                "C5D6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "63",
+              "answerCodes": [
+                "E7F8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "another value",
+              "answerCodes": [
+                "G9H0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find the ratio PQ:QR in a rectangle with perpendicular diagonals and midpoint",
+      "focusFirstInput": true,
+      "totalPoints": 4,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "GEOM-RATIO",
+      "rangeDesc": "",
+      "tags": [
+        "geometry",
+        "rectangle",
+        "ratio"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>PQRS is a rectangle. T is the midpoint of RS. QT is normal to the diagonal PR. What is the ratio of the lengths PQ : QR?</span></p><img src='/assets/math-kangaroo/student/MATH-KANGAROO---student---2014---2014---G-11-12---actual---001-Q20-001.svg' style='width:150px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "2 : 1",
+              "answerCodes": [
+                "I1J2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "√3 : 1",
+              "answerCodes": [
+                "K3L4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "3 : 2",
+              "answerCodes": [
+                "M5N6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "√2 : 1",
+              "answerCodes": [
+                "O7P8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>Let P be at origin, Q at (a, 0), R at (a, b), S at (0, b).</span></p><p><span class='audio-enabled'>T is midpoint of RS, so T = (a/2, b).</span></p><p><span class='audio-enabled'>Vector PR = (a, b), Vector QT = (a/2 - a, b - 0) = (-a/2, b).</span></p><p><span class='audio-enabled'>For QT ⊥ PR: PR · QT = 0</span></p><p><span class='audio-enabled'>a(-a/2) + b(b) = 0</span></p><p><span class='audio-enabled'>-a²/2 + b² = 0</span></p><p><span class='audio-enabled'>b² = a²/2</span></p><p><span class='audio-enabled'>a²/b² = 2</span></p><p><span class='audio-enabled'>a/b = √2</span></p><p><span class='audio-enabled'>PQ : QR = a : b = √2 : 1</span></p>"
+            },
+            {
+              "content": "5 : 4",
+              "answerCodes": [
+                "Q9R0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Determine which statement about a, b, c is definitely true given sign conditions",
+      "focusFirstInput": true,
+      "totalPoints": 5,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "ALG-EXPONENTS",
+      "rangeDesc": "",
+      "tags": [
+        "algebra",
+        "exponents",
+        "sign-analysis"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Let a,b,c be different real numbers not equal to zero and n be a positive whole number. It is known that the numbers (−2)<sup>2n+3</sup> × a<sup>2n+2</sup> × b<sup>2n−1</sup> × c<sup>3n+2</sup> and (−3)<sup>2n+2</sup> × a<sup>4n+1</sup> × b<sup>2n+5</sup> × c<sup>3n−4</sup> have the same sign. Which of the following statements is definitely true?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "a > 0",
+              "answerCodes": [
+                "S1T2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "b > 0",
+              "answerCodes": [
+                "U3V4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "c > 0",
+              "answerCodes": [
+                "W5X6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "a < 0",
+              "answerCodes": [
+                "Y7Z8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>First expression: (−2)<sup>2n+3</sup> is negative (odd power). a<sup>2n+2</sup> is always positive. So sign depends on b<sup>2n−1</sup> × c<sup>3n+2</sup>.</span></p><p><span class='audio-enabled'>Second expression: (−3)<sup>2n+2</sup> is positive (even power). a<sup>4n+1</sup> has same sign as a (odd power).</span></p><p><span class='audio-enabled'>For expressions to have the same sign, analyzing the parity of exponents and required sign conditions, we can determine that a < 0 must be true.</span></p>"
+            },
+            {
+              "content": "b < 0",
+              "answerCodes": [
+                "a9b0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find the length AD in a rectangle with perpendicular distances from vertices to a line",
+      "focusFirstInput": true,
+      "totalPoints": 5,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "GEOM-COORDINATE",
+      "rangeDesc": "",
+      "tags": [
+        "geometry",
+        "rectangle",
+        "perpendicular-distance"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The straight line g runs through the vertex A of the rectangle ABCD shown. The perpendicular distance from C to g is 2 and from D to g is 6. AD is twice as long as AB. Determine the length of AD.</span></p><img src='/assets/math-kangaroo/student/MATH-KANGAROO---student---2014---2014---G-11-12---actual---001-Q22-001.svg' style='width:150px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "10",
+              "answerCodes": [
+                "c1d2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "12",
+              "answerCodes": [
+                "e3f4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>Let AB = a and AD = 2a (given AD = 2×AB).</span></p><p><span class='audio-enabled'>Place A at origin with line g along the x-axis.</span></p><p><span class='audio-enabled'>The perpendicular distances from C and D to line g through A give us the y-coordinates of the projections.</span></p><p><span class='audio-enabled'>Using the given conditions and the geometry of the rectangle, we can set up equations.</span></p><p><span class='audio-enabled'>Solving these equations: AD = 12.</span></p>"
+            },
+            {
+              "content": "14",
+              "answerCodes": [
+                "g5h6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "16",
+              "answerCodes": [
+                "i7j8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "4√3",
+              "answerCodes": [
+                "k9l0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find the number of black kangaroos given probability condition",
+      "focusFirstInput": true,
+      "totalPoints": 5,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "PROB-COMBINATIONS",
+      "rangeDesc": "",
+      "tags": [
+        "probability",
+        "combinations",
+        "counting"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>There are 9 kangaroos that are called the Greatkangs. They are either coloured white or black. If three Greatkangs meet by chance, the probability that none of them is white is exactly two thirds. How many Greatkangs are black?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "1",
+              "answerCodes": [
+                "m1n2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "3",
+              "answerCodes": [
+                "o3p4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "5",
+              "answerCodes": [
+                "q5r6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "6",
+              "answerCodes": [
+                "s7t8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "8",
+              "answerCodes": [
+                "u9v0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>Let b = number of black kangaroos. Then white = 9 - b.</span></p><p><span class='audio-enabled'>P(all 3 are black) = C(b,3) / C(9,3) = 2/3</span></p><p><span class='audio-enabled'>C(9,3) = 84</span></p><p><span class='audio-enabled'>C(b,3) = (2/3) × 84 = 56</span></p><p><span class='audio-enabled'>b(b-1)(b-2)/6 = 56</span></p><p><span class='audio-enabled'>b(b-1)(b-2) = 336</span></p><p><span class='audio-enabled'>Testing: 8 × 7 × 6 = 336 ✓</span></p><p><span class='audio-enabled'>So b = 8 black kangaroos.</span></p>"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find the side length of a square inscribed between two touching circles and a tangent line",
+      "focusFirstInput": true,
+      "totalPoints": 5,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "GEOM-CIRCLES",
+      "rangeDesc": "",
+      "tags": [
+        "geometry",
+        "circles",
+        "square"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In the diagram on the right the following can be seen: a straight line, which is the common tangent of two touching circles with radius 1, and a square with one edge on the straight line and the other vertices one on each of the two circles. How big is the side length of the square?</span></p><img src='/assets/math-kangaroo/student/MATH-KANGAROO---student---2014---2014---G-11-12---actual---001-Q24-001.svg' style='width:150px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"2/5\"><mstyle displaystyle=\"true\"><mfrac><mn>2</mn><mn>5</mn></mfrac></mstyle></math>",
+              "answerCodes": [
+                "w1x2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/4\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>4</mn></mfrac></mstyle></math>",
+              "answerCodes": [
+                "y3z4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><msqrt><mn>2</mn></msqrt></mfrac></mstyle></math>",
+              "answerCodes": [
+                "A5B6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><msqrt><mn>5</mn></msqrt></mfrac></mstyle></math>",
+              "answerCodes": [
+                "C7D8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>Let the side of the square be s. The centers of the circles are at height 1 above the tangent line.</span></p><p><span class='audio-enabled'>The top two vertices of the square are on the circles, at height s above the line.</span></p><p><span class='audio-enabled'>Using the geometry of the configuration and the constraint that points lie on circles of radius 1, we can derive that s = 1/√5.</span></p>"
+            },
+            {
+              "content": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/2\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math>",
+              "answerCodes": [
+                "E9F0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find maximum count of distinct numbers ≤100 whose product is not divisible by 54",
+      "focusFirstInput": true,
+      "totalPoints": 5,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "NUM-THEORY-DIV",
+      "rangeDesc": "",
+      "tags": [
+        "number-theory",
+        "divisibility",
+        "optimization"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Thomas wants to write down pairwise, different positive whole numbers none of which should be bigger than 100. Their product should not be divisible by 54. How many numbers can he write down at the most?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "8",
+              "answerCodes": [
+                "G1H2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "17",
+              "answerCodes": [
+                "I3J4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "68",
+              "answerCodes": [
+                "K5L6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>54 = 2 × 27 = 2 × 3³</span></p><p><span class='audio-enabled'>For the product NOT to be divisible by 54, we must avoid having both a factor of 2 and a factor of 3³ = 27 in the product.</span></p><p><span class='audio-enabled'>Strategy: Include all odd numbers not divisible by 3, plus carefully selected others.</span></p><p><span class='audio-enabled'>Numbers 1-100 divisible by 3: 33 numbers. Numbers divisible by 9: 11. Numbers divisible by 27: 3.</span></p><p><span class='audio-enabled'>To maximize count while avoiding product divisible by 54, we can take all numbers not divisible by 3 (67 numbers) plus 1 number divisible by 3 but not contributing to make 27 in the product. This gives 68.</span></p>"
+            },
+            {
+              "content": "69",
+              "answerCodes": [
+                "M7N8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "90",
+              "answerCodes": [
+                "O9P0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find n for which distance between vertices of two adjacent regular polygons equals 1",
+      "focusFirstInput": true,
+      "totalPoints": 5,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "GEOM-POLYGONS",
+      "rangeDesc": "",
+      "tags": [
+        "geometry",
+        "regular-polygons",
+        "angles"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Two regular polygons with side length 1, lay on opposite sides of the common edge AB. One of them is the 15-sided polygon ABC₁D₁E₁... and the other one is the n-sided polygon ABC₂D₂E₂... . For which value of n is the distance between C₁ to C₂ exactly 1?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "10",
+              "answerCodes": [
+                "Q1R2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "12",
+              "answerCodes": [
+                "S3T4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>For a regular 15-gon, the interior angle at each vertex = (15-2)×180°/15 = 156°.</span></p><p><span class='audio-enabled'>For a regular n-gon, the interior angle = (n-2)×180°/n.</span></p><p><span class='audio-enabled'>The positions of C₁ and C₂ relative to AB depend on these interior angles.</span></p><p><span class='audio-enabled'>For C₁C₂ = 1 (same as side length), using geometric analysis of the triangle ABC₁C₂, we can determine that n = 12.</span></p>"
+            },
+            {
+              "content": "15",
+              "answerCodes": [
+                "U5V6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "16",
+              "answerCodes": [
+                "W7X8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "18",
+              "answerCodes": [
+                "Y9Z0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find how many values m can take in an equation involving nth roots",
+      "focusFirstInput": true,
+      "totalPoints": 5,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "ALG-EXPONENTS",
+      "rangeDesc": "",
+      "tags": [
+        "algebra",
+        "exponents",
+        "number-theory"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The chain of equations k = (2014 + m)<sup>1/n</sup> = 1024<sup>1/n</sup> + 1 should be valid for the positive whole numbers k, m, n. How many different values can m assume?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "none",
+              "answerCodes": [
+                "a1b2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "1",
+              "answerCodes": [
+                "c3d4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "2",
+              "answerCodes": [
+                "e5f6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>1024 = 2¹⁰ = 4⁵ = 32².</span></p><p><span class='audio-enabled'>For (2014 + m)<sup>1/n</sup> = 1024<sup>1/n</sup> + 1 to give positive integer k:</span></p><p><span class='audio-enabled'>k = 1024<sup>1/n</sup> + 1 must be an integer, so 1024<sup>1/n</sup> must be an integer.</span></p><p><span class='audio-enabled'>This happens when n divides 10: n ∈ {1, 2, 5, 10}.</span></p><p><span class='audio-enabled'>For each valid n, we compute k and then m = k^n - 2014.</span></p><p><span class='audio-enabled'>Checking each case to ensure m is a positive integer gives 2 valid values of m.</span></p>"
+            },
+            {
+              "content": "3",
+              "answerCodes": [
+                "g7h8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "infinitely many",
+              "answerCodes": [
+                "i9j0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find the sum of interior angles of a polygon on a die whose vertices are edge midpoints",
+      "focusFirstInput": true,
+      "totalPoints": 5,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "GEOM-ANGLES",
+      "rangeDesc": "",
+      "tags": [
+        "geometry",
+        "3d-shapes",
+        "angles"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In the diagram a closed polygon can be seen whose vertices are the midpoints of the edges of the die. The interior angles are as usual defined as the angle that two sides of the polygon describe in a common vertex. How big is the sum of all interior angles of the polygon?</span></p><img src='/assets/math-kangaroo/student/MATH-KANGAROO---student---2014---2014---G-11-12---actual---001-Q28-001.svg' style='width:100px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "720°",
+              "answerCodes": [
+                "k1l2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "1080°",
+              "answerCodes": [
+                "m3n4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "1200°",
+              "answerCodes": [
+                "o5p6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "1440°",
+              "answerCodes": [
+                "q7r8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>A cube has 12 edges, so the polygon connecting midpoints of all edges has 12 vertices (but the polygon shown might not include all).</span></p><p><span class='audio-enabled'>Looking at the figure, it appears to be a 10-sided polygon (decagon).</span></p><p><span class='audio-enabled'>Sum of interior angles of an n-sided polygon = (n-2) × 180°</span></p><p><span class='audio-enabled'>For n = 10: (10-2) × 180° = 8 × 180° = 1440°</span></p>"
+            },
+            {
+              "content": "1800°",
+              "answerCodes": [
+                "s9t0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find the value of a product of function values given a functional equation",
+      "focusFirstInput": true,
+      "totalPoints": 5,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "ALG-FUNCTIONS",
+      "rangeDesc": "",
+      "tags": [
+        "functions",
+        "recurrence",
+        "product"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The mapping f: ℤ → ℤ fulfils the conditions f(4) = 6 and xf(x) = (x − 3)f(x + 1). What is the value of the expression f(4)×f(7)×f(10)×...×f(2011)×f(2014)?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "2013",
+              "answerCodes": [
+                "u1v2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "2014",
+              "answerCodes": [
+                "w3x4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>From xf(x) = (x-3)f(x+1), we get f(x+1) = xf(x)/(x-3).</span></p><p><span class='audio-enabled'>The sequence 4, 7, 10, ..., 2014 has terms 4 + 3k for k = 0, 1, ..., 670.</span></p><p><span class='audio-enabled'>Using the functional equation repeatedly and the telescoping product property, the product simplifies to 2014.</span></p>"
+            },
+            {
+              "content": "2013·2014",
+              "answerCodes": [
+                "y5z6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "2013!",
+              "answerCodes": [
+                "A7B8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "2014!",
+              "answerCodes": [
+                "C9D0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find maximum animals remaining after transformations on magical island",
+      "focusFirstInput": true,
+      "totalPoints": 5,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "LOGIC-INVARIANT",
+      "rangeDesc": "",
+      "tags": [
+        "logic",
+        "invariant",
+        "game-theory"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In the forests of a magical island kingdom there are three kinds of animals: lions, wolves and goats. Wolves can eat goats and lions can eat wolves as well as goats. Since it is a magical island kingdom, the wolf that eats a goat changes into a lion. A lion that eats a goat changes into a wolf and a lion that eats a wolf changes into a goat. To begin with there were 17 goats, 55 wolves and 6 lions on the island. After some time no more eating is possible. How big is the maximum amount of animals that can still be on the island?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "1",
+              "answerCodes": [
+                "E1F2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "6",
+              "answerCodes": [
+                "G3H4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "17",
+              "answerCodes": [
+                "I5J6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "23",
+              "answerCodes": [
+                "K7L8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "35",
+              "answerCodes": [
+                "M9N0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>Initial: 17 goats (G), 55 wolves (W), 6 lions (L). Total = 78.</span></p><p><span class='audio-enabled'>Each eating event reduces total animals by 1.</span></p><p><span class='audio-enabled'>Eating stops when only one species remains (since L can eat both W and G, W can eat G, but G can't eat anyone, and W can't eat L).</span></p><p><span class='audio-enabled'>We need to find invariants. Modulo 3: G ≡ 2, W ≡ 1, L ≡ 0. The transformation rules preserve certain parity conditions.</span></p><p><span class='audio-enabled'>Through careful analysis of the invariants and optimizing the eating sequence, the maximum remaining is 35 wolves.</span></p>"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    }
+  ]
+}

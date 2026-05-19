@@ -1,0 +1,303 @@
+{
+  "paperTitle": "Set 15: Olympiad 1",
+  "contestCode": "division-m",
+  "paperYear": 2015,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Order of operations - simplify expression with division and multiplication",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 3,
+      "tags": [
+        "order-of-operations",
+        "BODMAS",
+        "arithmetic"
+      ],
+      "skillCategoryCode": "BODMAS-BASIC",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Fully simplify using the order of operations: 15 − 16 ÷ 8 × 2 + 6.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "1a01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "17"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>Strategy:</strong> <em>Use the correct order of operations.</em></span></p><p><span class='audio-enabled'>Using order of operations, start from the left checking for parentheses and then exponents. Since there are none, search for division and multiplication (since they belong to the same order). Follow the left to right rule, so first divide 16 by 8 to get 2 and then multiply that result by 2 to get 4. Now perform the addition and subtraction working from left to right:</span></p><p><span class='audio-enabled'>15 − 4 + 6 = 11 + 6 = <strong>17</strong></span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the 9th pentagonal number using pattern recognition",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "pentagonal-numbers",
+        "pattern",
+        "sequences",
+        "figurate-numbers"
+      ],
+      "skillCategoryCode": "PATTERN-FIGURATE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The first five \"pentagonal numbers\" are: 1, 5, 12, 22, and 35 as shown by the number of dots in the diagrams at the right.</span></p><img src='/assets/MOEMS/division-m/MOEMS---division-M---2015-2016---G-06-07-08---actual---001-Q02-001.svg' style='width:200px; height: auto;' class='mb-2' /><p><span class='audio-enabled'>What is the 9th pentagonal number?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "1b01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "117"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Examine successive differences and look for a pattern.</em></span></p><img src='/assets/MOEMS/division-m/MOEMS---division-M---2015-2016---G-06-07-08---actual---001-Q02-002.svg' style='width:400px; height: auto;' class='mb-2' /><p><span class='audio-enabled'>Notice that successive differences increase by 3. Add the proper next successive difference to the previous pentagonal number to obtain the next pentagonal number. The 9th pentagonal number equals <strong>117</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Use the diagram.</em></span></p><p><span class='audio-enabled'>Pentagonal number n adds 5(n − 1) points along the edges to the previous pentagonal number. However some of these points overlap existing points. For example, the third pentagonal number adds a pentagon with edge length 2 to the first pentagon. This means that 5(3 − 1) = 10 points are added to the previous diagram with 5 points. However, 3 of the new points overlap with the previous points so we end up with 5 + 10 − 3 = 12 as the third pentagonal number. The overlap in the fourth diagram (n = 4) is 5. The overlap in the fifth diagram (n = 5) is 7. In general the overlap is 2n − 3. Therefore to get the nth pentagonal number take the previous number, add 5(n−1) and then subtract 2n − 3. The sixth pentagonal number = 35 + 5(6−1) − (2(6) − 3) = 35 + 25 − 9 = 51. Continue using the previous value to get the ninth number which is <strong>117</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Count shortest paths on a cube from vertex A to vertex B",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "counting",
+        "paths",
+        "cube",
+        "3D-geometry"
+      ],
+      "skillCategoryCode": "SYSCOUNT-PATHS",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Given the cube shown at the right. An ant travels from vertex A to vertex B, always walking along an edge of the cube. How many shortest paths are there from A to B?</span></p><img src='/assets/MOEMS/division-m/MOEMS---division-M---2015-2016---G-06-07-08---actual---001-Q03-001.svg' style='width:150px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "1c01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "6"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Deform the cube and list all the possible paths.</em></span></p><img src='/assets/MOEMS/division-m/MOEMS---division-M---2015-2016---G-06-07-08---actual---001-Q03-002.svg' style='width:150px; height: auto;' class='mb-2' /><p><span class='audio-enabled'>The shortest path for the ant to get from A to B consists of 3 edges. The list of all possible paths of length 3 is: ACEB, ACDB, AFDB, AFGB, AHGB, and AHEB. Thus there are exactly <strong>6</strong> shortest paths from A to B.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Count the paths based upon direction.</em></span></p><p><span class='audio-enabled'>The shortest path from A to B consists of 3 steps: one right, one up, and one backward. Select any one of the 3 ways to start. Then there are only 2 ways left and then 1 way to complete the path. Therefore, the number of different paths will be 3 × 2 × 1 = <strong>6</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find birth year given decade of life information",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": [
+        "age-problems",
+        "decades",
+        "word-problem",
+        "logic"
+      ],
+      "skillCategoryCode": "AGE-PROBLEMS",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Yevgeny was born on August 24, ☐☐☐☐. On August 25, 2015 he was in the sixth year of his seventh decade of life. In what year was Yevgeny born?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "1d01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "1950"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Count the number of decades first.</em></span></p><p><span class='audio-enabled'>The first decade of life is years 0 to 10. The second decade is 10 to 20 years. The third decade is 20 to 30 years and so on. That makes the seventh decade of life 60 to 70 years. Since Yevgeny is in the sixth year of the seventh decade he is 65 years old. Working backwards would make the year he was born <strong>1950</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Compute the age directly.</em></span></p><p><span class='audio-enabled'>On August 25, 2015, Yevgeny was 2015 − ABCD years old, where ABCD is the 4-digit year of his birth. Deciphering the language in the second statement, on August 15, 2015, he was 65 years old. Since a person of age n is living in their (n + 1)th year, he was born in 2015 − 65 = <strong>1950</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Count integers from 1 to 10000 containing digit-pair 43",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 7,
+      "tags": [
+        "counting",
+        "digit-problems",
+        "casework",
+        "combinatorics"
+      ],
+      "skillCategoryCode": "SYSCOUNT-DIGIT-CONSTRAINT",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>How many of the first 10,000 positive integers contain the digit-pair \"43\" in that order?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "1e01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "299"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Count the number of instances of 43 by considering cases.</em></span></p><p><span class='audio-enabled'>Case I: The only two digit number is 43 [1 solution].</span></p><p><span class='audio-enabled'>Case II: Three digit numbers</span></p><p><span class='audio-enabled'>(a) Numbers of the form X43 where X may be any digit 1 through 9 [9 solutions].</span></p><p><span class='audio-enabled'>(b) Numbers of the form 43X where X can be any digit 0 through 9 [10 solutions].</span></p><p><span class='audio-enabled'>Case III: Four digit numbers</span></p><p><span class='audio-enabled'>(a) Numbers of the form 43XY, X and Y may be any digits 0 through 9 [10 × 10 = 100 solutions].</span></p><p><span class='audio-enabled'>(b) Numbers of the form X43Y, X cannot be 0 but Y can be 0 [9 × 10 = 90 solutions].</span></p><p><span class='audio-enabled'>(c) Numbers of the form XY43, X cannot be 0 but Y can be 0 but XY cannot be 43 since that already counted in case III(a). [9 × 10 − 1 = 89 solutions].</span></p><p><span class='audio-enabled'>There are no cases of single digit or five digit numbers.</span></p><p><span class='audio-enabled'>Altogether, there are 1 + 9 + 10 + 100 + 90 + 89 = <strong>299</strong> solutions.</span></p>"
+    }
+  ]
+}

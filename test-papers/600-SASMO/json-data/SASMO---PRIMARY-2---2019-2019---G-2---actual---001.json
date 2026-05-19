@@ -1,0 +1,2299 @@
+{
+    "paperTitle": "SASMO 2019, Primary 2 (Grade 2) Contest Questions",
+    "contestCode": "primary",
+    "paperYear": 2019,
+    "actualPaper": true,
+    "paperByConductingBody": true,
+    "questions": [
+        {
+            "scoringPolicy": {
+                "points": 2,
+                "negativePoints": 1,
+                "unansweredPenalty": 0,
+                "allowPartialScoring": 0
+            },
+            "questionType": "MULTIPLE_CHOICE",
+            "exerciseDesc": "Sum of consecutive number pairs using grouping",
+            "focusFirstInput": true,
+            "totalPoints": 2,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "skillCategoryCode": "GAUSS-PAIRING-METHOD",
+            "rangeDesc": "",
+            "isQuestionCopyrighted": true,
+            "credit": "SASMO 2019, Primary 2",
+            "tags": [
+                "addition",
+                "grouping",
+                "pairing",
+                "sum"
+            ],
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>Calculate the sum below.</span></p><p><span class='audio-enabled'>9 + 11 + 8 + 12 + 7 + 13 + 6 + 14 + 5 + 14</span></p>",
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeysPerRow": 2,
+                    "shuffleAnswerChoices": false,
+                    "answerKeys": [
+                        {
+                            "content": "100",
+                            "answerCodes": [
+                                "s1aa"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "85",
+                            "answerCodes": [
+                                "s1ab"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "92",
+                            "answerCodes": [
+                                "s1ac"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "99",
+                            "answerCodes": [
+                                "s1ad"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        1
+                                    ]
+                                ]
+                            ],
+                            "answerExplanation": "<p><span class='audio-enabled'>Group the numbers and then add them.</span></p><p><span class='audio-enabled'>(9 + 11) + (8 + 12) + (7 + 13) + (6 + 14) + 5 + 14 = 20 + 20 + 20 + 20 + 19 =</span></p><p><span class='audio-enabled'>= 20 &times; 4 + 19 = 80 + 19 = <strong>99</strong></span></p>"
+                        },
+                        {
+                            "content": "None of the above",
+                            "answerCodes": [
+                                "s1ae"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "explanation": "STATIC"
+        },
+        {
+            "scoringPolicy": {
+                "points": 2,
+                "negativePoints": 1,
+                "unansweredPenalty": 0,
+                "allowPartialScoring": 0
+            },
+            "questionType": "MULTIPLE_CHOICE",
+            "exerciseDesc": "Identify which expression is NOT equal to a given value",
+            "focusFirstInput": true,
+            "totalPoints": 2,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "skillCategoryCode": "MIXED-COMPARE-EXPR",
+            "rangeDesc": "",
+            "isQuestionCopyrighted": true,
+            "credit": "SASMO 2019, Primary 2",
+            "tags": [
+                "multiplication",
+                "equivalence",
+                "compare-expressions"
+            ],
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>Which one of the following is NOT equal to 8 + 8 + 8?</span></p>",
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeysPerRow": 2,
+                    "shuffleAnswerChoices": false,
+                    "answerKeys": [
+                        {
+                            "content": "3 + 3 + 3 + 3 + 3 + 3 + 3 + 3",
+                            "answerCodes": [
+                                "s2aa"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "32 &divide; 4",
+                            "answerCodes": [
+                                "s2ab"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        1
+                                    ]
+                                ]
+                            ],
+                            "answerExplanation": "<p><span class='audio-enabled'>A. 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 = 3 &times; 8 = 24</span></p><p><span class='audio-enabled'>B. 32 &divide; 4 = 8</span></p><p><span class='audio-enabled'>C. 30 &minus; 6 = 24</span></p><p><span class='audio-enabled'>D. 8 &times; 3 = 24</span></p><p><span class='audio-enabled'>Option B is not equal to 8 + 8 + 8 = 24.</span></p>"
+                        },
+                        {
+                            "content": "30 &minus; 6",
+                            "answerCodes": [
+                                "s2ac"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "8 &times; 3",
+                            "answerCodes": [
+                                "s2ad"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "None of the above",
+                            "answerCodes": [
+                                "s2ae"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "explanation": "STATIC"
+        },
+        {
+            "scoringPolicy": {
+                "points": 2,
+                "negativePoints": 1,
+                "unansweredPenalty": 0,
+                "allowPartialScoring": 0
+            },
+            "questionType": "MULTIPLE_CHOICE",
+            "exerciseDesc": "Find the next number in a triangular number sequence",
+            "focusFirstInput": true,
+            "totalPoints": 2,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "skillCategoryCode": "PATTERN-QUADRATIC",
+            "rangeDesc": "",
+            "isQuestionCopyrighted": true,
+            "credit": "SASMO 2019, Primary 2",
+            "tags": [
+                "number-sequence",
+                "triangular-numbers",
+                "pattern"
+            ],
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>Find the next number in the sequence below.</span></p><p><span class='audio-enabled'>1, 3, 6, 10, 15, 21, &hellip;</span></p>",
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeysPerRow": 2,
+                    "shuffleAnswerChoices": false,
+                    "answerKeys": [
+                        {
+                            "content": "26",
+                            "answerCodes": [
+                                "s3aa"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "27",
+                            "answerCodes": [
+                                "s3ab"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "28",
+                            "answerCodes": [
+                                "s3ac"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        1
+                                    ]
+                                ]
+                            ],
+                            "answerExplanation": "<p><span class='audio-enabled'>The pattern is as follows:</span></p><p><span class='audio-enabled'>1 <sup>+2</sup>&rarr; 3 <sup>+3</sup>&rarr; 6 <sup>+4</sup>&rarr; 10 <sup>+5</sup>&rarr; 15 <sup>+6</sup>&rarr; 21 <sup>+7</sup>&rarr; <strong>28</strong></span></p><p><span class='audio-enabled'>The next number in the sequence is 28.</span></p>"
+                        },
+                        {
+                            "content": "29",
+                            "answerCodes": [
+                                "s3ad"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "None of the above",
+                            "answerCodes": [
+                                "s3ae"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "explanation": "STATIC"
+        },
+        {
+            "scoringPolicy": {
+                "points": 2,
+                "negativePoints": 1,
+                "unansweredPenalty": 0,
+                "allowPartialScoring": 0
+            },
+            "questionType": "MULTIPLE_CHOICE",
+            "exerciseDesc": "Find difference in length between two objects using a ruler image",
+            "focusFirstInput": true,
+            "totalPoints": 2,
+            "allowPartialScoring": false,
+            "twistiness": 2,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "skillCategoryCode": "LEN-CENTIMETRE-SCALE-OBJECTS",
+            "rangeDesc": "cm,m",
+            "isQuestionCopyrighted": true,
+            "credit": "SASMO 2019, Primary 2",
+            "tags": [
+                "measurement",
+                "length",
+                "ruler",
+                "difference"
+            ],
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>Find the difference in length between the saw and the screwdriver.</span></p><img src='/assets/SASMO/primary/SASMO---primary---2019-2019---G-2---actual---001-Q04-001.svg' style='width:400px; height:auto;' class='mb-2' />",
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeysPerRow": 2,
+                    "shuffleAnswerChoices": false,
+                    "answerKeys": [
+                        {
+                            "content": "6 cm",
+                            "answerCodes": [
+                                "s4aa"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        1
+                                    ]
+                                ]
+                            ],
+                            "answerExplanation": "<p><span class='audio-enabled'>The screwdriver is 11 &minus; 7 = 4 cm long.</span></p><p><span class='audio-enabled'>2 saws = 5 screwdrivers = 5 &times; 4 = 20 cm</span></p><p><span class='audio-enabled'>1 saw = 20 &divide; 2 = 10 cm.</span></p><p><span class='audio-enabled'>The difference in length between saw and screwdriver = 10 cm &ndash; 4 cm = 6 cm</span></p>"
+                        },
+                        {
+                            "content": "8 cm",
+                            "answerCodes": [
+                                "s4ab"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "10 cm",
+                            "answerCodes": [
+                                "s4ac"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "12 cm",
+                            "answerCodes": [
+                                "s4ad"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "None of the above",
+                            "answerCodes": [
+                                "s4ae"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "explanation": "STATIC"
+        },
+        {
+            "scoringPolicy": {
+                "points": 2,
+                "negativePoints": 1,
+                "unansweredPenalty": 0,
+                "allowPartialScoring": 0
+            },
+            "questionType": "MULTIPLE_CHOICE",
+            "exerciseDesc": "Find departure time given arrival time, journey duration, and lateness",
+            "focusFirstInput": true,
+            "totalPoints": 2,
+            "allowPartialScoring": false,
+            "twistiness": 2,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "skillCategoryCode": "ELAPSED-TIME",
+            "rangeDesc": "",
+            "isQuestionCopyrighted": true,
+            "credit": "SASMO 2019, Primary 2",
+            "tags": [
+                "time",
+                "clock",
+                "elapsed-time",
+                "working-backwards"
+            ],
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>The journey from Tom&rsquo;s house to his school is 45 minutes long. He must report to school at 7.05 a.m. and he was 15 minutes late. What time did he leave the house?</span></p>",
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeysPerRow": 3,
+                    "shuffleAnswerChoices": false,
+                    "answerKeys": [
+                        {
+                            "content": "<div style='text-align:center'><img src='/assets/SASMO/primary/SASMO---primary---2019-2019---G-2---actual---001-Q05-001.svg' style='width:110px; height:auto;' class='mb-1' /><br/>A</div>",
+                            "answerCodes": [
+                                "s5aa"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "<div style='text-align:center'><img src='/assets/SASMO/primary/SASMO---primary---2019-2019---G-2---actual---001-Q05-002.svg' style='width:110px; height:auto;' class='mb-1' /><br/>B</div>",
+                            "answerCodes": [
+                                "s5ab"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "<div style='text-align:center'><img src='/assets/SASMO/primary/SASMO---primary---2019-2019---G-2---actual---001-Q05-003.svg' style='width:110px; height:auto;' class='mb-1' /><br/>C</div>",
+                            "answerCodes": [
+                                "s5ac"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        1
+                                    ]
+                                ]
+                            ],
+                            "answerExplanation": "<p><span class='audio-enabled'>Tom reached school at</span></p><p><span class='audio-enabled'>7.05 a.m. + 15 minutes = 7.20 a.m.</span></p><p><span class='audio-enabled'>Since the journey from Tom&rsquo;s house to his school is 45 minutes long, he left the</span></p><p><span class='audio-enabled'>house at</span></p><p><span class='audio-enabled'>7.20 a.m. &minus; 45 minutes = <strong>6.35 a.m.</strong></span></p>"
+                        },
+                        {
+                            "content": "<div style='text-align:center'><img src='/assets/SASMO/primary/SASMO---primary---2019-2019---G-2---actual---001-Q05-004.svg' style='width:110px; height:auto;' class='mb-1' /><br/>D</div>",
+                            "answerCodes": [
+                                "s5ad"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "<div style='text-align:center'><img src='/assets/SASMO/primary/SASMO---primary---2019-2019---G-2---actual---001-Q05-005.svg' style='width:110px; height:auto;' class='mb-1' /><br/>E</div>",
+                            "answerCodes": [
+                                "s5ae"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "explanation": "STATIC"
+        },
+        {
+            "scoringPolicy": {
+                "points": 2,
+                "negativePoints": 1,
+                "unansweredPenalty": 0,
+                "allowPartialScoring": 0
+            },
+            "questionType": "MULTIPLE_CHOICE",
+            "exerciseDesc": "Identify identical snowflake (visual matching / symmetry)",
+            "focusFirstInput": true,
+            "totalPoints": 2,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "skillCategoryCode": "IQ-SYMMETRY",
+            "rangeDesc": "",
+            "isQuestionCopyrighted": true,
+            "credit": "SASMO 2019, Primary 2",
+            "tags": [
+                "symmetry",
+                "visual-matching",
+                "identical"
+            ],
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>Which snowflake below is the same as the snowflake on the right?</span></p><img src='/assets/SASMO/primary/SASMO---primary---2019-2019---G-2---actual---001-Q06-001.svg' style='width:80px; height:auto;' class='mb-2' />",
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeysPerRow": 5,
+                    "shuffleAnswerChoices": false,
+                    "answerKeys": [
+                        {
+                            "content": "<div style='text-align:center'><img src='/assets/SASMO/primary/SASMO---primary---2019-2019---G-2---actual---001-Q06-002.svg' style='width:75px; height:auto;' class='mb-1' /><br/>A</div>",
+                            "answerCodes": [
+                                "s6aa"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "<div style='text-align:center'><img src='/assets/SASMO/primary/SASMO---primary---2019-2019---G-2---actual---001-Q06-003.svg' style='width:75px; height:auto;' class='mb-1' /><br/>B</div>",
+                            "answerCodes": [
+                                "s6ab"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "<div style='text-align:center'><img src='/assets/SASMO/primary/SASMO---primary---2019-2019---G-2---actual---001-Q06-004.svg' style='width:75px; height:auto;' class='mb-1' /><br/>C</div>",
+                            "answerCodes": [
+                                "s6ac"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        1
+                                    ]
+                                ]
+                            ],
+                            "answerExplanation": "<p><span class='audio-enabled'>The circled parts are different from the original picture at the right.</span></p><img src='/assets/SASMO/primary/SASMO---primary---2019-2019---G-2---actual---001-Q06-007.svg' style='width:420px; height:auto;' class='mb-2' />"
+                        },
+                        {
+                            "content": "<div style='text-align:center'><img src='/assets/SASMO/primary/SASMO---primary---2019-2019---G-2---actual---001-Q06-005.svg' style='width:75px; height:auto;' class='mb-1' /><br/>D</div>",
+                            "answerCodes": [
+                                "s6ad"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "<div style='text-align:center'><img src='/assets/SASMO/primary/SASMO---primary---2019-2019---G-2---actual---001-Q06-006.svg' style='width:75px; height:auto;' class='mb-1' /><br/>E</div>",
+                            "answerCodes": [
+                                "s6ae"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "explanation": "STATIC"
+        },
+        {
+            "scoringPolicy": {
+                "points": 2,
+                "negativePoints": 1,
+                "unansweredPenalty": 0,
+                "allowPartialScoring": 0
+            },
+            "questionType": "MULTIPLE_CHOICE",
+            "exerciseDesc": "Find the missing shape in a visual pattern (nested shapes)",
+            "focusFirstInput": true,
+            "totalPoints": 2,
+            "allowPartialScoring": false,
+            "twistiness": 2,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "skillCategoryCode": "PATTERN-TRANSFORM",
+            "rangeDesc": "",
+            "isQuestionCopyrighted": true,
+            "credit": "SASMO 2019, Primary 2",
+            "tags": [
+                "pattern",
+                "shapes",
+                "visual-pattern",
+                "nested-shapes"
+            ],
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>Find the missing shape in the pattern below.</span></p><img src='/assets/SASMO/primary/SASMO---primary---2019-2019---G-2---actual---001-Q07-001.svg' style='width:450px; height:auto;' class='mb-2' />",
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeysPerRow": 3,
+                    "shuffleAnswerChoices": false,
+                    "answerKeys": [
+                        {
+                            "content": "<div style='text-align:center'><img src='/assets/SASMO/primary/SASMO---primary---2019-2019---G-2---actual---001-Q07-002.svg' style='width:90px; height:auto;' class='mb-1' /><br/>A</div>",
+                            "answerCodes": [
+                                "s7aa"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "<div style='text-align:center'><img src='/assets/SASMO/primary/SASMO---primary---2019-2019---G-2---actual---001-Q07-003.svg' style='width:90px; height:auto;' class='mb-1' /><br/>B</div>",
+                            "answerCodes": [
+                                "s7ab"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "<div style='text-align:center'><img src='/assets/SASMO/primary/SASMO---primary---2019-2019---G-2---actual---001-Q07-004.svg' style='width:90px; height:auto;' class='mb-1' /><br/>C</div>",
+                            "answerCodes": [
+                                "s7ac"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "<div style='text-align:center'><img src='/assets/SASMO/primary/SASMO---primary---2019-2019---G-2---actual---001-Q07-005.svg' style='width:90px; height:auto;' class='mb-1' /><br/>D</div>",
+                            "answerCodes": [
+                                "s7ad"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        1
+                                    ]
+                                ]
+                            ],
+                            "answerExplanation": "<p><span class='audio-enabled'>The pattern is as follows: the inner shape in a figure becomes the outer shape of the</span></p><p><span class='audio-enabled'>next figure.</span></p><img src='/assets/SASMO/primary/SASMO---primary---2019-2019---G-2---actual---001-Q07-006.svg' style='width:350px; height:auto;' class='mb-2' /><p><span class='audio-enabled'>The answer is <strong>Option D</strong>.</span></p>"
+                        },
+                        {
+                            "content": "None of the above",
+                            "answerCodes": [
+                                "s7ae"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "explanation": "STATIC"
+        },
+        {
+            "scoringPolicy": {
+                "points": 2,
+                "negativePoints": 1,
+                "unansweredPenalty": 0,
+                "allowPartialScoring": 0
+            },
+            "questionType": "MULTIPLE_CHOICE",
+            "exerciseDesc": "Multi-step word problem with length conversion and equal division",
+            "focusFirstInput": true,
+            "totalPoints": 2,
+            "allowPartialScoring": false,
+            "twistiness": 2,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "skillCategoryCode": "MIXED-OPERATIONS-WP",
+            "rangeDesc": "",
+            "isQuestionCopyrighted": true,
+            "credit": "SASMO 2019, Primary 2",
+            "tags": [
+                "word-problem",
+                "length",
+                "division",
+                "multi-step"
+            ],
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>Andy bought a 4-metre rope. He used 250 cm of it and cut the rest into 5 equal pieces. How long is each piece?</span></p>",
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeysPerRow": 2,
+                    "shuffleAnswerChoices": false,
+                    "answerKeys": [
+                        {
+                            "content": "30 cm",
+                            "answerCodes": [
+                                "s8aa"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        1
+                                    ]
+                                ]
+                            ],
+                            "answerExplanation": "<p><span class='audio-enabled'>Andy bought a 4-metre rope or a 400 cm rope. He used 250 cm of it and left with</span></p><p><span class='audio-enabled'>400 cm &ndash; 250 cm = 150 cm. Therefore, each of the 5 equal pieces is 150 &divide; 5 = <strong>30</strong></span></p><p><span class='audio-enabled'>cm long.</span></p>"
+                        },
+                        {
+                            "content": "40 cm",
+                            "answerCodes": [
+                                "s8ab"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "50 cm",
+                            "answerCodes": [
+                                "s8ac"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "150 cm",
+                            "answerCodes": [
+                                "s8ad"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "None of the above",
+                            "answerCodes": [
+                                "s8ae"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "explanation": "STATIC"
+        },
+        {
+            "scoringPolicy": {
+                "points": 2,
+                "negativePoints": 1,
+                "unansweredPenalty": 0,
+                "allowPartialScoring": 0
+            },
+            "questionType": "MULTIPLE_CHOICE",
+            "exerciseDesc": "Count common multiples of 4 and 5 up to 100",
+            "focusFirstInput": true,
+            "totalPoints": 2,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "skillCategoryCode": "DIGNUM-MULTIPLES",
+            "rangeDesc": "",
+            "isQuestionCopyrighted": true,
+            "credit": "SASMO 2019, Primary 2",
+            "tags": [
+                "multiples",
+                "LCM",
+                "common-multiples",
+                "hundreds-chart"
+            ],
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>How many numbers from 1 to 100 are multiples of 4 and 5 at the same time?</span></p><div class='scroller-h'><table class='tbl-blue'><tr><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td></tr><tr><td>11</td><td>12</td><td>13</td><td>14</td><td>15</td><td>16</td><td>17</td><td>18</td><td>19</td><td>20</td></tr><tr><td>21</td><td>22</td><td>23</td><td>24</td><td>25</td><td>26</td><td>27</td><td>28</td><td>29</td><td>30</td></tr><tr><td>31</td><td>32</td><td>33</td><td>34</td><td>35</td><td>36</td><td>37</td><td>38</td><td>39</td><td>40</td></tr><tr><td>41</td><td>42</td><td>43</td><td>44</td><td>45</td><td>46</td><td>47</td><td>48</td><td>49</td><td>50</td></tr><tr><td>51</td><td>52</td><td>53</td><td>54</td><td>55</td><td>56</td><td>57</td><td>58</td><td>59</td><td>60</td></tr><tr><td>61</td><td>62</td><td>63</td><td>64</td><td>65</td><td>66</td><td>67</td><td>68</td><td>69</td><td>70</td></tr><tr><td>71</td><td>72</td><td>73</td><td>74</td><td>75</td><td>76</td><td>77</td><td>78</td><td>79</td><td>80</td></tr><tr><td>81</td><td>82</td><td>83</td><td>84</td><td>85</td><td>86</td><td>87</td><td>88</td><td>89</td><td>90</td></tr><tr><td>91</td><td>92</td><td>93</td><td>94</td><td>95</td><td>96</td><td>97</td><td>98</td><td>99</td><td>100</td></tr></table></div>",
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeysPerRow": 2,
+                    "shuffleAnswerChoices": false,
+                    "answerKeys": [
+                        {
+                            "content": "5",
+                            "answerCodes": [
+                                "s9aa"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        1
+                                    ]
+                                ]
+                            ],
+                            "answerExplanation": "<p><span class='audio-enabled'>In the table below, we mark the multiples of 4 with &#9635; and the multiples of 5 with</span></p><p><span class='audio-enabled'>&#9634; . Thus, <strong>5 multiples</strong> of 4 and 5 at the same time will be marked with &#8855; .</span></p><img src='/assets/SASMO/primary/SASMO---primary---2019-2019---G-2---actual---001-Q09-001.svg' style='width:420px; height:auto;' class='mb-2' /><p><span class='audio-enabled'>Alternatively, numbers that are multiples of both 4 and 5 at the same time are</span></p><p><span class='audio-enabled'>multiples of 20. These numbers are 20, 40, 60, 80, and 100.</span></p>"
+                        },
+                        {
+                            "content": "20",
+                            "answerCodes": [
+                                "s9ab"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "25",
+                            "answerCodes": [
+                                "s9ac"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "45",
+                            "answerCodes": [
+                                "s9ad"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "None of the above",
+                            "answerCodes": [
+                                "s9ae"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "explanation": "STATIC"
+        },
+        {
+            "scoringPolicy": {
+                "points": 2,
+                "negativePoints": 1,
+                "unansweredPenalty": 0,
+                "allowPartialScoring": 0
+            },
+            "questionType": "MULTIPLE_CHOICE",
+            "exerciseDesc": "Fence post problem: find distance between two positions on a straight path",
+            "focusFirstInput": true,
+            "totalPoints": 2,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "skillCategoryCode": "FENCE-STRAIGHT-INTERVALS",
+            "rangeDesc": "",
+            "isQuestionCopyrighted": true,
+            "credit": "SASMO 2019, Primary 2",
+            "tags": [
+                "fence-post",
+                "tree-planting",
+                "intervals",
+                "distance"
+            ],
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>Twelve trees are planted at equal distance from each other along a straight path. The distance between 1st and 5th tree is 30 metres. What is the distance between 3rd and 5th tree?</span></p>",
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeysPerRow": 2,
+                    "shuffleAnswerChoices": false,
+                    "answerKeys": [
+                        {
+                            "content": "12",
+                            "answerCodes": [
+                                "s10a"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "15",
+                            "answerCodes": [
+                                "s10b"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        1
+                                    ]
+                                ]
+                            ],
+                            "answerExplanation": "<p><span class='audio-enabled'>There are 4 intervals between 1st and 5th tree and 2 intervals between 3rd and 5th</span></p><p><span class='audio-enabled'>tree.</span></p><img src='/assets/SASMO/primary/SASMO---primary---2019-2019---G-2---actual---001-Q10-001.svg' style='width:350px; height:auto;' class='mb-2' /><p><span class='audio-enabled'>4 intervals = 30 metres</span></p><p><span class='audio-enabled'>2 intervals = 30&divide;2 = 15 metres.</span></p><p><span class='audio-enabled'>Hence the distance between 3rd and 5th tree is <strong>15 metres</strong>.</span></p>"
+                        },
+                        {
+                            "content": "18",
+                            "answerCodes": [
+                                "s10c"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "20",
+                            "answerCodes": [
+                                "s10d"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "None of the above",
+                            "answerCodes": [
+                                "s10e"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "explanation": "STATIC"
+        },
+        {
+            "scoringPolicy": {
+                "points": 2,
+                "negativePoints": 1,
+                "unansweredPenalty": 0,
+                "allowPartialScoring": 0
+            },
+            "questionType": "MULTIPLE_CHOICE",
+            "exerciseDesc": "Capacity: substitute unit equivalences to find total cups needed",
+            "focusFirstInput": true,
+            "totalPoints": 2,
+            "allowPartialScoring": false,
+            "twistiness": 2,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "skillCategoryCode": "CHICK-FORWARD",
+            "rangeDesc": "",
+            "isQuestionCopyrighted": true,
+            "credit": "SASMO 2019, Primary 2",
+            "tags": [
+                "capacity",
+                "substitution",
+                "unit-equivalence",
+                "word-problem"
+            ],
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>Study the picture below.</span></p><img src='/assets/SASMO/primary/SASMO---primary---2019-2019---G-2---actual---001-Q11-001.svg' style='width:400px; height:auto;' class='mb-2' /><p><span class='audio-enabled'>How many cups of water are needed to fill up the pail?</span></p>",
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeysPerRow": 2,
+                    "shuffleAnswerChoices": false,
+                    "answerKeys": [
+                        {
+                            "content": "5",
+                            "answerCodes": [
+                                "s11a"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "4",
+                            "answerCodes": [
+                                "s11b"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "9",
+                            "answerCodes": [
+                                "s11c"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "6",
+                            "answerCodes": [
+                                "s11d"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        1
+                                    ]
+                                ]
+                            ],
+                            "answerExplanation": "<p><span class='audio-enabled'>1 bottle = 2 cups</span></p><p><span class='audio-enabled'>2 gallons = 4 cups + 1 bottle = 4 cups + 2 cups = 6 cups</span></p><p><span class='audio-enabled'>1 gallon = 6&divide;2 = 3 cups</span></p><p><span class='audio-enabled'>1 pail = 1 gallon + 1 cup + 1 bottle = 3 cups + 1 cup + 2 cups = 6 cups.</span></p><p><span class='audio-enabled'>Hence <strong>6 cups</strong> of water are needed to fill up the pail.</span></p>"
+                        },
+                        {
+                            "content": "None of the above",
+                            "answerCodes": [
+                                "s11e"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "explanation": "STATIC"
+        },
+        {
+            "scoringPolicy": {
+                "points": 2,
+                "negativePoints": 1,
+                "unansweredPenalty": 0,
+                "allowPartialScoring": 0
+            },
+            "questionType": "MULTIPLE_CHOICE",
+            "exerciseDesc": "Find the mirror image of a picture (reflection / symmetry)",
+            "focusFirstInput": true,
+            "totalPoints": 2,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "skillCategoryCode": "IQ-SYMMETRY",
+            "rangeDesc": "",
+            "isQuestionCopyrighted": true,
+            "credit": "SASMO 2019, Primary 2",
+            "tags": [
+                "mirror-image",
+                "reflection",
+                "symmetry",
+                "visual"
+            ],
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>Find the mirror image of the picture on the right.</span></p><img src='/assets/SASMO/primary/SASMO---primary---2019-2019---G-2---actual---001-Q12-001.svg' style='width:100px; height:auto;' class='mb-2' />",
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeysPerRow": 5,
+                    "shuffleAnswerChoices": false,
+                    "answerKeys": [
+                        {
+                            "content": "<div style='text-align:center'><img src='/assets/SASMO/primary/SASMO---primary---2019-2019---G-2---actual---001-Q12-002.svg' style='width:80px; height:auto;' class='mb-1' /><br/>A</div>",
+                            "answerCodes": [
+                                "s12a"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "<div style='text-align:center'><img src='/assets/SASMO/primary/SASMO---primary---2019-2019---G-2---actual---001-Q12-003.svg' style='width:80px; height:auto;' class='mb-1' /><br/>B</div>",
+                            "answerCodes": [
+                                "s12b"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        1
+                                    ]
+                                ]
+                            ],
+                            "answerExplanation": "<img src='/assets/SASMO/primary/SASMO---primary---2019-2019---G-2---actual---001-Q12-007.svg' style='width:420px; height:auto;' class='mb-2' /><p><span class='audio-enabled'>The shortest pencil in the mirror image must face right and be on top of other</span></p><p><span class='audio-enabled'>pencils. Only options A and B satisfy this condition. The unsharpened pencil must be</span></p><p><span class='audio-enabled'>just below the shortest pencil. Thus, the answer is <strong>Option B</strong>.</span></p>"
+                        },
+                        {
+                            "content": "<div style='text-align:center'><img src='/assets/SASMO/primary/SASMO---primary---2019-2019---G-2---actual---001-Q12-004.svg' style='width:80px; height:auto;' class='mb-1' /><br/>C</div>",
+                            "answerCodes": [
+                                "s12c"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "<div style='text-align:center'><img src='/assets/SASMO/primary/SASMO---primary---2019-2019---G-2---actual---001-Q12-005.svg' style='width:80px; height:auto;' class='mb-1' /><br/>D</div>",
+                            "answerCodes": [
+                                "s12d"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "<div style='text-align:center'><img src='/assets/SASMO/primary/SASMO---primary---2019-2019---G-2---actual---001-Q12-006.svg' style='width:80px; height:auto;' class='mb-1' /><br/>E</div>",
+                            "answerCodes": [
+                                "s12e"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "explanation": "STATIC"
+        },
+        {
+            "scoringPolicy": {
+                "points": 2,
+                "negativePoints": 1,
+                "unansweredPenalty": 0,
+                "allowPartialScoring": 0
+            },
+            "questionType": "MULTIPLE_CHOICE",
+            "exerciseDesc": "Calendar tracking: find the date on which a savings target is reached",
+            "focusFirstInput": true,
+            "totalPoints": 2,
+            "allowPartialScoring": false,
+            "twistiness": 2,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "skillCategoryCode": "PIGEON-CALENDAR",
+            "rangeDesc": "",
+            "isQuestionCopyrighted": true,
+            "credit": "SASMO 2019, Primary 2",
+            "tags": [
+                "calendar",
+                "dates",
+                "money",
+                "savings",
+                "word-problem"
+            ],
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>Jeremy had $10 in his piggy bank on January 1, 2019 which is Tuesday. He put $2 into the piggy bank every Monday, Wednesday and Saturday. On which date will he reach $30 in his piggy bank?</span></p>",
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeysPerRow": 2,
+                    "shuffleAnswerChoices": false,
+                    "answerKeys": [
+                        {
+                            "content": "January 20, 2019",
+                            "answerCodes": [
+                                "s13a"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "January 21, 2019",
+                            "answerCodes": [
+                                "s13b"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "January 25, 2019",
+                            "answerCodes": [
+                                "s13c"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "January 27, 2019",
+                            "answerCodes": [
+                                "s13d"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "None of the above",
+                            "answerCodes": [
+                                "s13e"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        1
+                                    ]
+                                ]
+                            ],
+                            "answerExplanation": "<p><span class='audio-enabled'>Jeremy must put $30 &ndash; $10 = $20 in total to reach $30 in his piggy bank and he</span></p><p><span class='audio-enabled'>needs $20 &divide; $2 = 10 days to do that. Next, we draw the table as shown below and</span></p><p><span class='audio-enabled'>count 10 days (only Mondays, Wednesdays and Saturdays).</span></p><div class='scroller-h'><table class='tbl-blue'><tr><th>Monday</th><th>Tuesday</th><th>Wednesday</th><th>Thursday</th><th>Friday</th><th>Saturday</th><th>Sunday</th></tr><tr><td></td><td>1-Jan</td><td>2-Jan</td><td>3-Jan</td><td>4-Jan</td><td>5-Jan</td><td>6-Jan</td></tr><tr><td>7-Jan</td><td>8-Jan</td><td>9-Jan</td><td>10-Jan</td><td>11-Jan</td><td>12-Jan</td><td>13-Jan</td></tr><tr><td>14-Jan</td><td>15-Jan</td><td>16-Jan</td><td>17-Jan</td><td>18-Jan</td><td>19-Jan</td><td>20-Jan</td></tr><tr><td>21-Jan</td><td>22-Jan</td><td>23-Jan</td><td>24-Jan</td><td>25-Jan</td><td>26-Jan</td><td>27-Jan</td></tr></table></div><p><span class='audio-enabled'>He would reach $30 on January 23rd, 2019.</span></p>"
+                        }
+                    ]
+                }
+            ],
+            "explanation": "STATIC"
+        },
+        {
+            "scoringPolicy": {
+                "points": 2,
+                "negativePoints": 1,
+                "unansweredPenalty": 0,
+                "allowPartialScoring": 0
+            },
+            "questionType": "MULTIPLE_CHOICE",
+            "exerciseDesc": "Systematic counting: 2-digit numbers with only odd digits",
+            "focusFirstInput": true,
+            "totalPoints": 2,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "skillCategoryCode": "SYSCOUNT-CONSTRAINT",
+            "rangeDesc": "",
+            "isQuestionCopyrighted": true,
+            "credit": "SASMO 2019, Primary 2",
+            "tags": [
+                "systematic-counting",
+                "odd-digits",
+                "2-digit-numbers"
+            ],
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>How many different 2-digit numbers have only odd digits?</span></p>",
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeysPerRow": 2,
+                    "shuffleAnswerChoices": false,
+                    "answerKeys": [
+                        {
+                            "content": "50",
+                            "answerCodes": [
+                                "s14a"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "45",
+                            "answerCodes": [
+                                "s14b"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "25",
+                            "answerCodes": [
+                                "s14c"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        1
+                                    ]
+                                ]
+                            ],
+                            "answerExplanation": "<p><span class='audio-enabled'>Do the systematic listing as shown in the table below.</span></p><div class='scroller-h'><table class='tbl-blue'><tr><th>Tens</span></p><p><span class='audio-enabled'>digit is 1</th><th>Tens</span></p><p><span class='audio-enabled'>digit is 3</th><th>Tens</span></p><p><span class='audio-enabled'>digit is 5</th><th>Tens</span></p><p><span class='audio-enabled'>digit is 7</th><th>Tens</span></p><p><span class='audio-enabled'>digit is 9</th></tr><tr><td>11</td><td>31</td><td>51</td><td>71</td><td>91</td></tr><tr><td>13</td><td>33</td><td>53</td><td>73</td><td>93</td></tr><tr><td>15</td><td>35</td><td>55</td><td>75</td><td>95</td></tr><tr><td>17</td><td>37</td><td>57</td><td>77</td><td>97</td></tr><tr><td>19</td><td>39</td><td>59</td><td>79</td><td>99</td></tr></table></div><p><span class='audio-enabled'>There are 5 &times; 5 = <strong>25</strong> such numbers.</span></p>"
+                        },
+                        {
+                            "content": "20",
+                            "answerCodes": [
+                                "s14d"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "None of the above",
+                            "answerCodes": [
+                                "s14e"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "explanation": "STATIC"
+        },
+        {
+            "scoringPolicy": {
+                "points": 2,
+                "negativePoints": 1,
+                "unansweredPenalty": 0,
+                "allowPartialScoring": 0
+            },
+            "questionType": "MULTIPLE_CHOICE",
+            "exerciseDesc": "Logical ranking/ordering with elimination clues",
+            "focusFirstInput": true,
+            "totalPoints": 2,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "skillCategoryCode": "LOGIC-RANK-ELIM",
+            "rangeDesc": "",
+            "isQuestionCopyrighted": true,
+            "credit": "SASMO 2019, Primary 2",
+            "tags": [
+                "logic",
+                "ranking",
+                "elimination",
+                "ordering"
+            ],
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>Jocelyn, Hector, Thomas and Christie are siblings. Hector is not the youngest. Thomas is older than Jocelyn, and Hector is younger than Christie. Who is the youngest among the siblings?</span></p>",
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeysPerRow": 2,
+                    "shuffleAnswerChoices": false,
+                    "answerKeys": [
+                        {
+                            "content": "Hector",
+                            "answerCodes": [
+                                "s15a"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "Christine",
+                            "answerCodes": [
+                                "s15b"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "Thomas",
+                            "answerCodes": [
+                                "s15c"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        },
+                        {
+                            "content": "Jocelyn",
+                            "answerCodes": [
+                                "s15d"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        1
+                                    ]
+                                ]
+                            ],
+                            "answerExplanation": "<p><span class='audio-enabled'>Hector is not the youngest. Thomas cannot be the youngest as he is older than</span></p><p><span class='audio-enabled'>Jocelyn. Also, Christie also can&rsquo;t be the youngest as Hector is younger than her. The</span></p><p><span class='audio-enabled'>only person left who must be the youngest is Jocelyn.</span></p>"
+                        },
+                        {
+                            "content": "Impossible to know",
+                            "answerCodes": [
+                                "s15e"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        0
+                                    ]
+                                ]
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "explanation": "STATIC"
+        },
+        {
+            "scoringPolicy": {
+                "points": 4,
+                "negativePoints": 0,
+                "unansweredPenalty": 0,
+                "allowPartialScoring": 0
+            },
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Form the number closest to 1969 using given digits 2, 0, 1, 9",
+            "focusFirstInput": true,
+            "totalPoints": 4,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "skillCategoryCode": "SYSCOUNT-ORGANIZE",
+            "rangeDesc": "",
+            "isQuestionCopyrighted": true,
+            "credit": "SASMO 2019, Primary 2",
+            "tags": [
+                "digits",
+                "number-formation",
+                "closest-number"
+            ],
+            "answerExplanation": "<p><span class='audio-enabled'>Obviously, the desired number must be close to 1900 or 2000. Two such numbers</span></p><p><span class='audio-enabled'>we can form are 2019 and 1920. After comparing the differences</span></p><p><span class='audio-enabled'>1969 &minus; 1920 = 49</span></p><p><span class='audio-enabled'>2019 &minus; 1969 = 50,</span></p><p><span class='audio-enabled'>we find that the closest number we can form is 1920.</span></p>",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>Use all the digits 2, 0, 1 and 9 to form a number closest to 1969.</span></p>",
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": [
+                        {
+                            "caseSensitive": false,
+                            "ignoreSpaces": true,
+                            "answerCodes": [
+                                "s16a"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        "1920"
+                                    ]
+                                ]
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "explanation": "STATIC"
+        },
+        {
+            "scoringPolicy": {
+                "points": 4,
+                "negativePoints": 0,
+                "unansweredPenalty": 0,
+                "allowPartialScoring": 0
+            },
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Count total triangles, rectangles and circles in a composite picture",
+            "focusFirstInput": true,
+            "totalPoints": 4,
+            "allowPartialScoring": false,
+            "twistiness": 2,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "skillCategoryCode": "CSHAPE-COMPOSITE-LARGE",
+            "rangeDesc": "",
+            "isQuestionCopyrighted": true,
+            "credit": "SASMO 2019, Primary 2",
+            "tags": [
+                "counting-shapes",
+                "triangles",
+                "rectangles",
+                "circles",
+                "composite-figure"
+            ],
+            "answerExplanation": "<p><span class='audio-enabled'>Let&rsquo;s divide the picture into 5 parts: house, road, truck, sky and traffic light.</span></p><p><span class='audio-enabled'>Afterwards, we count the number of the shapes in each part.</span></p><div class='scroller-h'><table class='tbl-blue'><tr><th></th><th>Rectangles</th><th>Triangles</th><th>Circles</th></tr><tr><td>House</td><td>8</td><td>2</td><td>4</td></tr><tr><td>Road</td><td>1</td><td>0</td><td>0</td></tr><tr><td>Truck</td><td>4</td><td>2</td><td>4</td></tr><tr><td>Traffic light</td><td>2</td><td>0</td><td>3</td></tr><tr><td>Sky</td><td>0</td><td>4</td><td>8</td></tr><tr><td><strong>Total:</strong></td><td><strong>15</strong></td><td><strong>8</strong></td><td><strong>19</strong></td></tr></table></div><p><span class='audio-enabled'>The total number of triangles, rectangles and circles in the picture is 15 + 8 + 19 =</span></p><p><span class='audio-enabled'><strong>42</strong>.</span></p>",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>What is the total number of triangles, rectangles and circles in the picture below?</span></p><img src='/assets/SASMO/primary/SASMO---primary---2019-2019---G-2---actual---001-Q17-001.svg' style='width:420px; height:auto;' class='mb-2' />",
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": [
+                        {
+                            "caseSensitive": false,
+                            "ignoreSpaces": true,
+                            "answerCodes": [
+                                "s17a"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        "42"
+                                    ]
+                                ]
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "explanation": "STATIC"
+        },
+        {
+            "scoringPolicy": {
+                "points": 4,
+                "negativePoints": 0,
+                "unansweredPenalty": 0,
+                "allowPartialScoring": 0
+            },
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Find unknown symbol value in a balanced equation",
+            "focusFirstInput": true,
+            "totalPoints": 4,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "skillCategoryCode": "LOGIC-SYMBOL-SUB",
+            "rangeDesc": "",
+            "isQuestionCopyrighted": true,
+            "credit": "SASMO 2019, Primary 2",
+            "tags": [
+                "symbol-substitution",
+                "algebra",
+                "equation",
+                "unknown"
+            ],
+            "answerExplanation": "<p><span class='audio-enabled'>&Delta; &times; 4 + 10 = 5 &times; 4 + 14 = 20 + 14 = 34 or &Delta; &times; 4 + 10 = 34</span></p><p><span class='audio-enabled'>&Delta; &times; 4 = 34 &minus; 10 = 24 or &Delta; &times; 4 = 24</span></p><p><span class='audio-enabled'>&Delta;= 24 &divide; 4 = <strong>6</strong></span></p>",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>In the number sentence below, what is the value of &Delta;?</span></p><p style='text-align:center; font-size:1.1em;'>&Delta; &times; 4 + 10 = 5 &times; 4 + 14</p>",
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": [
+                        {
+                            "caseSensitive": false,
+                            "ignoreSpaces": true,
+                            "answerCodes": [
+                                "s18a"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        "6"
+                                    ]
+                                ]
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "explanation": "STATIC"
+        },
+        {
+            "scoringPolicy": {
+                "points": 4,
+                "negativePoints": 0,
+                "unansweredPenalty": 0,
+                "allowPartialScoring": 0
+            },
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Symbol substitution: find the sum from two simultaneous equations with picture icons",
+            "focusFirstInput": true,
+            "totalPoints": 4,
+            "allowPartialScoring": false,
+            "twistiness": 2,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "skillCategoryCode": "LOGIC-SYMBOL-SUB",
+            "rangeDesc": "",
+            "isQuestionCopyrighted": true,
+            "credit": "SASMO 2019, Primary 2",
+            "tags": [
+                "symbol-substitution",
+                "simultaneous-equations",
+                "picture-icons"
+            ],
+            "answerExplanation": "<img src='/assets/SASMO/primary/SASMO---primary---2019-2019---G-2---actual---001-Q19-003.svg' style='width:380px; height:auto;' class='mb-2' />",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>It is given that</span></p><img src='/assets/SASMO/primary/SASMO---primary---2019-2019---G-2---actual---001-Q19-001.svg' style='width:350px; height:auto;' class='mb-2' /><p><span class='audio-enabled'>What number does the sum <img src='/assets/SASMO/primary/SASMO---primary---2019-2019---G-2---actual---001-Q19-002.svg' style='width:150px; height:auto;' class='mb-1' /> stand for?</span></p>",
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": [
+                        {
+                            "caseSensitive": false,
+                            "ignoreSpaces": true,
+                            "answerCodes": [
+                                "s19a"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        "26"
+                                    ]
+                                ]
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "explanation": "STATIC"
+        },
+        {
+            "scoringPolicy": {
+                "points": 4,
+                "negativePoints": 0,
+                "unansweredPenalty": 0,
+                "allowPartialScoring": 0
+            },
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Age problem: find in how many years a person's age will be doubled",
+            "focusFirstInput": true,
+            "totalPoints": 4,
+            "allowPartialScoring": false,
+            "twistiness": 3,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "skillCategoryCode": "AGE-COMBINED",
+            "rangeDesc": "",
+            "isQuestionCopyrighted": true,
+            "credit": "SASMO 2019, Primary 2",
+            "tags": [
+                "age-problem",
+                "multi-step",
+                "doubling",
+                "working-backwards"
+            ],
+            "answerExplanation": "<p><span class='audio-enabled'>Tom is 4 years old now since he will be twice his age in 4 years from now.</span></p><p><span class='audio-enabled'>If the sum of Tom&rsquo;s and Jerry&rsquo;s ages was 10 three years ago, then the sum of their</span></p><p><span class='audio-enabled'>ages now is 10 + 3 + 3 = 16. In 4 years from now, the sum of their ages will be</span></p><p><span class='audio-enabled'>16 + 4 + 4 = 24. It is also given that Tom will be 8 years old in 4 years from now.</span></p><p><span class='audio-enabled'>Hence Jerry will be 24 &minus; 8 = 16 years old and he is 16 &minus; 4 = 12 years old now.</span></p><p><span class='audio-enabled'>Jerry&rsquo;s age will double in <strong>12 years</strong>.</span></p>",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>Tom will be twice his age in 4 years from now. Three years ago, the sum of Tom&rsquo;s and Jerry&rsquo;s ages was 10. In how many years from now will Jerry&rsquo;s age be doubled?</span></p>",
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": [
+                        {
+                            "caseSensitive": false,
+                            "ignoreSpaces": true,
+                            "answerCodes": [
+                                "s20a"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        "12"
+                                    ]
+                                ]
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "explanation": "STATIC"
+        },
+        {
+            "scoringPolicy": {
+                "points": 4,
+                "negativePoints": 0,
+                "unansweredPenalty": 0,
+                "allowPartialScoring": 0
+            },
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Pictograph: find difference in count after equal distribution",
+            "focusFirstInput": true,
+            "totalPoints": 4,
+            "allowPartialScoring": false,
+            "twistiness": 2,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "skillCategoryCode": "DATA-PICTOGRAPH",
+            "rangeDesc": "1 symbol = multiple items",
+            "isQuestionCopyrighted": true,
+            "credit": "SASMO 2019, Primary 2",
+            "tags": [
+                "pictograph",
+                "data-handling",
+                "distribution",
+                "difference"
+            ],
+            "answerExplanation": "<p><span class='audio-enabled'>After Carol distributes the same number of stamps to Elizabeth and Anthony, the</span></p><p><span class='audio-enabled'>difference in number of stamps between Elizabeth and Anthony does not change.</span></p><p><span class='audio-enabled'>Elizabeth had 4 &times; 3 = 12 stamps and Anthony had 1 &times; 3 = 3 stamps. Elizabeth has</span></p><p><span class='audio-enabled'>12 &minus; 3 = <strong>9</strong> more stamps than Anthony.</span></p>",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>The picture graph below shows the number of stamps 5 children have at first.</span></p><img src='/assets/SASMO/primary/SASMO---primary---2019-2019---G-2---actual---001-Q21-001.svg' style='width:380px; height:auto;' class='mb-2' /><p><span class='audio-enabled'>Each &starf; stands for 3 stamps.</span></p><p><span class='audio-enabled'>Carol distributes all her stamps equally among Anthony, Brandon, Dennis and Elizabeth. How many more stamps does Elizabeth have than Anthony now?</span></p>",
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": [
+                        {
+                            "caseSensitive": false,
+                            "ignoreSpaces": true,
+                            "answerCodes": [
+                                "s21a"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        "9"
+                                    ]
+                                ]
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "explanation": "STATIC"
+        },
+        {
+            "scoringPolicy": {
+                "points": 4,
+                "negativePoints": 0,
+                "unansweredPenalty": 0,
+                "allowPartialScoring": 0
+            },
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Bar model method: find one person's share given total and relative differences",
+            "focusFirstInput": true,
+            "totalPoints": 4,
+            "allowPartialScoring": false,
+            "twistiness": 2,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "skillCategoryCode": "BAR-PERCENTAGE",
+            "rangeDesc": "",
+            "isQuestionCopyrighted": true,
+            "credit": "SASMO 2019, Primary 2",
+            "tags": [
+                "bar-model",
+                "word-problem",
+                "distribution",
+                "relative-differences"
+            ],
+            "answerExplanation": "<p><span class='audio-enabled'>Using Model Method, let the number of cookies Grace received be 1 unit:</span></p><div class='scroller-h'><table class='tbl-blue'><tr><td>Grace:</td><td>1 unit</td><td></td><td></td></tr><tr><td>Scott:</td><td>1 unit</td><td>8</td><td></td></tr><tr><td>Cindy:</td><td>1 unit</td><td>8</td><td>15</td></tr></table></div><p><span class='audio-enabled'>3 units + 8 + 8 + 15 = 235</span></p><p><span class='audio-enabled'>3 units = 235 &minus; 8 &minus; 8 &minus; 15 = 204</span></p><p><span class='audio-enabled'>1 unit = 204 &divide; 3 = 68</span></p><p><span class='audio-enabled'>Thus, Grace received <strong>68</strong> cookies.</span></p>",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>A mother baked 235 cookies for her children, Grace, Scott and Cindy. Cindy received 15 more cookies than Scott. Grace received 8 less cookies than Scott. How many cookies did Grace receive?</span></p>",
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": [
+                        {
+                            "caseSensitive": false,
+                            "ignoreSpaces": true,
+                            "answerCodes": [
+                                "s22a"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        "68"
+                                    ]
+                                ]
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "explanation": "STATIC"
+        },
+        {
+            "scoringPolicy": {
+                "points": 4,
+                "negativePoints": 0,
+                "unansweredPenalty": 0,
+                "allowPartialScoring": 0
+            },
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Working backwards: find original quantity before halving and partial transfer",
+            "focusFirstInput": true,
+            "totalPoints": 4,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "skillCategoryCode": "WKBACK-WP-MONEY",
+            "rangeDesc": "",
+            "isQuestionCopyrighted": true,
+            "credit": "SASMO 2019, Primary 2",
+            "tags": [
+                "working-backwards",
+                "fractions",
+                "word-problem"
+            ],
+            "answerExplanation": "<p><span class='audio-enabled'>Claire has 55 cupcakes now which she received from Bob (17 cupcakes) and Alice</span></p><p><span class='audio-enabled'>(half of her cupcakes). The number of cupcakes Claire received from Alice is 55 &minus;</span></p><p><span class='audio-enabled'>17 = 38. Hence Alice had 38 &times; 2 = <strong>76</strong> cupcakes in the beginning.</span></p>",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>Claire had 0 cupcakes while Alice and Bob had some. Alice gave half of her cupcakes to Claire. Bob gave 17 cupcakes to Claire. Claire has 55 cupcakes now. How many cupcakes did Alice have in the beginning?</span></p>",
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": [
+                        {
+                            "caseSensitive": false,
+                            "ignoreSpaces": true,
+                            "answerCodes": [
+                                "s23a"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        "76"
+                                    ]
+                                ]
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "explanation": "STATIC"
+        },
+        {
+            "scoringPolicy": {
+                "points": 4,
+                "negativePoints": 0,
+                "unansweredPenalty": 0,
+                "allowPartialScoring": 0
+            },
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Grid constraint puzzle: find the missing number satisfying multiplication and subtraction conditions",
+            "focusFirstInput": true,
+            "totalPoints": 4,
+            "allowPartialScoring": false,
+            "twistiness": 3,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "skillCategoryCode": "TRAIL-GRID-CONSTRAINT",
+            "rangeDesc": "",
+            "isQuestionCopyrighted": true,
+            "credit": "SASMO 2019, Primary 2",
+            "tags": [
+                "grid-puzzle",
+                "constraint",
+                "multiplication",
+                "subtraction"
+            ],
+            "answerExplanation": "<p><span class='audio-enabled'>Let us label the empty boxes with A, B, C, D, E and F.</span></p><img src='/assets/SASMO/primary/SASMO---primary---2019-2019---G-2---actual---001-Q24-003.svg' style='width:200px; height:auto;' class='mb-2' /><p><span class='audio-enabled'>C must be greater than 7 since 10 &times; C is greater than 82.</span></p><p><span class='audio-enabled'>The ones digit of D be must 2 as the ones digit of B is 0.</span></p><p><span class='audio-enabled'>D is also less than 82. The only value of C that satisfies all</span></p><p><span class='audio-enabled'>the above conditions is 9. Then A = 1 and F = 1 &times; 8 = <strong>8</strong>.</span></p>",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>Picture 2 shows the completed version of the puzzle in Picture 1.</span></p><img src='/assets/SASMO/primary/SASMO---primary---2019-2019---G-2---actual---001-Q24-001.svg' style='width:420px; height:auto;' class='mb-2' /><p><span class='audio-enabled'>Complete the puzzle in Picture 3 and find the missing number &ldquo;?&rdquo;.</span></p><img src='/assets/SASMO/primary/SASMO---primary---2019-2019---G-2---actual---001-Q24-002.svg' style='width:200px; height:auto;' class='mb-2' />",
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": [
+                        {
+                            "caseSensitive": false,
+                            "ignoreSpaces": true,
+                            "answerCodes": [
+                                "s24a"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        "8"
+                                    ]
+                                ]
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "explanation": "STATIC"
+        },
+        {
+            "scoringPolicy": {
+                "points": 4,
+                "negativePoints": 0,
+                "unansweredPenalty": 0,
+                "allowPartialScoring": 0
+            },
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Alphametic: find the 4-digit number BDDC where ACB + ACB = BDDC",
+            "focusFirstInput": true,
+            "totalPoints": 4,
+            "allowPartialScoring": false,
+            "twistiness": 2,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "skillCategoryCode": "CRYPT-ALPHA-ADD",
+            "rangeDesc": "",
+            "isQuestionCopyrighted": true,
+            "credit": "SASMO 2019, Primary 2",
+            "tags": [
+                "cryptarithmetic",
+                "alphametic",
+                "addition",
+                "digits"
+            ],
+            "answerExplanation": "<p><span class='audio-enabled'>B cannot be greater than 1 as the sum of any two 3-digit number is not greater than</span></p><p><span class='audio-enabled'>999 + 999 = 1998. Hence B must be 1.</span></p><p><span class='audio-enabled'>C = B + B = 1 + 1 = 2</span></p><p><span class='audio-enabled'><em><strong>D</strong></em> = <em><strong>C</strong></em> + <em><strong>C</strong></em> = 2 + 2 = 4</span></p><p><span class='audio-enabled'><em><strong>BDDC</strong></em> = <strong>1442</strong></span></p>",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>In the following, all the different letters stand for different digits. What is the value of the 4-digit number BDDC?</span></p><div class='scroller-h'><table class='tbl-blue' style='text-align:right; width:auto; margin:auto'><tr><td></td><td>A</td><td>C</td><td>B</td></tr><tr><td>+</td><td>A</td><td>C</td><td>B</td></tr><tr><td colspan='4'><hr style='margin:2px 0'/></td></tr><tr><td>B</td><td>D</td><td>D</td><td>C</td></tr></table></div>",
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": [
+                        {
+                            "caseSensitive": false,
+                            "ignoreSpaces": true,
+                            "answerCodes": [
+                                "s25a"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        "1442"
+                                    ]
+                                ]
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "explanation": "STATIC"
+        }
+    ]
+}

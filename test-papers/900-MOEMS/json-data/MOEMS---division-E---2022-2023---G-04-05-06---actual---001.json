@@ -1,0 +1,302 @@
+{
+  "paperTitle": "Mathematical Olympiads for Elementary & Middle Schools, November 14, 2022",
+  "contestCode": "division-e",
+  "paperYear": 2022,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find sum of numbers with repeating digit pattern",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 3,
+      "tags": [
+        "addition",
+        "place-value",
+        "digit-patterns"
+      ],
+      "skillCategoryCode": "PATTERN-DIGIT-BASED",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>What whole number is equal to 222 + 2022 + 2202 + 2220?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "1a01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "6666"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Consider the place values of the addends.</em></span></p><p><span class='audio-enabled'>Notice that each place value has a sum of 6.</span></p><p><span class='audio-enabled'>1(2 + 2 + 2 + 0) = 6</span></p><p><span class='audio-enabled'>10(2 + 2 + 0 + 2) = 60</span></p><p><span class='audio-enabled'>100(2 + 0 + 2 + 2) = 600</span></p><p><span class='audio-enabled'>1000(0 + 2 + 2 + 2) = 6000</span></p><p><span class='audio-enabled'>6 + 60 + 600 + 6000 = <strong>6666</strong></span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Add the columns vertically.</em></span></p><p><span class='audio-enabled'>Arrange the numbers vertically and add in a normal fashion.</span></p><div class='scroller-h'><table class='tbl-blue' style='text-align:right;'><tr><td></td><td></td><td>2</td><td>2</td><td>2</td></tr><tr><td></td><td>2</td><td>0</td><td>2</td><td>2</td></tr><tr><td></td><td>2</td><td>2</td><td>0</td><td>2</td></tr><tr><td>+</td><td>2</td><td>2</td><td>2</td><td>0</td></tr><tr style='border-top: 2px solid black;'><td></td><td>6</td><td>6</td><td>6</td><td>6</td></tr></table></div>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find least number of boxes to acquire exactly 95 mini-donuts",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "logic",
+        "optimization",
+        "word-problem"
+      ],
+      "skillCategoryCode": "SYSCOUNT-CONSTRAINT",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>At Todd Morton's donut shop, mini-donuts are sold in boxes of 5, 10, and 20. What is the least number of boxes that must be bought to acquire <u>exactly</u> 95 mini-donuts?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "1b01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "6"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Use logical reasoning.</em></span></p><p><span class='audio-enabled'>The sum is exactly 95, so there must be at least one box of 5 mini-donuts. Since we want the <u>least</u> number of boxes, start with the number of boxes that contain the most mini-donuts (20). Subtract 5 from 95 and then divide the remaining number by 20: 90 ÷ 20 = 4 with 10 donuts left. Therefore, the least number of boxes will consist of 1 box of 5, 4 boxes of 20, and 1 box of 10 or <strong>6</strong> boxes.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Find multiples of 5, 10, and 20 that sum to 95.</em></span></p><p><span class='audio-enabled'>Multiples of 5: 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, ..., 95</span></p><p><span class='audio-enabled'>Multiples of 10: 10, 20, 30, 40, 50, 60, 70, 80, 90</span></p><p><span class='audio-enabled'>Multiples of 20: 20, 40, 60, 80, 100</span></p><p><span class='audio-enabled'>Since we need <u>exactly</u> 95 mini-donuts, we can select 4 boxes of 20 (which contain 80), 1 box of 10, and 1 box of 5. All together these contain exactly 95 mini-donuts. It follows that <strong>6</strong> is the least number of boxes that can be bought.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find greatest common factor of 96 and 120 with no common factor with 105",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "factors",
+        "GCF",
+        "prime-factorization",
+        "number-theory"
+      ],
+      "skillCategoryCode": "MF-HCF-MEANING",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>What is the greatest counting number that is a factor of both 96 and 120 but has no common factor with 105 other than 1?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "1c01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "8"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Use prime factorization.</em></span></p><p><span class='audio-enabled'>Factor each number into primes: 96 = 2 × 2 × 2 × 2 × 2 × 3, 120 = 2 × 2 × 2 × 3 × 5, and 105 = 3 × 5 × 7.</span></p><p><span class='audio-enabled'>Since 3 is a factor of 105, it is eliminated. The greatest remaining common factor of 96 and 120 is 2 × 2 × 2 = <strong>8</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: List all the factors (divisors) for each number.</em></span></p><p><span class='audio-enabled'>The divisors of 96 are: 1, 2, 3, 4, 6, 8, 12, 16, 24, 32, 48, and 96</span></p><p><span class='audio-enabled'>The divisors of 120 are: 1, 2, 3, 4, 5, 6, 8, 10, 12, 15, 20, 24, 30, 40, 60, and 120</span></p><p><span class='audio-enabled'>The divisors of 105 are: 1, 3, 5, 7, 15, 21, 35, and 105</span></p><p><span class='audio-enabled'>The greatest divisor of 96 and 120 is 24, but 24 has a factor of 3 which is a factor of 105. Thus, the greatest factor common to 96 and 120 having no factor in common with 105 (other than 1) is <strong>8</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find perimeter of staircase figure made of five rectangles",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "perimeter",
+        "composite-figures",
+        "geometry"
+      ],
+      "skillCategoryCode": "MENS-FIND-PERIMETER",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The figure shown was created when five rectangles were placed side by side. Each rectangle has a base of 2 cm. The heights of the five rectangles are 1 cm, 2 cm, 4 cm, 6 cm, and 8 cm. Compute the perimeter of the figure, in cm.</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---2022-2023---G-04-05-06---actual---001-Q04-001.svg' style='width:150px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "1d01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "36"
+                  ]
+                ]
+              ],
+              "answerUnit": "cm"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Enclose the diagram with a rectangle.</em></span></p><p><span class='audio-enabled'>The rectangle that encloses the entire diagram has a height of 8 and a width of 10. Notice that the sum of the top sides of the five given rectangles is just 5 × 2 = 10, the width of the rectangle. The sum of the five vertical lengths from one step to the next is 1 + 1 + 2 + 2 + 2 = 8, the height of rectangle. The perimeter of the figure is the same as the perimeter of the rectangle: 2(8) + 2(10) = <strong>36</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Slide the vertical and horizontal segments.</em></span></p><p><span class='audio-enabled'>Use the diagram to see that the 5 vertical segments slide over to the left to form a side of the rectangle. Similarly slide the 5 horizontal segments upward to form the top side of the rectangle. The perimeter of the figure = 2(8 + 10) = <strong>36</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 3:</strong> <em>Strategy: Calculate the perimeter of the rectangles. Subtract the lengths of the overlapping segments of the sides.</em></span></p><p><span class='audio-enabled'>The perimeters of the five rectangles are: 6, 8, 12, 16, and 20. The lengths of the overlapping segments of the sides are: 1, (1 & 2), (2 & 4), (4 & 6), and 6.</span></p><p><span class='audio-enabled'>The perimeter of the figure = (6 + 8 + 12 + 16 + 20) − (1 + 1 + 2 + 2 + 4 + 4 + 6 + 6) = <strong>36</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Count 4-digit numbers abcd with specific digit constraints",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 7,
+      "tags": [
+        "counting",
+        "digit-constraints",
+        "logic",
+        "number-theory"
+      ],
+      "skillCategoryCode": "SYSCOUNT-CONSTRAINT",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The digits <em>a</em>, <em>b</em>, <em>c</em>, and <em>d</em> are used to form the 4-digit number <em>abcd</em>. How many 4-digit numbers have the following three properties?</span></p><p><span class='audio-enabled'>(1) The digits <em>a</em> and <em>d</em> are the same.</span></p><p><span class='audio-enabled'>(2) The digit <em>b</em> is less than any of the other digits.</span></p><p><span class='audio-enabled'>(3) The digit <em>c</em> has a value that is halfway between the digits <em>b</em> and <em>d</em>.</span></p><p><span class='audio-enabled'>For example: 7357 is such a number.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "1e01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "20"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Consider all the possible values in an organized list.</em></span></p><p><span class='audio-enabled'>Since (<em>b</em> + <em>d</em>)/2 = <em>c</em> and <em>c</em> is a digit, when <em>d</em> is odd, <em>b</em> must be odd; when <em>d</em> is even, <em>b</em> is even. In all cases <em>a</em> = <em>d</em> and <em>b</em> must have the least possible value. Consider the following cases:</span></p><p><span class='audio-enabled'>When <em>a</em> = 9: 9159, 9369, 9579, and 9789</span></p><p><span class='audio-enabled'>When <em>a</em> = 7: 7147, 7357, and 7567</span></p><p><span class='audio-enabled'>When <em>a</em> = 5: 5135 and 5345</span></p><p><span class='audio-enabled'>When <em>a</em> = 3: 3123</span></p><p><span class='audio-enabled'>When <em>a</em> = 8: 8048, 8258, 8468, and 8678</span></p><p><span class='audio-enabled'>When <em>a</em> = 6: 6036, 6246, and 6456</span></p><p><span class='audio-enabled'>When <em>a</em> = 4: 4024 and 4234</span></p><p><span class='audio-enabled'>When <em>a</em> = 2: 2012</span></p><p><span class='audio-enabled'>Thus, there are <strong>20</strong> numbers satisfying the three conditions.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Consider possible values for b.</em></span></p><p><span class='audio-enabled'>When <em>b</em> is even, <em>d</em> is even and when <em>b</em> is odd, <em>d</em> is odd. Recall that <em>a</em> = <em>d</em> and <em>c</em> = (<em>b</em> + <em>d</em>)/2.</span></p><p><span class='audio-enabled'>When <em>b</em> = 0, <em>d</em> = 2, 4, 6, or 8 &nbsp;&nbsp;&nbsp; When <em>b</em> = 1, <em>d</em> = 3, 5, 7, or 9</span></p><p><span class='audio-enabled'>When <em>a</em> = 2: <em>d</em> = 4, 6, or 8 &nbsp;&nbsp;&nbsp; When <em>b</em> = 3, <em>d</em> = 5, 7, or 9</span></p><p><span class='audio-enabled'>When <em>a</em> = 4: <em>d</em> = 6, or 8 &nbsp;&nbsp;&nbsp; When <em>b</em> = 5, <em>d</em> = 7, or 9</span></p><p><span class='audio-enabled'>When <em>a</em> = 6: <em>d</em> = 8 &nbsp;&nbsp;&nbsp; When <em>b</em> = 7, <em>d</em> = 9</span></p><p><span class='audio-enabled'>The total number of cases is 2(4 + 3 + 2 + 1) = <strong>20</strong>.</span></p>"
+    }
+  ]
+}

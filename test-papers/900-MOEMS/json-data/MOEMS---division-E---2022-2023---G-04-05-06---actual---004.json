@@ -1,0 +1,298 @@
+{
+  "paperTitle": "Mathematical Olympiads for Elementary & Middle Schools, February 6, 2023",
+  "contestCode": "division-e",
+  "paperYear": 2023,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the sum of six 4-digit numbers with digit pattern",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "tags": [
+        "addition",
+        "place-value",
+        "patterns"
+      ],
+      "skillCategoryCode": "PATTERN-DIGIT-BASED",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Find the following sum:</span></p><div style='text-align:right; font-family:monospace; width:100px;'><p>4321</p><p>5432</p><p>6543</p><p>7654</p><p>8765</p><p style='border-bottom:2px solid black;'>+9876</p></div>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "4a01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "42591"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>Strategy:</strong> <em>Look for a pattern and use place value.</em></span></p><p><span class='audio-enabled'>The digits in the 1000s, 100s, 10s, and 1s column form a pattern. Each digit in the 1000s column is 1 greater than its corresponding digit in the 100s column, each digit in the 100s column is 1 greater than its corresponding digit in the 10s column, and each digit in the 10s column is 1 greater than its corresponding digit in the 1s column. Moving from right to left, column sums increase by 6. Since the sum in the ones column is 21, the remaining sums are 27, 33, and 39. The sum is:</span></p><p><span class='audio-enabled'>39 × 1000 + 33 × 100 + 27 × 10 + 21 × 1 = 39000 + 3300 + 270 + 21 = <strong>42,591</strong></span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find sum of three prime numbers given products of pairs",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "prime-numbers",
+        "products",
+        "logic"
+      ],
+      "skillCategoryCode": "MF-PRIME-COMPOSITE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Jimmy, Kimmy, and Timmy are each thinking of a prime number. The product of Jimmy's and Kimmy's primes is 34. Kimmy's and Timmy's primes multiply to 85. What is the sum of their three prime numbers?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "4b01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "24"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Use properties of the products of even and odd numbers.</em></span></p><p><span class='audio-enabled'>The product of an even and an odd is even and the product of an odd and an odd is odd. Since the product of Jimmy and Kimmy's numbers is even and the only even prime is 2, either Jimmy or Kimmy must be thinking of the number 2. The product of Kimmy and Timmy's numbers is 85, so both primes must be odd. Therefore, it is Jimmy, not Kimmy, who is thinking of the number 2. Working backwards, Kimmy must be thinking of the number 17 and Timmy must be thinking of the number 5. The sum is therefore 2 + 5 + 17 = <strong>24</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Use logic and properties of prime numbers.</em></span></p><p><span class='audio-enabled'>Use J, K, and T to represent the prime numbers that Jimmy, Kimmy, and Timmy are thinking about, respectively. It follows that J × K = 34 and K × T = 85. Factoring 34 to primes gives 34 = 2 × 17 so either (J = 2 and K = 17) or (J = 17 and K = 2). Factoring 85 to primes gives 85 = 5 × 17 so either (K = 5 and T = 17) or (K = 17 and T = 5). Since K = 17 in both situations, J = 2 and T = 5. The sum is <strong>24</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Chain multiplication of fractions",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "tags": [
+        "fractions",
+        "multiplication"
+      ],
+      "skillCategoryCode": "FRAC-MULT-FRAC",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>What is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/2\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math> of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"2/3\"><mstyle displaystyle=\"true\"><mfrac><mn>2</mn><mn>3</mn></mfrac></mstyle></math> of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"3/4\"><mstyle displaystyle=\"true\"><mfrac><mn>3</mn><mn>4</mn></mfrac></mstyle></math> of 2400?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "4c01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "600"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: The word \"of\" with fractions indicates multiplication.</em></span></p><p><span class='audio-enabled'>Multiply the fractions, expressing in lowest terms to simplify the computation:</span></p><p><span class='audio-enabled'><math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/2\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math> × <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"2/3\"><mstyle displaystyle=\"true\"><mfrac><mn>2</mn><mn>3</mn></mfrac></mstyle></math> × <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"3/4\"><mstyle displaystyle=\"true\"><mfrac><mn>3</mn><mn>4</mn></mfrac></mstyle></math> × 2400 = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"6/24\"><mstyle displaystyle=\"true\"><mfrac><mn>6</mn><mn>24</mn></mfrac></mstyle></math> × 2400 = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/4\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>4</mn></mfrac></mstyle></math> × 2400 = <strong>600</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Cancel shared factors of the numerators and denominators prior to multiplying.</em></span></p><p><span class='audio-enabled'>Express 2400 as a fraction and reduce fractions that equal 1.</span></p><p><span class='audio-enabled'><math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/2\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math> × <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"2/3\"><mstyle displaystyle=\"true\"><mfrac><mn>2</mn><mn>3</mn></mfrac></mstyle></math> × <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"3/4\"><mstyle displaystyle=\"true\"><mfrac><mn>3</mn><mn>4</mn></mfrac></mstyle></math> × <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"2400/1\"><mstyle displaystyle=\"true\"><mfrac><mn>2400</mn><mn>1</mn></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/2\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math> × <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"2/3\"><mstyle displaystyle=\"true\"><mfrac><mn>2</mn><mn>3</mn></mfrac></mstyle></math> × <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"3/4\"><mstyle displaystyle=\"true\"><mfrac><mn>3</mn><mn>4</mn></mfrac></mstyle></math> × <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"600/1\"><mstyle displaystyle=\"true\"><mfrac><mn>600</mn><mn>1</mn></mfrac></mstyle></math> = <strong>600</strong></span></p><p><span class='audio-enabled'><strong>METHOD 3:</strong> <em>Strategy: Work backwards using tape diagrams.</em></span></p><p><span class='audio-enabled'>Calculate 3/4 of 2400 = 600, 600, 600, 600. Calculate 2/3 of 1800 = 600, 600, 600. Calculate 1/2 of 1200 = 600, 600. Thus, the answer is <strong>600</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find percent of grid that will be shaded when pattern is continued",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "patterns",
+        "percent",
+        "grid"
+      ],
+      "skillCategoryCode": "PATTERN-VISUAL",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Part of a 10 × 10 grid is shown in the following diagram. If the pattern shown is continued for the remaining grid, N percent of the entire figure will be shaded. Find the value of the whole number N. [Do not include the percent sign.]</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---2022-2023---G-04-05-06---actual---004-Q04-001.svg' style='width:150px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "4d01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "55"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Find a pattern to count the shaded boxes.</em></span></p><p><span class='audio-enabled'>The shaded boxes appear in the even numbered rows. When the pattern is continued, the number of shaded boxes in the five even rows is: 3, 7, 11, 15, and 19. There are 10 rows altogether, with a total of 10 × 10 = 100 boxes. The fractional part of the diagram with shaded boxes is (3 + 7 + 11 + 15 + 19)/100 = 55/100 = 55%, so N = <strong>55</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Rearrange the shaded strips and use Gauss's method to find the sum.</em></span></p><p><span class='audio-enabled'>The number of shaded squares is the sum of 1 through 10, which can be arranged into 5 pairs of 11 by Gauss's method of summation: (1 + 10), (2 + 9), (3 + 8), (4 + 7), and (5 + 6). The total is 5 × 11 = 55 and there are 100 squares in the grid. The percent shaded is 55/100 = 55%, so N = <strong>55</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "System of three equations with shape symbols – find value of expression",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": [
+        "algebra",
+        "symbols",
+        "system-of-equations"
+      ],
+      "skillCategoryCode": "CHAIN-SYMBOL-VALUE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Use the following 3 equations to determine the value of the last expression.</span></p><p><span class='audio-enabled'>☐ + △ + ● + ● = 15</span></p><p><span class='audio-enabled'>☐ + △ + △ + ● = 19</span></p><p><span class='audio-enabled'>☐ + ☐ + △ + ● = 14</span></p><p><span class='audio-enabled'>What is the value of: △ + △ + △ + ☐ + ☐?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "4e01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "25"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Substitute letters for pictures and combine the equations.</em></span></p><p><span class='audio-enabled'>Let s = square, t = triangle, and c = circle. The three equations are: s + t + 2c = 15, s + 2t + c = 19, and 2s + t + c = 14. The goal is to find the value of 3t + 2s. The sum of all three equations is 4s + 4t + 4c = 48. Divide by 4 to discover that s + t + c = 12. Subtract this equation from each of the original equations to find that c = 3, t = 7, and s = 2. It follows that 3t + 2s = 3 × 7 + 2 × 2 = <strong>25</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Play with adding and subtracting the equations.</em></span></p><p><span class='audio-enabled'>Add the second and third equations together and subtract the first equation from that sum:</span></p><p><span class='audio-enabled'>s + 2t + c = 19</span></p><p><span class='audio-enabled'>2s + t + c = 14</span></p><p><span class='audio-enabled'>3s + 3t + 2c = 33</span></p><p><span class='audio-enabled'>−(s + t + 2c = 15)</span></p><p><span class='audio-enabled'>2s + 2t = 18, so s + t = 9</span></p><p><span class='audio-enabled'>From s + t + 2c = 15 and (s + t) + 2c = 15, we get 9 + 2c = 15, so 2c = 6 and c = 3.</span></p><p><span class='audio-enabled'>From s + 2t + c = 19 and s + 2t + 3 = 19, we get s + 2t = 16.</span></p><p><span class='audio-enabled'>From s + t = 9 and s + 2t = 16, we get t = 7 and s = 2.</span></p><p><span class='audio-enabled'>Therefore, 3t + 2s = 21 + 4 = <strong>25</strong>.</span></p>"
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+    "paperTitle": "Division E Olympiads – Set 3, Olympiad 5",
+    "contestCode": "division-e",
+    "paperYear": 1997,
+    "actualPaper": true,
+    "paperByConductingBody": true,
+    "questions": [
+        {
+            "scoringPolicy": {"points": 1, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Allen gives figures to Charlie, equalizing with Allen; find how many more Barbara has than Charlie",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 5,
+            "tags": ["transfer", "three-quantities", "difference", "action-figures", "word-problem"],
+            "skillCategoryCode": "TWOQ-TRANSFER",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>This morning Allen had 2 more action figures than Barbara, and Barbara had 8 more action figures than Charlie. Allen gave some of his action figures to Charlie, and now both Allen and Charlie have the same number of action figures. Barbara now has <em>N</em> more action figures than Charlie does. What is the value of <em>N</em>?</span></p>",
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+                    "answerKeys": [{"caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["5a01"], "allowedAnswers": [[["3"]]]}]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Equate the number of figures Allen and Charlie have.</em></span></p><p><span class='audio-enabled'>Originally, Allen had 2 action figures more than Barbara, and Barbara 8 more than Charlie, so Allen had 10 more than Charlie. For both to have the same amount, Allen must have given 5 to Charlie. Barbara started with 8 more than Charlie, but Charlie just gained 5 action figures. Hence, <strong>Barbara has 3 action figures more than Charlie.</strong></span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Assign convenient numbers and perform the indicated steps.</em></span></p><p><span class='audio-enabled'>Assume Charlie starts with, say, 10. Then Barbara starts with 18 and Allen with 20. Allen gives 5 to Charlie, so that both Allen and Charlie now have 15. Then Barbara has 3 more than Charlie did. In every case, Barbara will have 3 action figures more than Charlie after the exchange.</span></p><p><span class='audio-enabled'><strong>METHOD 3:</strong> <em>Strategy: Draw diagrams for Before and After.</em></span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---1997-1998---G-04-05-06---actual---005-Q01-EXPLANATION-001.svg' style='width:320px; height: auto;' class='mb-2' /><p><span class='audio-enabled'>In the &ldquo;Before&rdquo; diagram, Charlie starts with <em>C</em> figures. Allen starts with 10 more than Charlie and 2 more than Barbara. In the &ldquo;After&rdquo; diagram, Allen has given five figures to Charlie. It shows that <strong>Barbara has 3 more action figures than either Allen or Charlie.</strong></span></p>"
+        },
+        {
+            "scoringPolicy": {"points": 2, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Nine consecutive pages sum to 378 – find the middle page number",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 0,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 5,
+            "tags": ["consecutive-numbers", "average", "middle-term", "pages", "arithmetic"],
+            "skillCategoryCode": "GAUSS-PAIRING-METHOD",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>Frank read nine consecutive pages from a certain book. The sum of the page numbers he read is 378. What is the page number of the middle page he read?</span></p>",
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+                    "answerKeys": [{"caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["5b01"], "allowedAnswers": [[["42"]]]}]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Compare each term to the middle term.</em></span></p><p><span class='audio-enabled'>The middle page number is the average of the first and ninth page numbers. It is also the average of the second and eighth, of the third and seventh, and of the fourth and sixth page numbers. The sum of all nine page numbers must be 9 times the middle page number. Since that sum is 378, <strong>the middle page number is 378 &divide; 9 = 42.</strong></span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Compare each term to the first term.</em></span></p><p><span class='audio-enabled'>Add 1, 2, 3, 4, 5, 6, 7, and 8 to the number of the first page to get the numbers of the other pages. Adding all the page numbers is equivalent to increasing 9 times the first page number by 1 + 2 + 3 + 4 + 5 + 6 + 7 + 8 = 36. Then nine times the first page number equals 378 &minus; 36 = 342, so that the first page number is 378 &divide; 9 = 38. The middle page is 38 + 4 = <strong>42</strong>.</span></p>"
+        },
+        {
+            "scoringPolicy": {"points": 3, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Joe's arithmetic sequence: 2nd term 9, 5th term 21 – find the 1000th term",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 6,
+            "tags": ["arithmetic-sequence", "nth-term", "common-difference", "pattern"],
+            "skillCategoryCode": "PATTERN-NTH-ELEMENT",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>Tanya forms her sequence by starting with the number 2 and adding 3 continuously. She gets the following: 2, 5, 8, 11, 14, and so on. Joe forms his sequence by starting with the number <em>N</em> (not 2) and adding the number <em>D</em> (not 3) continuously. His second number is 9 and his fifth number is 21. What is his 1000<sup>th</sup> number?</span></p>",
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+                    "answerKeys": [{"caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["5c01"], "allowedAnswers": [[["4001"]]]}]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: First compute D, next compute N, and finally compute the thousandth number.</em></span></p><div class='scroller-h'><table class='number-tbl'><tr><td>Position</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>&hellip;</td><td>1000</td></tr><tr><td>Number</td><td></td><td>9</td><td></td><td></td><td>21</td><td>&hellip;</td><td>?</td></tr></table></div><p><span class='audio-enabled'>Joe needs 3 identical increases to get from 9 to 21, an interval of 12. Each increase is 12 &divide; 3 = 4. Thus the numbers in the first five positions are 5, 9, 13, 17, and 21. It takes 999 increases of 4 each to get from the first number to the 1000<sup>th</sup> number. Because 5 + (4 &times; 999) = 4001, <strong>Joe&rsquo;s 1000<sup>th</sup> number is 4001.</strong></span></p><p><span class='audio-enabled'>A neat way to simplify computation is to picture a 0<sup>th</sup> number, which would be 5 &minus; 4 = 1. Then there would be 1000 increases of 4 each: since 1 + (4 &times; 1000) = 1 + 4000 = 4001, Joe&rsquo;s 1000th number is 4001.</span></p>"
+        },
+        {
+            "scoringPolicy": {"points": 4, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Cryptarithmetic AB × CD = DDD – find both correct values of DDD",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 2,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 5,
+            "tags": ["cryptarithmetic", "multiplication", "digits", "repunit", "both-values"],
+            "skillCategoryCode": "CRYPT-MULT",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>In the multiplication example, different letters represent different non-zero digits and a blank space may represent any digit. What are <em>both</em> correct values for the three-digit product <em>DDD</em>?</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---1997-1998---G-04-05-06---actual---005-Q04-001.svg' style='width:120px; height: auto;' class='mb-2' />",
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+                    "answerKeys": [{"caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["5d01"], "allowedAnswers": [[["555 and 777", "555, 777", "777 and 555", "777, 555"]]]}]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Factor 111 which is DDD &divide; D.</em></span></p><p><span class='audio-enabled'>Any number of the form <em>DDD</em> is a multiple of 111. The sum of the digits of 111 is 3, so 111 is divisible by 3. That is, 111 = 37 &times; 3. Either <em>CD</em> = 37, or <em>AB</em> = 37, or <em>CD</em> = 2 &times; 37 = 74 or <em>AB</em> = 74.</span></p><p><span class='audio-enabled'>(a) Suppose <em>CD</em> = 37. Then <em>DDD</em> = 777 and <em>AB</em> = 777 &divide; 37 = 21. Thus <em>CD</em> = 37.</span></p><p><span class='audio-enabled'>(b) Suppose <em>AB</em> = 37. Then <em>CD</em> is a multiple of 3. Look at the units digits: 7 &times; <em>D</em> ends in <em>D</em>. This is true only if <em>D</em> = 5. Then <em>DDD</em> = 555 and <em>CD</em> = 15.</span></p><p><span class='audio-enabled'>(c) Suppose <em>AB</em> = 74. Then to produce a 3-digit result, <em>CD</em> = 10, 11, 12, or 13 only. However, no product has the form <em>DDD</em>. Reject <em>AB</em> = 74.</span></p><p><span class='audio-enabled'>(d) Suppose <em>CD</em> = 74. Then <em>DDD</em> = 444 and <em>AB</em> = 444 &divide; 74 = 6, which is not a two-digit number. Reject <em>CD</em> = 74.</span></p><p><span class='audio-enabled'>Thus <em>DDD</em> can only be <strong>555 or 777.</strong></span></p>"
+        },
+        {
+            "scoringPolicy": {"points": 5, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Candy beats Sandy 22–13; Sandy wins exactly one event; winner gets W, loser gets L – find W",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 2,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 7,
+            "tags": ["simultaneous-equations", "scoring", "two-quantities", "counting", "word-problem"],
+            "skillCategoryCode": "TWOQ-SUM-DIFF",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>Candy and Sandy compete in more than one event. No one else competes. In each event, the winner gets the counting number of points <em>W</em> and the loser gets the smaller counting number of points <em>L</em>. There are no ties. Candy wins the competition by a score of 22 to 13. If Sandy wins exactly one event, what is the value of <em>W</em>?</span></p>",
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+                    "answerKeys": [{"caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["5e01"], "allowedAnswers": [[["5"]]]}]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Use the total score to find the number of events.</em></span></p><p><span class='audio-enabled'>The total score is 22 + 13 = 35 points. Each event distributes exactly <em>W</em> + <em>L</em> points (winner gets <em>W</em>, loser gets <em>L</em>). If there are <em>n</em> events, then <em>n</em>(<em>W</em> + <em>L</em>) = 35.</span></p><p><span class='audio-enabled'>Since <em>n</em> &gt; 1 and <em>W</em> &gt; <em>L</em> &ge; 1, the only factoring that works is <em>n</em> = 5 and <em>W</em> + <em>L</em> = 7.</span></p><p><span class='audio-enabled'>Sandy wins exactly 1 event and loses 4. Candy wins 4 events and loses 1. Setting up equations:</span></p><p><span class='audio-enabled'>Candy: 4<em>W</em> + <em>L</em> = 22</span></p><p><span class='audio-enabled'>Sandy: <em>W</em> + 4<em>L</em> = 13</span></p><p><span class='audio-enabled'>Using <em>W</em> + <em>L</em> = 7: <em>L</em> = 7 &minus; <em>W</em>. Substituting: 4<em>W</em> + (7 &minus; <em>W</em>) = 22, so 3<em>W</em> = 15, and <strong><em>W</em> = 5.</strong></span></p>"
+        }
+    ]
+}

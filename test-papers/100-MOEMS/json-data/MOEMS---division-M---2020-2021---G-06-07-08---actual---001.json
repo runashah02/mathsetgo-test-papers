@@ -1,0 +1,254 @@
+{
+  "paperTitle": "Set 9: Olympiad 1 (Division M), 2020–2021",
+  "contestCode": "division-m",
+  "paperYear": 2021,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Calculate (13² − 12²) ÷ (13 + 12)",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 3,
+      "isStarQuestion": false,
+      "tags": ["difference-of-squares", "algebraic-simplification", "computation"],
+      "skillCategoryCode": "CHAIN-EVALUATE",
+      "rangeDesc": "",
+      "credit": "MOEMS Division M, 2020–2021, Olympiad 1, Problem 1A",
+      "isQuestionCopyrighted": true,
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Calculate: <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"(13^2 - 12^2) / (13 + 12)\"><mstyle displaystyle=\"true\"><mfrac><mrow><msup><mn>13</mn><mn>2</mn></msup><mo>&#x2212;</mo><msup><mn>12</mn><mn>2</mn></msup></mrow><mrow><mn>13</mn><mo>+</mo><mn>12</mn></mrow></mfrac></mstyle></math></span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["1a01"],
+              "allowedAnswers": [[["1"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1</strong> <em>Strategy: Perform the calculation.</em></span></p><p><span class='audio-enabled'>Since 13 &times; 13 = 169, and 12 &times; 12 = 144, we have: <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"(13^2-12^2)/(13+12)\"><mstyle displaystyle=\"true\"><mfrac><mrow><mn>169</mn><mo>&#x2212;</mo><mn>144</mn></mrow><mn>25</mn></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"25/25\"><mstyle displaystyle=\"true\"><mfrac><mn>25</mn><mn>25</mn></mfrac></mstyle></math> = <strong>1</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2</strong> <em>Strategy: Draw a diagram.</em></span></p><p><span class='audio-enabled'>13<sup>2</sup> &minus; 12<sup>2</sup> is equivalent to removing the 12 &times; 12 array from the 13 &times; 13 array. What remains can be thought of as a column of 12 and a row of 13, for a total of 12 + 13 = 25. Therefore <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"25/25\"><mstyle displaystyle=\"true\"><mfrac><mn>25</mn><mn>25</mn></mfrac></mstyle></math> = <strong>1</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Roadmap with tolls – find cost of least expensive route from Poole to Moora",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isStarQuestion": false,
+      "tags": ["graph-theory", "shortest-path", "systematic-listing", "money"],
+      "skillCategoryCode": "TABLEDRAW-SYSTEMATIC",
+      "rangeDesc": "",
+      "credit": "MOEMS Division M, 2020–2021, Olympiad 1, Problem 1B",
+      "isQuestionCopyrighted": true,
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The roadmap shows the tolls when travelling between Arana, Poole, Stratford, Moora, and Owen.</span></p><img src='/assets/MOEMS/division-m/MOEMS---division-M---2020-2021---G-06-07-08---actual---001-Q02-001.svg' style='width:240px; height: auto;' class='mb-2' /><p><span class='audio-enabled'>What is the sum of the tolls along the least expensive route to travel from Poole to Moora?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["1b01"],
+              "allowedAnswers": [[["10.20"], ["$10.20"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1</strong> <em>Strategy: Make an organized list of all possible paths from Poole to Moora.</em></span></p><p><span class='audio-enabled'>Listing the paths alphabetically: P&ndash;A&ndash;M = $6.35 + $4.25 = $10.60; P&ndash;A&ndash;O&ndash;M = $6.35 + $1.75 + $7.50 = $15.60; P&ndash;A&ndash;O&ndash;S&ndash;M = $6.35 + $1.75 + $2.50 + $3.75 = $14.35; P&ndash;O&ndash;A&ndash;M = $4.20 + $1.75 + $4.25 = $10.20; P&ndash;O&ndash;M = $4.20 + $7.50 = $11.70; P&ndash;O&ndash;S&ndash;M = $4.20 + $2.50 + $3.75 = $10.45; P&ndash;S&ndash;M = $7.50 + $3.75 = $11.25; P&ndash;S&ndash;O&ndash;A&ndash;M = $7.50 + $2.50 + $1.75 + $4.25 = $16.00; P&ndash;S&ndash;O&ndash;M = $7.50 + $2.50 + $7.50 = $17.50. The least expensive route from Poole to Moora costs <strong>$10.20</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2</strong> <em>Strategy: Consolidate paths to find the least expensive route between towns.</em></span></p><p><span class='audio-enabled'>The cheapest Poole to Arana is $5.95 (via Owen). The cheapest Poole to Stratford is $6.70 (via Owen). The cheapest Owen to Moora is $6.00 (via Arana). So going via Arana: $5.95 + $4.25 = <strong>$10.20</strong>; via Owen: $4.20 + $6.00 = <strong>$10.20</strong>; via Stratford: $6.70 + $3.75 = $10.45. The least expensive route costs <strong>$10.20</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Number cube – count pairs of faces that share a common edge",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isStarQuestion": false,
+      "tags": ["cube", "combinatorics", "adjacent-faces", "counting"],
+      "skillCategoryCode": "COMB-LIST",
+      "rangeDesc": "",
+      "credit": "MOEMS Division M, 2020–2021, Olympiad 1, Problem 1C",
+      "isQuestionCopyrighted": true,
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The six faces of a number cube are labelled 1, 2, 3, 4, 5, and 6.</span></p><img src='/assets/MOEMS/division-m/MOEMS---division-M---2020-2021---G-06-07-08---actual---001-Q03-001.svg' style='width:80px; height: auto;' class='mb-2' /><p><span class='audio-enabled'>In how many different ways can a pair of numbered faces be selected so that they share a common edge?</span></p><p><span class='audio-enabled'><em>[ Note: The face pair 3&ndash;1 is the same as 1&ndash;3, and counts as one pairing. ]</em></span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["1c01"],
+              "allowedAnswers": [[["12"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1</strong> <em>Strategy: Subtract the number of opposite pairs from the total number of pairs.</em></span></p><p><span class='audio-enabled'>Each face can be paired with one of 5 other faces, giving 6 &times; 5 = 30 possible ordered pairings. Since 1&ndash;3 and 3&ndash;1 are the same, this double-counts each pairing, so there are 30 &divide; 2 = 15 unordered pairings. For each face there is one face on the opposite side of the cube, giving 3 opposite pairs. There are 15 &minus; 3 = <strong>12</strong> ways to select a pair of faces that share a common edge.</span></p><p><span class='audio-enabled'><strong>METHOD 2</strong> <em>Strategy: Use the idea that each face is adjacent to 4 other faces.</em></span></p><p><span class='audio-enabled'>Each of the 6 faces is adjacent to 4 other faces. Since order does not matter, the number of pairings is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"6x4/2\"><mstyle displaystyle=\"true\"><mfrac><mrow><mn>6</mn><mo>&times;</mo><mn>4</mn></mrow><mn>2</mn></mfrac></mstyle></math> = <strong>12</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 3</strong> <em>Strategy: Consider the number of edges that form a cube.</em></span></p><p><span class='audio-enabled'>There are 12 edges on a cube. Each edge joins 2 adjacent faces. Therefore, there must be <strong>12</strong> pairings.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "String cut to 75% repeatedly – find length after 20 cuts as a fraction",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 7,
+      "isStarQuestion": true,
+      "tags": ["working-backwards", "geometric-sequence", "fractions", "algebra"],
+      "skillCategoryCode": "WKBACK-WP-COMPLEX",
+      "rangeDesc": "",
+      "credit": "MOEMS Division M, 2020–2021, Olympiad 1, Problem 1D",
+      "isQuestionCopyrighted": true,
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A piece of string is cut to be 75% of its original length. Then, the string is again cut to be 75% of the new length, and so on, with each cut making the string 75% of its previous length.</span></p><p><span class='audio-enabled'>After 22 cuts, the string is 3 cm long.</span></p><p><span class='audio-enabled'>How long was the string, in centimeters, after 20 cuts?</span></p><p><span class='audio-enabled'>Express your answer as a fraction in lowest terms.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["1d01"],
+              "allowedAnswers": [[["16/3"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1</strong> <em>Strategy: Work backwards.</em></span></p><p><span class='audio-enabled'>After 22 cuts, the string is 3 cm long. For the 22nd cut, the piece cut off was <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/3\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>3</mn></mfrac></mstyle></math> &times; 3 cm = 1 cm, so the length after 21 cuts was 3 cm + 1 cm = 4 cm. For the 21st cut, the piece cut off was <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/3\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>3</mn></mfrac></mstyle></math> &times; 4 cm = 1<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/3\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>3</mn></mfrac></mstyle></math> cm, so the length after 20 cuts was 4 cm + 1<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/3\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>3</mn></mfrac></mstyle></math> cm = <strong>5<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/3\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>3</mn></mfrac></mstyle></math> cm</strong> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"16/3\"><mstyle displaystyle=\"true\"><mfrac><mn>16</mn><mn>3</mn></mfrac></mstyle></math> cm.</span></p><p><span class='audio-enabled'><strong>METHOD 2</strong> <em>Strategy: Use algebra.</em></span></p><p><span class='audio-enabled'>Let x be the length after 20 cuts. After 21 cuts, the length is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"3/4\"><mstyle displaystyle=\"true\"><mfrac><mn>3</mn><mn>4</mn></mfrac></mstyle></math> of x. After 22 cuts, the length is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"3/4\"><mstyle displaystyle=\"true\"><mfrac><mn>3</mn><mn>4</mn></mfrac></mstyle></math> of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"3x/4\"><mstyle displaystyle=\"true\"><mfrac><mrow><mn>3</mn><mi>x</mi></mrow><mn>4</mn></mfrac></mstyle></math>, or <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"9x/16\"><mstyle displaystyle=\"true\"><mfrac><mrow><mn>9</mn><mi>x</mi></mrow><mn>16</mn></mfrac></mstyle></math> = 3 cm. Therefore x = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"48/9\"><mstyle displaystyle=\"true\"><mfrac><mn>48</mn><mn>9</mn></mfrac></mstyle></math> = <strong><math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"16/3\"><mstyle displaystyle=\"true\"><mfrac><mn>16</mn><mn>3</mn></mfrac></mstyle></math> cm</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Count fractions greater than 1/3 but less than 1 using cards labelled 1–12",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 8,
+      "isStarQuestion": true,
+      "tags": ["fractions", "systematic-counting", "organized-list", "inequalities"],
+      "skillCategoryCode": "SYSCOUNT-LIST-ALL",
+      "rangeDesc": "",
+      "credit": "MOEMS Division M, 2020–2021, Olympiad 1, Problem 1E",
+      "isQuestionCopyrighted": true,
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Fractions are formed using a set of cards labelled 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, by placing one card above the other, as shown in the diagram.</span></p><img src='/assets/MOEMS/division-m/MOEMS---division-M---2020-2021---G-06-07-08---actual---001-Q05-001.svg' style='width:100px; height: auto;' class='mb-2' /><p><span class='audio-enabled'>How many different fractions greater than <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/3\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>3</mn></mfrac></mstyle></math> but less than 1 can be formed using these cards?</span></p><p><span class='audio-enabled'>Consider equivalent fractions as different fractions.</span></p><p><span class='audio-enabled'><em>[ E.g., <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"2/4\"><mstyle displaystyle=\"true\"><mfrac><mn>2</mn><mn>4</mn></mfrac></mstyle></math> and <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"6/12\"><mstyle displaystyle=\"true\"><mfrac><mn>6</mn><mn>12</mn></mfrac></mstyle></math> have the same value, but are considered different in this question. ]</em></span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["1e01"],
+              "allowedAnswers": [[["44"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Make an organized list.</em></span></p><p><span class='audio-enabled'><strong>METHOD 1: List by denominator.</strong> Since the fractions must be less than 1, list all fractions for each denominator in order, until the numerator equals the denominator. Increasing the denominator reduces the value, so locate fractions equivalent to <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/3\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>3</mn></mfrac></mstyle></math>, then only count fractions with a greater value. The totals per denominator (2 through 12) are: 1, 1, 2, 3, 3, 4, 5, 5, 6, 7, 7, giving a total of <strong>44</strong> fractions.</span></p><p><span class='audio-enabled'><strong>METHOD 2: List by numerator.</strong> Begin with fractions equivalent to <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/3\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>3</mn></mfrac></mstyle></math>, then construct fractions of increasing value by decreasing the denominator. This also yields <strong>44</strong> different fractions with values between <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/3\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>3</mn></mfrac></mstyle></math> and 1.</span></p>"
+    }
+  ]
+}

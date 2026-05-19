@@ -1,0 +1,259 @@
+{
+  "paperTitle": "Olympiad 68",
+  "contestCode": "division-e",
+  "paperYear": 1992,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Sum and difference of two heights — find the shorter height",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 3,
+      "tags": ["sum-difference", "algebra", "two-quantities"],
+      "skillCategoryCode": "TWOQ-SUM-DIFF",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "Source: MOEMS (Mathematical Olympiads for Elementary and Middle Schools), Division E, 1992–1993",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The sum of the heights of Paul and Rachel is 94 inches. Rachel is 8 inches taller than Paul. How many inches tall is Paul?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["c101"],
+              "allowedAnswers": [[["43"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>Method 1:</strong> The average height of the two people is 94 &divide; 2 = 47 inches. Since the people differ in height by 8 inches, each differs from the average height by 4 inches. Then Rachel is 47 + 4 = 51 inches tall, and Paul is 47 &minus; 4 = <strong>43</strong> inches tall.</span></p><p><span class='audio-enabled'><strong>Method 2 (Algebra):</strong> Let R and P represent the heights of Rachel and Paul respectively.</span></p><p><span class='audio-enabled'>Given: R + P = 94, R &minus; P = 8. Adding: 2R = 102, so R = 51. Then P = 94 &minus; 51 = <strong>43</strong>.</span></p><p><span class='audio-enabled'>Paul is <strong>43</strong> inches tall.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Bicycle tire mileage split equally among 3 wheels over 600-mile trip",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": ["equal-distribution", "mileage", "arithmetic"],
+      "skillCategoryCode": "IQ-DISTRIBUTE",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "Source: MOEMS (Mathematical Olympiads for Elementary and Middle Schools), Division E, 1992–1993",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A bicyclist wants to make a 600-mile trip on his two-wheel bicycle. He has a spare wheel which is used to replace either of the other two wheels. Suppose each of the three wheels is to have the same mileage for the trip. How many miles should each wheel travel?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["c201"],
+              "allowedAnswers": [[["400"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>No matter which two wheels are actually used at any time during the 600-mile trip, the total miles traveled by those wheels together is 1200 miles.</span></p><p><span class='audio-enabled'>Since three wheels are to share that total equally, each will travel 1200 &divide; 3 = <strong>400 miles</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Count total digits written when writing counting numbers from 1 to 150",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": ["digit-counting", "place-value", "systematic-counting"],
+      "skillCategoryCode": "IQ-DIGIT-COUNT",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "Source: MOEMS (Mathematical Olympiads for Elementary and Middle Schools), Division E, 1992–1993",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>To write the counting numbers from 10 to 12 inclusive, we would write 10, 11, 12, and observe that a total of 6 digits is written. We then actually write the counting numbers from 1 to 150 inclusive. What is the total number of digits that must be written?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["c301"],
+              "allowedAnswers": [[["342"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<div class='scroller-h'><table class='number-tbl'><tr><th>Type of numbers</th><th>Number of digits written</th></tr><tr><td>One-digit: 1&ndash;9</td><td>9 &times; 1 = 9</td></tr><tr><td>Two-digit: 10&ndash;99</td><td>90 &times; 2 = 180</td></tr><tr><td>Three-digit: 100&ndash;150</td><td>51 &times; 3 = 153</td></tr><tr><td>Total</td><td><strong>342</strong></td></tr></table></div>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Three overlapping squares with side 6 — find area of shaded figure",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": ["area", "overlapping-squares", "composite-figure"],
+      "skillCategoryCode": "COMPAREA-OVERLAP",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "Source: MOEMS (Mathematical Olympiads for Elementary and Middle Schools), Division E, 1992–1993",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Three squares each have sides of length 6 units and overlap each other as shown at the right. The points where the sides cross are midpoints. Find the area of the shaded figure in square units.</span></p><div><img src='/assets/MOEMS/division-e/MOEMS---division-E---1992-1993---G-04-05-06---actual---003-Q04-001.svg' style='width:150px; height: auto;' class='mb-2' /></div>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["c401"],
+              "allowedAnswers": [[["90"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>Method 1:</strong> Partition the figure by extending the sides of the &ldquo;middle&rdquo; square. Each original square contains four 3&times;3 small squares. The shaded figure consists of ten 3&times;3 squares, so its area is 10 &times; 9 = <strong>90</strong> square units.</span></p><p><span class='audio-enabled'><strong>Method 2:</strong> Partition the shaded figure into a square and two L-shaped figures. Each of the L-shaped figures has an area equal to 3/4 of one of the original squares. Then the area of the shaded figure is (1 + 0.75 + 0.75) or 2.5 times the area of one of the original squares: 2.5 &times; 36 = <strong>90</strong> square units.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find average of all six 3-digit numbers using digits 4, 5, 6",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": ["permutations", "average", "digits"],
+      "skillCategoryCode": "PERM-LIST",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "Source: MOEMS (Mathematical Olympiads for Elementary and Middle Schools), Division E, 1992–1993",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>There are exactly six different three-digit numbers that can be formed using each of the digits 4, 5, and 6 exactly once in each number. Find the average of these six three-digit numbers.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["c501"],
+              "allowedAnswers": [[["555"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>Method 1:</strong> The six numbers are: 456, 465, 546, 564, 645, 654. Note that each digit appears twice in each column and the sum of the digits in each column is 30. The required average is 3330 &divide; 6 = <strong>555</strong>.</span></p><p><span class='audio-enabled'><strong>Method 2:</strong> The average of the six digits that appear in each of the columns is 5. Then the average of all 6 three-digit numbers must be 5 &times; 100 + 5 &times; 10 + 5 &times; 1 = <strong>555</strong>.</span></p>"
+    }
+  ]
+}

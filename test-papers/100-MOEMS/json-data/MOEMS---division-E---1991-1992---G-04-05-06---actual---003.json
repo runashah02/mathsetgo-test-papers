@@ -1,0 +1,164 @@
+{
+  "paperTitle": "Olympiad 63",
+  "contestCode": "division-e",
+  "paperYear": 1991,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": { "points": 1, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Count different squares traceable in a 3×4 grid of unit squares",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["counting", "squares", "combinatorics"],
+      "skillCategoryCode": "CSHAPE-RECT-GRID-OBS",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Each of the small boxes in the diagram at the right is a square and congruent to each of the others. How many different squares can be traced using the lines of the diagram as sides?</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---1991-1992---G-04-05-06---actual---003-Q01-001.svg' style='width:150px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Ra01"], "allowedAnswers": [[["30"]]] }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Count the number of squares of different sizes in an organized manner.</span></p><div class='scroller-h'><table class='number-tbl'><tr><th>Size</th><th># Squares</th></tr><tr><td>1&times;1</td><td>21</td></tr><tr><td>2&times;2</td><td>8</td></tr><tr><td>3&times;3</td><td>1</td></tr><tr><td>Total</td><td><span class='em-answer'>30</span></td></tr></table></div>"
+    },
+    {
+      "scoringPolicy": { "points": 2, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find least marbles in box (over 100) divisible by 6, 7, or 8 with 1 left over each time",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["LCM", "remainder", "word-problem"],
+      "skillCategoryCode": "DIVMOD-CRT-INTRO",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A box contains over 100 marbles. The marbles can be divided into equal shares among 6, 7, or 8 children with 1 marble left over each time. What is the least number of marbles that the box can contain?</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Rb01"], "allowedAnswers": [[["169"]]] }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Instead of one marble being left over each time, assume that no marbles were left over each time. Then the least number of marbles is the LCM(6, 7, 8) which is equal to 3&times;7&times;8 = 168. However, since one marble should be left over each time, the least number of marbles in the box is 168 + 1 = <span class='em-answer'>169</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 3, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find how much Mr. Chin had entering first store after spending half plus $14, then third plus $14",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["fractions", "work-backwards", "word-problem"],
+      "skillCategoryCode": "BAR-FRAC-REMAINDER",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Mr. Chin went to a store where he spent one-half of his money and then $14 more. He then went to another store where he spent one-third of his remaining money and then $14 more. He then had no money left. How much did he have when he entered the first store?</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Rc01"], "allowedAnswers": [[["$70", "70"]]] }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>Work backward from Store 2:</strong> Mr. Chin spent 1/3 of his money and had 2/3 left. He then spent $14 and had nothing left. Then 2/3 of the initial amount had to be $14, so 1/3 had to be $7. So the initial amount when entering Store 2 was $21.</span></p><p><span class='audio-enabled'><strong>Work backward from Store 1:</strong> Mr. Chin had $21 left when he left store 1. Prior to leaving, he had spent $14. Then he must have had $35 before spending the $14. But $35 is what he had remaining after he spent 1/2 of his money. Therefore $35 was 1/2 of the amount when he entered store 1. Answer: Mr. Chin had <span class='em-answer'>$70</span> when he entered store 1.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 4, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find number N when 48 added to N/3 equals 3N",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["algebra", "equation-solving", "fractions"],
+      "skillCategoryCode": "CHAIN-TWO-STEP",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>If 48 is added to one-third of a number, the triple of the number is the result. What is the number?</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Rd01"], "allowedAnswers": [[["18"]]] }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Since the triple of the number is 3 times or 9/3 of the number, 8/3 of the number is 48 and 1/3 of the number is 48/8 = 6. The number is 3 &times; 6 = <span class='em-answer'>18</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 5, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find two-digit number AB in multiplication AB × AB = BEDB",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 7,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["cryptarithm", "multiplication", "digit-substitution"],
+      "skillCategoryCode": "CRYPT-ALPHA-MUL-BY-1-DIGIT",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In the multiplication example at the right, different letters represent different digits. What two-digit number does AB represent?</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---1991-1992---G-04-05-06---actual---003-Q05-001.svg' style='width:100px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Re01"], "allowedAnswers": [[["75"]]] }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Notice that B cannot be 0 (it is the lead digit of BEDB). B cannot be 1 since the first partial product (fpp) is not AB. The B of the fpp is the units digit of B&times;B, so B is 5 or 6. Suppose B = 5. Then the second partial product BDB is greater than 500 and less than 600. Since BDB = AB&times;A, A must be 7. Thus AB represents 75. (If B = 6, a contradiction results: 76&times;76 is too small and 86&times;86 is too big.) AB = <span class='em-answer'>75</span>.</span></p>"
+    }
+  ]
+}

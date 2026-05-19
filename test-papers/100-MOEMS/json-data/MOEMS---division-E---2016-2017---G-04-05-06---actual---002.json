@@ -1,0 +1,302 @@
+{
+  "paperTitle": "Olympiad 2 (Div E), December 13, 2016",
+  "contestCode": "division-e",
+  "paperYear": 2016,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the least number greater than 2016 whose sum of digits is 9",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "tags": [
+        "digit-sum",
+        "number-sense",
+        "inequality"
+      ],
+      "skillCategoryCode": "PATTERN-DIGIT-BASED",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The sum of the digits of the number 2016 is 9. What is the least number greater than 2016 whose sum of the digits is 9?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "2a01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "2025"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Focus on the last two digits.</em></span></p><p><span class='audio-enabled'>Since the number has to be greater than 2016, consider the thousands digit to remain \"2\" and the hundreds digit to remain \"0.\" The last two digits will then have to add up to 7. Since 2 + 5 = 7, the least number greater than 2016 whose digit sum is 9 must be <strong>2025</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Consider sums of numbers that equal 7.</em></span></p><p><span class='audio-enabled'>Possible ways to get 7: (1 + 6 or 6 + 1), (2 + 5 or 5 + 2) and (3 + 4 or 4 + 3). The least 2-digit number greater than 16 is 25, making <strong>2025</strong> the answer.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the number of math books on shelves given constraints",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": [
+        "division",
+        "word-problem",
+        "logical-reasoning"
+      ],
+      "skillCategoryCode": "MIXED-OPERATIONS-WP",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>At Springfield Elementary School, a shelf contains either 4 math books or 9 spelling books. On 20 shelves at Springfield Elementary, there are 117 spelling books and some number of math books. All 20 shelves are full. How many math books are there on the shelves?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "2b01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "28"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Draw a diagram.</em></span></p><p><span class='audio-enabled'>Draw a diagram of twenty shelves. Place 9 spelling books on a shelf until 117 spelling books are placed. This requires filling 13 shelves because 9 × 13 = 117. Fill up the remaining shelves with 4 math books. 4 × 7 shelves = <strong>28</strong> math books.</span></p><div class='scroller-h'><table class='tbl-blue-grid'><tr><td>9 spelling books</td><td>9 spelling books</td><td>9 spelling books</td><td>9 spelling books</td><td>4 math books</td></tr><tr><td>9 spelling books</td><td>9 spelling books</td><td>9 spelling books</td><td>4 math books</td><td>4 math books</td></tr><tr><td>9 spelling books</td><td>9 spelling books</td><td>9 spelling books</td><td>4 math books</td><td>4 math books</td></tr><tr><td>9 spelling books</td><td>9 spelling books</td><td>9 spelling books</td><td>4 math books</td><td>4 math books</td></tr></table></div><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Find the number of shelves filled with spelling books.</em></span></p><p><span class='audio-enabled'>The 117 spelling books completely fill 117 ÷ 9 = 13 shelves. There are 20 − 13 = 7 remaining shelves to be filled. There are 4 × 7 = <strong>28</strong> math books that are used to fill them.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the total number of dots in first 8 rows of a triangular pattern",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": [
+        "pattern",
+        "arithmetic-sequence",
+        "addition"
+      ],
+      "skillCategoryCode": "GAUSS-PAIRING-METHOD",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The first row has 2 dots:</span></p><p><span class='audio-enabled'>••</span></p><p><span class='audio-enabled'>The second row has 4 dots:</span></p><p><span class='audio-enabled'>••••</span></p><p><span class='audio-enabled'>The third row has 6 dots:</span></p><p><span class='audio-enabled'>••••••</span></p><p><span class='audio-enabled'>More rows are added. Each additional row has 2 more dots than the row before it. How many dots will there be in the first 8 rows combined?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "2c01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "72"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Add the dots in the first 8 rows.</em></span></p><p><span class='audio-enabled'>Add the number of dots in all 8 rows: 2 + 4 + 6 + 8 + 10 + 12 + 14 + 16 = <strong>72</strong>.</span></p><p><span class='audio-enabled'>[Note: Add using (2 + 16) + (4 + 14) + (6 + 12) + (8 + 10) = 18 × 4 = 72.]</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Visualize the dots in a familiar shape.</em></span></p><p><span class='audio-enabled'>Cut the shape into 2 equal parts and then rotate one of the parts about the other.</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---2016-2017---G-04-05-06---actual---002-Q03-001.svg' style='width:300px; height: auto;' class='mb-2' /><p><span class='audio-enabled'>The total number of dots is 8 × 9 = <strong>72</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find a 4-digit number that is a multiple of 3, 5, 11, 2, and 7 with specific digit constraints",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 7,
+      "tags": [
+        "LCM",
+        "multiples",
+        "number-theory",
+        "digit-constraints"
+      ],
+      "skillCategoryCode": "MF-LCM-WP",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Ari, Barry, and Carrie chose a number.</span></p><p><span class='audio-enabled'>Ari said the number was a multiple of 3, 5, and 11.</span></p><p><span class='audio-enabled'>Barry said the number was a multiple of 2 and 7.</span></p><p><span class='audio-enabled'>Carrie said the number had 4 digits, one of which was a 9, but none of which were 6.</span></p><p><span class='audio-enabled'>What is the number they chose?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "2d01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "9240",
+                    "9,240"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Use the Fundamental Theorem of Arithmetic.</em></span></p><p><span class='audio-enabled'>The numbers 2, 3, 5, 7, and 11 are prime numbers. The Fundamental Theorem of Arithmetic states that a set of prime numbers defines a unique counting number through multiplication: (3 × 5 × 11) × (2 × 7).</span></p><p><span class='audio-enabled'>Regroup this as (3 × 7 × 11) × (2 × 5) = 231 × 10 = 2310. This is the smallest (positive) multiple of all 5 numbers. Then, check multiples of 2310 to match Carrie's rule that it has a 9 digit but not a 6 digit: 2310, 4620, 6930, and <strong>9240</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Count unit cubes completely surrounded by six other unit cubes in a stepped pyramid",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 7,
+      "tags": [
+        "3D-geometry",
+        "spatial-reasoning",
+        "cubes",
+        "counting"
+      ],
+      "skillCategoryCode": "VIS3D-PAINT-CUBE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>There are 165 unit cubes arranged in 5 square layers with no space between the cubes as shown. The layers are 1 by 1, 3 by 3, 5 by 5, 7 by 7, and 9 by 9. How many unit cubes are completely surrounded by <u>six</u> other unit cubes? (This means that each face is shared with a face of another cube.)</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---2016-2017---G-04-05-06---actual---002-Q05-001.svg' style='width:200px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "2e01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "35"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Make an organized table of information.</em></span></p><p><span class='audio-enabled'>The layers of the structure have been separated. None of the cubes in the top layer and bottom layer is completely surrounded by other cubes. The tops of the cubes that were completely surrounded by other cubes are shaded.</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---2016-2017---G-04-05-06---actual---002-Q05-002.svg' style='width:500px; height: auto;' class='mb-2' /><div class='scroller-h'><table class='tbl-blue-grid'><tr><td>Top cube exposed above</td><td>1 × 1</td><td>+</td><td>3 × 3 = 35</td><td>+</td><td>5 × 5</td><td></td><td>Bottom layer all exposed from below</td></tr></table></div><p><span class='audio-enabled'>[Notice how the shading of one layer matches the number of cubes in the layer above it.]</span></p><p><span class='audio-enabled'>Total cubes completely surrounded = 1 × 1 + 3 × 3 + 5 × 5 = 1 + 9 + 25 = <strong>35</strong>.</span></p>"
+    }
+  ]
+}

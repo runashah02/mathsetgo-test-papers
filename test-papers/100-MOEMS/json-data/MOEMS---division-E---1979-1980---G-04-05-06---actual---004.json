@@ -1,0 +1,249 @@
+{
+  "paperTitle": "Mathematical Olympiads for Elementary Schools, Division E, Olympiad 4, 1979-1980",
+  "contestCode": "division-e",
+  "paperYear": 1979,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find total selling price of chocolate boxes given total weight, box size, and price per box",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": ["money", "multiplication", "division", "mixed-numbers", "word-problem"],
+      "skillCategoryCode": "IQ-MONEY",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "MOEMS Mathematical Olympiads for Elementary and Middle Schools, Division E, 1979-80",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>100 pounds of chocolate is packaged into boxes each containing 1&frac14; pounds of chocolate. Each box is then sold for $1.75. What is the total selling price for all of the boxes of chocolate?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["4a01"],
+              "allowedAnswers": [[["140"]]],
+              "answerUnit": "$"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>The number of boxes is obtained by dividing 100 by 1&frac14;: 100 &divide; 5/4 = 100 &times; 4/5 = 80.</span></p><p><span class='audio-enabled'>The selling price is 80 &times; $1.75 = <strong>$140</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find digits A and B in a two-digit multiplication cryptarithm AB × BA",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": ["cryptarithm", "multiplication", "digit-puzzles", "two-digit-numbers"],
+      "skillCategoryCode": "DIGNUM-HINTS",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "MOEMS Mathematical Olympiads for Elementary and Middle Schools, Division E, 1979-80",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In the multiplication problem at the right, A and B stand for different digits. Find A and B.</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---1979-1980---G-04-05-06---actual---004-Q02-001.svg' style='width:120px; height: auto;' class='mb-2' /><div class='question-grid' style='grid-template-columns:repeat(4, auto)'><div><span class='audio-enabled'>A =</span></div><div><input name='4b01' answer-code='4b01' type='text' size='3' class='form-control' /></div><div><span class='audio-enabled'>&nbsp;&nbsp;B =</span></div><div><input name='4b02' answer-code='4b02' type='text' size='3' class='form-control' /></div></div>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["4b01"],
+              "allowedAnswers": [[["3"]]]
+            },
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["4b02"],
+              "allowedAnswers": [[["8"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>The first partial product 114 is equal to the product of AB and A. The second partial product 304 is equal to the product of AB and B. Then A must be less than B.</span></p><p><span class='audio-enabled'><strong>METHOD 1:</strong> Since the product of AB and A is 114, A is a divisor of 114. Therefore A may be 2, 3, or 6. Since AB &times; A = 114, A cannot be 2 because AB &times; A would then be less than 60. Similarly, A cannot be 6 since AB &times; A would then be greater than 360. Therefore A must be 3 and AB must be 114/3 or 38. Thus <strong>A = 3 and B = 8</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> From the first partial product, observe that B &times; A must end in 4. Since A is less than B, A = 2 and B = 7, or A = 3 and B = 8, or A = 4 and B = 6. But 27 &times; 2 = 54, 46 &times; 4 = 184, and 38 &times; 3 = 114. Only the third equation satisfies the given conditions. So <strong>A = 3 and B = 8</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find maximum number of sections a rectangle can be divided into by 4 line segments",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": ["geometry", "sections", "line-segments", "rectangle", "pattern"],
+      "skillCategoryCode": "TABLEDRAW-SYSTEMATIC",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "MOEMS Mathematical Olympiads for Elementary and Middle Schools, Division E, 1979-80",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In the rectangle at the right, line segment MN separates the rectangle into 2 sections. What is the largest number of sections into which the rectangle can be separated when 4 line segments are drawn through the rectangle?</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---1979-1980---G-04-05-06---actual---004-Q03-001.svg' style='width:100px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["4c01"],
+              "allowedAnswers": [[["11"]]],
+              "answerUnit": "sections"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Draw 4 lines so that they intersect each other as shown.</em></span></p><p><span class='audio-enabled'>Make a diagram and draw 4 lines so that they intersect each other. The number of different sections is <strong>11</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Make a table.</em></span></p><p><span class='audio-enabled'>The original rectangle without lines added is considered to be one section.</span></p><div class='scroller-h'><table class='number-tbl'><tr><th>Total number of lines added</th><td>0</td><td>1</td><td>2</td><td>3</td><td>4</td></tr><tr><th>Total number of sections</th><td>1</td><td>2</td><td>4</td><td>7</td><td>?</td></tr></table></div><p><span class='audio-enabled'>Look for a pattern. The 1st added line increases the preceding total of sections by 1, the 2nd added line increases the preceding total by 2, the 3rd added line increases the preceding total by 3. It seems that the 4th added line will increase the preceding total of sections by 4, giving 7 + 4 = <strong>11</strong> sections.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find whole numbers A and B such that 1/3 = 1/A + 1/B with A and B different",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": ["unit-fractions", "fraction-decomposition", "whole-numbers", "algebra"],
+      "skillCategoryCode": "GAUSS-TELESCOPING-SUMS",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "MOEMS Mathematical Olympiads for Elementary and Middle Schools, Division E, 1979-80",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>If <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/3\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>3</mn></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/A\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mi>A</mi></mfrac></mstyle></math> + <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/B\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mi>B</mi></mfrac></mstyle></math> where A and B are different whole numbers, find the value of A and the value of B.</span></p><div class='question-grid' style='grid-template-columns:repeat(4, auto)'><div><span class='audio-enabled'>A =</span></div><div><input name='4d01' answer-code='4d01' type='text' size='3' class='form-control' /></div><div><span class='audio-enabled'>&nbsp;&nbsp;B =</span></div><div><input name='4d02' answer-code='4d02' type='text' size='3' class='form-control' /></div></div>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["4d01"],
+              "allowedAnswers": [[["4"]]]
+            },
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["4d02"],
+              "allowedAnswers": [[["12"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>The following rule applies to all unit fractions:</span></p><p style='text-align:center;'><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mi>N</mi></mfrac><mo>=</mo><mfrac><mn>1</mn><mrow><mi>N</mi><mo>+</mo><mn>1</mn></mrow></mfrac><mo>+</mo><mfrac><mn>1</mn><mrow><mi>N</mi><mo>(</mo><mi>N</mi><mo>+</mo><mn>1</mn><mo>)</mo></mrow></mfrac></mstyle></math></p><p><span class='audio-enabled'>A has to be larger than 3. Try A = 4:</span></p><p style='text-align:center;'><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>3</mn></mfrac><mo>=</mo><mfrac><mn>1</mn><mn>4</mn></mfrac><mo>+</mo><mfrac><mn>1</mn><mi>B</mi></mfrac></mstyle></math></p><p><span class='audio-enabled'>So <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mi>B</mi></mfrac><mo>=</mo><mfrac><mn>1</mn><mn>3</mn></mfrac><mo>-</mo><mfrac><mn>1</mn><mn>4</mn></mfrac><mo>=</mo><mfrac><mn>1</mn><mn>12</mn></mfrac></mstyle></math>, giving B = 12. Therefore <strong>A = 4 and B = 12</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Evaluate a custom operation P*Q = (P+Q)/2 applied as 3 * (6 * 8)",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": ["custom-operation", "order-of-operations", "average", "function"],
+      "skillCategoryCode": "IQ-CUSTOM-OP",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "MOEMS Mathematical Olympiads for Elementary and Middle Schools, Division E, 1979-80",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>P and Q represent numbers, and P * Q means <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"(P+Q)/2\"><mstyle displaystyle=\"true\"><mfrac><mrow><mi>P</mi><mo>+</mo><mi>Q</mi></mrow><mn>2</mn></mfrac></mstyle></math>. What is the value of 3 * (6 * 8)?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["4e01"],
+              "allowedAnswers": [[["5"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>According to the order of operations, first perform the operation indicated in the parentheses.</span></p><p><span class='audio-enabled'>6 * 8 = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mrow><mn>6</mn><mo>+</mo><mn>8</mn></mrow><mn>2</mn></mfrac></mstyle></math> = 7.</span></p><p><span class='audio-enabled'>Then 3 * (6 * 8) = 3 * 7 = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mrow><mn>3</mn><mo>+</mo><mn>7</mn></mrow><mn>2</mn></mfrac></mstyle></math> = <strong>5</strong>.</span></p>"
+    }
+  ]
+}

@@ -1,0 +1,249 @@
+{
+  "paperTitle": "Olympiad 38",
+  "contestCode": "division-e",
+  "paperYear": 1986,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find largest sum of two 3-digit numbers with digits 2, 3, 5",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["cryptarithm", "addition", "digit-substitution", "optimization"],
+      "skillCategoryCode": "CRYPT-BLANKS-ADD-FROM-DIGIT-SET",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>At the right, the sum of two 3-digit numbers is represented. A, B, and C represent the digits 2, 3 and 5 but not necessarily in the same order, and different letters represent different digits. What is the largest value the indicated sum could have?</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---1986-1987---G-04-05-06---actual---003-Q01-001.svg' style='width:100px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["3a01"],
+              "allowedAnswers": [[["848"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>The largest value of the sum occurs when 3 and 5 are assigned to B and C. Thus the required answer is <span class='em-answer'>848</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find units digit of (5273)^6",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["last-digit", "powers", "number-theory", "pattern"],
+      "skillCategoryCode": "DIVMOD-LAST-DIGIT",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>(5273)<sup>2</sup> means 5273 &times; 5273; (5273)<sup>3</sup> means 5273 &times; 5273 &times; 5273; and so forth. Suppose (5273)<sup>6</sup> is completely multiplied out. What will the units (or ones) digit be in the resulting product?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["3b01"],
+              "allowedAnswers": [[["9"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>(5273)<sup>6</sup> and (3)<sup>6</sup> have the same units digit.</span></p><p><span class='audio-enabled'>Observe that the units digit can be obtained by multiplying the preceding units digit by 3, and that the first four units digits thus obtained will repeat: 3, 9, 7, 1, 3, 9, 7, 1, &hellip; The required answer is <span class='em-answer'>9</span>.</span></p><p><span class='audio-enabled'><strong>Method 2:</strong> 3<sup>6</sup> = 3<sup>2</sup> &times; 3<sup>4</sup> = 9 &times; 81 = 729. The units digit of (5273)<sup>6</sup> is <span class='em-answer'>9</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find total games in baseball league where each team plays 3 games against every other team",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["combinations", "handshake-problem", "counting"],
+      "skillCategoryCode": "GAUSSWP-HANDSHAKE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A baseball league has nine teams. During the season, each of the nine teams plays exactly three games with each of the other teams. What is the total number of games played?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["3c01"],
+              "allowedAnswers": [[["108"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Suppose each team played just one game with each of the remaining teams. Then each of the nine teams plays 8 games. This makes a total of 9 &times; 8 or 72 games. However, each game has been counted twice in this total.</span></p><p><span class='audio-enabled'>Therefore there are 9 &times; 8 / 2 = 36 different games played. Since each game is played three times, the total number of games played is 3 &times; 36 = <span class='em-answer'>108</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find two days of the week on which June 30 could not have occurred given exactly four Sundays",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["calendar", "days-of-week", "logical-reasoning"],
+      "skillCategoryCode": "IQ-CALENDAR",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>June has 30 days. One year, June had exactly four Sundays. On which two days of the week could June 30 not have occurred that year?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["3d01"],
+              "allowedAnswers": [[["Sunday", "Monday", "Sunday and Monday", "Sunday or Monday"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>If June 1 is a Sunday, so are June 8, 15, 22, and 29. But that gives five Sundays in the month. Therefore June 1 and June 29 cannot be Sundays, and June 30 cannot be a Monday.</span></p><p><span class='audio-enabled'>Similarly, if June 2 is a Sunday, so are June 9, 16, 23, and 30. Again, this gives five Sundays. Therefore June 30 could not have been a <span class='em-answer'>Sunday or Monday</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Count 1-inch cubes with red paint on at least two faces from a painted 3-inch cube",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["3D-geometry", "cube", "painted-faces", "counting"],
+      "skillCategoryCode": "VIS3D-PAINT-CUBE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The six faces of a three-inch wooden cube are each painted red. The cube is then cut into one-inch cubes along the lines shown in the diagram. How many of the one-inch cubes have red paint on at least two faces?</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---1986-1987---G-04-05-06---actual---003-Q05-001.svg' style='width:120px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["3e01"],
+              "allowedAnswers": [[["20"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>Method 1:</strong> Number of cubes with 2 or 3 red faces is 8 (corner cubes with 3 faces) + 12 (edge cubes with 2 faces) = <span class='em-answer'>20</span>.</span></p><p><span class='audio-enabled'><strong>Method 2:</strong> The square in the center of each face is the outside face of a one-inch cube having just one red face. There are six such cubes, one for each face. There is one cube in the center of the three-inch cube which has no paint on any face. All the other cubes have paint on two or three faces. Their number is 27 &minus; (6 + 1) = <span class='em-answer'>20</span>.</span></p>"
+    }
+  ]
+}

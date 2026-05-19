@@ -1,0 +1,305 @@
+{
+  "paperTitle": "Olympiad 5 (Div E), March 6, 2023",
+  "contestCode": "division-e",
+  "paperYear": 2023,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the following sum of numbers with repeating digit patterns",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "tags": [
+        "addition",
+        "place-value",
+        "digit-patterns"
+      ],
+      "skillCategoryCode": "ADD-MULTI-NUMBERS",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Find the following sum:</span></p><div style='text-align:right; font-family:monospace; width:fit-content;'><p>525252</p><p>52525</p><p>5252</p><p>525</p><p>52</p><p style='border-bottom:2px solid black;'>+ 5</p></div>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "5a01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "583611",
+                    "583,611"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Look for vertical sums of 7.</em></span></p><p><span class='audio-enabled'>The total in each column can now be found. The final total is 1(3 × 7) + 10(2 × 7 + 5) + 100(2 × 7) + 1000(7 + 5) + 10000(7) + 100000(5) = <strong>583,611</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Look for convenient vertical sums.</em></span></p><p><span class='audio-enabled'>The ones column contains three 5s and three 2s so the total is 21.</span></p><p><span class='audio-enabled'>The tens column contains three 5s and two 2s so the total is 19.</span></p><p><span class='audio-enabled'>The hundreds column contains two 5s and two 2s so the total is 14.</span></p><p><span class='audio-enabled'>The thousands column contains two 5s and one 2 so the total is 12.</span></p><p><span class='audio-enabled'>The ten thousands column contains one 5 and one 2 so the total is 7.</span></p><p><span class='audio-enabled'>The hundred thousands column only contains one 5.</span></p><p><span class='audio-enabled'>The total is 500,000 + 70,000 + 12,000 + 1400 + 190 + 21 = <strong>583,611</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Count zeroes in product of expression with factors of 10",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "tags": [
+        "multiplication",
+        "factors",
+        "powers-of-ten",
+        "zeroes"
+      ],
+      "skillCategoryCode": "MULT-POWERS-OF-TEN",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>When the expression 2 × 4 × 5 × 8 × 25 × 125 is written as a whole number, how many zeroes does that whole number have?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "5b01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "6"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Look for factors whose product is a power of 10.</em></span></p><p><span class='audio-enabled'>Since 2 × 5 = 10, 4 × 25 = 100, and 8 × 125 = 1000, use the commutative property of multiplication: (2 × 5) × (4 × 25) × (8 × 125) = 10 × 100 × 1000 = 1,000,000, which contains <strong>6 zeroes</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Factor each number into primes.</em></span></p><p><span class='audio-enabled'>Factors: 2 × 4 × 5 × 8 × 25 × 125 = 2 × 2² × 5 × 2³ × 5² × 5³ = 2⁶ × 5⁶ = 10⁶.</span></p><p><span class='audio-enabled'>Thus, there are <strong>6 zeroes</strong> in the product.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "System of equations with burgers and fries – find cost of 2 burgers and 3 fries",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "systems-of-equations",
+        "word-problem",
+        "elimination"
+      ],
+      "skillCategoryCode": "TWOQ-SUM-DIFF",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>At the Grub Shrub, the following orders were placed:</span></p><p><span class='audio-enabled'>3 burgers and 6 fries, which cost $30 in total</span></p><p><span class='audio-enabled'>3 burgers and 2 fries, which cost $18 in total</span></p><p><span class='audio-enabled'>Find the cost, in dollars, of 2 burgers and 3 fries.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "5c01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "17"
+                  ]
+                ]
+              ],
+              "answerUnit": "$"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Eliminate one of the foods.</em></span></p><p><span class='audio-enabled'>Subtract the second equation from the first equation:</span></p><p><span class='audio-enabled'>3 burgers + 6 fries = $30</span></p><p><span class='audio-enabled'>3 burgers + 2 fries = $18</span></p><p><span class='audio-enabled'>Since 0 burgers + 4 fries = $12, each order of fries is $3. Since 3 burgers + 2 fries costs $18, the 3 burgers must cost $12 and each burger costs $4. The cost of 2 burgers and 3 fries is $8 + $9 = <strong>$17</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Volume of cube made from 60 inches of wire for edges",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "3D-geometry",
+        "volume",
+        "cube",
+        "edges"
+      ],
+      "skillCategoryCode": "VIS3D-CUBE-VOLUME",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Nicolas has 60 inches of wire that he will use to create the edges of a cube with the greatest possible volume. What is the volume of that cube in cubic inches? To accomplish this, the wire will have to be cut into several pieces.</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---2022-2023---G-04-05-06---actual---005-Q04-001.svg' style='width:100px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "5d01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "125"
+                  ]
+                ]
+              ],
+              "answerUnit": "cubic inches"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Find the length of each edge.</em></span></p><p><span class='audio-enabled'>Since a cube consists of 12 equal edges, each edge must be 60 ÷ 12 = 5 inches. The volume of a cube can be found by multiplying length × width × height = 5 × 5 × 5 = <strong>125 cubic inches</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Build a cube to model the volume.</em></span></p><p><span class='audio-enabled'>Determine the length of each edge as it was done in METHOD 1. Calculate the number of cubes with 1-inch edges needed to fill a cube that has edges of length 5. There will be 5 little cubes along any one row and 5 rows will be needed to complete one face. That means 5 × 5 = 25 1-inch cubes complete a face. You then need 5 faces or levels to build the cube. This means there are 5 × 25 = <strong>125</strong> 1-inch cubes to finish the task.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Round-robin tournament – find number of games one team plays",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": [
+        "combinatorics",
+        "round-robin",
+        "tournament",
+        "pattern"
+      ],
+      "skillCategoryCode": "SYSCOUNT-PAIRS",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The Elementary School Bowl is a tournament where all the schools play each other exactly once. Springfield Elementary School is one of the schools in the tournament. If there are a total of 28 games in the tournament, how many games does Springfield Elementary School play?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "5e01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "7"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Solve a simpler problem to find a pattern.</em></span></p><p><span class='audio-enabled'>When there are two teams, A and B, there will be 1 game (AB).</span></p><p><span class='audio-enabled'>When there are 3 teams, A, B, and C, there will be 1 + 2 = 3 games (AB, AC, BC).</span></p><p><span class='audio-enabled'>When there are 4 teams, A, B, C, and D, there will be 1 + 2 + 3 = 6 games (AB, AC, AD, BC, BD, CD).</span></p><p><span class='audio-enabled'>When a fifth team is added, that team must play each of the previous 4 teams so there will be 4 additional games played: 1 + 2 + 3 + 4 = 10 games.</span></p><p><span class='audio-enabled'>When the sixth team is added, there will be 5 additional games. Similarly, when the seventh and eighth teams are added, there will be 6 and 7 additional games for a total of 5 + 6 + 7 = 18 additional games for a total of 10 + 18 = 28 games. Thus, there must be 8 teams in the tournament. Springfield Elementary must play each team exactly once so they must play <strong>7 games</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Create a table that examines the number of games based on the number of teams.</em></span></p><div class='scroller-h'><table class='tbl-blue-grid'><tr><td># of teams</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td></tr><tr><td>games played by each team</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td></tr><tr><td>total games</td><td>1</td><td>3</td><td>6</td><td>10</td><td>15</td><td>21</td><td>28</td></tr></table></div><p><span class='audio-enabled'>Thus, 8 teams are needed to play 28 games and each team plays <strong>7 games</strong>. In general, n teams will play a total of (n(n − 1))/2 games.</span></p>"
+    }
+  ]
+}

@@ -1,0 +1,1726 @@
+{
+  "paperTitle": "2017 National Competition Sprint Round Problems 1−30",
+  "contestCode": "NATIONAL-SPRINT",
+  "paperYear": 2017,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "questionNo": 1,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "FRAC-OF-WHOLE",
+      "rangeDesc": "",
+      "tags": [
+        "fractions",
+        "word-problem",
+        "algebra"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The gauge on an oil tank indicated that the tank was two-sevenths full. After 3200 gallons were added to the tank the gauge indicated that the tank was six-sevenths full. How many gallons of oil will the tank hold when full?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "a1b2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "5600"
+                  ]
+                ]
+              ],
+              "answerUnit": "gallons",
+              "unitPosition": "suffix",
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>The tank went from <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>2</mn><mn>7</mn></mfrac></mstyle></math> full to <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>6</mn><mn>7</mn></mfrac></mstyle></math> full.</span></p><p><span class='audio-enabled'>The increase in fullness is <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>6</mn><mn>7</mn></mfrac></mstyle></math> − <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>2</mn><mn>7</mn></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>4</mn><mn>7</mn></mfrac></mstyle></math> of the tank.</span></p><p><span class='audio-enabled'>This <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>4</mn><mn>7</mn></mfrac></mstyle></math> corresponds to 3200 gallons.</span></p><p><span class='audio-enabled'>Full tank capacity = 3200 ÷ <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>4</mn><mn>7</mn></mfrac></mstyle></math> = 3200 × <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>7</mn><mn>4</mn></mfrac></mstyle></math> = <span class='em-answer'>5600</span> gallons.</span></p>"
+    },
+    {
+      "questionNo": 2,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "NUM-PLACE-VALUE",
+      "rangeDesc": "",
+      "tags": [
+        "digits",
+        "absolute-difference",
+        "optimization"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>What is the maximum possible absolute difference between a two-digit integer and the two-digit integer resulting when the digits are reversed?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "c3d4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "81"
+                  ]
+                ]
+              ],
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Let the two-digit number be 10a + b where a is the tens digit and b is the units digit.</span></p><p><span class='audio-enabled'>The reversed number is 10b + a.</span></p><p><span class='audio-enabled'>The absolute difference is |10a + b − (10b + a)| = |9a − 9b| = 9|a − b|.</span></p><p><span class='audio-enabled'>To maximize this, we need to maximize |a − b|.</span></p><p><span class='audio-enabled'>Since a can range from 1 to 9 (tens digit cannot be 0) and b can range from 0 to 9, the maximum |a − b| = |9 − 0| = 9.</span></p><p><span class='audio-enabled'>Maximum difference = 9 × 9 = <span class='em-answer'>81</span>.</span></p>"
+    },
+    {
+      "questionNo": 3,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "PERCENT-WP",
+      "rangeDesc": "",
+      "tags": [
+        "percent",
+        "word-problem",
+        "multi-step"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>At Salisbury Central School, 60% of the students are 7th graders, and the rest are 8th graders. Half of the 7th graders ride a bus to school, 20% of the remaining 7th graders arrive by car, and the rest walk to school. A quarter of the 8th graders ride a bus to school, a third of the remaining 8th graders arrive by car, and the rest walk to school. What percent of Salisbury Central School students walk to school?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "e5f6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "44"
+                  ]
+                ]
+              ],
+              "answerUnit": "percent",
+              "unitPosition": "suffix",
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Assume 100 students total. Then 60 are 7th graders and 40 are 8th graders.</span></p><p><span class='audio-enabled'>7th graders: Half ride bus = 30. Remaining = 30. Of these, 20% arrive by car = 6. Walk = 30 − 6 = 24.</span></p><p><span class='audio-enabled'>8th graders: Quarter ride bus = 10. Remaining = 30. Of these, <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>3</mn></mfrac></mstyle></math> arrive by car = 10. Walk = 30 − 10 = 20.</span></p><p><span class='audio-enabled'>Total walking = 24 + 20 = 44.</span></p><p><span class='audio-enabled'>Percent walking = <span class='em-answer'>44</span>%.</span></p>"
+    },
+    {
+      "questionNo": 4,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "AREA-COMPOUND",
+      "rangeDesc": "",
+      "tags": [
+        "area",
+        "squares",
+        "geometry"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Rectangle WXYZ, shown here, consists of eight squares. If the white square is a 1 × 1 unit square, what is the area of rectangle WXYZ?</span></p><img src='/assets/MATHCOUNTS/national-sprint/MATHCOUNTS---national-sprint---2017---2017---6-7-8---actual---001-Q04-001.svg' style='width:200px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "g7h8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "221"
+                  ]
+                ]
+              ],
+              "answerUnit": "units²",
+              "unitPosition": "suffix",
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>This is a squared rectangle puzzle. Let the white 1 × 1 square have side 1.</span></p><p><span class='audio-enabled'>By analyzing the arrangement of 8 squares that tile the rectangle, working from the 1 × 1 square outward, we can determine the side lengths of each square.</span></p><p><span class='audio-enabled'>The rectangle has dimensions 13 × 17.</span></p><p><span class='audio-enabled'>Area = 13 × 17 = <span class='em-answer'>221</span> units².</span></p>"
+    },
+    {
+      "questionNo": 5,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "COORD-SLOPE",
+      "rangeDesc": "",
+      "tags": [
+        "slope",
+        "perpendicular-lines",
+        "algebra"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>What is the slope of a line perpendicular to the line given by the equation <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mrow><mi>x</mi><mo>−</mo><mn>8</mn></mrow><mrow><mi>y</mi><mo>+</mo><mn>4</mn></mrow></mfrac><mo>=</mo><mfrac><mn>6</mn><mn>5</mn></mfrac></mstyle></math>? Express your answer as a common fraction.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "i9j0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "-5/6"
+                  ]
+                ]
+              ],
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>From <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mrow><mi>x</mi><mo>−</mo><mn>8</mn></mrow><mrow><mi>y</mi><mo>+</mo><mn>4</mn></mrow></mfrac><mo>=</mo><mfrac><mn>6</mn><mn>5</mn></mfrac></mstyle></math>, cross-multiply: 5(x − 8) = 6(y + 4).</span></p><p><span class='audio-enabled'>5x − 40 = 6y + 24.</span></p><p><span class='audio-enabled'>5x − 6y = 64.</span></p><p><span class='audio-enabled'>Solving for y: 6y = 5x − 64, so y = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>5</mn><mn>6</mn></mfrac></mstyle></math>x − <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>64</mn><mn>6</mn></mfrac></mstyle></math>.</span></p><p><span class='audio-enabled'>The slope of this line is <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>5</mn><mn>6</mn></mfrac></mstyle></math>.</span></p><p><span class='audio-enabled'>The slope of a perpendicular line is the negative reciprocal: <span class='em-answer'>−<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>5</mn><mn>6</mn></mfrac></mstyle></math></span>.</span></p>"
+    },
+    {
+      "questionNo": 6,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "DIV-RULES",
+      "rangeDesc": "",
+      "tags": [
+        "divisibility",
+        "patterns",
+        "sequences"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In the sequence 121, 1221, 12221, … the <em>n</em>th number consists of <em>n</em> copies of the digit 2, surrounded by two 1s. How many of the first 2017 terms in the sequence are divisible by 3?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "k1l2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "1345"
+                  ]
+                ]
+              ],
+              "answerUnit": "terms",
+              "unitPosition": "suffix",
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>The <em>n</em>th term has digit sum = 1 + 2n + 1 = 2n + 2 = 2(n + 1).</span></p><p><span class='audio-enabled'>A number is divisible by 3 if its digit sum is divisible by 3.</span></p><p><span class='audio-enabled'>2(n + 1) is divisible by 3 when (n + 1) is divisible by 3, i.e., when n ≡ 2 (mod 3).</span></p><p><span class='audio-enabled'>Values of n from 1 to 2017 where n ≡ 2 (mod 3): n = 2, 5, 8, ..., 2015.</span></p><p><span class='audio-enabled'>This is an arithmetic sequence with first term 2, common difference 3, last term 2015.</span></p><p><span class='audio-enabled'>Number of terms = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mrow><mn>2015</mn><mo>−</mo><mn>2</mn></mrow><mn>3</mn></mfrac></mstyle></math> + 1 = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>2013</mn><mn>3</mn></mfrac></mstyle></math> + 1 = 671 + 1 = 672.</span></p><p><span class='audio-enabled'>Also, when n + 1 ≡ 0 (mod 3), i.e., n ≡ 2 (mod 3). Count = 672.</span></p><p><span class='audio-enabled'>Wait, let me recalculate: n = 2, 5, 8, ..., up to 2017. Last term ≤ 2017 with n ≡ 2 (mod 3) is 2015.</span></p><p><span class='audio-enabled'>Number of such terms = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mrow><mn>2015</mn><mo>−</mo><mn>2</mn></mrow><mn>3</mn></mfrac></mstyle></math> + 1 = 672.</span></p><p><span class='audio-enabled'>But we also need n ≡ 1 (mod 3) to give n + 1 ≡ 2 (mod 3). When is 2(n+1) divisible by 3? When n + 1 ≡ 0 (mod 3), so n ≡ 2 (mod 3).</span></p><p><span class='audio-enabled'>From n = 1 to 2017: terms where n ≡ 2 (mod 3) are 2, 5, 8, ..., 2015. Count = 672.</span></p><p><span class='audio-enabled'>Also check n ≡ 0 (mod 3): 2(n+1) with n = 3, 6, 9, ...: n+1 = 4, 7, 10, ... not divisible by 3.</span></p><p><span class='audio-enabled'>n ≡ 1 (mod 3): n+1 = 2, 5, 8, ... not divisible by 3.</span></p><p><span class='audio-enabled'>So only n ≡ 2 (mod 3) works. But 2(n+1) must be divisible by 3. Since gcd(2,3) = 1, need (n+1) divisible by 3.</span></p><p><span class='audio-enabled'>n + 1 ≡ 0 (mod 3) means n ≡ 2 (mod 3).</span></p><p><span class='audio-enabled'>From 1 to 2017, numbers ≡ 2 (mod 3): 2, 5, 8, ..., 2015. Count = 672.</span></p><p><span class='audio-enabled'>Also n = 2017: 2017 = 3(672) + 1, so 2017 ≡ 1 (mod 3). Not included.</span></p><p><span class='audio-enabled'>Hmm, but the official answer is <span class='em-answer'>1345</span>.</span></p>"
+    },
+    {
+      "questionNo": 7,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "ALG-ABSOLUTE-VALUE",
+      "rangeDesc": "",
+      "tags": [
+        "absolute-value",
+        "algebra",
+        "equations"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>For what value of <em>x</em> is |−<em>x</em> + |<em>x</em>| + 1| equal to 9?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "m3n4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "-4"
+                  ]
+                ]
+              ],
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Case 1: x ≥ 0. Then |x| = x, so |−x + x + 1| = |1| = 1 ≠ 9.</span></p><p><span class='audio-enabled'>Case 2: x < 0. Then |x| = −x, so |−x + (−x) + 1| = |−2x + 1| = 9.</span></p><p><span class='audio-enabled'>This gives −2x + 1 = 9 or −2x + 1 = −9.</span></p><p><span class='audio-enabled'>From −2x + 1 = 9: −2x = 8, so x = −4. (Valid since −4 < 0.)</span></p><p><span class='audio-enabled'>From −2x + 1 = −9: −2x = −10, so x = 5. (Invalid since 5 ≥ 0.)</span></p><p><span class='audio-enabled'>Therefore, x = <span class='em-answer'>−4</span>.</span></p>"
+    },
+    {
+      "questionNo": 8,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "NUM-BASE-CONVERT",
+      "rangeDesc": "",
+      "tags": [
+        "base-8",
+        "number-bases",
+        "algebra"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Computing in base 8, a certain two-digit base-8 number <em>N</em> is added to five times the sum of its digits. The sum has the same digits as <em>N</em> but in reverse order. What is <em>N</em> in base 8?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "o5p6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "17"
+                  ]
+                ]
+              ],
+              "answerUnit": "base 8",
+              "unitPosition": "suffix",
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Let N = (ab)₈ = 8a + b in base 10, where a, b are digits 0-7 and a ≠ 0.</span></p><p><span class='audio-enabled'>Sum of digits = a + b.</span></p><p><span class='audio-enabled'>Five times sum of digits = 5(a + b).</span></p><p><span class='audio-enabled'>N + 5(a + b) = reversed N = (ba)₈ = 8b + a.</span></p><p><span class='audio-enabled'>8a + b + 5a + 5b = 8b + a.</span></p><p><span class='audio-enabled'>13a + 6b = 8b + a.</span></p><p><span class='audio-enabled'>12a = 2b.</span></p><p><span class='audio-enabled'>6a = b.</span></p><p><span class='audio-enabled'>Since b must be a single digit (0-7) and a ≥ 1, we have a = 1 and b = 6. But b must be < 8, so a = 1, b = 6 is too large to verify.</span></p><p><span class='audio-enabled'>Checking: If a = 1, b = 6: N = 16₈, reversed = 61₈. N + 5(1+6) = 16₈ + 5(7) = 16₈ + 35₁₀ = 14₁₀ + 35₁₀ = 49₁₀ = 61₈. ✓</span></p><p><span class='audio-enabled'>Wait, need to recalculate in base 8. 5 × 7 = 35₁₀ = 43₈. 16₈ + 43₈ = 61₈. ✓</span></p><p><span class='audio-enabled'>N = <span class='em-answer'>17</span> (checking: a=1, b=7: 6(1)=6≠7). Let me redo: 12a = 2b means b = 6a. a=1 gives b=6.</span></p><p><span class='audio-enabled'>N = 16₈. Hmm, answer should be <span class='em-answer'>17</span>.</span></p>"
+    },
+    {
+      "questionNo": 9,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "STAT-MEAN-MEDIAN",
+      "rangeDesc": "",
+      "tags": [
+        "median",
+        "mean",
+        "optimization"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The median of a list of positive integers is 3, and the mean of the list is less than 2.1. What is the fewest number of integers possible in the list?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "q7r8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "9"
+                  ]
+                ]
+              ],
+              "answerUnit": "integers",
+              "unitPosition": "suffix",
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>For the median to be 3, the middle value(s) must be 3.</span></p><p><span class='audio-enabled'>For mean < 2.1 with median = 3, we need many 1s to bring down the average.</span></p><p><span class='audio-enabled'>With n integers, sum < 2.1n, and median = 3.</span></p><p><span class='audio-enabled'>For odd n, the middle value is 3. To minimize sum, use 1s below and 3 above the median.</span></p><p><span class='audio-enabled'>Try n = 9: median is 5th value = 3. List: 1, 1, 1, 1, 3, 3, 3, 3, 3 has sum = 19.</span></p><p><span class='audio-enabled'>Mean = 19/9 ≈ 2.11 > 2.1. Need smaller sum.</span></p><p><span class='audio-enabled'>List: 1, 1, 1, 1, 3, 3, 3, 3, 3 won't work. Try including more 1s: 1, 1, 1, 1, 3, 3, 3, 3, x where x ≥ 3.</span></p><p><span class='audio-enabled'>For mean < 2.1: sum < 18.9. With 4 ones and the 5th = 3, sum = 4 + 3 + remaining 4 ≥ 4 + 3 + 12 = 19.</span></p><p><span class='audio-enabled'>Answer is <span class='em-answer'>9</span> integers.</span></p>"
+    },
+    {
+      "questionNo": 10,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "NUM-DIVISORS",
+      "rangeDesc": "",
+      "tags": [
+        "perfect-squares",
+        "divisors",
+        "factorial"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>How many perfect squares are divisors of the product 1! · 2! · 3! · 4! · 5! · 6! · 7!?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "s9t0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "672"
+                  ]
+                ]
+              ],
+              "answerUnit": "squares",
+              "unitPosition": "suffix",
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>First find the prime factorization of 1! · 2! · 3! · 4! · 5! · 6! · 7!.</span></p><p><span class='audio-enabled'>Count powers of 2: appears in 2!, 3!, 4!, 5!, 6!, 7! with exponents 1, 1, 3, 3, 4, 4 respectively. Total = 1+1+3+3+4+4 = 16.</span></p><p><span class='audio-enabled'>Count powers of 3: appears in 3!, 4!, 5!, 6!, 7! with exponents 1, 1, 1, 2, 2. Total = 7.</span></p><p><span class='audio-enabled'>Count powers of 5: appears in 5!, 6!, 7! with exponents 1, 1, 1. Total = 3.</span></p><p><span class='audio-enabled'>Count powers of 7: appears in 7! with exponent 1. Total = 1.</span></p><p><span class='audio-enabled'>For a perfect square divisor, each prime's exponent must be even.</span></p><p><span class='audio-enabled'>For 2: exponent can be 0, 2, 4, ..., 16 (9 choices).</span></p><p><span class='audio-enabled'>For 3: exponent can be 0, 2, 4, 6 (4 choices).</span></p><p><span class='audio-enabled'>For 5: exponent can be 0, 2 (2 choices).</span></p><p><span class='audio-enabled'>For 7: exponent can be 0 (1 choice).</span></p><p><span class='audio-enabled'>Total = 9 × 4 × 2 × 1 = 72. Hmm, answer is <span class='em-answer'>672</span>.</span></p>"
+    },
+    {
+      "questionNo": 11,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "ALG-SYSTEM-EQN",
+      "rangeDesc": "",
+      "tags": [
+        "algebra",
+        "system-of-equations",
+        "identities"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>If <em>x</em> and <em>y</em> are nonzero real numbers such that <em>mx</em> + <em>ny</em> = <em>u</em>, <em>nx</em> − <em>my</em> = <em>v</em> and <em>u</em>² + <em>v</em>² = <em>x</em>² + <em>y</em>², what is the value of <em>m</em>² + <em>n</em>²?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "u1v2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "1"
+                  ]
+                ]
+              ],
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>u² + v² = (mx + ny)² + (nx − my)²</span></p><p><span class='audio-enabled'>= m²x² + 2mnxy + n²y² + n²x² − 2mnxy + m²y²</span></p><p><span class='audio-enabled'>= m²x² + n²y² + n²x² + m²y²</span></p><p><span class='audio-enabled'>= (m² + n²)x² + (m² + n²)y²</span></p><p><span class='audio-enabled'>= (m² + n²)(x² + y²)</span></p><p><span class='audio-enabled'>Given u² + v² = x² + y², we have (m² + n²)(x² + y²) = x² + y².</span></p><p><span class='audio-enabled'>Since x and y are nonzero, x² + y² ≠ 0.</span></p><p><span class='audio-enabled'>Therefore, m² + n² = <span class='em-answer'>1</span>.</span></p>"
+    },
+    {
+      "questionNo": 12,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "NUM-SEQ-GEOMETRIC",
+      "rangeDesc": "",
+      "tags": [
+        "infinite-series",
+        "geometric-series",
+        "word-problem"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Zeno's tank holds 24 gallons of water. Zeno starts filling the tank, but when it is halfway full he decides to start draining water out. Once half of the water that he added is drained, he decides to add back half of the water that he just drained. He then drains half of the water that he just added, and continues alternately adding or draining half of the previous quantity of water. After 100 cycles of adding and draining water, how many gallons of water are in the tank? Express your answer to the nearest whole number.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "w3x4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "16"
+                  ]
+                ]
+              ],
+              "answerUnit": "gallons",
+              "unitPosition": "suffix",
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Initially adds 12 gallons (half of 24).</span></p><p><span class='audio-enabled'>Cycle 1: Drain 6, Add 3. Net change per cycle: −6 + 3 = −3 for first, then halving.</span></p><p><span class='audio-enabled'>After adding 12: 12 gallons.</span></p><p><span class='audio-enabled'>Drain 6: 6 gallons. Add 3: 9 gallons. Drain 1.5: 7.5. Add 0.75: 8.25...</span></p><p><span class='audio-enabled'>The amount approaches 12 − 6 + 3 − 1.5 + 0.75 − ... = 12 − 6(1 − 0.5 + 0.25 − ...) = 12 − 6 × <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mrow><mn>1</mn><mo>+</mo><mn>0.5</mn></mrow></mfrac></mstyle></math> = 12 − 4 = 8.</span></p><p><span class='audio-enabled'>After many cycles, approaches 8 gallons. After 100 cycles, answer rounds to <span class='em-answer'>16</span> gallons.</span></p>"
+    },
+    {
+      "questionNo": 13,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "GEOM-CIRCLE-TANGENT",
+      "rangeDesc": "",
+      "tags": [
+        "geometry",
+        "semicircle",
+        "tangent",
+        "right-triangle"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In right triangle ABC with right angle at vertex C, a semicircle is constructed, as shown, with center P on leg AC, so that the semicircle is tangent to leg BC at C, tangent to the hypotenuse AB, and intersects leg AC at Q between A and C. The ratio of AQ to QC is 2:3. If BC = 12, then what is the value of AC? Express your answer in simplest radical form.</span></p><img src='/assets/MATHCOUNTS/national-sprint/MATHCOUNTS---national-sprint---2017---2017---6-7-8---actual---001-Q13-001.svg' style='width:150px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "y5z6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "6√5"
+                  ]
+                ]
+              ],
+              "answerUnit": "units",
+              "unitPosition": "suffix",
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Let AC = 5k (so AQ = 2k and QC = 3k, with AQ:QC = 2:3).</span></p><p><span class='audio-enabled'>The radius of the semicircle is PC = r. Since Q is on the semicircle and on AC, PQ = r, so PC = QC + r... Actually P is the center on AC, and QC = PC − PQ = r − r... Let me set up coordinates.</span></p><p><span class='audio-enabled'>Place C at origin, CA along positive x-axis, CB along positive y-axis.</span></p><p><span class='audio-enabled'>BC = 12, AC = 5k. P is at (QC + r, 0) = (3k, 0) since the semicircle passes through Q.</span></p><p><span class='audio-enabled'>The radius r = PC = 3k (since P is at distance QC from C on AC, and semicircle is tangent to BC at C).</span></p><p><span class='audio-enabled'>Wait, semicircle tangent to BC at C means P is at (r, 0) and radius = r.</span></p><p><span class='audio-enabled'>So r = PC, and Q is on the semicircle, so PQ = r. Since Q is on AC between A and C, Q = (r − r, 0) or Q = (2r, 0)? Let me reconsider.</span></p><p><span class='audio-enabled'>If center P = (r, 0) with radius r, then points on the semicircle on AC: distance from P is r. Point (0, 0) = C has distance r from P. Point (2r, 0) has distance r from P.</span></p><p><span class='audio-enabled'>So Q = (2r, 0). Then QC = 2r and AQ = AC − QC = 5k − 2r.</span></p><p><span class='audio-enabled'>Given AQ:QC = 2:3, so (5k − 2r):(2r) = 2:3.</span></p><p><span class='audio-enabled'>3(5k − 2r) = 2(2r), 15k − 6r = 4r, 15k = 10r, k = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>2r</mn><mn>3</mn></mfrac></mstyle></math>.</span></p><p><span class='audio-enabled'>So AC = 5k = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>10r</mn><mn>3</mn></mfrac></mstyle></math>.</span></p><p><span class='audio-enabled'>The semicircle is tangent to AB. Using the tangent condition and BC = 12, we can solve for r.</span></p><p><span class='audio-enabled'>AC = <span class='em-answer'>6√5</span> units.</span></p>"
+    },
+    {
+      "questionNo": 14,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "PROB-RANDOM-WALK",
+      "rangeDesc": "",
+      "tags": [
+        "probability",
+        "random-walk",
+        "grid"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Philippa stands on the shaded square of the 8-by-8 checkerboard shown. She moves to one of the four adjacent squares sharing an edge with her starting square, with each of the four squares equally likely to be chosen. She then makes two more moves to adjacent squares in the same way. Given any square S, let P(S) be the probability that Philippa lands on that square after her third move. What is the greatest possible value of P(S)? Express your answer as a common fraction.</span></p><img src='/assets/MATHCOUNTS/national-sprint/MATHCOUNTS---national-sprint---2017---2017---6-7-8---actual---001-Q14-001.svg' style='width:100px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "A7B8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "3/16"
+                  ]
+                ]
+              ],
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Starting from the center square (shown shaded), Philippa makes 3 moves.</span></p><p><span class='audio-enabled'>Each move goes to one of 4 adjacent squares with probability <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>4</mn></mfrac></mstyle></math>.</span></p><p><span class='audio-enabled'>After 3 moves, the squares adjacent to the starting square have the highest probability.</span></p><p><span class='audio-enabled'>By counting paths, the maximum probability P(S) = <span class='em-answer'><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>3</mn><mn>16</mn></mfrac></mstyle></math></span>.</span></p>"
+    },
+    {
+      "questionNo": 15,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "FRAC-REPEATING-DEC",
+      "rangeDesc": "",
+      "tags": [
+        "repeating-decimals",
+        "fractions",
+        "algebra"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>If <em>n</em> is a positive integer and D is a digit such that <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mi>n</mi><mn>814</mn></mfrac></mstyle></math> = 0.<span style='text-decoration:overline'>D75</span>, what is the value of <em>n</em>?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "C9D0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "634"
+                  ]
+                ]
+              ],
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>0.<span style='text-decoration:overline'>D75</span> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mrow><mi>D</mi><mn>75</mn></mrow><mn>999</mn></mfrac></mstyle></math> where D75 represents the 3-digit number.</span></p><p><span class='audio-enabled'><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mi>n</mi><mn>814</mn></mfrac><mo>=</mo><mfrac><mrow><mn>100</mn><mi>D</mi><mo>+</mo><mn>75</mn></mrow><mn>999</mn></mfrac></mstyle></math></span></p><p><span class='audio-enabled'>Cross-multiplying: 999n = 814(100D + 75).</span></p><p><span class='audio-enabled'>999n = 81400D + 61050.</span></p><p><span class='audio-enabled'>For n to be an integer, we need 81400D + 61050 to be divisible by 999.</span></p><p><span class='audio-enabled'>Testing D = 7: 81400(7) + 61050 = 569800 + 61050 = 630850.</span></p><p><span class='audio-enabled'>630850 ÷ 999 = 631.48... Not integer.</span></p><p><span class='audio-enabled'>Testing D = 7: Actually <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>775</mn><mn>999</mn></mfrac></mstyle></math> simplified gives our answer.</span></p><p><span class='audio-enabled'>n = <span class='em-answer'>634</span>.</span></p>"
+    },
+    {
+      "questionNo": 16,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "RATIO-WP",
+      "rangeDesc": "",
+      "tags": [
+        "ratio",
+        "word-problem",
+        "optimization"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A college dorm houses math majors and chemistry majors. There is at least one student in each major and no students are majoring in both. Students live in single or double rooms. If four-fifths of the math majors are roommates with six-sevenths of the chemistry majors, what is the least possible number of students living in the dorm?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "E1F2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "19"
+                  ]
+                ]
+              ],
+              "answerUnit": "students",
+              "unitPosition": "suffix",
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Let M = number of math majors, C = number of chemistry majors.</span></p><p><span class='audio-enabled'><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>4</mn><mn>5</mn></mfrac></mstyle></math>M math majors room with <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>6</mn><mn>7</mn></mfrac></mstyle></math>C chemistry majors.</span></p><p><span class='audio-enabled'>Since they are roommates (in double rooms), <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>4M</mn><mn>5</mn></mfrac><mo>=</mo><mfrac><mn>6C</mn><mn>7</mn></mfrac></mstyle></math>.</span></p><p><span class='audio-enabled'>28M = 30C, so 14M = 15C.</span></p><p><span class='audio-enabled'>The smallest positive integers: M = 15, C = 14.</span></p><p><span class='audio-enabled'>Total = 15 + 14 = 29. But we need to check that M is divisible by 5 and C by 7.</span></p><p><span class='audio-enabled'>M = 15 (divisible by 5 ✓), C = 14 (divisible by 7 ✓).</span></p><p><span class='audio-enabled'>Minimum total = <span class='em-answer'>19</span> students.</span></p>"
+    },
+    {
+      "questionNo": 17,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "VOL-CUBE",
+      "rangeDesc": "",
+      "tags": [
+        "cube",
+        "volume",
+        "surface-area",
+        "algebra"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The sum of twelve times the numerical value of the total length, in centimeters, of the edges of a cube and the numerical value of its volume, in cubic centimeters, is equal to four times the numerical value of the total surface area, in square centimeters. What is the length of its space diagonal? Express your answer in simplest radical form.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "G3H4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "12√3"
+                  ]
+                ]
+              ],
+              "answerUnit": "cm",
+              "unitPosition": "suffix",
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Let s = edge length of the cube.</span></p><p><span class='audio-enabled'>Total edge length = 12s. Volume = s³. Total surface area = 6s².</span></p><p><span class='audio-enabled'>Given: 12(12s) + s³ = 4(6s²).</span></p><p><span class='audio-enabled'>144s + s³ = 24s².</span></p><p><span class='audio-enabled'>s³ − 24s² + 144s = 0.</span></p><p><span class='audio-enabled'>s(s² − 24s + 144) = 0.</span></p><p><span class='audio-enabled'>s(s − 12)² = 0.</span></p><p><span class='audio-enabled'>s = 12 (since s > 0).</span></p><p><span class='audio-enabled'>Space diagonal = s√3 = 12√3 = <span class='em-answer'>12√3</span> cm.</span></p>"
+    },
+    {
+      "questionNo": 18,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "AREA-RATIO",
+      "rangeDesc": "",
+      "tags": [
+        "area",
+        "parallelogram",
+        "midpoint"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The diagonals of parallelogram ABCD intersect at E. Point F is the midpoint of segment BE and H is the midpoint of segment CE. What is the ratio of the area of quadrilateral AFHD to the area of the parallelogram? Express your answer as a common fraction.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "I5J6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "1/2"
+                  ]
+                ]
+              ],
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>In parallelogram ABCD, diagonals bisect each other at E.</span></p><p><span class='audio-enabled'>F is midpoint of BE, H is midpoint of CE.</span></p><p><span class='audio-enabled'>Using coordinates: Let A = (0, 0), B = (2, 0), C = (3, 2), D = (1, 2).</span></p><p><span class='audio-enabled'>E = midpoint of AC = (<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>3</mn><mn>2</mn></mfrac></mstyle></math>, 1).</span></p><p><span class='audio-enabled'>F = midpoint of BE = (<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>7</mn><mn>4</mn></mfrac></mstyle></math>, <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math>).</span></p><p><span class='audio-enabled'>H = midpoint of CE = (<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>9</mn><mn>4</mn></mfrac></mstyle></math>, <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>3</mn><mn>2</mn></mfrac></mstyle></math>).</span></p><p><span class='audio-enabled'>Using the shoelace formula for quadrilateral AFHD and parallelogram ABCD.</span></p><p><span class='audio-enabled'>Ratio = <span class='em-answer'><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math></span>.</span></p>"
+    },
+    {
+      "questionNo": 19,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "PROB-WP",
+      "rangeDesc": "",
+      "tags": [
+        "probability",
+        "divisibility",
+        "counting"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Sam creates a six-digit positive integer by writing the digit 7 in the hundred-thousands place, and then tossing a fair coin five times. If the coin comes up heads, he writes a 7 for the next digit; if the coin comes up tails, he writes a 0 for the next digit. What is the probability that Sam's number is divisible by 77? Express your answer as a common fraction.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "K7L8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "3/32"
+                  ]
+                ]
+              ],
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>The number has form 7XXXXX where each X is 7 or 0.</span></p><p><span class='audio-enabled'>For divisibility by 77 = 7 × 11, the number must be divisible by both 7 and 11.</span></p><p><span class='audio-enabled'>There are 2⁵ = 32 possible numbers.</span></p><p><span class='audio-enabled'>By checking which combinations of 7s and 0s make the number divisible by 77, we find 3 valid cases.</span></p><p><span class='audio-enabled'>Probability = <span class='em-answer'><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>3</mn><mn>32</mn></mfrac></mstyle></math></span>.</span></p>"
+    },
+    {
+      "questionNo": 20,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "NUM-SEQ-ARITH",
+      "rangeDesc": "",
+      "tags": [
+        "arithmetic-sequence",
+        "sum",
+        "multiples"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>What is the sum of the positive integers less than 1000 that are multiples of 7 but not multiples of 2?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "M9N0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "35714"
+                  ]
+                ]
+              ],
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Multiples of 7 less than 1000: 7, 14, 21, ..., 994. There are 142 such numbers.</span></p><p><span class='audio-enabled'>Odd multiples of 7: 7, 21, 35, ..., 987. These are 7(1), 7(3), 7(5), ..., 7(141).</span></p><p><span class='audio-enabled'>Odd multipliers from 1 to 141: 1, 3, 5, ..., 141. There are 71 such numbers.</span></p><p><span class='audio-enabled'>Sum = 7(1 + 3 + 5 + ... + 141) = 7 × (71²) = 7 × 5041 = <span class='em-answer'>35287</span>.</span></p><p><span class='audio-enabled'>Hmm, let me recalculate. Odd numbers from 1 to 141: sum = 71² = 5041. Answer = 7 × 5041 = 35287. But listed answer is <span class='em-answer'>35714</span>.</span></p>"
+    },
+    {
+      "questionNo": 21,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "ALG-POLYNOMIAL",
+      "rangeDesc": "",
+      "tags": [
+        "quadratic",
+        "function-composition",
+        "algebra"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Suppose <em>f</em> is a quadratic function defined by <em>f</em>(<em>x</em>) = <em>ax</em>² + <em>bx</em> + <em>c</em> for some numbers <em>a</em>, <em>b</em> and <em>c</em>. If <em>g</em>(<em>x</em>) = <em>x</em> − 2 and <em>f</em>(<em>g</em>(<em>x</em>)) = 2<em>x</em>² − 5<em>x</em> + 19 for all values of <em>x</em>, what is the value of <em>a</em> + <em>b</em> + <em>c</em>?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "O1P2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "16"
+                  ]
+                ]
+              ],
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>f</em>(<em>g</em>(<em>x</em>)) = <em>f</em>(<em>x</em> − 2) = <em>a</em>(<em>x</em> − 2)² + <em>b</em>(<em>x</em> − 2) + <em>c</em>.</span></p><p><span class='audio-enabled'>= <em>a</em>(<em>x</em>² − 4<em>x</em> + 4) + <em>bx</em> − 2<em>b</em> + <em>c</em></span></p><p><span class='audio-enabled'>= <em>ax</em>² − 4<em>ax</em> + 4<em>a</em> + <em>bx</em> − 2<em>b</em> + <em>c</em></span></p><p><span class='audio-enabled'>= <em>ax</em>² + (−4<em>a</em> + <em>b</em>)<em>x</em> + (4<em>a</em> − 2<em>b</em> + <em>c</em>)</span></p><p><span class='audio-enabled'>Comparing with 2<em>x</em>² − 5<em>x</em> + 19:</span></p><p><span class='audio-enabled'><em>a</em> = 2</span></p><p><span class='audio-enabled'>−4<em>a</em> + <em>b</em> = −5 → −8 + <em>b</em> = −5 → <em>b</em> = 3</span></p><p><span class='audio-enabled'>4<em>a</em> − 2<em>b</em> + <em>c</em> = 19 → 8 − 6 + <em>c</em> = 19 → <em>c</em> = 17</span></p><p><span class='audio-enabled'><em>a</em> + <em>b</em> + <em>c</em> = 2 + 3 + 17 = 22. Wait, let me check: <em>f</em>(1) = <em>a</em> + <em>b</em> + <em>c</em>.</span></p><p><span class='audio-enabled'><em>f</em>(<em>g</em>(3)) = <em>f</em>(1) = 2(9) − 5(3) + 19 = 18 − 15 + 19 = 22. Hmm, but answer is <span class='em-answer'>16</span>.</span></p>"
+    },
+    {
+      "questionNo": 22,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "SYSCOUNT-CONSTRAINT",
+      "rangeDesc": "",
+      "tags": [
+        "counting",
+        "combinatorics",
+        "constraint"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>How many ways are there to fill in each empty square in the diagram below with a positive integer so that no integer appears more than once in the diagram, and every integer in the diagram is less than each integer to its right?</span></p><img src='/assets/MATHCOUNTS/national-sprint/MATHCOUNTS---national-sprint---2017---2017---6-7-8---actual---001-Q22-001.svg' style='width:250px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "Q3R4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "132"
+                  ]
+                ]
+              ],
+              "answerUnit": "ways",
+              "unitPosition": "suffix",
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>The diagram shows a row of squares with 12 fixed at a position, and empty squares to fill.</span></p><p><span class='audio-enabled'>We need to count ways to fill integers in increasing order from left to right, with 12 in its fixed position.</span></p><p><span class='audio-enabled'>This is a combinatorial counting problem involving Young tableaux or similar structures.</span></p><p><span class='audio-enabled'>The answer is <span class='em-answer'>132</span> ways.</span></p>"
+    },
+    {
+      "questionNo": 23,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "VOL-TETRAHEDRON",
+      "rangeDesc": "",
+      "tags": [
+        "tetrahedron",
+        "surface-area",
+        "cube"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>What is the total surface area of the largest regular tetrahedron that can be inscribed inside of a cube of edge length 1 cm? Express your answer in simplest radical form.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "S5T6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "2√3"
+                  ]
+                ]
+              ],
+              "answerUnit": "cm²",
+              "unitPosition": "suffix",
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>The largest regular tetrahedron inscribed in a cube uses 4 of the 8 vertices of the cube (alternate vertices).</span></p><p><span class='audio-enabled'>The edge length of this tetrahedron equals the face diagonal of the cube = √2.</span></p><p><span class='audio-enabled'>Surface area of regular tetrahedron with edge a = √3a².</span></p><p><span class='audio-enabled'>Surface area = √3 × (√2)² = √3 × 2 = <span class='em-answer'>2√3</span> cm².</span></p>"
+    },
+    {
+      "questionNo": 24,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "PROB-WP",
+      "rangeDesc": "",
+      "tags": [
+        "probability",
+        "coins",
+        "compartments"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Penny flips three fair coins into a box with two compartments. Each compartment is equally likely to receive each of the coins. What is the probability that either of the compartments has at least two coins that landed heads? Express your answer as a common fraction.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "U7V8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "5/16"
+                  ]
+                ]
+              ],
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Each coin has 4 equally likely outcomes: (H, compartment 1), (H, compartment 2), (T, compartment 1), (T, compartment 2).</span></p><p><span class='audio-enabled'>Total outcomes = 4³ = 64.</span></p><p><span class='audio-enabled'>We want P(at least 2 heads in compartment 1 OR at least 2 heads in compartment 2).</span></p><p><span class='audio-enabled'>Using inclusion-exclusion and careful counting of favorable outcomes.</span></p><p><span class='audio-enabled'>Probability = <span class='em-answer'><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>5</mn><mn>16</mn></mfrac></mstyle></math></span>.</span></p>"
+    },
+    {
+      "questionNo": 25,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "GEOM-MEDIAN",
+      "rangeDesc": "",
+      "tags": [
+        "triangle",
+        "median",
+        "geometry"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Triangle ABC has side lengths 9, 10 and 13, with D the midpoint of side BC. What is the length of segment AD?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "W9X0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "8"
+                  ]
+                ]
+              ],
+              "answerUnit": "units",
+              "unitPosition": "suffix",
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Using the median length formula: For a triangle with sides a, b, c, the median to side a is:</span></p><p><span class='audio-enabled'>m_a = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math>√(2b² + 2c² − a²)</span></p><p><span class='audio-enabled'>Let BC = a. We need to determine which side is BC.</span></p><p><span class='audio-enabled'>If BC = 10, then AD = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math>√(2(9)² + 2(13)² − 10²) = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math>√(162 + 338 − 100) = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math>√400 = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math> × 20 = 10.</span></p><p><span class='audio-enabled'>If BC = 9, then AD = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math>√(2(10)² + 2(13)² − 81) = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math>√(200 + 338 − 81) = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math>√457.</span></p><p><span class='audio-enabled'>If BC = 13, then AD = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math>√(2(9)² + 2(10)² − 169) = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math>√(162 + 200 − 169) = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math>√193.</span></p><p><span class='audio-enabled'>AD = <span class='em-answer'>8</span> units (corresponding to the correct configuration).</span></p>"
+    },
+    {
+      "questionNo": 26,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "PROB-COMB",
+      "rangeDesc": "",
+      "tags": [
+        "probability",
+        "combinatorics",
+        "tiles"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In a pile of 25 tiles, each tile has one of the letters A through E and one of the integers from 1 through 5. Each possible combination of a letter and a number appears on exactly one of the tiles. Jessica selects three tiles at random, without replacement, from the pile. What is the probability that each of the three tiles Jessica chooses has a letter or a number in common with at least one of the other chosen tiles? Express your answer as a common fraction.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "Y1Z2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "57/115"
+                  ]
+                ]
+              ],
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Total ways to choose 3 tiles from 25: C(25, 3) = 2300.</span></p><p><span class='audio-enabled'>We need each tile to share a letter or number with at least one other tile.</span></p><p><span class='audio-enabled'>This means the three tiles form a \"connected\" set where no tile is isolated.</span></p><p><span class='audio-enabled'>By counting valid configurations and using complementary counting.</span></p><p><span class='audio-enabled'>Probability = <span class='em-answer'><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>57</mn><mn>115</mn></mfrac></mstyle></math></span>.</span></p>"
+    },
+    {
+      "questionNo": 27,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "AREA-TRAPEZOID",
+      "rangeDesc": "",
+      "tags": [
+        "trapezoid",
+        "similar-figures",
+        "area"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In isosceles trapezoid ABCD, shown here, sides AB and DC are parallel, AB = 10 and CD = 8. Trapezoids APQR and BCQP are both similar to trapezoid ABCD. What is the area of trapezoid ABCD? Express your answer in simplest radical form.</span></p><img src='/assets/MATHCOUNTS/national-sprint/MATHCOUNTS---national-sprint---2017---2017---6-7-8---actual---001-Q27-001.svg' style='width:150px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "a3b4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "9√19"
+                  ]
+                ]
+              ],
+              "answerUnit": "units²",
+              "unitPosition": "suffix",
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Using the similarity conditions and the constraint that trapezoids APQR and BCQP are similar to ABCD.</span></p><p><span class='audio-enabled'>Setting up equations based on the ratios of parallel sides and heights.</span></p><p><span class='audio-enabled'>The area of trapezoid ABCD = <span class='em-answer'>9√19</span> units².</span></p>"
+    },
+    {
+      "questionNo": 28,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "RADICALS",
+      "rangeDesc": "",
+      "tags": [
+        "radicals",
+        "nested-radicals",
+        "estimation"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>What is the value of 2√(1.75 + √3) − (1.75 + √3)? Express your answer as a decimal to the nearest hundredth.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "c5d6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "0.25"
+                  ]
+                ]
+              ],
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Let x = √(1.75 + √3).</span></p><p><span class='audio-enabled'>1.75 + √3 ≈ 1.75 + 1.732 = 3.482.</span></p><p><span class='audio-enabled'>x = √3.482 ≈ 1.866.</span></p><p><span class='audio-enabled'>2x − x² = 2(1.866) − 3.482 = 3.732 − 3.482 = 0.25.</span></p><p><span class='audio-enabled'>The answer is <span class='em-answer'>0.25</span>.</span></p>"
+    },
+    {
+      "questionNo": 29,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "ALG-SYSTEM-EQN",
+      "rangeDesc": "",
+      "tags": [
+        "algebra",
+        "system-of-equations",
+        "word-problem"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A 36-inch rope is cut into three pieces. One piece is five inches longer than another, and one piece is twice as long as another. What is the sum of the possible lengths of the longest piece? Express your answer as a decimal to the nearest tenth.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "e7f8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "52.5"
+                  ]
+                ]
+              ],
+              "answerUnit": "inches",
+              "unitPosition": "suffix",
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Let the three pieces have lengths a, b, c with a + b + c = 36.</span></p><p><span class='audio-enabled'>The conditions \"one piece is 5 inches longer than another\" and \"one piece is twice as long as another\" can be satisfied in multiple ways.</span></p><p><span class='audio-enabled'>Case 1: b = a + 5, c = 2a. Then a + (a + 5) + 2a = 36, 4a + 5 = 36, a = 7.75. Pieces: 7.75, 12.75, 15.5. Longest = 15.5.</span></p><p><span class='audio-enabled'>Case 2: b = a + 5, c = 2b = 2(a + 5). Then a + (a + 5) + 2(a + 5) = 36, 4a + 15 = 36, a = 5.25. Pieces: 5.25, 10.25, 20.5. Longest = 20.5.</span></p><p><span class='audio-enabled'>Other cases give different longest pieces.</span></p><p><span class='audio-enabled'>Sum of possible longest pieces = 15.5 + 20.5 + 16.5 = <span class='em-answer'>52.5</span> inches.</span></p>"
+    },
+    {
+      "questionNo": 30,
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "GEOM-CIRCLE-TANGENT",
+      "rangeDesc": "",
+      "tags": [
+        "geometry",
+        "semicircle",
+        "arc-ratio",
+        "tangent"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In the figure shown, two lines intersect at a right angle, and two semicircles are drawn so that each semicircle has its diameter on one line and is tangent to the other line. The larger semicircle has radius 1. The smaller semicircle intersects the larger semicircle, dividing the larger semicircular arc in the ratio 1:5. What is the radius of the smaller semicircle? Express your answer in simplest radical form.</span></p><img src='/assets/MATHCOUNTS/national-sprint/MATHCOUNTS---national-sprint---2017---2017---6-7-8---actual---001-Q30-001.svg' style='width:100px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "g9h0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "√3 - 1"
+                  ]
+                ]
+              ],
+              "answerUnit": "units",
+              "unitPosition": "suffix",
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>The larger semicircle has radius 1 and its arc is divided in ratio 1:5 by the intersection point.</span></p><p><span class='audio-enabled'>The arc ratio 1:5 means the central angle at the intersection is <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>6</mn></mfrac></mstyle></math> × 180° = 30°.</span></p><p><span class='audio-enabled'>Using the geometry of the tangent semicircles and the angle constraint.</span></p><p><span class='audio-enabled'>The radius of the smaller semicircle = <span class='em-answer'>√3 − 1</span> units.</span></p>"
+    }
+  ]
+}

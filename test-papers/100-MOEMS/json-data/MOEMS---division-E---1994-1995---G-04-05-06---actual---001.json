@@ -1,0 +1,164 @@
+{
+  "paperTitle": "Olympiad 76",
+  "contestCode": "division-e",
+  "paperYear": 1994,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": { "points": 1, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Count x's in diamond/hourglass x-pattern diagram",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 3,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["counting", "pattern", "symmetry"],
+      "skillCategoryCode": "GAUSS-MANUAL-CALC",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>How many times does the letter x appear in the diagram at the right?</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---1994-1995---G-04-05-06---actual---001-Q01-001.svg' style='width:180px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Ua01"], "allowedAnswers": [[["36"]]] }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>Method 1:</strong> If we replace the missing Xs in the diagram, we get a 7 by 7 square of Xs or 49 Xs. Since there are 13 Xs missing, the figure has 49 &minus; 13 = <span class='em-answer'>36</span> Xs.</span></p><p><span class='audio-enabled'><strong>Method 2:</strong> Count the number of Xs in each row starting with the top row: 7, 6, 4, 2, 4, 6, 7. (Notice the symmetry.) The sum of the counted Xs is 36.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 2, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find two-digit sum AH in HE+HE+HE=AH where E is twice H",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["cryptarithm", "addition", "digit-substitution"],
+      "skillCategoryCode": "CRYPT-ALPHA-ADD-3-PLUS-DIGIT",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In the addition problem at the right, different letters represent different digits and E is twice H. What two-digit number does AH, the sum, represent?</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---1994-1995---G-04-05-06---actual---001-Q02-001.svg' style='width:100px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Ub01"], "allowedAnswers": [[["72"]]] }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>H has to be less than or equal to 3. Otherwise the sum would be a three-digit number. Try H = 3, 2, and 1: in case 1, E = 1 and A = 9; in case 2, E = 4 and A = 7; in case 3, E = 7 and A = 5. Only case 2 (H = 2, E = 4) satisfies the condition that E = 2H. The required sum AH is <span class='em-answer'>72</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 3, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "List all counting numbers that leave remainder 2 when divided into 83",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["remainder", "factors", "number-theory"],
+      "skillCategoryCode": "SYSCOUNT-LIST-ALL",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>List all of the different counting numbers that each leave a remainder of 2 when divided into 83.</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Uc01"], "allowedAnswers": [[["3, 9, 27, 81", "3,9,27,81", "3 9 27 81"]]] }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>The counting numbers which each divide 83 with a remainder of 2 also divide 81 with a remainder of 0. Therefore, the required counting numbers are factors of 81 other than 1. Answer: <span class='em-answer'>3, 9, 27, and 81</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 4, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find number of students taking neither Biology nor Chemistry in Venn diagram",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["Venn-diagram", "sets", "word-problem"],
+      "skillCategoryCode": "SYSCOUNT-CONSTRAINT",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A study of 50 high school students showed that exactly 25 of them took Biology, exactly 20 of them took Chemistry, and exactly 12 of them took both subjects. How many of the 50 students took neither Biology nor Chemistry?</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Ud01"], "allowedAnswers": [[["17"]]] }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Use a Venn diagram with two overlapping circles. The diagram has three parts: I (Bio only) = 13, II (both) = 12, III (Chem only) = 8. The sum of I, II, and III is 13 + 12 + 8 = 33, which is the number taking Bio or Chem. Then there are 50 &minus; 33 = <span class='em-answer'>17</span> students who took neither Bio nor Chem.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 5, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find year in 18th century (1701-1800) that is a perfect square",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["perfect-squares", "estimation", "number-theory"],
+      "skillCategoryCode": "DIVMOD-PERFECT-SQUARE-FACTORS",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>When a counting number is multiplied by itself, the result is called a perfect-square. Since 1&times;1 = 1, 2&times;2 = 4, 3&times;3 = 9 and so forth, 1, 4, 9 and so forth are perfect-squares. What year in the 18th century (the years 1701 through 1800) was a perfect square?</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Ue01"], "allowedAnswers": [[["1764"]]] }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Since 40<sup>2</sup> = 1600 and 50<sup>2</sup> = 2500, the number whose square we seek is between 40 and 50. 41<sup>2</sup> = 1681, which is not in the 18th century; 42<sup>2</sup> = 1764 and thus satisfies the given conditions; and 43<sup>2</sup> = 1849, which is not in the 18th century. The required year is <span class='em-answer'>1764</span>.</span></p>"
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "paperTitle": "Olympiad 50",
+  "contestCode": "division-e",
+  "paperYear": 1988,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": { "points": 1, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Count days with same date symbol in USA and England",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["calendar", "counting", "logic"],
+      "skillCategoryCode": "IQ-CALENDAR",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In the U.S.A., the symbol 5/2 means the 5th month, 2nd day, or May 2. But in England, 5/2 means the fifth day, 2nd month, or February 5. How many days of the year each have the same symbol in both the U.S.A. and England?</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Ea01"], "allowedAnswers": [[["12"]]] }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Only the following symbols have the same meaning in the USA and England: 1/1, 2/2, 3/3, &hellip;, 12/12. This set of symbols corresponds to <span class='em-answer'>12</span> different days of the year.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 2, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find larger of two numbers with product 504, each divisible by 6, neither equal to 6",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["factors", "product", "divisibility"],
+      "skillCategoryCode": "CHAIN-MULT-REL",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The product of two numbers is 504 and each of the numbers is divisible by 6. However, neither of the two numbers is 6. What is the larger of the two numbers?</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Eb01"], "allowedAnswers": [[["42"]]] }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Let 6A and 6B represent the numbers. The product (6A)(6B) is equal to 36AB. Since 36AB = 504, AB = 504 / 36 = 14. If A = 1, then 6A = 6 which violates the condition that neither of the numbers is 6. So A = 2 and B = 7, or A = 7 and B = 2. In either case, the larger number is 6 &times; 7 = <span class='em-answer'>42</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 3, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find area of concrete walk around a 14ft by 21ft rectangular garden",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["area", "composite-figures", "garden-walk"],
+      "skillCategoryCode": "COMPAREA-SUBTRACT",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A rectangular garden is 14 ft. by 21 ft. and is bordered by a concrete walk 3 ft. wide as shown. How many square feet are in the surface area of just the concrete walk?</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---1988-1989---G-04-05-06---actual---005-Q03-001.svg' style='width:150px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Ec01"], "allowedAnswers": [[["246"]]],  "answerUnit": "sq ft" }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>Method 1:</strong> Find the dimensions of the large rectangle containing the walk and garden. (1) Area of the large rectangle is 20 &times; 27 = 540 sq ft. (2) Area of the garden is 14 &times; 21 = 294 sq ft. (3) Area of the walk is 540 &minus; 294 = <span class='em-answer'>246 sq ft</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 4, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find two middle numbers in arithmetic sequence with 1/3 first and 1/2 fourth",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["arithmetic-sequence", "fractions", "pattern"],
+      "skillCategoryCode": "PATTERN-ARITH",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Four numbers are arranged in order of size and the difference between any two adjacent numbers is the same. Suppose <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/3\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>3</mn></mfrac></mstyle></math> is the first and <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/2\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math> is the fourth of these numbers. What are the two numbers between <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/3\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>3</mn></mfrac></mstyle></math> and <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/2\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math>?</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Ed01"], "allowedAnswers": [[["7/18 and 8/18", "7/18 and 4/9"]]] }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Divide the difference between <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/2\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math> and <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/3\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>3</mn></mfrac></mstyle></math> by 3 since it takes three increases to go from <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/3\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>3</mn></mfrac></mstyle></math> to <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/2\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math>. The result is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/18\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>18</mn></mfrac></mstyle></math>. The two missing numbers are <span class='em-answer'><math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"7/18\"><mstyle displaystyle=\"true\"><mfrac><mn>7</mn><mn>18</mn></mfrac></mstyle></math> and <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"8/18\"><mstyle displaystyle=\"true\"><mfrac><mn>8</mn><mn>18</mn></mfrac></mstyle></math></span>.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 5, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find how many squares balance a circle using three balance-scale equations",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 7,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["balance-scale", "substitution", "logic"],
+      "skillCategoryCode": "CHAIN-BALANCE-SYSTEM",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Each of the three diagrams at the right shows a balance of weights using different objects. How many &square;s will balance a &bigcirc;?</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---1988-1989---G-04-05-06---actual---005-Q05-001.svg' style='width:150px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Ee01"], "allowedAnswers": [[["6"]]] }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>W1 gives: &bigcirc; = &triangle;&square;&square;. Add &square; to both sides: &bigcirc;&square; = &triangle;&square;&square;&square;. W2 gives: &bigcirc;&square; = &triangle;&triangle;. Therefore &triangle;&triangle; = &triangle;&square;&square;&square;, so &triangle; = &square;&square;&square;. W3 gives: &triangle; = &triangle;&square;, so substituting: &triangle; = &square;&square;&square;&square;. Substituting into W1: &bigcirc; = &square;&square;&square;&square;&square;&square;.</span></p><p><span class='audio-enabled'>Thus the required number is <span class='em-answer'>6</span>.</span></p>"
+    }
+  ]
+}

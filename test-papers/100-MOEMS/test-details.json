@@ -1,0 +1,86 @@
+{
+  "code": "MOEMS",
+  "curriculumCode": "curriculum-moems",
+  "shortName": "MOEMS",
+  "fullName": "Mathematical Olympiad for Elementary and Middle Schools",
+  "shortDesc": "Mathematics competition designed for elementary and middle school students",
+  "description": "MOEMS is designed to stimulate enthusiasm and a love for mathematics. It provides an opportunity for students to experience the joy of mathematical discovery and challenges them to develop their mathematical creativity and problem-solving skills through non-routine problems.",
+  "logoUrl": "/assets/ux/landing-page/slide-img/moems-logo.png",
+  "websiteUrl": "https://www.moems.org/",
+  "examConductedBy": "Mathematical Olympiads for Elementary and Middle Schools",
+  "countryOfOrigin": "USA",
+  "contests": [
+    {
+      "code": "division-e",
+      "name": "Division E (Elementary)",
+      "shortName": "Div E",
+      "description": "For elementary school students, 5 non-routine problems per monthly contest",
+      "eligibility": "Grades 4-6",
+      "grades": [4, 5, 6],
+      "examFormat": "5 non-routine problems per contest, 5 contests per year (Nov-Mar)",
+      "totalQuestions": 5,
+      "durationInMins": 15,
+      "levelOfDifficulty": "MEDIUM",
+      "examDate": "November through March (monthly)",
+      "isOnline": false,
+      "examLocations": "Participating schools",
+      "studentInstructions": "No calculators allowed. Focus on creative problem-solving and mathematical reasoning.",
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": false
+      },
+      "timerPolicy": {
+        "showTimer": true,
+        "timerMode": "count-down",
+        "allowPause": false,
+        "overtimePolicy": "block",
+        "gracePeriodSeconds": 0
+      },
+      "isAdvancementRound": false,
+      "advancesFromContestCode": null,
+      "advancementCriteria": null,
+      "awards": "Certificates, patches, trophies for outstanding performance",
+      "orderNo": 1,
+      "paperCount": 0
+    },
+    {
+      "code": "division-m",
+      "name": "Division M (Middle School)",
+      "shortName": "Div M",
+      "description": "For middle school students, 5 non-routine problems per monthly contest",
+      "eligibility": "Grades 6-8",
+      "grades": [6, 7, 8],
+      "examFormat": "5 non-routine problems per contest, 5 contests per year (Nov-Mar)",
+      "totalQuestions": 5,
+      "durationInMins": 16,
+      "levelOfDifficulty": "HARD",
+      "examDate": "November through March (monthly)",
+      "isOnline": false,
+      "examLocations": "Participating schools",
+      "studentInstructions": "No calculators allowed. Focus on creative problem-solving and mathematical reasoning.",
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": false
+      },
+      "timerPolicy": {
+        "showTimer": true,
+        "timerMode": "count-down",
+        "allowPause": false,
+        "overtimePolicy": "block",
+        "gracePeriodSeconds": 0
+      },
+      "isAdvancementRound": false,
+      "advancesFromContestCode": null,
+      "advancementCriteria": null,
+      "awards": "Certificates, patches, trophies for outstanding performance",
+      "orderNo": 2,
+      "paperCount": 0
+    }
+  ],
+  "paperCount": 0,
+  "status": "active"
+}

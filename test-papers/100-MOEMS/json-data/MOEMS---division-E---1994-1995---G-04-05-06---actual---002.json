@@ -1,0 +1,164 @@
+{
+  "paperTitle": "Olympiad 77",
+  "contestCode": "division-e",
+  "paperYear": 1994,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": { "points": 1, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find weight of sixth child when average increases from 72 to 73 pounds",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["mean", "average", "word-problem"],
+      "skillCategoryCode": "GAUSS-WP-MANUAL-CALC",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In a group of 5 children, the average weight of each child was 72 pounds. When a sixth child joined the group, the average weight of each child became 73 pounds. What was the weight of the sixth child?</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Va01"], "allowedAnswers": [[["78"]]],  "answerUnit": "pounds" }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>Method 1:</strong> The total weight of the 5 children is 5 &times; 72 = 360 pounds. The total weight of the 6 children is 6 &times; 73 = 438 pounds. The sixth child weighs 438 &minus; 360 = <span class='em-answer'>78 pounds</span>.</span></p><p><span class='audio-enabled'><strong>Method 2:</strong> When the sixth child joined the original group, the average weight increased to 73 pounds. The total weight of the original group of 5 children was 5 pounds short of a 73-pound average. The weight of the sixth child had to be 73 + 5 = 78 pounds.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 2, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find numbers of nickels, dimes, quarters in 10 coins totalling $1.00 with different counts",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["coins", "systematic-listing", "word-problem"],
+      "skillCategoryCode": "SYSCOUNT-CASES",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>From a pile of coins containing nickels (N), dimes (D), and quarters (Q), Tom picked 10 coins with total value of $1.00. The 10 coins had a different number of each of the three types and at least 1 coin of each type. How many coins of each type did he pick?</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Vb01"], "allowedAnswers": [[["N=3, D=6, Q=1", "3 nickels, 6 dimes, 1 quarter", "3,6,1"]]] }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Assume Q = 1 and N = 9. Their total value (TV) is 70&cent; — 30&cent; short of the required 100&cent;. If we replace 6 of the 9 nickels by dimes, we gain 30&cent; in TV and have a total of 10 coins with a different nonzero number for each type. This satisfies the conditions. Answer: <span class='em-answer'>N = 3, D = 6, and Q = 1</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 3, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find 4-digit product in AB × BA = product ending with 3 (non-zero blanks)",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["cryptarithm", "multiplication", "digit-substitution"],
+      "skillCategoryCode": "CRYPT-ALPHA-MUL-BY-1-DIGIT",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In the multiplication example at the right, different letters represent different digits and blanks represent non-zero digits. What 4-digit number should the product be?</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---1994-1995---G-04-05-06---actual---002-Q03-001.svg' style='width:120px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Vc01"], "allowedAnswers": [[["7663"]]] }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>The first partial product (fpp) has a units digit of 3. Only 1 and 3, or 7 and 9 have a product which has a units digit of 3. But the product of 13 and 31 is a 3-digit number and does not satisfy the given conditions. The given conditions are satisfied by the product of 79 and 97 which is <span class='em-answer'>7663</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 4, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find bicycle cost when Betty is $23 short and Claire is $25 short and together they have just enough",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["algebra", "word-problem", "money"],
+      "skillCategoryCode": "TWOQ-SUM-DIFF",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Betty wants to purchase a bicycle but is $23 short. Claire wants to purchase the same bicycle but is $25 short. If they combine their money, they will have just enough to buy the bicycle. What is the cost of the bicycle?</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Vd01"], "allowedAnswers": [[["$48", "48"]]] }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Since Betty and Claire together have exactly enough to buy the bicycle, and since Betty is $23 short, Claire must have $23 so that together they can buy the bike. Similarly, since Claire is $25 short, Betty must have $25. Together, they have $25 + $23 = $48, the cost of the bike. The cost of the bicycle is <span class='em-answer'>$48</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 5, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find area of shaded square nestled between two 7-unit and four 3-unit squares",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["geometry", "area", "composite-figures"],
+      "skillCategoryCode": "COMPAREA-SHADED",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>At the right, there are two large congruent squares with sides 7 units long and four small congruent squares with sides 3 units long. If the shaded figure is also a square, what is its area in square units?</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---1994-1995---G-04-05-06---actual---002-Q05-001.svg' style='width:150px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Ve01"], "allowedAnswers": [[["25"]]],  "answerUnit": "sq units" }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Let s represent the length of a side of the shaded square. Then s + 7 = 12, so s = 5 units. The area of the shaded square is 5<sup>2</sup> = <span class='em-answer'>25 square units</span>.</span></p>"
+    }
+  ]
+}

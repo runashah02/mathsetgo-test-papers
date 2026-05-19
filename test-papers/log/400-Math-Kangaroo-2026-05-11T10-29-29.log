@@ -1,0 +1,190 @@
+[10:29:29] ══════════════════════════════════════════════════════════════════════
+[10:29:29] STARTUP
+[10:29:29] ══════════════════════════════════════════════════════════════════════
+[10:29:29] ✅ Anthropic client initialized (model: claude-opus-4-5-20251101)
+[10:29:29] ✅ General prompt loaded: ./general-prompt.txt
+[10:29:29]   📄 Loaded reference: required-data\question.model.js
+[10:29:29]   📄 Loaded reference: required-data\utility.js
+[10:29:29]   📄 Loaded sample: sample-test-papers\MATH-KANGAROO---benjamin---2009---2009---G-5-6---actual---001.json
+[10:29:29]   📄 Loaded sample: sample-test-papers\MK---2014-pre-ecolier-g1-and-g2-001.json
+[10:29:29]   📄 Loaded sample: sample-test-papers\MK---2015-pre-ecolier-g1-and-g2-001.json
+[10:29:29] ✅ Extra prompt loaded: .\400-Math-Kangaroo\prompt\scoring-point-prompts.txt
+[10:29:29] 📂 Found 91 PDF(s) in 400-Math-Kangaroo\docs
+[10:29:29]   ⏭️  Already processed (skipping): MATH-KANGAROO---benjamin---2009---2009---G-5-6---actual---001.pdf
+[10:29:29] 
+[10:29:29] [1/90] 🔄 PROCESSING: MATH-KANGAROO---benjamin---2010---2010---G-5-6---actual---001.pdf
+[10:29:29]   [1/90] PDF loaded (619.2 KB base64)
+[10:29:29]     [1/90] API attempt 1/5...
+[10:33:33]     [1/90] ✅ API call successful (243384ms)
+[10:33:33]   [1/90] ✅ Written: 400-Math-Kangaroo\json-data\MATH-KANGAROO---benjamin---2010---2010---G-5-6---actual---001.json
+[10:33:33]   [1/90] paperTitle: Känguru der Mathematik 2010 Group Benjamin (Grades 5 and 6) Austria - 18.3.2010
+[10:33:33]   [1/90] contestCode: benjamin
+[10:33:33]   [1/90] paperYear: 2010
+[10:33:33]   [1/90] questions: 24
+[10:33:38] 
+[10:33:38] [2/90] 🔄 PROCESSING: MATH-KANGAROO---benjamin---2011---2011---G-5-6---actual---001.pdf
+[10:33:38]   [2/90] PDF loaded (445.6 KB base64)
+[10:33:38]     [2/90] API attempt 1/5...
+[10:37:47]     [2/90] ✅ API call successful (249016ms)
+[10:37:47]   [2/90] ✅ Written: 400-Math-Kangaroo\json-data\MATH-KANGAROO---benjamin---2011---2011---G-5-6---actual---001.json
+[10:37:47]   [2/90] paperTitle: Mathematics Kangaroo 2011 Group Benjamin (Grades 5 and 6) Austria - 17.3.2011
+[10:37:47]   [2/90] contestCode: benjamin
+[10:37:47]   [2/90] paperYear: 2011
+[10:37:47]   [2/90] questions: 24
+[10:37:53] 
+[10:37:53] [3/90] 🔄 PROCESSING: MATH-KANGAROO---benjamin---2012---2012---G-5-6---actual---001.pdf
+[10:37:53]   [3/90] PDF loaded (656.0 KB base64)
+[10:37:53]     [3/90] API attempt 1/5...
+[10:42:44]     [3/90] ⚠️  Attempt 1 failed: terminated
+[10:42:49]     [3/90] API attempt 2/5...
+[10:46:50]     [3/90] ✅ API call successful (241462ms)
+[10:46:50]   [3/90] ✅ Written: 400-Math-Kangaroo\json-data\MATH-KANGAROO---benjamin---2012---2012---G-5-6---actual---001.json
+[10:46:50]   [3/90] paperTitle: Mathematics Kangaroo 2012 Group Benjamin (Grades 5./6.) Austria - 15.3.2012
+[10:46:50]   [3/90] contestCode: benjamin
+[10:46:50]   [3/90] paperYear: 2012
+[10:46:50]   [3/90] questions: 24
+[10:46:50] 
+[10:46:50] ⏸️  BATCH PAUSE — processed 3 PDFs
+[10:46:50]    Waiting 60s...
+[10:47:50] 
+[10:47:50] [4/90] 🔄 PROCESSING: MATH-KANGAROO---benjamin---2013---2013---G-5-6---actual---001.pdf
+[10:47:50]   [4/90] PDF loaded (730.4 KB base64)
+[10:47:50]     [4/90] API attempt 1/5...
+[10:51:53]     [4/90] ✅ API call successful (242534ms)
+[10:51:53]   [4/90] ✅ Written: 400-Math-Kangaroo\json-data\MATH-KANGAROO---benjamin---2013---2013---G-5-6---actual---001.json
+[10:51:53]   [4/90] paperTitle: Mathematical Kangaroo 2013 Group Benjamin (Grade 5/6) Austria - 21.3.2013
+[10:51:53]   [4/90] contestCode: benjamin
+[10:51:53]   [4/90] paperYear: 2013
+[10:51:53]   [4/90] questions: 24
+[10:51:58] 
+[10:51:58] [5/90] 🔄 PROCESSING: MATH-KANGAROO---benjamin---2014---2014---G-5-6---actual---001.pdf
+[10:51:58]   [5/90] PDF loaded (1027.5 KB base64)
+[10:51:58]     [5/90] API attempt 1/5...
+[10:56:20]     [5/90] ✅ API call successful (261579ms)
+[10:56:20]   [5/90] ✅ Written: 400-Math-Kangaroo\json-data\MATH-KANGAROO---benjamin---2014---2014---G-5-6---actual---001.json
+[10:56:20]   [5/90] paperTitle: Mathematical Kangaroo 2014 Group Benjamin (Grade 5 and 6) Austria - 20.3.2014
+[10:56:20]   [5/90] contestCode: benjamin
+[10:56:20]   [5/90] paperYear: 2014
+[10:56:20]   [5/90] questions: 24
+[10:56:25] 
+[10:56:25] [6/90] 🔄 PROCESSING: MATH-KANGAROO---benjamin---2015---2015---G-5-6---actual---001.pdf
+[10:56:25]   [6/90] PDF loaded (750.0 KB base64)
+[10:56:25]     [6/90] API attempt 1/5...
+[11:24:12]     [6/90] ⚠️  Attempt 1 failed: terminated
+[11:24:17]     [6/90] API attempt 2/5...
+[11:28:33]     [6/90] ✅ API call successful (256668ms)
+[11:28:33]   [6/90] ✅ Written: 400-Math-Kangaroo\json-data\MATH-KANGAROO---benjamin---2015---2015---G-5-6---actual---001.json
+[11:28:33]   [6/90] paperTitle: Mathematical Kangaroo 2015 Group Benjamin (Grade 5 and 6) Austria - 23. 3. 2015
+[11:28:33]   [6/90] contestCode: benjamin
+[11:28:33]   [6/90] paperYear: 2015
+[11:28:33]   [6/90] questions: 24
+[11:28:33] 
+[11:28:33] ⏸️  BATCH PAUSE — processed 3 PDFs
+[11:28:33]    Waiting 60s...
+[11:29:33] 
+[11:29:33] [7/90] 🔄 PROCESSING: MATH-KANGAROO---benjamin---2017---2017---G-5-6---actual---001.pdf
+[11:29:33]   [7/90] PDF loaded (873.8 KB base64)
+[11:29:33]     [7/90] API attempt 1/5...
+[11:34:00]     [7/90] ✅ API call successful (266234ms)
+[11:34:00]   [7/90] ✅ Written: 400-Math-Kangaroo\json-data\MATH-KANGAROO---benjamin---2017---2017---G-5-6---actual---001.json
+[11:34:00]   [7/90] paperTitle: Känguru der Mathematik 2017 Level Benjamin (Grade 5 and 6) Österreich – 16. 3. 2017
+[11:34:00]   [7/90] contestCode: benjamin
+[11:34:00]   [7/90] paperYear: 2017
+[11:34:00]   [7/90] questions: 24
+[11:34:05] 
+[11:34:05] [8/90] 🔄 PROCESSING: MATH-KANGAROO---benjamin---2018---2018---G-5-6---actual---001.pdf
+[11:34:05]   [8/90] PDF loaded (759.1 KB base64)
+[11:34:05]     [8/90] API attempt 1/5...
+[11:38:16]     [8/90] ✅ API call successful (250798ms)
+[11:38:16]     [8/90] ⚠️  Direct parse failed, trying brace extraction...
+[11:38:16] ❌ [8/90] FAILED: MATH-KANGAROO---benjamin---2018---2018---G-5-6---actual---001.pdf
+[11:38:16]    Error: Expected ',' or '}' after property value in JSON at position 45261 (line 1353 column 155)
+[11:38:21] 
+[11:38:21] [9/90] 🔄 PROCESSING: MATH-KANGAROO---benjamin---2019---2019---G-5-6---actual---001.pdf
+[11:38:21]   [9/90] PDF loaded (1608.9 KB base64)
+[11:38:21]     [9/90] API attempt 1/5...
+[11:42:49]     [9/90] ✅ API call successful (268205ms)
+[11:42:49]   [9/90] ✅ Written: 400-Math-Kangaroo\json-data\MATH-KANGAROO---benjamin---2019---2019---G-5-6---actual---001.json
+[11:42:49]   [9/90] paperTitle: Känguru der Mathematik 2019 Level Benjamin (Schulstufe 5 and 6) Austria – 21. 3. 2019
+[11:42:49]   [9/90] contestCode: benjamin
+[11:42:49]   [9/90] paperYear: 2019
+[11:42:49]   [9/90] questions: 24
+[11:42:49] 
+[11:42:49] ⏸️  BATCH PAUSE — processed 3 PDFs
+[11:42:49]    Waiting 60s...
+[11:43:50] 
+[11:43:50] [10/90] 🔄 PROCESSING: MATH-KANGAROO---benjamin---2020---2020---G-5-6---actual---001.pdf
+[11:43:50]   [10/90] PDF loaded (2057.6 KB base64)
+[11:43:50]     [10/90] API attempt 1/5...
+[11:49:38]     [10/90] ✅ API call successful (348101ms)
+[11:49:38]   [10/90] ✅ Written: 400-Math-Kangaroo\json-data\MATH-KANGAROO---benjamin---2020---2020---G-5-6---actual---001.json
+[11:49:38]   [10/90] paperTitle: Canguru de Matemática Brasil – Level B – 2020 – Second Application
+[11:49:38]   [10/90] contestCode: benjamin
+[11:49:38]   [10/90] paperYear: 2020
+[11:49:38]   [10/90] questions: 30
+[11:49:43] 
+[11:49:43] [11/90] 🔄 PROCESSING: MATH-KANGAROO---benjamin---2021---2021---G-5-6---actual---001.pdf
+[11:49:43]   [11/90] PDF loaded (953.5 KB base64)
+[11:49:43]     [11/90] API attempt 1/5...
+[11:55:21]     [11/90] ✅ API call successful (337561ms)
+[11:55:21]   [11/90] ✅ Written: 400-Math-Kangaroo\json-data\MATH-KANGAROO---benjamin---2021---2021---G-5-6---actual---001.json
+[11:55:21]   [11/90] paperTitle: KSF 2021 – Benjamin (B)
+[11:55:21]   [11/90] contestCode: benjamin
+[11:55:21]   [11/90] paperYear: 2021
+[11:55:21]   [11/90] questions: 30
+[11:55:26] 
+[11:55:26] [12/90] 🔄 PROCESSING: MATH-KANGAROO---benjamin---2022---2022---G-5-6---actual---001.pdf
+[11:55:26]   [12/90] PDF loaded (1941.8 KB base64)
+[11:55:26]     [12/90] API attempt 1/5...
+[12:00:03]     [12/90] ✅ API call successful (277125ms)
+[12:00:03]     [12/90] ⚠️  Direct parse failed, trying brace extraction...
+[12:00:03] ❌ [12/90] FAILED: MATH-KANGAROO---benjamin---2022---2022---G-5-6---actual---001.pdf
+[12:00:03]    Error: Expected ',' or '}' after property value in JSON at position 88148 (line 2453 column 314)
+[12:00:03] 
+[12:00:03] ⏸️  BATCH PAUSE — processed 3 PDFs
+[12:00:03]    Waiting 60s...
+[12:01:04] 
+[12:01:04] [13/90] 🔄 PROCESSING: MATH-KANGAROO---benjamin---2023---2023---G-5-6---actual---001.pdf
+[12:01:04]   [13/90] PDF loaded (1926.5 KB base64)
+[12:01:04]     [13/90] API attempt 1/5...
+[12:05:25]     [13/90] ✅ API call successful (261411ms)
+[12:05:25]     [13/90] ⚠️  Direct parse failed, trying brace extraction...
+[12:05:25] ❌ [13/90] FAILED: MATH-KANGAROO---benjamin---2023---2023---G-5-6---actual---001.pdf
+[12:05:25]    Error: Expected ',' or '}' after property value in JSON at position 45769 (line 1353 column 316)
+[12:05:30] 
+[12:05:30] [14/90] 🔄 PROCESSING: MATH-KANGAROO---benjamin---2024---2024---G-5-6---actual---001.pdf
+[12:05:30]   [14/90] PDF loaded (1665.0 KB base64)
+[12:05:30]     [14/90] API attempt 1/5...
+[12:09:51]     [14/90] ✅ API call successful (261120ms)
+[12:09:51]   [14/90] ✅ Written: 400-Math-Kangaroo\json-data\MATH-KANGAROO---benjamin---2024---2024---G-5-6---actual---001.json
+[12:09:51]   [14/90] paperTitle: Känguru der Mathematik 2024 – Level Benjamin (Grades 5 and 6) Austria – 21.03.2024
+[12:09:51]   [14/90] contestCode: benjamin
+[12:09:51]   [14/90] paperYear: 2024
+[12:09:51]   [14/90] questions: 24
+[12:09:56] 
+[12:09:56] [15/90] 🔄 PROCESSING: MATH-KANGAROO---benjamin---2025---2025---G-5-6---actual---001.pdf
+[12:09:57]   [15/90] PDF loaded (1769.2 KB base64)
+[12:09:57]     [15/90] API attempt 1/5...
+[12:14:36]     [15/90] ✅ API call successful (279910ms)
+[12:14:36]   [15/90] ✅ Written: 400-Math-Kangaroo\json-data\MATH-KANGAROO---benjamin---2025---2025---G-5-6---actual---001.json
+[12:14:36]   [15/90] paperTitle: Känguru der Mathematik 2025 Level Benjamin (Schulstufe 5 and 6) Austria – 20th March 2025
+[12:14:36]   [15/90] contestCode: benjamin
+[12:14:36]   [15/90] paperYear: 2025
+[12:14:36]   [15/90] questions: 24
+[12:14:36] 
+[12:14:36] ⏸️  BATCH PAUSE — processed 3 PDFs
+[12:14:36]    Waiting 60s...
+[12:15:36] 
+[12:15:36] [16/90] 🔄 PROCESSING: MATH-KANGAROO---cadet---2009---2009---G-7-8---actual---001.pdf
+[12:15:36]   [16/90] PDF loaded (760.1 KB base64)
+[12:15:36]     [16/90] API attempt 1/5...
+[12:20:49]     [16/90] ✅ API call successful (312924ms)
+[12:20:49]   [16/90] ✅ Written: 400-Math-Kangaroo\json-data\MATH-KANGAROO---cadet---2009---2009---G-7-8---actual---001.json
+[12:20:49]   [16/90] paperTitle: Kangaroo of Mathematics 2009 Level Kadett (Grades 7 and 8) Austria - 23.3.2009
+[12:20:49]   [16/90] contestCode: cadet
+[12:20:49]   [16/90] paperYear: 2009
+[12:20:49]   [16/90] questions: 30
+[12:20:55] 
+[12:20:55] [17/90] 🔄 PROCESSING: MATH-KANGAROO---cadet---2010---2010---G-7-8---actual---001.pdf
+[12:20:55]   [17/90] PDF loaded (592.8 KB base64)
+[12:20:55]     [17/90] API attempt 1/5...

@@ -1,0 +1,304 @@
+{
+  "paperTitle": "Mathematical Olympiads, February 7, 2022, For Elementary & Middle Schools",
+  "contestCode": "division-e",
+  "paperYear": 2022,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Evaluate alternating addition and subtraction expression using grouping",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 3,
+      "tags": [
+        "arithmetic",
+        "grouping",
+        "alternating-operations",
+        "pattern"
+      ],
+      "skillCategoryCode": "GAUSS-PAIRING-ADD-SUB",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Evaluate 987 − 876 + 765 − 654 + 543 − 432 + 321 − 210.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "4a01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "444"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Group in pairs and look for a pattern.</em></span></p><p><span class='audio-enabled'>Rewrite the problem as (987 − 876) + (765 − 654) + (543 − 432) + (321 − 210). Each subtraction results in the same number, 111. The sum of these is <strong>444</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Reorder the terms and then subtract.</em></span></p><p><span class='audio-enabled'>(987 + 765 + 543 + 321) − (876 + 654 + 432 + 210) = 2616 − 2172 = <strong>444</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find number of people at sticker exchange using prime factorization",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "prime-factorization",
+        "divisibility",
+        "word-problem"
+      ],
+      "skillCategoryCode": "MF-PRIME-FACTORIZATION",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>More than twenty people came to a sticker exchange. Every person brought the same number of stickers. Every person brought more than one sticker. In all, there were 141 stickers at the exchange. How many people came to the exchange?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "4b01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "47"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Use prime factorization.</em></span></p><p><span class='audio-enabled'>Use the rule of divisibility by 3 to determine that 141 is divisible by 3 since the sum of the digits is 6. Then 141 ÷ 3 = 47. Since both 3 and 47 are prime, these are the only factors other than 1 and 141. Therefore, there are <strong>47</strong> people at the exchange, and each brought 3 stickers.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Use the guess, check and revise strategy.</em></span></p><p><span class='audio-enabled'>Since 141 is an odd number, it is not divisible by any even number. Each person had to bring either 3, 5, or 7 stickers. Notice that 141 ÷ 9 results in a number less than 20. Since 141 is not divisible by 5 or 7, they are not possible. Thus, each person brought 3 stickers and there were 141 ÷ 3 = <strong>47</strong> attendees.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Count Fibonacci sum outcomes when rolling two dice with Fibonacci numbers",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": [
+        "Fibonacci",
+        "counting",
+        "probability",
+        "dice"
+      ],
+      "skillCategoryCode": "PATTERN-FIBONACCI",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The Fibonacci sequence 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, ... is formed by summing two consecutive numbers to get the next number. The number after 55 is 34 + 55 = 89. A Fibonacci game cube has a different Fibonacci number on each face selected from the set {1, 2, 3, 5, 8, 13}. One red and one blue Fibonacci game cube are tossed together. How many of the 36 possible outcomes show a pair of numbers on the tops of the cubes whose sum is also a Fibonacci number?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "4c01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "11"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: List all the possible results.</em></span></p><p><span class='audio-enabled'>Notice that all the bold-faced numbers in the table are Fibonacci numbers. There are <strong>11</strong> such numbers.</span></p><div class='scroller-h'><table class='tbl-blue-grid'><tr><td></td><td>1</td><td>2</td><td>3</td><td>5</td><td>8</td><td>13</td></tr><tr><td>1</td><td><strong>2</strong></td><td><strong>3</strong></td><td>4</td><td>6</td><td>9</td><td>14</td></tr><tr><td>2</td><td><strong>3</strong></td><td>4</td><td><strong>5</strong></td><td>7</td><td>10</td><td>15</td></tr><tr><td>3</td><td>4</td><td><strong>5</strong></td><td>6</td><td><strong>8</strong></td><td>11</td><td>16</td></tr><tr><td>5</td><td>6</td><td>7</td><td><strong>8</strong></td><td>10</td><td><strong>13</strong></td><td>18</td></tr><tr><td>8</td><td>9</td><td>10</td><td>11</td><td><strong>13</strong></td><td>16</td><td><strong>21</strong></td></tr><tr><td>13</td><td>14</td><td>15</td><td>16</td><td>18</td><td><strong>21</strong></td><td>26</td></tr></table></div><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Use the guess, check, and revise strategy.</em></span></p><p><span class='audio-enabled'>Since Fibonacci numbers are the result of adding 2 consecutive Fibonacci numbers, there are 10 such pairs {(1, 2), (2, 1), (2, 3), (3, 2), ... (8, 13), (13, 8)}. We must also include (1, 1) to get a total of <strong>11</strong> numbers satisfying the conditions.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the area of a shaded logo formed from a rectangle with triangular cuts",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": [
+        "area",
+        "triangles",
+        "geometry",
+        "composite-figures"
+      ],
+      "skillCategoryCode": "COMPAREA-TRIANGLE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Jan is making a logo for her company. She begins with a 6-cm-by-12-cm rectangle. Two points along the bottom side divide that side into three equal pieces. A point on the top side divides that side into two equal pieces. The logo itself is the total shaded area, as shown. What is the area of the shaded logo, in square cm?</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---2021-2022---G-04-05-06---actual---004-Q04-001.svg' style='width:200px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "4d01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "24"
+                  ]
+                ]
+              ],
+              "answerUnit": "sq cm"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Subtract the areas of the unshaded triangles from the area of the rectangle.</em></span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---2021-2022---G-04-05-06---actual---004-Q04-002.svg' style='width:200px; height: auto;' class='mb-2' /><p><span class='audio-enabled'>Draw lines parallel to the short sides of the rectangle as shown in the diagram. The area of rectangle ABDE = 6 × 12 = 72 cm². Since segment CH cuts the rectangle in half, the area of rectangle ABCH = 36 cm². Diagonal AC of the rectangle ABCH forms triangle ABC which has an area of 36/2 = 18 cm². Similarly, the area of triangle EDC = 18 cm². Since AG = GF = FE, each segment is 4 cm and GH = 2 cm. The area of rectangle GKCH = 2 × 6 = 12 cm² so the area of triangle GCH = 12/2 = 6 cm². Similarly, the area of triangle FCH = 6 cm². The area of the shaded logo equals the area of rectangle ABDE − (sum of the areas of triangles ABC, EDC, GCH, and FCH). Therefore, the area of the logo is 72 − (18 + 18 + 6 + 6) = 72 − 48 = <strong>24 sq cm</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Use the formula for the area of a triangle: A = bh/2.</em></span></p><p><span class='audio-enabled'>Notice the gray triangle sections have a base measure of 4 cm and a height measure (at the right angle) of 6 cm. Using the formula for finding the area of a triangle A = bh/2, you get A = (4 × 6)/2 = 12. The two shaded triangles have the same area so the area of the logo is 2 × 12 = <strong>24 sq cm</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Count 5-digit palindromic numbers with digit sum of 14",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 7,
+      "tags": [
+        "palindrome",
+        "digit-sum",
+        "counting",
+        "number-theory"
+      ],
+      "skillCategoryCode": "SYSCOUNT-CONSTRAINT",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A palindromic number is a number that reads the same forwards as it does backwards (example: 282 or 51715). How many 5-digit palindromic numbers have digits that add up to 14?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "4e01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "25"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Consider digits that sum to 14.</em></span></p><p><span class='audio-enabled'>Let the palindromic number be represented by <em>abcba</em>, where <em>a</em>, <em>b</em>, and <em>c</em> are digits. Then 2<em>a</em> + 2<em>b</em> + <em>c</em> = 14. Since 2<em>a</em> and 2<em>b</em> are even, <em>c</em> must also be even so <em>c</em> must be 0, 2, 4, 6, or 8.</span></p><p><span class='audio-enabled'>If <em>c</em> = 0, <em>a</em> + <em>b</em> = 7. Since <em>a</em> can be any number from 1 to 7, there are 7 such palindromic numbers.</span></p><p><span class='audio-enabled'>If <em>c</em> = 2, <em>a</em> + <em>b</em> = 6. Since <em>a</em> can be any number from 1 to 6, there are 6 such palindromic numbers.</span></p><p><span class='audio-enabled'>If <em>c</em> = 4, <em>a</em> + <em>b</em> = 5. Since <em>a</em> can be any number from 1 to 5, there are 5 such palindromic numbers.</span></p><p><span class='audio-enabled'>If <em>c</em> = 6, <em>a</em> + <em>b</em> = 4. Since <em>a</em> can be any number from 1 to 4, there are 4 such palindromic numbers.</span></p><p><span class='audio-enabled'>If <em>c</em> = 8, <em>a</em> + <em>b</em> = 3. Since <em>a</em> can be any number from 1 to 3, there are 3 such palindromic numbers.</span></p><p><span class='audio-enabled'>All together there are 7 + 6 + 5 + 4 + 3 = <strong>25</strong> palindromic 5-digit numbers whose digits sum to 14.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Make an organized list of all 5-digit numbers that satisfy the conditions.</em></span></p><p><span class='audio-enabled'>List the numbers from greatest to least as seen below. There are <strong>25</strong> numbers in the table.</span></p><div class='scroller-h'><table class='tbl-blue-grid'><tr><td>70007</td><td>61016</td><td>60206</td><td>52025</td><td>51215</td><td>50405</td><td>43034</td><td>42224</td><td>41414</td><td>40604</td></tr><tr><td>34043</td><td>33233</td><td>32423</td><td>31613</td><td>30803</td><td>25052</td><td>24242</td><td>23432</td><td>22622</td><td>21812</td></tr><tr><td>16061</td><td>15251</td><td>14441</td><td>13631</td><td>12821</td><td></td><td></td><td></td><td></td><td></td></tr></table></div>"
+    }
+  ]
+}

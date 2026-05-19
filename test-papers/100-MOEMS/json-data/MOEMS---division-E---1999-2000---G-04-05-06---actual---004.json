@@ -1,0 +1,154 @@
+{
+    "paperTitle": "Division E Olympiads – Set 5, Olympiad 4",
+    "contestCode": "division-e",
+    "paperYear": 1999,
+    "actualPaper": true,
+    "paperByConductingBody": true,
+    "questions": [
+        {
+            "scoringPolicy": {"points": 1, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "14-digit credit card: any 3 consecutive digits sum to 20; A 7 _ _ _ _ _ _ _ 7 4 – find digit in Box A",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 2,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 4,
+            "tags": ["pattern", "consecutive-digit-sum", "credit-card", "systematic"],
+            "skillCategoryCode": "PATTERN-NOVEL",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>The 14 digits of a credit card number are written in the boxes below. If the sum of any three consecutive digits is 20, What digit is in Box <em>A</em>?</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---1999-2000---G-04-05-06---actual---004-Q01-001.svg' style='width:340px; height: auto;' class='mb-2' />",
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+                    "answerKeys": [{"caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["4a01"], "allowedAnswers": [[["9"]]]}]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Work from right to left.</em></span></p><p><span class='audio-enabled'>Since the sum of 7, <em>b</em>, and 4 is 20, <em>b</em> = 9. Then the sum of 9, 7, and <em>c</em> is 20, so <em>c</em> = 4. Continuing this process from right to left one box at a time, <em>d</em> = 9, <em>e</em> = 7, and so on. Then <strong>the value of <em>A</em> is 9.</strong></span></p><p><span class='audio-enabled'>The number turns out to be 94,794,794,794,794. The leftmost 7, which was given, serves as a check.</span></p>"
+        },
+        {
+            "scoringPolicy": {"points": 2, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Grocer buys 15 dozen oranges at $1.00/dozen, throws away 20 rotten, sells rest 8 for 85¢ – find profit",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 5,
+            "tags": ["profit", "buying-selling", "money", "word-problem", "oranges"],
+            "skillCategoryCode": "EXCESS-MONEY",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>A grocer bought 15 dozen oranges at $1.00 a dozen. She threw away 20 rotten oranges, and then sold the rest at 8 oranges for 85 cents. How much profit did the grocer make, in dollars and cents?</span></p>",
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+                    "answerKeys": [{"caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["4b01"], "allowedAnswers": [[["$2", "2 dollars", "$2.00"]]]}]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Compute the income and expenses separately.</em></span></p><p><span class='audio-enabled'>The grocer spends $15 for 180 oranges. After throwing away the 20 rotten oranges, she sold the remaining 160 oranges. This is 20 sets, each with 8 oranges. She grossed 20 &times; 85&cent; = $17.00.</span></p><p><span class='audio-enabled'><strong>Her profit is $17 &minus; $15 = $2.</strong></span></p>"
+        },
+        {
+            "scoringPolicy": {"points": 3, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "42 cubes form a rectangular solid; base perimeter = 18 cm – find height of solid",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 5,
+            "tags": ["volume", "rectangular-solid", "factor-pairs", "perimeter-of-base", "cubes"],
+            "skillCategoryCode": "VIS3D-CUBE-COUNT",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>Mark has 42 identical cubes, each with 1-cm edges. He glues them together to form a rectangular solid. If the perimeter of the base is 18 centimeters, find the height of the rectangular solid, in cm.</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---1999-2000---G-04-05-06---actual---004-Q03-001.svg' style='width:140px; height: auto;' class='mb-2' />",
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+                    "answerKeys": [{"caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["4c01"], "allowedAnswers": [[["3"]]], "answerUnit": "cm"}]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Consider all possible dimensions of the base.</em></span></p><p><span class='audio-enabled'>Because the perimeter of the base is 18 cm, the semiperimeter (length + width) is 9 cm. Each edge of every cube measures 1 cm, so the dimensions of the base of the rectangular solid are 1 &times; 8, 2 &times; 7, 3 &times; 6, or 4 &times; 5.</span></p><p><span class='audio-enabled'>There are 42 cubes so the product of the length, width, and height of the rectangular solid is 42. The dimensions of the base are both factors of 42. Only 2 &times; 7 of the possible dimensions above produces a whole number factor of 42. Then, with a base whose dimensions are 2 cm by 7 cm, <strong>the height of the brick is 3 cm.</strong></span></p>"
+        },
+        {
+            "scoringPolicy": {"points": 4, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "AB × 3B = 2730; different letters represent different digits – find A and B",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 2,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 6,
+            "tags": ["cryptarithmetic", "multiplication", "two-digit", "elimination"],
+            "skillCategoryCode": "CRYPT-MULT",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>In the multiplication example shown, different letters represent different digits. Find the value of <em>A</em> and of <em>B</em>.</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---1999-2000---G-04-05-06---actual---004-Q04-001.svg' style='width:120px; height: auto;' class='mb-2' />",
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+                    "answerKeys": [{"caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["4d01"], "allowedAnswers": [[["A=7, B=5", "7, 5", "A is 7 and B is 5"]]]}]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Use the fact that division is the inverse operation of multiplication.</em></span></p><p><span class='audio-enabled'>The value of <em>A</em> cannot be 0 because <em>A</em> is a leading digit. The value of <em>B</em> is either 5 or 0. It cannot be 0 because if it were, then the final product would end in 40; however, 2730 ends in 30. Therefore, <strong>the value of <em>B</em> is 5.</strong></span></p><p><span class='audio-enabled'>Since <em>A</em>8 &times; 35 = 2730, 2730 &divide; 35 = <em>A</em>8. The quotient is 78, so <strong>the value of <em>A</em> is 7.</strong></span></p>"
+        },
+        {
+            "scoringPolicy": {"points": 5, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Firefighter on middle rung: up 3, down 5, up 7 (reaches top minus 6), then up 6 to top – total rungs?",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 6,
+            "tags": ["middle-rung", "ladder", "work-backwards", "combining-movements"],
+            "skillCategoryCode": "WKBACK-WP-COMPLEX",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>A firefighter stood on the middle rung of a ladder, went up 3 rungs, was forced down 5 rungs, and then went up 7 rungs to extinguish the fire. Then the firefighter climbed the remaining 6 rungs to the top of the ladder. How many rungs are there on the entire ladder?</span></p>",
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+                    "answerKeys": [{"caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["4e01"], "allowedAnswers": [[["23"]]]}]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1A:</strong> <em>Strategy: Combine all the climbing. Represent visually.</em></span></p><p><span class='audio-enabled'>From the diagram the top of the ladder is 11 rungs above the middle rung. Then the bottom of the ladder is 11 rungs below the middle rung. <strong>The entire ladder has a total of 11 + 1 + 11 = 23 rungs.</strong></span></p><p><span class='audio-enabled'><strong>METHOD 1B:</strong> <em>Strategy: Combine all the climbing.</em></span></p><p><span class='audio-enabled'>Starting at the middle and ending at the top, the following movements were made: 3&uarr; + 5&darr; + 7&uarr; + 6&uarr; = 16&uarr; + 5&darr; = 11&uarr;.</span></p><p><span class='audio-enabled'>So the top is 11 rungs above the middle, making the total <strong>23 rungs</strong>.</span></p>"
+        }
+    ]
+}

@@ -1,0 +1,241 @@
+{
+  "paperTitle": "SET 6 OLYMPIAD 3",
+  "contestCode": "division-e",
+  "paperYear": 2000,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "isQuestionCopyrighted": true,
+  "credit": "Math Olympiads for Elementary and Middle Schools (MOEMS), Division E, 2000–2001",
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find a birth year satisfying digit relationship conditions",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 3,
+      "tags": ["digits", "number-theory", "digit-relationships", "birth-year"],
+      "skillCategoryCode": "DIGNUMS-HINTS",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Dr. Bolton was born in an interesting year. The tens digit was twice the thousands digit, the ones digit was three times the tens digit, and the hundreds digit was equal to the sum of the other three digits. In what year was he born?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["3a01"],
+              "allowedAnswers": [[["1926"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Proceed one condition at a time.</em></span></p><p><span class='audio-enabled'>The thousands digit cannot be 2 or greater because then the ones digit would be more than 9. Thus the thousands digit is 1.</span></p><div class='scroller-h'><table class='number-tbl'><tr><th>Condition</th><th>Number</th></tr><tr><td>The tens digit is twice the thousands digit</td><td>1 _ 2 _ </td></tr><tr><td>The ones digit is 3 times the tens digit</td><td>1 _ 2 6</td></tr><tr><td>The hundreds digit is the sum of the other three digits</td><td>1 9 2 6</td></tr></table></div><p><span class='audio-enabled'>Dr. Bolton was born in <strong>1926</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find additional cubes needed to complete a 5×5×5 cube from a staircase",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": ["3D-visualization", "cubes", "staircase", "volume"],
+      "skillCategoryCode": "VIS3D-PAINT-CUBE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Using this staircase of 1-cm cubes, how many more 1-cm cubes will you need to make a cube measuring 5 cm on each side?</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---2000-2001---G-04-05-06---actual---003-Q02-001.svg' style='width:150px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["3b01"],
+              "allowedAnswers": [[["50"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Count in an organized way.</em></span></p><p><span class='audio-enabled'>To make a cube measuring 5 cm on each side, you need 5 &times; 5 &times; 5 = 125 one-cm cubes. Count the cubes in the staircase by slicing the stairs vertically into 5 congruent slices. Each slice contains 15 cubes. There are 15 &times; 5 = 75 cubes in the staircase. You need 125 &minus; 75 = <strong>50 more one-cm cubes</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Complete the cube layer by layer.</em></span></p><p><span class='audio-enabled'>The staircase already measures 5 cm in height, width, and depth. Add cubes to the staircase layer by layer. The additional cubes needed per layer (from bottom to top) are 0, 5, 10, 15, 20. A total of 5 + 10 + 15 + 20 = <strong>50 more cubes</strong> were added to the staircase to make it into a cube.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Count whole numbers between 100 and 599 with digits in decreasing order",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": ["counting", "digits", "decreasing-order", "systematic-listing"],
+      "skillCategoryCode": "SYSCOUNT-ORGANIZE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Numbers such as 543 or 531 have their digits in <em>decreasing order</em> because each digit is less than the digit to its left. The digits in 322 are <em>not</em> in decreasing order. How many whole numbers between 100 and 599 have their digits in decreasing order?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["3c01"],
+              "allowedAnswers": [[["20"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Make an organized list.</em></span></p><p><span class='audio-enabled'>List the numbers that have their digits in decreasing order. Group them by hundreds.</span></p><div class='scroller-h'><table class='number-tbl'><tr><th>Grouping</th><th>Numbers whose digits decrease</th><th>Quantity</th></tr><tr><td>100s</td><td>&mdash;</td><td>0</td></tr><tr><td>200s</td><td>210</td><td>1</td></tr><tr><td>300s</td><td>321, 320, 310</td><td>3</td></tr><tr><td>400s</td><td>432, 431, 430, 421, 420, 410</td><td>6</td></tr><tr><td>500s</td><td>543, 542, 541, 540, 532, 531, 530, 521, 520, 510</td><td>10</td></tr><tr><td></td><td><strong>Total</strong></td><td><strong>20</strong></td></tr></table></div><p><span class='audio-enabled'>There are <strong>20 whole numbers</strong> between 100 and 599 whose digits are in decreasing order.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find first time after 3 PM that two lights with different flash intervals both flash together",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": ["LCM", "time", "synchronization", "word-problem"],
+      "skillCategoryCode": "DIVMOD-LCM-WP",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>One light flashes every 2 minutes and another light flashes every 7 minutes. If both lights flash together at 1 PM, what is the first time <em>after</em> 3 PM that both lights flash together?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["3d01"],
+              "allowedAnswers": [[["3:06 PM", "3:06"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Consider how frequently both lights flash together.</em></span></p><p><span class='audio-enabled'>The LCM of 2 and 7 is 14. Both lights flash together every 14 minutes. From 1:00 PM to 3:00 PM is 120 minutes. The least multiple of 14 that is greater than 120 is 9 &times; 14 = 126. 126 minutes after 1:00 PM is <strong>3:06 PM</strong>.</span></p><p><span class='audio-enabled'><em>Verification by listing:</em> Both lights flash together at 1:00, 1:14, 1:28, 1:42, 1:56, 2:10, 2:24, 2:38, 2:52, and the time we want, <strong>3:06 PM</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find number of nickels given coin count and value with ratio constraint",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": ["coins", "three-types", "algebra", "constraint"],
+      "skillCategoryCode": "CHICK-THREE-TYPES",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Richard has 17 coins with a value of 76 cents. The coins are nickels, dimes, and pennies. He has twice as many pennies as dimes. How many nickels does Richard have?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["3e01"],
+              "allowedAnswers": [[["8"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Start with the relationship between the dimes and pennies.</em></span></p><p><span class='audio-enabled'>The number of pennies is twice the number of dimes. The combined value of the pennies and dimes is a multiple of 12&cent;: 12, 24, 36, 48, 60, 72 cents. The difference between 76&cent; and one of the above values must be a multiple of 5. Only 36&cent; satisfies this condition: 76&cent; &minus; 36&cent; = 40&cent;. Richard has <strong>8 nickels</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Consider the number of dimes among the 17 coins.</em></span></p><div class='scroller-h'><table class='number-tbl'><tr><th>Dimes</th><th>Pennies</th><th>Nickels</th><th>Value</th></tr><tr><td>1</td><td>2</td><td>14</td><td>82&cent;</td></tr><tr><td>2</td><td>4</td><td>11</td><td>79&cent;</td></tr><tr><td>3</td><td>6</td><td>8</td><td>76&cent;</td></tr></table></div><p><span class='audio-enabled'>Richard has <strong>8 nickels</strong>. Check: 6&cent; in pennies, 40&cent; in nickels, and 30&cent; in dimes add up to 76&cent;.</span></p>"
+    }
+  ]
+}

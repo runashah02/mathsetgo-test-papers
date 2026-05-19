@@ -1,0 +1,204 @@
+{
+  "paperTitle": "Set 10: Olympiad 3 (Division M), 2021–2022",
+  "contestCode": "division-m",
+  "paperYear": 2022,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": { "points": 1, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "How many multiples of 3 are greater than 5−23+6 and less than 5+23−6?",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 3,
+      "isStarQuestion": false,
+      "tags": ["order-of-operations", "multiples", "counting", "number-line"],
+      "skillCategoryCode": "DIVMOD-MULTIPLE-LIST",
+      "rangeDesc": "",
+      "credit": "MOEMS Division M, 2021–2022, Olympiad 3, Problem 3A",
+      "isQuestionCopyrighted": true,
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>How many multiples of 3 are both:</span></p><p><span class='audio-enabled'>&bull; greater than 5 &minus; 23 + 6, and</span></p><p><span class='audio-enabled'>&bull; less than 5 + 23 &minus; 6?</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false, "ignoreSpaces": true,
+              "answerCodes": ["3a01"],
+              "allowedAnswers": [[["11"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1</strong> <em>Strategy: Use order of operations.</em></span></p><p><span class='audio-enabled'>5 &minus; 23 + 6 = &minus;18 + 6 = &minus;12. &nbsp; 5 + 23 &minus; 6 = 28 &minus; 6 = 22. The multiples of 3 greater than &minus;12 and less than 22 are: &minus;9, &minus;6, &minus;3, 0, 3, 6, 9, 12, 15, 18, 21. There are <strong>11</strong> such multiples.</span></p><p><span class='audio-enabled'><strong>METHOD 2</strong> <em>Strategy: Use number sense.</em></span></p><p><span class='audio-enabled'>The number of multiples of 3 in the range (&minus;12, 22) equals the number of integers in the range <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"(-12/3, 22/3)\"><mstyle displaystyle=\"true\"><mrow><mo>(</mo><mfrac><mrow><mo>-</mo><mn>12</mn></mrow><mn>3</mn></mfrac><mo>,</mo><mfrac><mn>22</mn><mn>3</mn></mfrac><mo>)</mo></mrow></mstyle></math> = (&minus;4, 7<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/3\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>3</mn></mfrac></mstyle></math>). There are <strong>11</strong> integers in this range: {&minus;3, &minus;2, &minus;1, 0, 1, 2, 3, 4, 5, 6, 7}.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 2, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Greatest possible area of rectangle with perimeter 36 meters",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "isStarQuestion": false,
+      "tags": ["perimeter", "area", "optimization", "rectangle", "square"],
+      "skillCategoryCode": "COMPAREA-WP",
+      "rangeDesc": "",
+      "credit": "MOEMS Division M, 2021–2022, Olympiad 3, Problem 3B",
+      "isQuestionCopyrighted": true,
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A rectangle is a quadrilateral that has four right angles.</span></p><p><span class='audio-enabled'>Find the greatest possible area, in square meters, of a rectangle that has a perimeter of 36 meters.</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false, "ignoreSpaces": true,
+              "answerCodes": ["3b01"],
+              "allowedAnswers": [[["81"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1</strong> <em>Strategy: Build a table, and find a pattern.</em></span></p><p><span class='audio-enabled'>With perimeter 36 m: L + W = 18. Building a table of areas for L = 1, 2, &hellip;, 9: areas are 17, 32, 45, 56, 65, 72, 77, 80, <strong>81</strong>. The area increases up to 9 &times; 9 = 81, then decreases. The greatest possible area is <strong>81</strong> square meters.</span></p><p><span class='audio-enabled'><strong>METHOD 2</strong> <em>Strategy: Draw a diagram.</em></span></p><p><span class='audio-enabled'>The area of a rectangle with fixed perimeter increases as the sides become more equal. The greatest area occurs when both side lengths are equal, i.e. when the rectangle is a square. A square with perimeter 36 m has side length 36 &divide; 4 = 9 meters, and an area of 9 &times; 9 = <strong>81</strong> square meters.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 3, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "At 1:24, what is the size of the smaller angle formed by the clock hands in degrees?",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isStarQuestion": false,
+      "tags": ["clock", "angles", "degrees", "minute-hand", "hour-hand"],
+      "skillCategoryCode": "CLOCK-ANGLE-BETWEEN",
+      "rangeDesc": "",
+      "credit": "MOEMS Division M, 2021–2022, Olympiad 3, Problem 3C",
+      "isQuestionCopyrighted": true,
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>At 1:24 (as shown), what is the size of the smaller angle formed by the hands of a clock, in degrees?</span></p><img src='/assets/MOEMS/division-m/MOEMS---division-M---2021-2022---G-06-07-08---actual---003-Q03-001.svg' style='width:110px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false, "ignoreSpaces": true,
+              "answerCodes": ["3c01"],
+              "allowedAnswers": [[["102"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1</strong> <em>Strategy: Find the angle between each hand and the &ldquo;12&rdquo; on the clock.</em></span></p><p><span class='audio-enabled'>The minute hand moves through 360&deg; &divide; 60 = 6&deg; per minute. At 1:24, the minute hand has moved 24 &times; 6&deg; = 144&deg; clockwise from the &ldquo;12&rdquo; position. The hour hand moves through 30&deg; &divide; 60 = 0.5&deg; per minute. At 1:00, it is at 30&deg;; at 1:24 it has moved an additional 24 &times; 0.5&deg; = 12&deg;, so it is at 30&deg; + 12&deg; = 42&deg; from the &ldquo;12&rdquo;. The angle between the hands = 144&deg; &minus; 42&deg; = <strong>102&deg;</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2</strong> <em>Strategy: Split the smaller angle between the two hands.</em></span></p><p><span class='audio-enabled'>At 1:24, there are 36 minutes until the hour hand reaches the &ldquo;2&rdquo;. There is 36 &times; 0.5&deg; = 18&deg; between the hour hand and the &ldquo;2&rdquo;. The angle between consecutive hour positions is 30&deg;. There is 2 &times; 30&deg; = 60&deg; between the &ldquo;2&rdquo; and &ldquo;4&rdquo;. The minute hand points 4 &times; 6&deg; = 24&deg; past the &ldquo;4&rdquo;. Total: 18&deg; + 60&deg; + 24&deg; = <strong>102&deg;</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 4, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Floor plan with 7 rooms connected by 10 doorways – how many paths from P to Y without re-entering",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 8,
+      "isStarQuestion": true,
+      "tags": ["graph-theory", "paths", "tree-diagram", "systematic-listing"],
+      "skillCategoryCode": "SYSCOUNT-TREE",
+      "rangeDesc": "",
+      "credit": "MOEMS Division M, 2021–2022, Olympiad 3, Problem 3D",
+      "isQuestionCopyrighted": true,
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In the given floor plan, the 7 rooms (P, T, O, L, E, M, and Y) are connected by 10 doorways as shown.</span></p><img src='/assets/MOEMS/division-m/MOEMS---division-M---2021-2022---G-06-07-08---actual---003-Q04-001.svg' style='width:160px; height: auto;' class='mb-2' /><p><span class='audio-enabled'>One possible path from room P to room Y would be P &ndash; T &ndash; O &ndash; Y.</span></p><p><span class='audio-enabled'>How many paths can Sheila follow if she walks from room P to room Y without re-entering a room already visited? Once she enters room Y she is finished.</span></p><p><span class='audio-enabled'><em>Note: It is not required that Sheila enter every room or pass through every doorway.</em></span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false, "ignoreSpaces": true,
+              "answerCodes": ["3d01"],
+              "allowedAnswers": [[["10"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1</strong> <em>Strategy: List paths in an organized way.</em></span></p><p><span class='audio-enabled'>From room P, Sheila has two options: room T, or room L. If her second room is T, her next must be either O or E; if O, she can only enter Y (one path: P&ndash;T&ndash;O&ndash;Y). From the tree diagrams, paths beginning with P&ndash;T yield 5 paths, and paths beginning with P&ndash;L yield 5 paths, giving <strong>10</strong> paths from P to Y in total.</span></p><p><span class='audio-enabled'><strong>METHOD 2</strong> <em>Strategy: List paths in an organized way (alternative method).</em></span></p><p><span class='audio-enabled'>By systematically choosing directions (left, up, right, down as a priority), every possible path can be found. If done systematically, all <strong>10</strong> paths from P to Y are accounted for.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 5, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Two biased coins (70% heads, 60% heads) – find K% probability both show tails",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "isStarQuestion": false,
+      "tags": ["probability", "independent-events", "biased-coins", "tree-diagram"],
+      "skillCategoryCode": "PERM-PROBABILITY",
+      "rangeDesc": "",
+      "credit": "MOEMS Division M, 2021–2022, Olympiad 3, Problem 3E",
+      "isQuestionCopyrighted": true,
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Casey has two biased coins.</span></p><p><span class='audio-enabled'>The first coin shows heads 70% of the time.</span></p><p><span class='audio-enabled'>The second coin shows heads 60% of the time.</span></p><p><span class='audio-enabled'>Casey tosses both coins.</span></p><p><span class='audio-enabled'>Find the probability, K%, that both coins show tails.</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false, "ignoreSpaces": true,
+              "answerCodes": ["3e01"],
+              "allowedAnswers": [[["12"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1</strong> <em>Strategy: Build a table.</em></span></p><p><span class='audio-enabled'>The first coin shows tails 30% of the time (10 &minus; 7 = 3 out of every 10 tosses). The second coin shows tails 40% of the time (10 &minus; 6 = 4 out of every 10 tosses). For every 100 tosses of the two coins, there will be 3 &times; 4 = 12 instances where both coins show tails. Therefore, the probability that both coins show tails is <strong>12%</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2</strong> <em>Strategy: Draw a probability tree diagram.</em></span></p><p><span class='audio-enabled'>From the tree diagram: P(both tails) = 30% &times; 40% = 0.30 &times; 0.40 = 0.12 = <strong>12%</strong>. So K = <strong>12</strong>.</span></p>"
+    }
+  ]
+}

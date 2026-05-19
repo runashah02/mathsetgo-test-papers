@@ -1,0 +1,164 @@
+{
+  "paperTitle": "Olympiad 60",
+  "contestCode": "division-e",
+  "paperYear": 1990,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": { "points": 1, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find largest of five consecutive odd numbers with sum 85",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 3,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["consecutive-odd-numbers", "arithmetic-sequence", "average"],
+      "skillCategoryCode": "IQ-CONSEC-NUM",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Consecutive odd numbers are odd numbers that follow in order such as 5, 7, 9, and 11. The sum of five consecutive odd numbers is 85. What is the largest number of the five?</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Oa01"], "allowedAnswers": [[["21"]]] }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>If the sum of 5 consecutive odd numbers is 85, the average of the numbers is 85/5 = 17. The middle number or 3rd number of the five is 17. The five numbers are 13, 15, 17, 19, 21. The largest of the five numbers is <span class='em-answer'>21</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 2, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Count three-digit numbers with digit-sum 5",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["digit-sum", "counting", "systematic-listing"],
+      "skillCategoryCode": "SYSCOUNT-LIST-ALL",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The three-digit number 104 has a digit-sum of 1+0+4, or 5. How many different three-digit numbers, including 104, each have a digit-sum of 5?</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Ob01"], "allowedAnswers": [[["15"]]] }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>List, in increasing order, the three-digit numbers with a digit-sum of 5: (a) hundreds digit 1: 104, 113, 122, 131, 140 &mdash; (b) hundreds digit 2: 203, 212, 221, 230 &mdash; (c) hundreds digit 3: 302, 311, 320 &mdash; (d) hundreds digit 4: 401, 410 &mdash; (e) hundreds digit 5: 500. There are <span class='em-answer'>15</span> three-digit numbers which each have a digit-sum of 5.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 3, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find next time three lights (flashing every 2, 2.5, 3 min) flash together after 9 AM",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["LCM", "time", "word-problem"],
+      "skillCategoryCode": "DIVMOD-LCM-WP",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A light flashes every 2 minutes, a second light flashes every 2.5 minutes, and a third light flashes every 3 minutes. Suppose all three lights flash together at 9 AM. What is the next time of the day they will all flash together?</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Oc01"], "allowedAnswers": [[["9:30 AM"]]] }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Lights 1 and 2 flash together every 10 minutes after 9 AM. Light 3 flashes every 3 minutes after 9 AM. Since all 3 lights flash together at 9 AM and LCM(10, 3) = 30, all 3 lights will again flash together at <span class='em-answer'>9:30 AM</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 4, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find sum of areas of four shaded triangles in square ABCD with sides 1-8-1",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["geometry", "area", "triangles"],
+      "skillCategoryCode": "COMPAREA-SHADED",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>ABCD is a square with each side divided into three segments of length 1 unit, 8 units, and 1 unit respectively, as shown in the diagram. What is the sum of the areas of the four shaded triangles?</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---1990-1991---G-04-05-06---actual---005-Q04-001.svg' style='width:150px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Od01"], "allowedAnswers": [[["64"]]],  "answerUnit": "sq units" }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>Method 1:</strong> The sum of the areas of the shaded regions is 64 square units.</span></p><p><span class='audio-enabled'><strong>Method 2:</strong> Move two adjacent shaded regions to form an isosceles right triangle with each leg 8 units. The area of the triangle is 32. The area of the other two shaded regions together is also 32. The total area is <span class='em-answer'>64 square units</span>.</span></p><p><span class='audio-enabled'><strong>Method 3:</strong> Consider just one of the triangular shaded regions. It is a triangle with base 8 units and height 4 units. Its area is (1/2)(8&times;4) = 16 square units. Then the total area is 4&times;16 = 64 square units.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 5, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find correct time when fast clock (+1 min/hr) shows 9 and slow clock (−2 min/hr) shows 8",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["clocks", "rate", "word-problem"],
+      "skillCategoryCode": "CHAIN-THREE-VAR",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A fast clock gains one minute per hour and a slow clock loses two minutes per hour. At a certain time, both clocks are set to the correct time. Less than 24 hours later, the fast clock registers 9 o&rsquo;clock at the same moment that the slow clock registers 8 o&rsquo;clock. What is the correct time at that moment?</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Oe01"], "allowedAnswers": [[["8:40", "8:40 AM", "8:40 PM"]]] }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>After one true hour, the two clocks are 3 minutes apart. After two true hours, the clocks are 6 minutes apart. For every true hour after that, the number of minutes the clocks are apart increases by 3 minutes. Since the times of the two clocks finally differ by 1 hour (or 60 minutes), they have been running for 20 hours since they were set at the correct time.</span></p><p><span class='audio-enabled'>Therefore the fast clock has gained 20 minutes and the slow clock has lost 40 minutes. The correct time is 20 minutes before 9 o&rsquo;clock, or 40 minutes after 8 o&rsquo;clock: <span class='em-answer'>8:40</span>.</span></p>"
+    }
+  ]
+}

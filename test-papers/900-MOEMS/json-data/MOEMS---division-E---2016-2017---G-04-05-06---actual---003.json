@@ -1,0 +1,306 @@
+{
+  "paperTitle": "Olympiad 3 (Div E), January 10, 2017",
+  "contestCode": "division-e",
+  "paperYear": 2017,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Alternating addition and subtraction with regrouping",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "tags": [
+        "arithmetic",
+        "alternating-series",
+        "regrouping",
+        "addition-subtraction"
+      ],
+      "skillCategoryCode": "GAUSS-PAIRING-ADD-SUB",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Find the value of 98 − 87 + 76 − 65 + 54 − 43 + 32 − 21 + 10.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "3a01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "54"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Use convenient grouping.</em></span></p><p><span class='audio-enabled'>(98 − 87) + (76 − 65) + (54 − 43) + (32 − 21) + 10 = 11 + 11 + 11 + 11 + 10 = 44 + 10 = <strong>54</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Use the idea that the numbers differ by a constant value.</em></span></p><p><span class='audio-enabled'>Regroup in the following way:</span></p><p><span class='audio-enabled'>(98 + 10) − (87 + 21) + (76 + 32) − (65 + 43) + 54 = 108 − 108 + 108 − 108 + 54 = <strong>54</strong>.</span></p><p><span class='audio-enabled'><strong>FOLLOW UP:</strong> Simplify: 87 − 76 + 65 − 54 + 43 − 32 + 11. [44]</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Count perfect squares less than or equal to 100 that are sum of two consecutive whole numbers",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "perfect-squares",
+        "consecutive-numbers",
+        "number-theory",
+        "counting"
+      ],
+      "skillCategoryCode": "MF-FACTORS-MEANING",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>How many perfect squares less than or equal to 100 are the sum of two consecutive whole numbers?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "3b01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "5"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Make a list of perfect squares.</em></span></p><p><span class='audio-enabled'>Two consecutive integers must consist of one odd and one even integer. Hence, the sum of two consecutive integers is always an odd integer. Since the square of an even integer is always even and the square of an odd integer is always odd, make a list of the squares of consecutive odd integers starting with 1:</span></p><p><span class='audio-enabled'>1² = 1 = 0 + 1 &nbsp;&nbsp;&nbsp; 3² = 9 = 4 + 5 &nbsp;&nbsp;&nbsp; 5² = 25 = 12 + 13</span></p><p><span class='audio-enabled'>7² = 49 = 24 + 25 &nbsp;&nbsp;&nbsp; 9² = 81 = 40 + 41</span></p><p><span class='audio-enabled'>Odd integers squared greater that 9² result in a number greater than 100. Therefore there are only <strong>5</strong> perfect squares less than 100 equal to the sum of two consecutive integers.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "LCM problem - find day of week when three workers next work together",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": [
+        "LCM",
+        "word-problem",
+        "days-of-week",
+        "scheduling"
+      ],
+      "skillCategoryCode": "MF-LCM-WP",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Dillon works at the park every third day.</span></p><p><span class='audio-enabled'>William works at the park every fourth day.</span></p><p><span class='audio-enabled'>Francis works at the park every fifth day.</span></p><p><span class='audio-enabled'>They all worked together on Thursday.</span></p><p><span class='audio-enabled'>The park is open every day. On what day of the week will they all next work together?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "3c01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "Monday"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Use the LCM (least common multiple).</em></span></p><p><span class='audio-enabled'>The LCM of 3, 4, and 5 is 60 (3 × 4 × 5 = 60), so 60 days must elapse before they next work together. Let Thursday be day one. Since the largest multiple of 7 less than 60 is 56, 56 days later is also a Thursday. Four days later is a <strong>Monday</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Make a table based on the days Francis works.</em></span></p><div class='scroller-h'><table class='tbl-blue-grid'><tr><td>Francis</td><td>5</td><td>10</td><td>15</td><td>20</td><td>25</td><td>30</td><td>35</td><td>40</td><td>45</td><td>50</td><td>55</td><td>60</td><td>65</td></tr><tr><td>William</td><td>−</td><td>−</td><td>−</td><td>√</td><td>−</td><td>−</td><td>−</td><td>√</td><td>−</td><td>−</td><td>−</td><td>√</td><td>−</td></tr><tr><td>Dillon</td><td>−</td><td>−</td><td>√</td><td>−</td><td>−</td><td>√</td><td>−</td><td>−</td><td>√</td><td>−</td><td>−</td><td>√</td><td>−</td></tr></table></div><p><span class='audio-enabled'>The next day that all three work at the park is 60 days later, which is 8 weeks and 4 days after they worked on the same day. Four days after Thursday is <strong>Monday</strong>.</span></p><p><span class='audio-enabled'><strong>FOLLOW UP:</strong> Dillon works at the park every third day. William works at the park every fourth day. Francis works at the park every fifth day. They last all worked together on a Thursday. Who will be working on the following Thursday? [no one]</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Surface area of rearranged rectangular prisms from a cube",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 7,
+      "tags": [
+        "3D-geometry",
+        "surface-area",
+        "rectangular-prism",
+        "cube"
+      ],
+      "skillCategoryCode": "VIS3D-PAINT-CUBE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A 2cm by 2cm by 2cm solid cube is cut in two identical rectangular prisms, as shown. The top half is fully flipped over one edge so that they are now tightly side-by-side. How many sq cm is the total surface area of the new shape?</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---2016-2017---G-04-05-06---actual---003-Q04-001.svg' style='width:150px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "3d01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "28"
+                  ]
+                ]
+              ],
+              "answerUnit": "sq cm"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Determine the dimensions of the new solid and add the areas of the six faces.</em></span></p><p><span class='audio-enabled'>The top and bottom measure 4cm by 2cm, the left and right faces measure 2cm by 1cm, and the front and back faces measure 4cm by 1cm. The surface area is 2(4 × 2) + 2(2 × 1) + 2(4 × 1) = 2(8) + 2(2) + 2(4) = <strong>28 sq cm</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Consider the surface area one half at a time.</em></span></p><p><span class='audio-enabled'>The surface area of one half of the result is (2 × 1) + (2 × 1) + (2 × 1) + (2 × 1) + (2 × 2) + (2 × 2) = 16 sq cm. Since there are two such solids, we double the result, 2 × 16 = 32 sq cm. Finally we need to subtract the areas of the two faces that touch each other. Thus 32 − 2(2 × 1) = <strong>28 sq cm</strong>.</span></p><p><span class='audio-enabled'><strong>FOLLOW UP:</strong> What is the volume of the new rectangular solid? [8 cu cm]</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Work rate problem - two people painting a wall together",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 8,
+      "tags": [
+        "work-rate",
+        "fractions",
+        "word-problem",
+        "combined-work"
+      ],
+      "skillCategoryCode": "RATE-WORK-COMBINED",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Karen can paint a wall in 2.5 hours. Stephanie takes 1.25 hours to paint the same size wall. How many minutes will it take for Karen and Stephanie working together to paint the same wall?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "3e01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "50"
+                  ]
+                ]
+              ],
+              "answerUnit": "minutes"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Convert the decimals to fractions.</em></span></p><p><span class='audio-enabled'>Since 2.5 = 2<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/2\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"5/2\"><mstyle displaystyle=\"true\"><mfrac><mn>5</mn><mn>2</mn></mfrac></mstyle></math> and it takes Karen <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"5/2\"><mstyle displaystyle=\"true\"><mfrac><mn>5</mn><mn>2</mn></mfrac></mstyle></math> hours to paint the wall, she completes <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"2/5\"><mstyle displaystyle=\"true\"><mfrac><mn>2</mn><mn>5</mn></mfrac></mstyle></math> of the wall in 1 hour.</span></p><p><span class='audio-enabled'>[You can verify this since <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"2/5\"><mstyle displaystyle=\"true\"><mfrac><mn>2</mn><mn>5</mn></mfrac></mstyle></math> + <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"2/5\"><mstyle displaystyle=\"true\"><mfrac><mn>2</mn><mn>5</mn></mfrac></mstyle></math> + <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/5\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>5</mn></mfrac></mstyle></math> = 1.] Similarly since 1.25 = 1<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/4\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>4</mn></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"5/4\"><mstyle displaystyle=\"true\"><mfrac><mn>5</mn><mn>4</mn></mfrac></mstyle></math>, and it takes Stephanie <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"5/4\"><mstyle displaystyle=\"true\"><mfrac><mn>5</mn><mn>4</mn></mfrac></mstyle></math> hours to paint the wall, she completes <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"4/5\"><mstyle displaystyle=\"true\"><mfrac><mn>4</mn><mn>5</mn></mfrac></mstyle></math> of the wall in 1 hour. Working together they complete <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"2/5\"><mstyle displaystyle=\"true\"><mfrac><mn>2</mn><mn>5</mn></mfrac></mstyle></math> + <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"4/5\"><mstyle displaystyle=\"true\"><mfrac><mn>4</mn><mn>5</mn></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"6/5\"><mstyle displaystyle=\"true\"><mfrac><mn>6</mn><mn>5</mn></mfrac></mstyle></math> of the wall in 1 hour. They only need to complete 1 wall so it takes them <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"5/6\"><mstyle displaystyle=\"true\"><mfrac><mn>5</mn><mn>6</mn></mfrac></mstyle></math> hours or <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"5/6\"><mstyle displaystyle=\"true\"><mfrac><mn>5</mn><mn>6</mn></mfrac></mstyle></math>(60) = <strong>50 minutes</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Convert hours into minutes.</em></span></p><p><span class='audio-enabled'>Change 2.5 hours to 150 minutes and 1.25 hours to 75 minutes. Karen completes <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/150\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>150</mn></mfrac></mstyle></math> of the wall every minute and Stephanie completes <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/75\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>75</mn></mfrac></mstyle></math> of the wall every minute. Let <em>t</em> = the number of minutes they paint together. In <em>t</em> minutes working together they need to complete 1 job: (<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/150\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>150</mn></mfrac></mstyle></math>)<em>t</em> + (<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/75\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>75</mn></mfrac></mstyle></math>)<em>t</em> = 1. Multiply both sides of the equation by 150 to clear fractions: 1<em>t</em> + 2<em>t</em> = 150, so 3<em>t</em> = 150, and <em>t</em> = 150/3 = <strong>50 minutes</strong>.</span></p><p><span class='audio-enabled'><strong>FOLLOW UP:</strong> Find the whole number value equal to <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mrow><mn>1</mn></mrow><mrow><mn>2</mn><mo>+</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>2</mn></mrow></mfrac></mrow></mfrac><mo>+</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>1</mn><mo>+</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>4</mn></mrow></mfrac></mrow></mfrac></math> ÷ (1 − <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"2/5\"><mstyle displaystyle=\"true\"><mfrac><mn>2</mn><mn>5</mn></mfrac></mstyle></math>). [2]</span></p>"
+    }
+  ]
+}

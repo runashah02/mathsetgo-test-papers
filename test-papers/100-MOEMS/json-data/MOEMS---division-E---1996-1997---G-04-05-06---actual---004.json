@@ -1,0 +1,154 @@
+{
+    "paperTitle": "Division E Olympiads – Set 2, Olympiad 4",
+    "contestCode": "division-e",
+    "paperYear": 1996,
+    "actualPaper": true,
+    "paperByConductingBody": true,
+    "questions": [
+        {
+            "scoringPolicy": {"points": 1, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Count prime numbers less than 15 (numbers with exactly two different factors)",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 0,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 5,
+            "tags": ["prime-numbers", "factors", "counting", "definition"],
+            "skillCategoryCode": "SYSCOUNT-TABLE",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>The number 6 has exactly four different factors: 1, 2, 3, and 6. How many counting numbers less than 15 have exactly two different factors?</span></p>",
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+                    "answerKeys": [{"caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["4a01"], "allowedAnswers": [[["6"]]]}]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Use the definition of prime number.</em></span></p><p><span class='audio-enabled'>By definition, a prime number is any counting number that has exactly two factors: the number one and the number itself. Thus, 1 is not a prime number. The prime numbers less than 15 are: 2, 3, 5, 7, 11, and 13. <strong>6 counting numbers less than 15 have exactly two factors.</strong></span></p>"
+        },
+        {
+            "scoringPolicy": {"points": 2, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Scale drawing 10×6 cm, actual width = 15 feet – find actual perimeter",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 5,
+            "tags": ["scale", "proportion", "perimeter", "rectangle", "word-problem"],
+            "skillCategoryCode": "CHAIN-MULT-REL",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>The scale drawing of a rectangular room measures 10 cm long by 6 cm wide. The actual width of the room is 15 feet. What is the actual perimeter of the room, in feet?</span></p>",
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+                    "answerKeys": [{"caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["4b01"], "allowedAnswers": [[["80"]]], "answerUnit": "feet"}]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Compare the widths in the drawing and the actual room.</em></span></p><p><span class='audio-enabled'>6 cm represents 15 feet, so every 2 cm represents 5 feet. In the drawing the length is given as 10 cm, which is 5 &times; 2 cm. This represents 5 &times; 5 feet = 25 feet. Therefore, <strong>the actual perimeter is 2 &times; 25 + 2 &times; 15 = 80 feet.</strong></span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Form a proportion and use algebra.</em></span></p><p><span class='audio-enabled'>The perimeter of the scale drawing is 32 cm. To find the actual perimeter, write a proportion and use the theorem that in a proportion, the cross products are equal:</span></p><p><span class='audio-enabled'><math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"6/15 = 32/L\"><mstyle displaystyle=\"true\"><mfrac><mn>6</mn><mn>15</mn></mfrac><mo>=</mo><mfrac><mn>32</mn><mi>L</mi></mfrac></mstyle></math> &nbsp;&nbsp; 6 &times; <em>L</em> = 15 &times; 32 &nbsp;&nbsp; 6 &times; <em>L</em> = 480 &nbsp;&nbsp; <em>L</em> = 80</span></p><p><span class='audio-enabled'><strong>The actual perimeter is 80 feet.</strong></span></p>"
+        },
+        {
+            "scoringPolicy": {"points": 3, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Powers of 2 unit digits cycle with period 4 – find units digit of 2^1997",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 5,
+            "tags": ["powers-of-2", "units-digit", "repeating-pattern", "modular-arithmetic"],
+            "skillCategoryCode": "DIVMOD-PATTERN-DIGIT",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>2<sup><em>n</em></sup> means that 2 is used as a factor <em>n</em> times. For example, 2<sup>4</sup> means 2 &times; 2 &times; 2 &times; 2 = 16. We say that 2<sup>4</sup> ends in 6 and that 2<sup>4</sup> has a units digit of 6. If 2<sup>1997</sup> is multiplied out, what is the units (ones) digit of the product?</span></p>",
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+                    "answerKeys": [{"caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["4c01"], "allowedAnswers": [[["2"]]]}]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Examine simpler cases.</em></span></p><div class='scroller-h'><table class='number-tbl'><tr><td>2<sup>1</sup> is 2</td><td>2<sup>5</sup> ends in 2</td><td>2<sup>9</sup> ends in 2</td><td>2<sup>13</sup> ends in 2</td></tr><tr><td>2<sup>2</sup> is 4</td><td>2<sup>6</sup> ends in 4</td><td>2<sup>10</sup> ends in 4</td><td>2<sup>14</sup> ends in 4</td></tr><tr><td>2<sup>3</sup> is 8</td><td>2<sup>7</sup> ends in 8</td><td>2<sup>11</sup> ends in 8</td><td>2<sup>15</sup> ends in 8</td></tr><tr><td>2<sup>4</sup> is 16, which ends in 6</td><td>2<sup>8</sup> ends in 6</td><td>2<sup>12</sup> ends in 6</td><td>2<sup>16</sup> ends in 6</td></tr></table></div><p><span class='audio-enabled'>The unit&rsquo;s digit repeats in groups of four: 2, 4, 8, 6. So 2<sup>4</sup>, 2<sup>8</sup>, 2<sup>12</sup>, 2<sup>16</sup>, 2<sup>20</sup>, and every power of 2 whose exponent is a multiple of four has a units digit of 6. Therefore 2<sup>1996</sup> has a units digit of 6 and <strong>2<sup>1997</sup> has a units digit of 2.</strong></span></p>"
+        },
+        {
+            "scoringPolicy": {"points": 4, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "System: Kathy pays $30 for 3 shirts and 2 caps; Marc pays $23 for 1 shirt and 5 caps – find shirt price",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 2,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 5,
+            "tags": ["simultaneous-equations", "shirts-caps", "word-problem", "two-unknowns", "money"],
+            "skillCategoryCode": "TWOQ-WP",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>At a special sale, all shirts sell at one price and all caps sell at another price. Kathy pays $30 for 3 shirts and 2 caps. Marc pays $23 for 1 shirt and 5 caps. For how many dollars does each shirt sell?</span></p>",
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+                    "answerKeys": [{"caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["4d01"], "allowedAnswers": [[["8"]]], "answerUnit": "dollars"}]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1A:</strong> <em>Strategy: Suppose both people buy the same number of shirts.</em></span></p><p><span class='audio-enabled'>Suppose Marc makes his purchase 3 times. Then each person buys 3 shirts and we can compare the amounts spent on caps. Thus Marc&rsquo;s 3 purchases: 3 shirts and 15 caps cost $69. Kathy&rsquo;s 1 purchase: 3 shirts and 2 caps cost $30. Compare these purchases: Marc buys 13 more caps than Kathy for an extra $39. Thus 1 cap costs $3. Then Kathy bought 2 caps for $6 and had $24 left for 3 shirts. Therefore, <strong>each shirt costs $8.</strong></span></p><p><span class='audio-enabled'><strong>METHOD 1B:</strong> <em>Strategy: Suppose both people buy the same number of caps.</em></span></p><p><span class='audio-enabled'>Suppose Kathy makes her purchase 5 times and Marc makes his twice. Then each person buys 10 caps: Kathy&rsquo;s 5 purchases: 15 shirts and 10 caps cost $150. Marc&rsquo;s 2 purchases: 2 shirts and 10 caps cost $46. Compare: Kathy buys 13 more shirts than Marc for an extra $104. Each shirt costs <strong>$8.</strong></span></p>"
+        },
+        {
+            "scoringPolicy": {"points": 5, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Find two whole numbers satisfying 12 + (□×□) − (7×□) = 0",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 6,
+            "tags": ["equation", "substitution", "two-solutions", "whole-numbers", "algebra"],
+            "skillCategoryCode": "CHAIN-ADD-SUB-EQ",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>Maria writes the same whole number in each box below and gets a true statement. Jon does the same as Maria and also gets a true statement. But Jon and Maria choose different numbers. What two numbers do they choose?</span></p><p><span class='audio-enabled'>12 + (&square; &times; &square;) &minus; (7 &times; &square;) = 0</span></p>",
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+                    "answerKeys": [{"caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["4e01"], "allowedAnswers": [[["3 and 4", "3, 4", "4 and 3", "4, 3"]]]}]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Decide what values are possible and then substitute.</em></span></p><p><span class='audio-enabled'>To produce an end result of 0, 12 + (&square; &times; &square;) must be equal to (7 &times; &square;). Therefore (&square; &times; &square;) is less than (7 &times; &square;), and &square; is less than 7. Thus &square; represents the whole numbers 0, 1, 2, 3, 4, 5, or 6. Replace all three boxes with the same number until two different choices work:</span></p><div class='scroller-h'><table class='number-tbl'><tr><td>&square;</td><td>12 + (&square; &times; &square;) &minus; (7 &times; &square;)</td><td>Computation</td><td>Result = zero?</td></tr><tr><td>0</td><td>12 + (0 &times; 0) &minus; (7 &times; 0)</td><td>12 + 0 &minus; 0</td><td>No</td></tr><tr><td>1</td><td>12 + (1 &times; 1) &minus; (7 &times; 1)</td><td>12 + 1 &minus; 7</td><td>No</td></tr><tr><td>2</td><td>12 + (2 &times; 2) &minus; (7 &times; 2)</td><td>12 + 4 &minus; 14</td><td>No</td></tr><tr><td>3</td><td>12 + (3 &times; 3) &minus; (7 &times; 3)</td><td>12 + 9 &minus; 21</td><td>YES; &square; = 3</td></tr><tr><td>4</td><td>12 + (4 &times; 4) &minus; (7 &times; 4)</td><td>12 + 16 &minus; 28</td><td>YES; &square; = 4</td></tr></table></div><p><span class='audio-enabled'><strong>The two numbers are 3 and 4.</strong></span></p>"
+        }
+    ]
+}

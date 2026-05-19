@@ -1,0 +1,154 @@
+{
+    "paperTitle": "Division E Olympiads – Set 2, Olympiad 2",
+    "contestCode": "division-e",
+    "paperYear": 1996,
+    "actualPaper": true,
+    "paperByConductingBody": true,
+    "questions": [
+        {
+            "scoringPolicy": {"points": 1, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Ana divides N by 8 and gets 0.25; Barney multiplies N by 8 – find Barney's answer",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 0,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 4,
+            "tags": ["inverse-operations", "multiply", "divide", "decimal", "algebra"],
+            "skillCategoryCode": "CHAIN-MULTIPLY-EQ",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>Ana divides the number <em>N</em> by 8 correctly and gets .25 as her answer. Barney multiplies the same number <em>N</em> by 8. What answer should he get?</span></p>",
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+                    "answerKeys": [{"caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["2a01"], "allowedAnswers": [[["16"]]]}]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: First calculate N.</em></span></p><p><span class='audio-enabled'>Ana: If <em>N</em> &divide; 8 = .25, then <em>N</em> = 8 &times; .25 = 2.</span></p><p><span class='audio-enabled'>Barney: <em>N</em> &times; 8 = 2 &times; 8 = <strong>16.</strong></span></p><p><span class='audio-enabled'>Barney&rsquo;s answer was 16.</span></p>"
+        },
+        {
+            "scoringPolicy": {"points": 2, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Sherry has 5× Jay, Nairan has 3× Jay, Sherry has 16 more than Nairan – find Jay's count",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 5,
+            "tags": ["ratio", "three-quantities", "word-problem", "computer-games", "algebra"],
+            "skillCategoryCode": "TWOQ-RATIO",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>Sherry has five times as many computer games as Jay. Nairan has three times as many computer games as Jay. Sherry has 16 computer games more than Nairan has. How many computer games does Jay have?</span></p>",
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+                    "answerKeys": [{"caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["2b01"], "allowedAnswers": [[["8"]]]}]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1A:</strong> <em>Strategy: Use a visual approach.</em></span></p><p><span class='audio-enabled'>Let box <em>J</em> represent the number of computer games Jay has. Then Sherry&rsquo;s collection is represented by a stack of five boxes, Nairan&rsquo;s collection by a stack of three boxes, and Sherry has two more boxes than Nairan. But since we are told that Sherry has 16 more games than Nairan, the two extra boxes represent 16 games, and each box represents 8 games. <strong>Jay has 8 computer games.</strong></span></p><p><span class='audio-enabled'><strong>METHOD 1B:</strong> <em>Strategy: Use algebra.</em></span></p><p><span class='audio-enabled'>Suppose Jay has <em>J</em> computer games. Then Sherry has 5<em>J</em> games and Nairan has 3<em>J</em> games. It is given that 2<em>J</em> = 16. Then <strong>Jay has 8 computer games.</strong></span></p>"
+        },
+        {
+            "scoringPolicy": {"points": 3, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Number difference pyramid with digits 1–6; each square = difference of two above – find number in square A",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 2,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 5,
+            "tags": ["number-pyramid", "difference", "digits-1-to-6", "logic", "fill-in"],
+            "skillCategoryCode": "PYRAMID-SUBTRACT",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>Each square contains one of the numbers 1, 2, 3, 4, 5, or 6 and each number is used once. Except for the top row, the number in each square is the difference of the numbers in the two squares above it. What number is in the square marked <em>A</em>?</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---1996-1997---G-04-05-06---actual---002-Q03-001.svg' style='width:140px; height: auto;' class='mb-2' />",
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+                    "answerKeys": [{"caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["2c01"], "allowedAnswers": [[["2"]]]}]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Start with 5 and 1.</em></span></p><p><span class='audio-enabled'>To get a difference of 5, <em>B</em> must be 6. Then <em>C</em>, <em>D</em>, and <em>A</em> are 2, 3, and 4 in some order.</span></p><p><span class='audio-enabled'><em>D</em> is one less than <em>C</em>, so <em>C</em> is 3 or 4.</span></p><p><span class='audio-enabled'>Suppose <em>C</em> = 3. Then <em>D</em> = 2 and <em>A</em> = 3. But <em>A</em> cannot equal <em>C</em>.</span></p><p><span class='audio-enabled'>Thus, <em>C</em> = 4. This makes <em>D</em> = 3 and <strong><em>A</em> = 2.</strong> All 6 numbers are used, each once.</span></p>"
+        },
+        {
+            "scoringPolicy": {"points": 4, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Square ABCD of 9 congruent squares; shaded octagon region = 14 sq cm – find area of ABCD",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 5,
+            "tags": ["area", "shaded-region", "composite-figure", "octagon", "square"],
+            "skillCategoryCode": "COMPAREA-OVERLAP",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>Square <em>ABCD</em> is composed of nine congruent squares as shown. The area of the shaded region is 14 square centimeters. What is the area of square <em>ABCD</em>, in sq cm?</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---1996-1997---G-04-05-06---actual---002-Q04-001.svg' style='width:160px; height: auto;' class='mb-2' />",
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+                    "answerKeys": [{"caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["2d01"], "allowedAnswers": [[["18"]]], "answerUnit": "sq cm"}]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Combine the areas of the nine shaded regions in the interior.</em></span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---1996-1997---G-04-05-06---actual---002-Q04-EXPLANATION-001.svg' style='width:180px; height: auto;' class='mb-2' /><p><span class='audio-enabled'>Each shaded triangle marked <em>X</em> is half of a small square, so the four <em>X</em>-triangles are equal in area to 2 full squares. Combined with the 5 shaded full squares, the total shaded area is equal to 7 squares. But the area of the shaded region is given as 14 square centimeters. Thus each small square has an area of 2 square cm and <strong>the area of <em>ABCD</em> is 9 &times; 2 = 18 sq cm.</strong></span></p>"
+        },
+        {
+            "scoringPolicy": {"points": 5, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Every person shakes hands exactly once with each other; 15 handshakes total – how many people?",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 6,
+            "tags": ["combinations", "handshakes", "triangular-numbers", "counting", "word-problem"],
+            "skillCategoryCode": "PERM-COMB-DISCOVER",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>When two people shake hands with one another, that counts as one &ldquo;handshake.&rdquo; Every person in a room shakes hands with each other person in the room exactly once. There are a total of 15 &ldquo;handshakes&rdquo;. How many people are in the room?</span></p>",
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+                    "answerKeys": [{"caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["2e01"], "allowedAnswers": [[["6"]]]}]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Use the reasoning of combinations.</em></span></p><p><span class='audio-enabled'>Suppose there are 10 people. Each shakes hands with 9 other people. But every handshake is counted twice because if <em>B</em> is on <em>A</em>&rsquo;s list of handshakes, then <em>A</em> is on <em>B</em>&rsquo;s list. To get the total number of handshakes, multiply 10 by 9 and divide by 2. Applying this to the given problem, double 15. The 30 we get must equal the product of two consecutive numbers, which are 6 and 5. <strong>6 people are in the room.</strong></span></p><p><span class='audio-enabled'><strong>METHOD 2A:</strong> <em>Strategy: Act it out with smaller numbers.</em></span></p><p><span class='audio-enabled'>Two people alone shake hands. Total = 1. A third person enters: Add 2 more. Total = 3. A fourth joins: Add 3 more. Total = 6. A fifth joins: Add 4 more. Total = 10. A sixth joins: Add 5 more. Total = 15. For 15 handshakes, <strong>there are 6 people in the room.</strong></span></p><p><span class='audio-enabled'><strong>METHOD 2C:</strong> <em>Strategy: Relate to a problem you&rsquo;ve seen before.</em></span></p><p><span class='audio-enabled'>This problem is mathematically identical to counting chords of a circle. 6 points determine 15 chords. Thus, there are <strong>6 people in the room.</strong></span></p>"
+        }
+    ]
+}

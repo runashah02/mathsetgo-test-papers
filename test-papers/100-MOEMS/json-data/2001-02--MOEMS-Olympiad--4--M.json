@@ -1,0 +1,307 @@
+{
+  "paperTitle": "Olympiad 4 (Div M), February, 2002",
+  "contestCode": "division-m",
+  "paperYear": 2002,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Three-digit numbers with: tens+units digits sum to 9, number is even, number is multiple of 3",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "tags": [
+        "digit-constraints",
+        "divisibility",
+        "counting",
+        "even-odd"
+      ],
+      "skillCategoryCode": "SYSCOUNT-CONSTRAINT",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>How many three-digit numbers satisfy all of the following?</span></p><ul><li><span class='audio-enabled'>The sum of the tens digit and the units digit is 9;</span></li><li><span class='audio-enabled'>The number is even; and</span></li><li><span class='audio-enabled'>The number is a multiple of 3.</span></li></ul>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "4a01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "15"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Consider one condition at a time.</em></span></p><p><span class='audio-enabled'>Ten two-digit choices exist in which the sum of the tens and units digits is 9. Since the number is even, choices 09, 27, 45, 63, and 81 are eliminated, and five choices for the last two digits remain: 90, 72, 54, 36 or 18.</span></p><p><span class='audio-enabled'>Because the number is divisible by 3, the sum of the digits is a multiple of 3; hence 12, 15, or 18. Therefore, there are three choices for the hundreds digit; 3, 6, or 9. Thus, 5 &times; 3 = <strong>15 three-digit numbers satisfy all of the conditions.</strong></span></p><p><span class='audio-enabled'><em>(Note: Some of the above may be replaced by making an organized list of the choices.)</em></span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Custom operation A ➤ B = (A+B)/(A−B) – find value of (3➤5)/(5➤3)",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "tags": [
+        "custom-operation",
+        "fractions",
+        "substitution",
+        "algebra"
+      ],
+      "skillCategoryCode": "IQ-CUSTOM-OP",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Suppose <em>A</em> &#8883; <em>B</em> means <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mrow><mi>A</mi><mo>+</mo><mi>B</mi></mrow><mrow><mi>A</mi><mo>&#x2212;</mo><mi>B</mi></mrow></mfrac></mstyle></math>, where <em>A</em> and <em>B</em> represent two different numbers. What is the value of <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mrow><mn>3</mn><mo>&#8883;</mo><mn>5</mn></mrow><mrow><mn>5</mn><mo>&#8883;</mo><mn>3</mn></mrow></mfrac></mstyle></math>?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "4b01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "−1",
+                    "-1"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Substitute and simplify.</em></span></p><p><span class='audio-enabled'>First evaluate 3 &#8883; 5: 3 &#8883; 5 = <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mrow><mn>3</mn><mo>+</mo><mn>5</mn></mrow><mrow><mn>3</mn><mo>&#x2212;</mo><mn>5</mn></mrow></mfrac><mo>=</mo><mfrac><mn>8</mn><mrow><mo>&#x2212;</mo><mn>2</mn></mrow></mfrac><mo>=</mo><mo>&#x2212;</mo><mn>4</mn></mstyle></math>.</span></p><p><span class='audio-enabled'>Then evaluate 5 &#8883; 3: 5 &#8883; 3 = <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mrow><mn>5</mn><mo>+</mo><mn>3</mn></mrow><mrow><mn>5</mn><mo>&#x2212;</mo><mn>3</mn></mrow></mfrac><mo>=</mo><mfrac><mn>8</mn><mn>2</mn></mfrac><mo>=</mo><mo>+</mo><mn>4</mn></mstyle></math>.</span></p><p><span class='audio-enabled'>Therefore, <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mrow><mn>3</mn><mo>&#8883;</mo><mn>5</mn></mrow><mrow><mn>5</mn><mo>&#8883;</mo><mn>3</mn></mrow></mfrac><mo>=</mo><mfrac><mrow><mo>&#x2212;</mo><mn>4</mn></mrow><mn>4</mn></mfrac><mo>=</mo><mo>&#x2212;</mo><mn>1</mn></mstyle></math>. </span></p><p><span class='audio-enabled'><strong>The value is &minus;1.</strong></span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Four congruent circles inside outer square (area 100 sq cm); centers form inner square – find area of inner square",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "circles",
+        "square",
+        "area",
+        "inscribed"
+      ],
+      "skillCategoryCode": "COMPAREA-WP",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>As shown, each of four congruent circles just touches two other circles and two sides of the outer square. The centers of the four circles are connected to form the inner square. If the area of the outer square is 100 sq cm, what is the area of the inner square, in sq cm?</span></p><img src='/assets/MOEMS/O4-1-2-Q3-M.svg' style='width:100px; height:auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "4c01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "25"
+                  ]
+                ]
+              ],
+              "answerUnit": "sq cm"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Use the radii to associate the side lengths of the two squares.</em></span></p><img src='/assets/MOEMS/O4-1-2-Q3-M.svg' style='width:100px; height: auto;' class='mb-2' /><p><span class='audio-enabled'>Since the area of the outer square is 100 square cm, the length of one side of that square is 10 cm. Therefore, the diameter of each of the congruent circles measures 5 cm, and the radius 2.5 cm. The inner square is composed of 8 connecting radii; two of them form a side of the inner square. The length of each side is 5 cm. Then <strong>the area of the inner square is 25 sq cm.</strong></span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Act it out using coins.</em></span></p><p><span class='audio-enabled'>Think of the large square as a 4-penny square. The small square is then 4 fourths of a penny, or a 1 penny square. Therefore, the area of the small square is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/4\">\n<mstyle displaystyle=\"true\">\n<mfrac>\n<mn>1</mn>\n<mn>4</mn>\n</mfrac>\n</mstyle>\n</math> of that of the large square, and is equal to 100 &divide; 4 = 25 sq cm.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Venn diagram: volleyball, softball, basketball preferences in 8th grade – total students",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 7,
+      "tags": [
+        "venn-diagram",
+        "set-theory",
+        "inclusion-exclusion",
+        "counting"
+      ],
+      "skillCategoryCode": "QUEUE-OVERLAP-SET",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In Park School&rsquo;s 8<sup>th</sup> grade, 33 students like volleyball, 34 like softball, 39 like basketball, 20 like volleyball and softball, 10 like volleyball and basketball, 8 like softball and basketball, 3 like all three sports, and 12 like none of these sports. How many students are in Park School&rsquo;s 8<sup>th</sup> grade?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "4d01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "83"
+                  ]
+                ]
+              ],
+              "answerUnit": "students"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Compute each region separately using a Venn Diagram.</em></span></p><p><span class='audio-enabled'>For each region, use the letter <em>V</em> to represent those who like volleyball, <em>S</em> for those who like softball, and <em>B</em> for those who like basketball.</span></p><img src='/assets/MOEMS/O4-1-2-Q5-M-EXPLANATION.svg' style='width:320px; height: auto;' class='mb-2' /><p><span class='audio-enabled'>First assign the value 3 to the region <em>VSB</em> which identifies those who like all three sports.</span></p><p><span class='audio-enabled'>Then assign values to those regions that identify those who like 2 sports but not the third. Place 20 &minus; 3 = 17 in the region <em>VS</em>, which identifies the set of those who like volleyball and softball but not basketball. Similarly, place 10 &minus; 3 = 7 into region <em>BV</em> and 8 &minus; 3 = 5 into region <em>SB</em>.</span></p><p><span class='audio-enabled'>Next, assign values to those regions that identify those who like one and only one sport. Into region <em>V</em> place 33 &minus; 17 &minus; 7 &minus; 3 = 6 to identify those who like volleyball but neither of the other sports. Similarly, into region <em>S</em> place 34 &minus; 17 &minus; 5 &minus; 3 = 9 and into region <em>B</em> place 39 &minus; 7 &minus; 5 &minus; 3 = 24.</span></p><p><span class='audio-enabled'>Finally, put together all the pieces, remembering to include the 12 people who like none of the sports: (3) + (17 + 7 + 5) + (6 + 9 + 24) + (12) = <strong>83 students are in the 8<sup>th</sup> grade.</strong></span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Proper fraction in lowest terms subtracted from its reciprocal equals 77/18 – find the proper fraction",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "fractions",
+        "reciprocal",
+        "algebra",
+        "factor-pairs"
+      ],
+      "skillCategoryCode": "FRAC-RECIPROCAL",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>If a proper fraction in lowest terms is subtracted from its reciprocal, the difference is <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mn>77</mn><mn>18</mn></mfrac></mstyle></math>. What is the proper fraction?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "4e01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "2/9"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Work with the denominators.</em></span></p><p><span class='audio-enabled'>The denominators of the two fractions are factors of 18. Factor pairs include 1 and 18, 2 and 9, 3 and 6, and also such as 6 and 9, 2 and 18, 3 and 18, and so on. Eliminate 1 and 18 because the value of <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mn>18</mn><mn>1</mn></mfrac><mo>&#x2212;</mo><mfrac><mn>1</mn><mn>18</mn></mfrac></mstyle></math> will be much larger than <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mn>77</mn><mn>18</mn></mfrac></mstyle></math>. Eliminate 3 and 6 (and also such as 6 and 9, etc.) because <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mn>3</mn><mn>6</mn></mfrac></mstyle></math> (also <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mn>6</mn><mn>9</mn></mfrac></mstyle></math>) is not in lowest terms. Therefore only the remaining pair 2 and 9 yields the desired difference. <strong>The proper fraction is <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mn>2</mn><mn>9</mn></mfrac></mstyle></math>.</strong> Check: <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mn>9</mn><mn>2</mn></mfrac><mo>&#x2212;</mo><mfrac><mn>2</mn><mn>9</mn></mfrac><mo>=</mo><mfrac><mn>81</mn><mn>18</mn></mfrac><mo>&#x2212;</mo><mfrac><mn>4</mn><mn>18</mn></mfrac><mo>=</mo><mfrac><mn>77</mn><mn>18</mn></mfrac></mstyle></math>.</span></p>"
+    }
+  ]
+}

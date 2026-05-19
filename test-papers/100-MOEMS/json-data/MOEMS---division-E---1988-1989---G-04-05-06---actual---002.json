@@ -1,0 +1,164 @@
+{
+  "paperTitle": "Olympiad 47",
+  "contestCode": "division-e",
+  "paperYear": 1988,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": { "points": 1, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Compare sardine prices — 3 for $2 vs 4 for $2.50 — for 12 cans",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["unit-rate", "comparison", "money"],
+      "skillCategoryCode": "IQ-MONEY",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A certain brand of sardines is usually sold at 3 cans for $2. Suppose the price is changed to 4 cans for $2.50. Will the new cost for 12 cans be more or less than the usual cost for 12 cans, and by how much?</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Ba01"], "allowedAnswers": [[["less by $0.50", "less by 50 cents", "$0.50 less", "50 cents less"]]] }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>The cost of 12 cans at the old rate was 4 &times; $2 or $8. The cost of 12 cans at the new rate was 3 &times; $2.50 or $7.50. The new price for 12 cans is <span class='em-answer'>$0.50 less</span> than the old price for 12 cans.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 2, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find N buttons using three divisibility conditions",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["remainder", "simultaneous-conditions", "number-theory"],
+      "skillCategoryCode": "DIVMOD-CRT-INTRO",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>N is the number of buttons in a sewing box.</span></p><p><span class='audio-enabled'>a). N is more than 40 but less than 80.</span></p><p><span class='audio-enabled'>b). When N is divided by 5, the remainder is 2.</span></p><p><span class='audio-enabled'>c). When N is divided by 7, the remainder is 4.</span></p><p><span class='audio-enabled'>Find the value of N.</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Bb01"], "allowedAnswers": [[["67"]]] }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>Method 1:</strong> Condition b: N could be 42, 47, 52, 57, 62, 67, 72, 77. Condition c: N could be 46, 53, 60, 67, 74. The number that satisfies all three conditions is <span class='em-answer'>67</span>.</span></p><p><span class='audio-enabled'><strong>Method 2:</strong> N must end in 2 or 7. Begin with 6 &times; 7 + 4 = 46 and count by 7s to the first number ending in 2 or 7. This yields 46, 53, 60, 67. The required number is 67.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 3, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find smallest of five consecutive numbers with sum 100",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["consecutive-numbers", "arithmetic-sequence", "word-problem"],
+      "skillCategoryCode": "IQ-CONSEC-NUM",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Consecutive numbers are whole numbers that follow in order such as 3, 4, 5. Find the smallest of the five consecutive numbers whose sum is 100.</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Bc01"], "allowedAnswers": [[["18"]]] }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>The average of the five consecutive numbers is 100 / 5 or 20, which also happens to be the middle (3rd) number. The smallest of the five consecutive numbers is <span class='em-answer'>18</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 4, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find distance cat covers in 12 steps given dog/cat step ratio",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["ratio", "proportional-reasoning", "word-problem"],
+      "skillCategoryCode": "CHAIN-DIRECT-REL",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A dog takes 3 steps to walk the same distance for which a cat takes 4 steps. Suppose 1 step of the dog covers 1 foot. How many feet would the cat cover in taking 12 steps?</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Bd01"], "allowedAnswers": [[["9"]]],  "answerUnit": "feet" }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>For each 4 steps the cat takes, the dog takes 3. Therefore when the cat takes 3 &times; 4 = 12 steps, the dog takes 3 &times; 3 = 9 steps, which covers a distance of 9 feet. Therefore the cat covers <span class='em-answer'>9 feet</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 5, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Solve addition alphametic THIS + IS = KEEN, N=6, T>1 — find THIS",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["cryptarithm", "addition", "alphametic"],
+      "skillCategoryCode": "CRYPT-ALPHA-ADD-3-PLUS-DIGIT",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In the addition problem at the right, different letters represent different digits. It is also given that N is 6 and T is greater than 1. What four-digit number does T H I S represent?</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---1988-1989---G-04-05-06---actual---002-Q05-001.svg' style='width:100px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Be01"], "allowedAnswers": [[["7953"]]] }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>(1) S must be 3 or 8. (2) Since there must be a carry of 1 from the 100s column, H = 9 and E = 0. Then I = 5.</span></p><p><span class='audio-enabled'>(3) If S = 8, the carry of 1 to the tens column would make E an odd number. But this is impossible because E = 0. Therefore S = 3.</span></p><p><span class='audio-enabled'>(4) T cannot be 1, 3, 5, 6, 9. If T = 7, K = 8. This does not violate any of the given conditions.</span></p><p><span class='audio-enabled'>(5) The required number is <span class='em-answer'>7953</span>.</span></p>"
+    }
+  ]
+}

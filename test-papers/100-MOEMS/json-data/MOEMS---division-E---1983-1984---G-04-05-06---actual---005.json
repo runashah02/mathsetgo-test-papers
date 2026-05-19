@@ -1,0 +1,309 @@
+{
+  "paperTitle": "Olympiad 25",
+  "contestCode": "division-e",
+  "paperYear": 1983,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find age 6 years from now given current age is multiple of 7 and next year is multiple of 5",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "isQuestionCopyrighted": true,
+      "tags": [
+        "multiples",
+        "age",
+        "modular-arithmetic"
+      ],
+      "skillCategoryCode": "DIVMOD-PATTERN-DIST",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>My age this year is a multiple of 7. Next year it will be a multiple of 5. I am more than 20 years of age but less than 80. How old will I be 6 years from now?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "25a01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "55"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Multiples of 7 between 20 and 80: 21, 28, 35, 42, 49, 56, 63, 70, 77.</span></p><p><span class='audio-enabled'>Next year must be a multiple of 5, so this year ends in 4 or 9. Only 49 satisfies this.</span></p><p><span class='audio-enabled'>Current age = 49. Six years from now = 49 + 6 = <span class='em-answer'>55</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Count total games in a round-robin tournament of 6 people each playing 3 games per opponent",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "tags": [
+        "combinations",
+        "tournament",
+        "counting"
+      ],
+      "skillCategoryCode": "PERM-COMB-LIST",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Six people participated in a checker tournament. Each participant played exactly three games with each of the other participants. How many games were played in all?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "25a02"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "45"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Number of unique pairs from 6 people = 6 × 5 ÷ 2 = 15 pairs.</span></p><p><span class='audio-enabled'>Each pair plays 3 games: 15 × 3 = <span class='em-answer'>45</span> games in all.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find three consecutive numbers whose product is 15600",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "isQuestionCopyrighted": true,
+      "tags": [
+        "consecutive-numbers",
+        "product",
+        "estimation"
+      ],
+      "skillCategoryCode": "GAUSS-FIND-SEQ-FROM-SUM",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Consecutive numbers are counting numbers that follow in order as in the case of 3, 4, 5, 6, and 7. Find three consecutive numbers whose product is 15,600.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "25a03"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "24, 25, 26",
+                    "24 25 26"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Since 20³ = 8,000 and 30³ = 27,000, the numbers are between 20 and 30.</span></p><p><span class='audio-enabled'>One of them must end in 5 (otherwise the product cannot end in 0). Try 24 × 25 × 26 = 15,600. ✓</span></p><p><span class='audio-enabled'>The three consecutive numbers are <span class='em-answer'>24, 25, and 26</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the third number so that the average of 1/2, 1/3, and the third number is 1",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "tags": [
+        "average",
+        "fractions",
+        "algebra"
+      ],
+      "skillCategoryCode": "GAUSS-FIND-SEQ-FROM-SUM",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Of three numbers, two are 1/2 and 1/3. What should the third number be so that the average of all three is 1?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "25a04"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "2 1/6",
+                    "2⅙",
+                    "13/6",
+                    "2.1666",
+                    "2.17"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>For the average to be 1, the sum of the three numbers must be 3.</span></p><p><span class='audio-enabled'>1/2 + 1/3 + N = 3. 3/6 + 2/6 + N = 3. 5/6 + N = 3. N = 3 − 5/6 = 18/6 − 5/6 = <span class='em-answer'>13/6 = 2⅙</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the sum A+B in the four-digit number A55B divisible by 36",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "isQuestionCopyrighted": true,
+      "tags": [
+        "divisibility",
+        "digit-puzzle",
+        "number-theory"
+      ],
+      "skillCategoryCode": "DIVMOD-DIVISIBILITY",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The four-digit number A55B is divisible by 36. What is the sum of A and B?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "25a05"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "8"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>36 = 4 × 9. Divisible by 4: last two digits 5B must be divisible by 4. 52 ÷ 4 = 13 (B = 2) or 56 ÷ 4 = 14 (B = 6).</span></p><p><span class='audio-enabled'>Divisible by 9: digit sum A + 5 + 5 + B = A + 10 + B must be a multiple of 9.</span></p><p><span class='audio-enabled'>If B = 2: A + 12 = 18, so A = 6. If B = 6: A + 16 = 18, so A = 2. In both cases, A + B = <span class='em-answer'>8</span>.</span></p>"
+    }
+  ]
+}

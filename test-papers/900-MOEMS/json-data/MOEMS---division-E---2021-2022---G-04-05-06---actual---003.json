@@ -1,0 +1,305 @@
+{
+  "paperTitle": "Olympiad 3 (Div E), January 11, 2022",
+  "contestCode": "division-e",
+  "paperYear": 2022,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the product using commutative and associative properties of multiplication",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 3,
+      "tags": [
+        "multiplication",
+        "commutative-property",
+        "associative-property",
+        "mental-math"
+      ],
+      "skillCategoryCode": "MULT-PROPERTIES",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>What whole number is equal to 2 × 3 × 4 × 5 × 7 × 25?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "3a01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "21000",
+                    "21,000"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Use commutative & associative properties of multiplication.</em></span></p><p><span class='audio-enabled'>Rewrite the original product 2 × 3 × 4 × 5 × 7 × 25 as (2 × 5) × (4 × 25) × (3 × 7). Now multiply to get 10 × 100 × 21 = <strong>21,000</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Multiply the numbers in the original order.</em></span></p><p><span class='audio-enabled'>Multiply continuously: 2 × 3 = 6, 6 × 4 = 24, 24 × 5 = 120, and 120 × 7 = 840. The final multiplication is 840 × 25. (A clever way to multiply by 25 is to divide the other factor by 4 and then multiply by 100. This results in 840 ÷ 4 × 100 = 21,000.)</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Count how many times a digit appears when writing numbers 1 to 85",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "tags": [
+        "counting",
+        "digit-counting",
+        "patterns"
+      ],
+      "skillCategoryCode": "SYSCOUNT-DIGIT",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Sarah wrote the whole numbers from 1 to 85 on a sheet of paper. How many times did Sarah write the digit 7?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "3b01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "18"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Make an organized list.</em></span></p><p><span class='audio-enabled'>Consider grouping by tens digits.</span></p><div class='scroller-h'><table class='tbl-blue-grid'><tr><td>Place Value</td><td>0-9</td><td>10-19</td><td>20-29</td><td>30-39</td><td>40-49</td><td>50-59</td><td>60-69</td><td>70-79</td><td>80-85</td></tr><tr><td>Number of 7s</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>11</td><td>0</td></tr></table></div><p><span class='audio-enabled'>The total number of times 7 appears is <strong>18</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: List all of the numbers that contain a 7.</em></span></p><p><span class='audio-enabled'>Start from 1 and list all numbers with a 7 digit: 7, 17, 27, 37, 47, 57, 67, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79. Be sure to count 77 as two 7 digits. The answer is <strong>18</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Ratio problem – find original number of paper clips",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "ratio",
+        "algebra",
+        "word-problem"
+      ],
+      "skillCategoryCode": "RATIO-SHARE-EQUAL",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Bert and Ernie are looking at their paper clip collections. Bert has 5 paper clips for every 3 paper clips that Ernie has. If Bert gives Ernie 12 paper clips, they will have the same number of paper clips. How many paper clips did Bert have before giving Ernie the 12 paper clips?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "3c01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "60"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Create an organized list.</em></span></p><p><span class='audio-enabled'>Since Bert will be giving Ernie 12 paper clips, he must initially have at least 25.</span></p><div class='scroller-h'><table class='tbl-blue-grid'><tr><td>Bert</td><td>Ernie</td><td>B − 12</td><td>E + 12</td><td>Difference</td></tr><tr><td>25</td><td>15</td><td>13</td><td>27</td><td>14</td></tr><tr><td>30</td><td>18</td><td>18</td><td>30</td><td>12</td></tr><tr><td>35</td><td>21</td><td>23</td><td>33</td><td>10</td></tr><tr><td>40</td><td>24</td><td>28</td><td>36</td><td>8</td></tr><tr><td>...</td><td>...</td><td>...</td><td>...</td><td>...</td></tr><tr><td>60</td><td>36</td><td>48</td><td>48</td><td>0</td></tr></table></div><p><span class='audio-enabled'>Notice that as Bert's number increases by 5, the difference decreases by 2. We want the difference to equal 0. From 40, we need to increase Bert's number by 4(5) = 20. Therefore, Bert has 40 + 20 = <strong>60</strong> paper clips. When Bert has 60 paper clips, Ernie has 36. After Bert gives Ernie 12 paper clips, they each have 48.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Use algebraic reasoning.</em></span></p><p><span class='audio-enabled'>Let 5p represent the number of paper clips Bert has so 3p can represent the number for Ernie. Then set up and solve the equation: 5p − 12 = 3p + 12 → 2p = 24 so p = 12. Thus, Bert has 5(12) = <strong>60</strong> paper clips.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find perimeter of square cut from rectangle",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "geometry",
+        "perimeter",
+        "area",
+        "rectangles",
+        "squares"
+      ],
+      "skillCategoryCode": "MENS-FIND-PERIMETER",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A rectangle that measures 12 inches × 18 inches, is cut into six identical squares by making three cuts. How many inches is the perimeter of one of those six squares?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "3d01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "24"
+                  ]
+                ]
+              ],
+              "answerUnit": "inches"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Draw a picture.</em></span></p><p><span class='audio-enabled'>Draw the rectangle and determine how to make the cuts to create the six identical squares. Once you do this, you will see that each side of each square must be 6 inches, so the perimeter of each square will be 4 × 6 = <strong>24 inches</strong>.</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---2021-2022---G-04-05-06---actual---003-Q04-001.svg' style='width:150px; height: auto;' class='mb-2' /><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Use the concept of area.</em></span></p><p><span class='audio-enabled'>Since the area of the rectangle is 12 × 18 = 216 in², the area of each of the 6 squares is 216 ÷ 6 = 36 in². Thus, the side of each square is 6 and its perimeter is 4 × 6 = <strong>24 inches</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Cryptarithm subtraction – find greatest value of WARM",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 7,
+      "tags": [
+        "cryptarithm",
+        "subtraction",
+        "logic",
+        "maximize"
+      ],
+      "skillCategoryCode": "CRYPT-ALPHA-SUB",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Suppose that WARM − COLD = 6591 and each letter represents a different digit from 0 through 7. What is the greatest four-digit number WARM?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "3e01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "7643"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Consider the equivalent addition problem.</em></span></p><p><span class='audio-enabled'>Rewrite the problem as COLD + 6591 = WARM. Since C + 6 = W and the only digits to use are 0 − 7, C = 1 and W = 7. Since L + 9 results in a number greater than 9, (O + 5) + 1 = A so O = 0 and A = 6. So far we have that 10LD + 6591 = 76RM. It follows that D + 1 = M and L + 9 = R + 10 so L = R + 1. The two pairs of numbers remaining to get these results are:</span></p><p><span class='audio-enabled'>(1) D = 2, M = 3 and L = 5, R = 4, which leads to 1052 + 6591 = 7643 or</span></p><p><span class='audio-enabled'>(2) D = 4, M = 5 and L = 3, R = 2, which leads to 1034 + 6591 = 7625.</span></p><p><span class='audio-enabled'>Since we are asked for the greatest value for WARM, use <strong>7643</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Start by considering possible values for the thousands place.</em></span></p><p><span class='audio-enabled'>Since the greatest single digit number is 7, W = 7 and C = 1. The 9 in the tens place indicates regrouping from the hundreds place. Since we cannot regroup from the thousands place, the only possible values for A and O are 6 and 0 respectively. Since M − D = 1, M and D can be (1) 3 and 2, (2) 4 and 3, or (3) 5 and 4. If we try 3 and 2, we get 76R3 − 10L2 = 6591 so R = 4, L = 5, and WARM = 7643. If we try 4 and M and D, we get 76R4 − 10L3 = 6591 and the remaining digits, 2 and 5, do not lead to a solution. If we try 5 and 4 for M and D, we get 76R5 − 10L4 = 6591 so R = 2, L = 3, and WARM = 7625. The greatest value for WARM is <strong>7643</strong>.</span></p>"
+    }
+  ]
+}

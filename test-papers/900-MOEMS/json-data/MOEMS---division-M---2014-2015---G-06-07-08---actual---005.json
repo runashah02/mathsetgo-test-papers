@@ -1,0 +1,306 @@
+{
+  "paperTitle": "Set 14: Olympiad 5",
+  "contestCode": "division-m",
+  "paperYear": 2014,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Arithmetic mean sequence - find first non-integer term",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 3,
+      "tags": [
+        "sequence",
+        "arithmetic-mean",
+        "mixed-numbers",
+        "fractions"
+      ],
+      "skillCategoryCode": "PATTERN-ARITH-SEQ",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The first three terms of a sequence are 12, 25 and 17. The fourth term, and each term thereafter, is the arithmetic mean of the previous three terms. Compute the first <em>non-integer</em> term and write it as a mixed number.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "5a01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "18 1/3",
+                    "18⅓"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>Strategy:</strong> <em>Calculate each new term.</em></span></p><p><span class='audio-enabled'>The fourth term is (12 + 25 + 17) ÷ 3 = 54 ÷ 3 = 18.</span></p><p><span class='audio-enabled'>The fifth term is (25 + 17 + 18) ÷ 3 = 60 ÷ 3 = 20.</span></p><p><span class='audio-enabled'>The sixth term is (17 + 18 + 20) ÷ 3 = 55 ÷ 3 = <strong>18<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/3\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>3</mn></mfrac></mstyle></math></strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Coin flip game on number line - find number of heads",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "tags": [
+        "number-line",
+        "coin-flip",
+        "algebra",
+        "logic"
+      ],
+      "skillCategoryCode": "TWOQ-SUM-DIFF",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Ingrid begins a game by placing a marker on 0 on the number line. She flips a fair coin and moves the marker one unit right if heads and one unit left if tails. After 85 flips, Ingrid's marker is on +17. How many of the flips were heads?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "5b01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "51"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>Method 1:</strong> <em>Strategy: Pair each tail with a head.</em></span></p><p><span class='audio-enabled'>Of the 85 flips, 17 were heads that did not match any of the tails. Of the remaining 68 flips, half were heads and half were tails. The total number of heads was 34 + 17 = <strong>51</strong>.</span></p><p><span class='audio-enabled'><strong>Method 2:</strong> <em>Strategy: Use algebra.</em></span></p><p><span class='audio-enabled'>Let H = the number of heads flipped so 85 − H is the number of tails. Since the number of heads was greater than the number of tails by 17, H − (85 − H) = 17. Thus 2H = 102 and H = <strong>51</strong>.</span></p><p><span class='audio-enabled'><strong>Follow-Ups:</strong> (1) Use all the conditions in the original problem to find the longest possible string of consecutive heads. [51] (2) What is the left most point on the number line that could have been reached if all the same conditions were applied? [−34]</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Magic square - find product of unknowns",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "magic-square",
+        "algebra",
+        "grid",
+        "equations"
+      ],
+      "skillCategoryCode": "CHAIN-SYMBOL-VALUE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In the square array at the right, the sum of the numbers in each row, column, and diagonal is the same. Find the product <em>a</em> × <em>b</em> × <em>c</em>.</span></p><table class='tbl-blue-grid'><tr><td>−3</td><td>+7</td><td>+5</td></tr><tr><td><em>a</em></td><td>+3</td><td><em>b</em></td></tr><tr><td><em>c</em></td><td>−1</td><td>+9</td></tr></table>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "5c01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "-55"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>Strategy:</strong> <em>Consider the results based upon the first row.</em></span></p><p><span class='audio-enabled'>The sum of the numbers in the first row is −3 + 7 + 5 = 9. Therefore every row, column, and diagonal totals to 9. In column three, 5 + <em>b</em> + 9 = 9, so <em>b</em> = −5.</span></p><p><span class='audio-enabled'>In row three, <em>c</em> − 1 + 9 = 9 so <em>c</em> = 1.</span></p><p><span class='audio-enabled'>To find <em>a</em> use column one or row two to set up an equation. The value of <em>a</em> is 11.</span></p><p><span class='audio-enabled'>The product of <em>a</em> × <em>b</em> × <em>c</em> = 11 × −5 × 1 = <strong>−55</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Exponent equation - find value of N",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "exponents",
+        "algebra",
+        "powers-of-2",
+        "equations"
+      ],
+      "skillCategoryCode": "EXP-LAWS-SIMPLIFY",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Find the value of the whole number <em>N</em> which satisfies 2³ × 4<sup><em>N</em></sup> = 8⁵.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "5d01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "6"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>Method 1:</strong> <em>Strategy: Express each side of the equation as a power of 2.</em></span></p><p><span class='audio-enabled'>The expression 4<sup><em>N</em></sup> can be expressed as (2²)<sup><em>N</em></sup> = 2<sup>2<em>N</em></sup>.</span></p><p><span class='audio-enabled'>8⁵ can be expressed as (2³)⁵ = 2¹⁵.</span></p><p><span class='audio-enabled'>2³ × 4<sup><em>N</em></sup> = 2³ × 2<sup>2<em>N</em></sup> = 2<sup>3 + 2<em>N</em></sup> = 2¹⁵. Since the bases of the two expressions are the same, the exponents must be equal. Solve 3 + 2<em>N</em> = 15 to get <em>N</em> = <strong>6</strong>.</span></p><p><span class='audio-enabled'><strong>Method 2:</strong> <em>Strategy: Expand both sides of the equation.</em></span></p><p><span class='audio-enabled'>Notice that 2³ = 8. Therefore, 8 × 4<sup><em>N</em></sup> = 8 × 8 × 8 × 8 × 8.</span></p><p><span class='audio-enabled'>Divide by 8 to get 4<sup><em>N</em></sup> = 8 × 8 × 8 × 8. Replace each 8 with 2 × 2 × 2 and the 4 with 2².</span></p><p><span class='audio-enabled'>(2²)<sup><em>N</em></sup> = (2 × 2 × 2) × (2 × 2 × 2) × (2 × 2 × 2) × (2 × 2 × 2). It follows that 2<sup>2<em>N</em></sup> = 2¹² so 2<em>N</em> = 12 and <em>N</em> = <strong>6</strong>.</span></p><p><span class='audio-enabled'><strong>Follow-Up:</strong> Given 5<sup><em>M</em></sup> × 2<sup>5</sup> × 5² = 10<sup><em>N</em></sup> for some whole numbers <em>M</em> and <em>N</em>. What are the values for <em>M</em> and <em>N</em>? [M = 3 and N = 5]</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Pythagorean theorem - distance saved by direct route",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 7,
+      "tags": [
+        "pythagorean-theorem",
+        "geometry",
+        "distance",
+        "right-triangles"
+      ],
+      "skillCategoryCode": "PYTHAG-FIND-HYPOT",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>John travels from <em>A</em> to <em>B</em> to <em>C</em> to <em>D</em> along the solid straight paths shown with <span style='text-decoration: overline;'>AB</span> ⊥ <span style='text-decoration: overline;'>BC</span> and <span style='text-decoration: overline;'>BC</span> ⊥ <span style='text-decoration: overline;'>CD</span>. If <em>AB</em> = 8 miles, <em>BC</em> = 9 miles, and <em>CD</em> = 4 miles, then how many miles would John save if he took the shorter direct route shown as the dotted straight-line segment <span style='text-decoration: overline;'>AD</span>?</span></p><img src='/assets/MOEMS/division-m/MOEMS---division-M---2014-2015---G-06-07-08---actual---005-Q05-001.svg' style='width:200px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "5e01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "6"
+                  ]
+                ]
+              ],
+              "answerUnit": "miles"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>Method 1:</strong> <em>Strategy: Use the Pythagorean theorem.</em></span></p><img src='/assets/MOEMS/division-m/MOEMS---division-M---2014-2015---G-06-07-08---actual---005-Q05-002.svg' style='width:200px; height: auto;' class='mb-2' /><p><span class='audio-enabled'>Complete rectangle <em>BCDE</em>. Side <em>BE</em> = 4 and side <em>DE</em> = 9. In right triangle <em>AED</em>, <em>AE</em> = 12 and <em>DE</em> = 9. Apply the Pythagorean theorem that says that <em>AD</em>² = 12² + 9² = 144 + 81 = 225. Therefore <em>AD</em> = 15 miles. The route that John took was 8 + 9 + 4 = 21 miles. John would save 21 − 15 = <strong>6 miles</strong> if he took the shorter direct route.</span></p><p><span class='audio-enabled'><strong>Method 2:</strong> <em>Strategy: Use similar triangles.</em></span></p><img src='/assets/MOEMS/division-m/MOEMS---division-M---2014-2015---G-06-07-08---actual---005-Q05-003.svg' style='width:200px; height: auto;' class='mb-2' /><p><span class='audio-enabled'>Right triangle <em>ABF</em> and right triangle <em>CDF</em> are similar since the angles of one triangle are the same as the angles in the second triangle.</span></p><p><span class='audio-enabled'>Since side <em>AB</em> is 8 and side <em>CD</em> is 4, the ratio of the corresponding sides of the two triangles is 2 to 1. Since <em>BC</em> = 9, if we let <em>CF</em> = <em>x</em>, then <em>BF</em> = 2<em>x</em> and <em>x</em> + 2<em>x</em> = 9 so <em>x</em> = 3. This means that <em>CF</em> = 3 and <em>BF</em> = 6. Apply the Pythagorean theorem to find <em>DF</em>. <em>DF</em>² = 3² + 4² = 9 + 16 = 25. Thus <em>DF</em> = 5. [It should be noted that the numbers 3, 4, and 5 are commonly used to represent the lengths of the sides of a right triangle.] Since the sides of the triangle <em>ABF</em> are twice the lengths of the sides of triangles <em>CDF</em>, <em>AF</em> = 10 and <em>AD</em> = 5 + 10 = 15. Since the distance John traveled was 21 miles he could have saves <strong>6 miles</strong> by using the direct route.</span></p><p><span class='audio-enabled'><strong>Follow-Up:</strong> In the original problem, let points <em>A</em>, <em>B</em>, and <em>C</em> be along the edges of one face of a rectangular solid, and points <em>B</em>, <em>C</em>, and <em>D</em> be along the edges of an adjacent side as shown. To the nearest whole number, how many miles would John save by taking the even shorter route directly from point <em>A</em> to point <em>D</em>? [8]</span></p>"
+    }
+  ]
+}

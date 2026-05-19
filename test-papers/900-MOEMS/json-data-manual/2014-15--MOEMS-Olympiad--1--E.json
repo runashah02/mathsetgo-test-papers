@@ -1,0 +1,305 @@
+{
+    "paperTitle": "Olympiad 1 (Div E), November 18, 2014",
+    "contestCode": "division-e",
+    "paperYear": 2014,
+    "actualPaper": true,
+    "paperByConductingBody": true,
+    "questions": [
+        {
+            "scoringPolicy": {
+                "points": 1,
+                "negativePoints": 0,
+                "unansweredPenalty": 0,
+                "allowPartialScoring": 0
+            },
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Find N in a multiplication equation using grouping of consecutive numbers",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 0,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 3,
+            "tags": [
+                "arithmetic",
+                "grouping",
+                "consecutive-numbers",
+                "multiplication"
+            ],
+            "skillCategoryCode": "GAUSS-PAIRING-METHOD",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>What is the value of <em>N</em> that makes the sentence true?&nbsp; 1 + 2 + 3 + 4 + 5 + 6 = 3 &times; <em>N</em></span></p>",
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": [
+                        {
+                            "caseSensitive": false,
+                            "ignoreSpaces": true,
+                            "answerCodes": [
+                                "1a01"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        "7"
+                                    ]
+                                ]
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Use grouping.</em></span></p><p><span class='audio-enabled'>Observe that the six numbers being added are consecutive and can be grouped into three pairs that will have the same sum. Starting with the two middle numbers: 3 + 4 = 7; and working outwards: 2 + 5 = 7 and 1 + 6 = 7. This makes three groups of 7. The sum is equal to 3 &times; <em>N</em>, therefore <strong><em>N</em> = 7</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Use the commutative property and grouping.</em></span></p><p><span class='audio-enabled'>Observe that 3 &times; <em>N</em> means 3 groups of <em>N</em> or equivalently <em>N</em> groups of 3. Count the number of groups of 3. One group of 3 is 1 + 2, 3 alone is a second group of 3, 4 + 5 is three more groups of 3 and 6 is two more groups of 3. A total of 7 groups of 3 so <em>N</em> = 7.</span></p><div class='scroller-h'><img src='/assets/MOEMS/O1-14-15-Q1-EXPLANATION.svg' style='width:500px; height: auto;' class='mb-2' /></div><p><span class='audio-enabled'><strong>METHOD 3:</strong> <em>Strategy: Use arithmetic and algebra.</em></span></p><p><span class='audio-enabled'>Add the numbers on the left side of the equation and then divide both sides of the equation by 3. Thus 21 = 3 &times; <em>N</em>, so <strong><em>N</em> = 7</strong>.</span></p>"
+        },
+        {
+            "scoringPolicy": {
+                "points": 2,
+                "negativePoints": 0,
+                "unansweredPenalty": 0,
+                "allowPartialScoring": 0
+            },
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Pascal's Triangle – sum of numbers in the seventh row",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 5,
+            "tags": [
+                "Pascal's-triangle",
+                "pattern",
+                "doubling",
+                "row-sum"
+            ],
+            "skillCategoryCode": "PATTERN-PASCAL",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>Pascal&rsquo;s Triangle is shown here. The first and last number in each row is 1. Each of the other numbers is the sum of the two numbers diagonally above it, as shown by the arrows. Five rows are shown. If the pattern is continued for two more rows, what is the sum of all seven numbers in that row?</span></p><div><img src='/assets/MOEMS/O1-14-15-Q2.svg' style='width:200px; height: auto;' class='mb-2' /></div>",
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": [
+                        {
+                            "caseSensitive": false,
+                            "ignoreSpaces": true,
+                            "answerCodes": [
+                                "1b01"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        "64"
+                                    ]
+                                ]
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Find a pattern for the sums of the numbers in each row.</em></span></p><p><span class='audio-enabled'>The sums of the numbers in each row starting at the top of the triangle are: 1, 2, 4, 8, and 16. Each subsequent row is double the previous row so the sixth row adds to 32 and the seventh row has a sum of <strong>64</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Continue the diagram and then add.</em></span></p><p><span class='audio-enabled'>The sixth row is 1 5 10 10 5 1 and the seventh row is 1 6 15 20 15 6 1. The sum of the numbers in the seventh row is <strong>64</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 3:</strong> <em>Strategy: Use the diagram to determine the pattern.</em></span></p><p><span class='audio-enabled'>Note that from the top to the bottom of the diagram every row has two arrows from each number, representing the fact that in the row below, each of the numbers in the row above will be counted twice. Thus the sum in each succeeding row is twice the sum of the previous row. The sixth and seventh rows add to 32 and <strong>64</strong>, respectively.</span></p>"
+        },
+        {
+            "scoringPolicy": {
+                "points": 3,
+                "negativePoints": 0,
+                "unansweredPenalty": 0,
+                "allowPartialScoring": 0
+            },
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Venn diagram – students who like neither video games nor cartoons",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 5,
+            "tags": [
+                "Venn-diagram",
+                "sets",
+                "intersection",
+                "word-problem"
+            ],
+            "skillCategoryCode": "SET-WORD-VENN",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>In a class of 27 students, 16 like video games and 20 like cartoons. If 12 students like <em>both</em> video games and cartoons, how many students do not like either?</span></p>",
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": [
+                        {
+                            "caseSensitive": false,
+                            "ignoreSpaces": true,
+                            "answerCodes": [
+                                "1c01"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        "3"
+                                    ]
+                                ]
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Create a Venn diagram.</em></span></p><img src='/assets/MOEMS/O1-14-15-Q3-EXPLANATION.svg' style='width:200px; height: auto;' class='mb-2' /><p><span class='audio-enabled'>Start the diagram by placing the 12 in the region that displays students who like both video games and cartoons. Since 16 students like video games, 16 &minus; 12 = 4 students like only video games. Since 20 students like cartoons, 20 &minus; 12 = 8 students like only cartoons. Adding the number of students in these 3 categories accounts for 4 + 12 + 8 = 24 students. Since the class has 27 students, the number of students who do not like either is 27 &minus; 24 = <strong>3</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Make a table to represent each student.</em></span></p><p><span class='audio-enabled'>Let V represent the students who like video games and let C represent those who like cartoons.</span></p><div class='scroller-h'><table class='number-tbl'><tr><td>V</td><td>V</td><td>V</td><td>V</td><td>V</td><td>V</td><td>V</td><td>V</td><td>V</td><td>V</td><td>V</td><td>V</td><td>V</td><td>V</td><td>V</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td>C</td><td>C</td><td>C</td><td>C</td><td>C</td><td>C</td><td>C</td><td>C</td><td>C</td><td>C</td><td>C</td><td>C</td><td>C</td><td>C</td><td>C</td><td>C</td><td>C</td><td>C</td><td>C</td><td>C</td><td></td><td></td><td></td></tr></table></div><p><span class='audio-enabled'> The three empty spaces at the end of the table represent the students who like neither.</span></p>"
+        },
+        {
+            "scoringPolicy": {
+                "points": 4,
+                "negativePoints": 0,
+                "unansweredPenalty": 0,
+                "allowPartialScoring": 0
+            },
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Area of overlapping rectangular region",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 5,
+            "tags": [
+                "area",
+                "overlap",
+                "rectangles",
+                "geometry"
+            ],
+            "skillCategoryCode": "COMPAREA-OVERLAP",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>Two 9 cm &times; 13 cm rectangles overlap as shown to form a 9 cm &times; 22 cm rectangle. What is the area of the <u>overlapping</u> rectangular region?</span></p><img src='/assets/MOEMS/O1-14-15-Q4.svg' style='width:200px; height: auto;' class='mb-2' />",
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": [
+                        {
+                            "caseSensitive": false,
+                            "ignoreSpaces": true,
+                            "answerCodes": [
+                                "1d01"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        "36"
+                                    ]
+                                ]
+                            ],
+                            "answerUnit": "sq cm"
+                        }
+                    ]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Consider the rectangles without any overlap.</em></span></p><p><span class='audio-enabled'>If the two rectangles did not overlap, the total length would be 13 + 13 = 26 cm. If we slide one of the rectangles over the other until the total length is 22 cm, there would be 26 &minus; 22 = 4 cm of overlap. Since the height is still 9 cm, the area of the overlap is 4 &times; 9 = <strong>36 sq cm</strong>.</span></p>"
+        },
+        {
+            "scoringPolicy": {
+                "points": 5,
+                "negativePoints": 0,
+                "unansweredPenalty": 0,
+                "allowPartialScoring": 0
+            },
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "System of three equations with shape symbols – find sum of one of each",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 2,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 7,
+            "tags": [
+                "simultaneous-equations",
+                "symbols",
+                "algebra",
+                "system-of-equations"
+            ],
+            "skillCategoryCode": "CHAIN-SYMBOL-VALUE",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>The following three statements are true:</span></p><p><span class='audio-enabled'>&Delta; + &Delta; + &#9671; = 18</span></p><p><span class='audio-enabled'>&#9671; + &#9671; + &#9633; = 22</span></p><p><span class='audio-enabled'>&#9633; + &#9633; + &Delta; = 17</span></p><p><span class='audio-enabled'>What is the value of &Delta; + &#9671; + &#9633;?</span></p>",
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": [
+                        {
+                            "caseSensitive": false,
+                            "ignoreSpaces": true,
+                            "answerCodes": [
+                                "1e01"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        "19"
+                                    ]
+                                ]
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Use the shapes as items placed on a balance scale.</em></span></p><p><span class='audio-enabled'>Place 2 &Delta;s and 1 &#9671; on one side of the scale and an 18 unit weight on the other side. Then add the remaining shapes to the first side and the corresponding weights to the other side of the scale. On one side we have (&Delta; + &Delta; + &#9671;) + (&#9671; + &#9671; + &#9633;) + (&#9633; + &#9633; + &Delta;) and on the other side 18 + 22 + 17. Therefore three of each shape equals 57, so one of each shape equals 57/3 = <strong>19</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Make a table.</em></span></p><div class='scroller-h'><table class='number-tbl'><tr><td>△</td><td>0</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td></tr><tr><td>◇</td><td>18</td><td>16</td><td>14</td><td>12</td><td>10</td><td>8</td><td>6</td><td>4</td><td>2</td><td>0</td></tr><tr><td>☆</td><td>X</td><td>X</td><td>X</td><td>X</td><td>2</td><td>6</td><td>10</td><td>14</td><td>18</td><td>22</td></tr></table></div><p><span class='audio-enabled'>Fill in the table with all possible values of &Delta; and compute the other values based upon the first and second equations. There is only one set of values that satisfy the third equation. These are shown in bold and 5 + 8 + 6 = <strong>19</strong>.</span></p>"
+        }
+    ]
+}

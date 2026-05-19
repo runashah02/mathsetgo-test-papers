@@ -1,0 +1,305 @@
+{
+  "paperTitle": "Olympiad 2 (Div M), December, 2002",
+  "contestCode": "division-m",
+  "paperYear": 2002,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Addition cryptarithm 4A + A4 = BCB – find digit A",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 3,
+      "tags": [
+        "cryptarithm",
+        "addition",
+        "digits",
+        "algebra"
+      ],
+      "skillCategoryCode": "CRYPT-ADD-SOME",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In the correctly worked out addition problem at the right, different letters represent different digits. What digit does <em>A</em> represent?</span></p><div style='font-family:monospace; font-size:1.2em; margin:8px 0; text-align:left;'><span>&nbsp;&nbsp;4<em>A</em></span><br/><span>+ <em>A</em>4</span><br/><span style='border-top:2px solid black;'><em>&nbsp;BCB</em></span></div>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "2a01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "7"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Examine the hundreds column first.</em></span></p><p><span class='audio-enabled'>Since the sum of any two 2-digit numbers is less than 200, <em>B</em> is 0 or 1. Because the leading digit is never 0, <em>B</em> is 1. In the units column, <em>A</em> + 4 ends in 1. <strong>The value of <em>A</em> is 7.</strong></span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Sum of two prime numbers is 2001 – find the larger prime",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "tags": [
+        "prime-numbers",
+        "sum-of-primes",
+        "even-prime",
+        "number-theory"
+      ],
+      "skillCategoryCode": "PATTERN-PRIME",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The sum of two prime numbers is 2001. What is the <em>larger</em> of these primes?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "2b01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "1999"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Use the fact that 2 is the only even prime.</em></span></p><p><span class='audio-enabled'>2001 is an odd number. If the sum of two numbers is odd, one addend is odd and the other is even. The only even prime is 2, so the two addends are 2 and 1999. <strong>The greater prime is 1999.</strong></span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "1+2+…+30 = 465; find N = 31+32+…+60",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "arithmetic-series",
+        "sum",
+        "consecutive-numbers",
+        "gauss"
+      ],
+      "skillCategoryCode": "GAUSS-PAIRING-METHOD",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>It is a fact that 1 + 2 + 3 + &hellip; + 28 + 29 + 30 = 465.</span></p><p><span class='audio-enabled'>What is the value of <em>N</em>, if 31 + 32 + 33 + &hellip; + 58 + 59 + 60 = <em>N</em>?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "2c01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "1365"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Compare the two series term by term.</em></span></p><p><span class='audio-enabled'>Increasing every term in the first series by 30 results in the second series. Each series has 30 terms. Therefore, increasing the given sum, 465, by 30 &times; 30 = 900 yields the desired sum. <strong><em>N</em> is 1365.</strong></span></p><p><span class='audio-enabled'><em>(Note: This can also be thought of as translating the entire series upwards by 30.)</em></span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Maxie lies Fri/Sat/Sun, Minnie lies Tue/Wed/Thu – on what day could both say 'Tomorrow I will lie'",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": [
+        "logic",
+        "truth-lie",
+        "days-of-week",
+        "deduction"
+      ],
+      "skillCategoryCode": "LOGIC-TRUTH-LIE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Maxie lies on Fridays, Saturdays, and Sundays, while he tells the truth on all other days. Minnie lies on Tuesdays, Wednesdays, and Thursdays, but she is truthful on all other days. On what day of the week could they both say, &ldquo;Tomorrow, I will lie.&rdquo;?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "2d01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "Thursday"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Determine the days on which each could make the statement.</em></span></p><p><span class='audio-enabled'>Suppose a &ldquo;truthteller&rdquo; says &ldquo;Tomorrow I will lie.&rdquo; The statement is true. Suppose a liar says &ldquo;Tomorrow I will lie.&rdquo; This statement is false, so tomorrow the speaker will tell the truth. <em>In either case, the speaker&rsquo;s &ldquo;truth status&rdquo; is different today from what it will be tomorrow.</em> The chart below gives the &ldquo;truth status&rdquo; for each speaker on each day of the week.</span></p><div class='scroller-h'><table class='tbl-blue-grid' style='text-align:center;'><tr><td><strong>Speaker</strong></td><td><strong>Sun</strong></td><td><strong>Mon</strong></td><td><strong>Tues</strong></td><td><strong>Wed</strong></td><td><strong>Thurs</strong></td><td><strong>Fri</strong></td><td><strong>Sat</strong></td></tr><tr><td>Maxie</td><td>F</td><td>T</td><td>T</td><td>T</td><td>T</td><td>F</td><td>F</td></tr><tr><td>Minnie</td><td>T</td><td>T</td><td>F</td><td>F</td><td>F</td><td>T</td><td>T</td></tr></table></div><p><span class='audio-enabled'>The only two consecutive days in which the truth status changes for <em>both</em> speakers is from Thursday to Friday. <strong>The day on which both could say &ldquo;Tomorrow I will lie&rdquo; is Thursday.</strong></span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Two congruent isosceles triangles overlap with overlap area 12 sq cm – find area of triangle ABC",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "overlapping-triangles",
+        "area",
+        "congruent-triangles",
+        "geometry"
+      ],
+      "skillCategoryCode": "COMPAREA-OVERLAP",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Two congruent isosceles triangles, <em>ABC</em> and <em>DEF</em>, overlap so that their bases are parallel and the vertex of each is the midpoint of the base of the other as shown. If the area of the overlap is 12 sq cm, how many sq cm are in the area of triangle <em>ABC</em>?</span></p><img src='/assets/MOEMS/O2-2-3-Q5-M.svg' style='width:120px; height:auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "2e01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "24"
+                  ]
+                ]
+              ],
+              "answerUnit": "sq cm"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Split the figure into congruent triangles.</em></span></p><img src='/assets/MOEMS/O2-2-3-Q5-M-EXPLANATION.svg' style='width:100px; height: auto;' class='mb-2' /><p><span class='audio-enabled'>Draw <em>GH</em> as shown. The entire figure consists of six congruent triangles, two of which are shaded. The shaded region has an area of 12 cm<sup>2</sup>, so each of the six congruent triangles has an area of 6 cm<sup>2</sup>. Triangle <em>ABC</em> is composed of four of the smaller triangles, and <strong>the area of triangle <em>ABC</em> is 24 cm<sup>2</sup>.</strong></span></p>"
+    }
+  ]
+}

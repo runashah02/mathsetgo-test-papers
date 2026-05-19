@@ -1,0 +1,1643 @@
+{
+  "paperTitle": "Mathematics Kangaroo 2011, Group Écolier (Grades 3 and 4), Austria - 17.3.2011",
+  "contestCode": "ecolier",
+  "paperYear": 2011,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "isQuestionCopyrighted": true,
+  "credit": "© Mathematics Kangaroo / Math Kangaroo, Austria, 2011",
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0.75,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find the day of the week Bernd paints the last letter of KANGAROO starting on Wednesday",
+      "focusFirstInput": true,
+      "totalPoints": 3,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "DAY-OF-WEEK",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "© Mathematics Kangaroo / Math Kangaroo, Austria, 2011",
+      "tags": ["days-of-week", "counting", "calendar"],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Bernd wants to paint the word KANGAROO. He begins on a Wednesday and paints one letter each day. On which day will he paint the last letter?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "Monday",
+              "answerCodes": ["ek11a"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "Tuesday",
+              "answerCodes": ["ek11b"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "Wednesday",
+              "answerCodes": ["ek11c"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'><span class='em-answer'>Wednesday is the correct answer.</span></span></p><p><span class='audio-enabled'>KANGAROO has 8 letters. Day 1 (K) = Wednesday. After 7 more days, day 8 (O) falls on <span class='em-answer'>Wednesday</span> again (7 days later is the same weekday).</span></p>"
+            },
+            {
+              "content": "Thursday",
+              "answerCodes": ["ek11d"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "Friday",
+              "answerCodes": ["ek11e"],
+              "allowedAnswers": [[[0]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0.75,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find which stone balances the scales given weights on each side",
+      "focusFirstInput": true,
+      "totalPoints": 3,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "BALANCE-SCALE",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "© Mathematics Kangaroo / Math Kangaroo, Austria, 2011",
+      "tags": ["balance", "weight", "scales"],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Which stone should Mr Flintstone place on the right side of the scales, so that both sides weigh the same?</span></p><img src='/assets/MATH-KANGAROO/ecolier/MATH-KANGAROO---ecolier---2011---2011---G-3-4---actual---001-Q02-001.svg' style='width:280px; height:auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "5 kg",
+              "answerCodes": ["ek12a"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "7 kg",
+              "answerCodes": ["ek12b"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "9 kg",
+              "answerCodes": ["ek12c"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'><span class='em-answer'>9 kg is the correct answer.</span></span></p><p><span class='audio-enabled'>Left side: 8 kg + 26 kg + 12 kg = 46 kg. Right side already has: 20 kg + 17 kg = 37 kg. Missing stone = 46 − 37 = <span class='em-answer'>9 kg</span>.</span></p>"
+            },
+            {
+              "content": "11 kg",
+              "answerCodes": ["ek12d"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "13 kg",
+              "answerCodes": ["ek12e"],
+              "allowedAnswers": [[[0]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0.75,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find the final position of a counter after moving right, up, left, down, right on a board",
+      "focusFirstInput": true,
+      "totalPoints": 3,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "VIS2D-SPATIAL-MOVE",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "© Mathematics Kangaroo / Math Kangaroo, Austria, 2011",
+      "tags": ["grid-movement", "directions", "spatial-reasoning"],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A game is played on a board as shown in the picture. I move the counter from square to square according to the following rules. First, one square to the right, then one square up, then one square left, then one square down, and then once again one square right. Which picture shows where the counter can then be found?</span></p><img src='/assets/MATH-KANGAROO/ecolier/MATH-KANGAROO---ecolier---2011---2011---G-3-4---actual---001-Q03-001.svg' style='width:120px; height:auto;' class='mb-2' /><img src='/assets/MATH-KANGAROO/ecolier/MATH-KANGAROO---ecolier---2011---2011---G-3-4---actual---001-Q03-002.svg' style='width:480px; height:auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "A",
+              "answerCodes": ["ek13a"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "B",
+              "answerCodes": ["ek13b"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'><span class='em-answer'>B is the correct answer.</span></span></p><p><span class='audio-enabled'>Starting position: right (+1,0), up (0,+1), left (−1,0), down (0,−1), right (+1,0). Net movement: (+1, 0) — one square to the right of the start, which matches picture B.</span></p>"
+            },
+            {
+              "content": "C",
+              "answerCodes": ["ek13c"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "D",
+              "answerCodes": ["ek13d"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "E",
+              "answerCodes": ["ek13e"],
+              "allowedAnswers": [[[0]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0.75,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find how long before train time Simon woke up given he woke 1.5 hours ago and train is in 3.5 hours",
+      "focusFirstInput": true,
+      "totalPoints": 3,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "ELAPSED-TIME",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "© Mathematics Kangaroo / Math Kangaroo, Austria, 2011",
+      "tags": ["time", "elapsed-time", "addition"],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Simon awoke one and a half hours ago. In three and a half hours he will catch a train to go to his grandma. How long before the time his train leaves, did he wake up?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 3,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "Two hours",
+              "answerCodes": ["ek14a"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "Three and a half hours",
+              "answerCodes": ["ek14b"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "Four hours",
+              "answerCodes": ["ek14c"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "Four and a half hours",
+              "answerCodes": ["ek14d"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "Five hours",
+              "answerCodes": ["ek14e"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'><span class='em-answer'>Five hours is the correct answer.</span></span></p><p><span class='audio-enabled'>Simon woke 1½ hours ago. The train leaves in 3½ hours. Total time from wake-up to train = 1½ + 3½ = <span class='em-answer'>5 hours</span>.</span></p>"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0.75,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Identify a shape that is grey, not a square, and is either round or three-sided",
+      "focusFirstInput": true,
+      "totalPoints": 3,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "CLASSIFY-SHAPES",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "© Mathematics Kangaroo / Math Kangaroo, Austria, 2011",
+      "tags": ["shapes", "classification", "logic"],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Maria describes one of these five shapes in the following way: &ldquo;It is not a square. It is grey. It is either round or three sided.&rdquo; Which shape did she describe?</span></p><img src='/assets/MATH-KANGAROO/ecolier/MATH-KANGAROO---ecolier---2011---2011---G-3-4---actual---001-Q05-001.svg' style='width:160px; height:auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "A",
+              "answerCodes": ["ek15a"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "B",
+              "answerCodes": ["ek15b"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'><span class='em-answer'>B is the correct answer.</span></span></p><p><span class='audio-enabled'>Shape B is a grey triangle — it is not a square, it is grey, and it is three-sided. All three conditions are satisfied.</span></p>"
+            },
+            {
+              "content": "C",
+              "answerCodes": ["ek15c"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "D",
+              "answerCodes": ["ek15d"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "E",
+              "answerCodes": ["ek15e"],
+              "allowedAnswers": [[[0]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0.75,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find the cost of one scoop of ice cream and one chocolate bar given two purchase prices",
+      "focusFirstInput": true,
+      "totalPoints": 3,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "MONEY-WP",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "© Mathematics Kangaroo / Math Kangaroo, Austria, 2011",
+      "tags": ["money", "unit-price", "word-problem"],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Lenka paid 1 Euro and 50 Cents for three scoops of ice cream. Miso paid 2 Euro's and 40 Cents for two chocolate bars. How much did Igor pay for one scoop of ice cream and one chocolate bar?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 3,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "1 € 70 c",
+              "answerCodes": ["ek16a"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'><span class='em-answer'>1 € 70 c is the correct answer.</span></span></p><p><span class='audio-enabled'>1 scoop = €1.50 ÷ 3 = €0.50. 1 chocolate bar = €2.40 ÷ 2 = €1.20.</span></p><p><span class='audio-enabled'>Total = €0.50 + €1.20 = <span class='em-answer'>€1.70</span>.</span></p>"
+            },
+            {
+              "content": "1 € 90 c",
+              "answerCodes": ["ek16b"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "2 € 20 c",
+              "answerCodes": ["ek16c"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "2 € 70 c",
+              "answerCodes": ["ek16d"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "3 € 90 c",
+              "answerCodes": ["ek16e"],
+              "allowedAnswers": [[[0]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0.75,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Count total clock tower rings between 7:55 and 10:45",
+      "focusFirstInput": true,
+      "totalPoints": 3,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "ELAPSED-TIME",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "© Mathematics Kangaroo / Math Kangaroo, Austria, 2011",
+      "tags": ["clock", "counting", "bell-rings"],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The bell of a clocktower rings every full hour (8:00, 9:00, 10:00 etc.) and rings as many times as the number of hours. It also rings once on every half hour (8:30, 9:30, 10:30 etc). How often will it ring between 7:55 and 10:45?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "6 times",
+              "answerCodes": ["ek17a"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "18 times",
+              "answerCodes": ["ek17b"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "27 times",
+              "answerCodes": ["ek17c"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "30 times",
+              "answerCodes": ["ek17d"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'><span class='em-answer'>30 times is the correct answer.</span></span></p><p><span class='audio-enabled'>Full hour rings: 8:00 (8) + 9:00 (9) + 10:00 (10) = 27.</span></p><p><span class='audio-enabled'>Half hour rings: 8:30 (1) + 9:30 (1) + 10:30 (1) = 3.</span></p><p><span class='audio-enabled'>Total = 27 + 3 = <span class='em-answer'>30 times</span>.</span></p>"
+            },
+            {
+              "content": "33 times",
+              "answerCodes": ["ek17e"],
+              "allowedAnswers": [[[0]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0.75,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Identify which grid shape has the biggest area",
+      "focusFirstInput": true,
+      "totalPoints": 3,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "COMPAREA-GRID",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "© Mathematics Kangaroo / Math Kangaroo, Austria, 2011",
+      "tags": ["area", "shapes", "grid", "comparison"],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Which shape has the biggest area?</span></p><img src='/assets/MATH-KANGAROO/ecolier/MATH-KANGAROO---ecolier---2011---2011---G-3-4---actual---001-Q08-001.svg' style='width:480px; height:auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "A",
+              "answerCodes": ["ek18a"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "B",
+              "answerCodes": ["ek18b"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "C",
+              "answerCodes": ["ek18c"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'><span class='em-answer'>C has the biggest area.</span></span></p><p><span class='audio-enabled'>By counting grid squares covered by each shape (including halves from diagonal edges), shape C covers the most squares.</span></p>"
+            },
+            {
+              "content": "D",
+              "answerCodes": ["ek18d"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "E",
+              "answerCodes": ["ek18e"],
+              "allowedAnswers": [[[0]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 1,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find the minimum number of boxes of 6 and 12 needed to pack exactly 66 eggs",
+      "focusFirstInput": true,
+      "totalPoints": 4,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "DIVMOD-EQUATION-FILL",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "© Mathematics Kangaroo / Math Kangaroo, Austria, 2011",
+      "tags": ["division", "minimization", "word-problem"],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A chicken farmer packs eggs in boxes of 6 and boxes of 12. What is the smallest number of boxes he needs to pack 66 eggs?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "5",
+              "answerCodes": ["ek19a"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "6",
+              "answerCodes": ["ek19b"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'><span class='em-answer'>6 boxes is the correct answer.</span></span></p><p><span class='audio-enabled'>Use as many large boxes as possible: 5 boxes of 12 = 60 eggs, remainder = 6 eggs → 1 box of 6.</span></p><p><span class='audio-enabled'>Total boxes = 5 + 1 = <span class='em-answer'>6</span>.</span></p>"
+            },
+            {
+              "content": "9",
+              "answerCodes": ["ek19c"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "11",
+              "answerCodes": ["ek19d"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "13",
+              "answerCodes": ["ek19e"],
+              "allowedAnswers": [[[0]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 1,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find number of children in class given pet ownership combinations totalling 8 cats, 6 dogs, 2 fish",
+      "focusFirstInput": true,
+      "totalPoints": 4,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "SYSCOUNT-OVERLAP",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "© Mathematics Kangaroo / Math Kangaroo, Austria, 2011",
+      "tags": ["sets", "counting", "pets"],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>All the children in a class at school have at least one pet, and at most two pets. They write down how many pets they have together. Two children each have a dog and a fish. Three have each a cat and a dog. No child has two cats. Altogether they have eight cats, six dogs, and two fish. How many children are in the class?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "11",
+              "answerCodes": ["ek110a"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'><span class='em-answer'>11 is the correct answer.</span></span></p><p><span class='audio-enabled'>2 children: dog + fish (uses 2 dogs, 2 fish). 3 children: cat + dog (uses 3 cats, 3 dogs). Dogs used: 2 + 3 = 5, remaining dogs = 1 → 1 child has just a dog. Cats used: 3, remaining cats = 5 → 5 children have just a cat (no two cats allowed). Total children = 2 + 3 + 1 + 5 = <span class='em-answer'>11</span>.</span></p>"
+            },
+            {
+              "content": "12",
+              "answerCodes": ["ek110b"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "13",
+              "answerCodes": ["ek110c"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "14",
+              "answerCodes": ["ek110d"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "17",
+              "answerCodes": ["ek110e"],
+              "allowedAnswers": [[[0]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 1,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find which coin total is impossible with exactly 13 coins of 5c and 10c",
+      "focusFirstInput": true,
+      "totalPoints": 4,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "DIVMOD-PATTERN-DIST",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "© Mathematics Kangaroo / Math Kangaroo, Austria, 2011",
+      "tags": ["coins", "possible-amounts", "equations"],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Johannes has only 5 Cent coins and 10 Cent coins in his pocket. Altogether he has 13 coins. Which of the following amounts cannot be the total of his coins?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "80 c",
+              "answerCodes": ["ek111a"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "60 c",
+              "answerCodes": ["ek111b"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'><span class='em-answer'>60 c is the correct answer — it cannot be the total.</span></span></p><p><span class='audio-enabled'>Let x = number of 10c coins. Then total = 10x + 5(13 − x) = 5x + 65. For total = 60: 5x + 65 = 60 → 5x = −5. This is impossible. All other amounts are achievable.</span></p>"
+            },
+            {
+              "content": "70 c",
+              "answerCodes": ["ek111c"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "115 c",
+              "answerCodes": ["ek111d"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "125 c",
+              "answerCodes": ["ek111e"],
+              "allowedAnswers": [[[0]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 1,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find which letter is not covered when a page is folded along a thick line",
+      "focusFirstInput": true,
+      "totalPoints": 4,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "VIS2D-FOLD-PREDICT",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "© Mathematics Kangaroo / Math Kangaroo, Austria, 2011",
+      "tags": ["paper-folding", "spatial-reasoning", "letters"],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A page is folded along the thick line as shown. Which letter will not be covered by a grey square?</span></p><img src='/assets/MATH-KANGAROO/ecolier/MATH-KANGAROO---ecolier---2011---2011---G-3-4---actual---001-Q12-001.svg' style='width:160px; height:auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "A",
+              "answerCodes": ["ek112a"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "B",
+              "answerCodes": ["ek112b"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "C",
+              "answerCodes": ["ek112c"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "D",
+              "answerCodes": ["ek112d"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "E",
+              "answerCodes": ["ek112e"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'><span class='em-answer'>E is the correct answer.</span></span></p><p><span class='audio-enabled'>When the page is folded along the thick line, the grey squares land over letters A, B, C, and D. Letter E is not covered by any grey square.</span></p>"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 1,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find Ferdl's dice number given constraints on Anna, Bob, Cleo, Dido and Eva's numbers",
+      "focusFirstInput": true,
+      "totalPoints": 4,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "ALGEBRA-VARIABLE",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "© Mathematics Kangaroo / Math Kangaroo, Austria, 2011",
+      "tags": ["dice", "multiples", "deduction"],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Anna, Bob, Cleo, Dido, Eva, and Ferdl each roll a dice. Each person rolls a different number. Anna's number is twice as big as Bob's. Anna's number is three times as big as Cleo's. Dido's number is four times as big as Eva's. Which number did Ferdl roll?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "2",
+              "answerCodes": ["ek113a"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "3",
+              "answerCodes": ["ek113b"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "4",
+              "answerCodes": ["ek113c"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "5",
+              "answerCodes": ["ek113d"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'><span class='em-answer'>5 is the correct answer.</span></span></p><p><span class='audio-enabled'>Anna = 2 × Bob and Anna = 3 × Cleo, so Anna = 6 (LCM of 2 and 3). Bob = 3, Cleo = 2.</span></p><p><span class='audio-enabled'>Dido = 4 × Eva. With remaining numbers 1, 4, 5: Eva = 1, Dido = 4.</span></p><p><span class='audio-enabled'>Remaining number for Ferdl = <span class='em-answer'>5</span>.</span></p>"
+            },
+            {
+              "content": "6",
+              "answerCodes": ["ek113e"],
+              "allowedAnswers": [[[0]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 1,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find number of incorrect answers given quiz-show scoring rules and final score",
+      "focusFirstInput": true,
+      "totalPoints": 4,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "ALGEBRA-WP",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "© Mathematics Kangaroo / Math Kangaroo, Austria, 2011",
+      "tags": ["quiz", "equations", "algebra"],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A quizshow has the following rules: Each contestant begins with 10 points. They must answer 10 questions. For each correct answer they get a point and for each incorrect answer they lose a point. Mrs Blandorfer finished the show with 14 points. How many questions had she answered incorrectly?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "7",
+              "answerCodes": ["ek114a"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "4",
+              "answerCodes": ["ek114b"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "5",
+              "answerCodes": ["ek114c"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "3",
+              "answerCodes": ["ek114d"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'><span class='em-answer'>3 is the correct answer.</span></span></p><p><span class='audio-enabled'>Let c = correct, w = wrong. c + w = 10 and 10 + c − w = 14, so c − w = 4.</span></p><p><span class='audio-enabled'>Solving: c = 7, w = <span class='em-answer'>3</span>.</span></p>"
+            },
+            {
+              "content": "6",
+              "answerCodes": ["ek114e"],
+              "allowedAnswers": [[[0]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 1,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find maximum pieces of cheese Ronnie the mouse can eat in a maze without revisiting squares",
+      "focusFirstInput": true,
+      "totalPoints": 4,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "SYSCOUNT-CONSTRAINT",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "© Mathematics Kangaroo / Math Kangaroo, Austria, 2011",
+      "tags": ["maze", "paths", "maximization"],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In each square of the maze there is a piece of cheese. Ronnie the mouse wants to enter and leave the maze as shown in the picture. He doesn't want to visit a square more than once, but would like to eat as much cheese as possible. What is the maximum number of pieces of cheese that he can eat?</span></p><img src='/assets/MATH-KANGAROO/ecolier/MATH-KANGAROO---ecolier---2011---2011---G-3-4---actual---001-Q15-001.svg' style='width:200px; height:auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "17",
+              "answerCodes": ["ek115a"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "33",
+              "answerCodes": ["ek115b"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "37",
+              "answerCodes": ["ek115c"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'><span class='em-answer'>37 is the correct answer.</span></span></p><p><span class='audio-enabled'>By finding the longest path through the maze from the entry to the exit without revisiting any square, Ronnie can visit at most <span class='em-answer'>37 squares</span>, collecting 37 pieces of cheese.</span></p>"
+            },
+            {
+              "content": "41",
+              "answerCodes": ["ek115d"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "49",
+              "answerCodes": ["ek115e"],
+              "allowedAnswers": [[[0]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 1,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find number of people at a party where 2 cakes cut into 4 then 3 pieces each left 3 remaining",
+      "focusFirstInput": true,
+      "totalPoints": 4,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "DIVMOD-WP",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "© Mathematics Kangaroo / Math Kangaroo, Austria, 2011",
+      "tags": ["division", "word-problem", "multiplication"],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>During a party, two identical cakes were each cut into four identical pieces. Each of these pieces was then cut into three identical pieces. Each person at the party got a piece of cake, and there were three pieces left over. How many people were at the party?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "24",
+              "answerCodes": ["ek116a"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "21",
+              "answerCodes": ["ek116b"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'><span class='em-answer'>21 is the correct answer.</span></span></p><p><span class='audio-enabled'>Total pieces = 2 cakes × 4 × 3 = 24. Left over = 3. People = 24 − 3 = <span class='em-answer'>21</span>.</span></p>"
+            },
+            {
+              "content": "18",
+              "answerCodes": ["ek116c"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "27",
+              "answerCodes": ["ek116d"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "13",
+              "answerCodes": ["ek116e"],
+              "allowedAnswers": [[[0]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 1.25,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find original seating order of four friends given two swap operations and a known final order",
+      "focusFirstInput": true,
+      "totalPoints": 5,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "LOGIC-SEQUENCE",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "© Mathematics Kangaroo / Math Kangaroo, Austria, 2011",
+      "tags": ["permutation", "swapping", "logic"],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Four friends Masha, Sasha, Dasha and Pasha are sitting on a bench. At first Masha swapped places with Dasha. Then Dasha swapped places with Pasha. After this the four friends are sitting from left to right in the order: Masha, Sasha, Dasha, Pasha. In what order, from left to right were they sitting to begin with?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 1,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "Masha, Sasha, Dasha, Pasha",
+              "answerCodes": ["ek117a"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "Masha, Dasha, Pasha, Sasha",
+              "answerCodes": ["ek117b"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "Dasha, Sasha, Pasha, Masha",
+              "answerCodes": ["ek117c"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'><span class='em-answer'>Dasha, Sasha, Pasha, Masha is the correct answer.</span></span></p><p><span class='audio-enabled'>Final order: M, S, D, P. Reverse step 2 (Dasha ↔ Pasha): M, S, P, D. Reverse step 1 (Masha ↔ Dasha, i.e. swap M with D): D is at position 4, M is at position 1 → Original: <span class='em-answer'>D, S, P, M</span>.</span></p>"
+            },
+            {
+              "content": "Sasha, Masha, Dasha, Pasha",
+              "answerCodes": ["ek117d"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "Pasha, Masha, Sasha, Dasha",
+              "answerCodes": ["ek117e"],
+              "allowedAnswers": [[[0]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 1.25,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Count how many times a digital clock displays four identical digits in a day",
+      "focusFirstInput": true,
+      "totalPoints": 5,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "SYSCOUNT-CASES",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "© Mathematics Kangaroo / Math Kangaroo, Austria, 2011",
+      "tags": ["digital-clock", "counting", "patterns"],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>How often in a day does a digital clock display four identical digits? The picture shows a digital clock that is displaying exactly two different digits.</span></p><img src='/assets/MATH-KANGAROO/ecolier/MATH-KANGAROO---ecolier---2011---2011---G-3-4---actual---001-Q18-001.svg' style='width:120px; height:auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "1 time",
+              "answerCodes": ["ek118a"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "24 times",
+              "answerCodes": ["ek118b"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "3 times",
+              "answerCodes": ["ek118c"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'><span class='em-answer'>3 times is the correct answer.</span></span></p><p><span class='audio-enabled'>A digital clock (24-hour) shows HH:MM. For all four digits to be the same: 00:00, 11:11, and 22:22. These are the only valid times. Total = <span class='em-answer'>3 times</span>.</span></p>"
+            },
+            {
+              "content": "5 times",
+              "answerCodes": ["ek118d"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "12 times",
+              "answerCodes": ["ek118e"],
+              "allowedAnswers": [[[0]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 1.25,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Identify the rear view of a tower of four dice given opposite-face sum is always 7",
+      "focusFirstInput": true,
+      "totalPoints": 5,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "VIS3D-VIEWS",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "© Mathematics Kangaroo / Math Kangaroo, Austria, 2011",
+      "tags": ["dice", "3D", "opposite-faces", "spatial-reasoning"],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Four identical dice were put together to make a tower as shown. The sum of the numbers on opposite faces of each dice is always 7. What would the tower look like from behind?</span></p><img src='/assets/MATH-KANGAROO/ecolier/MATH-KANGAROO---ecolier---2011---2011---G-3-4---actual---001-Q19-001.svg' style='width:160px; height:auto;' class='mb-2' /><img src='/assets/MATH-KANGAROO/ecolier/MATH-KANGAROO---ecolier---2011---2011---G-3-4---actual---001-Q19-002.svg' style='width:480px; height:auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "A",
+              "answerCodes": ["ek119a"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "B",
+              "answerCodes": ["ek119b"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "C",
+              "answerCodes": ["ek119c"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'><span class='em-answer'>C is the correct answer.</span></span></p><p><span class='audio-enabled'>For each die, opposite faces sum to 7. The front face visible determines the back face: front face value subtracted from 7 gives the back face. Applying this to each of the four dice in the tower gives the arrangement shown in C.</span></p>"
+            },
+            {
+              "content": "D",
+              "answerCodes": ["ek119d"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "E",
+              "answerCodes": ["ek119e"],
+              "allowedAnswers": [[[0]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 1.25,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Count how many different 3-digit numbers can be made from cards showing 6, 8, 9 (6 and 9 are reversible)",
+      "focusFirstInput": true,
+      "totalPoints": 5,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "SYSCOUNT-PERM",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "© Mathematics Kangaroo / Math Kangaroo, Austria, 2011",
+      "tags": ["counting", "permutations", "digits"],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>You can place together the cards pictured, to make different three digit numbers, for instance 989 or 986. How many different three digit numbers can you make with these cards?</span></p><img src='/assets/MATH-KANGAROO/ecolier/MATH-KANGAROO---ecolier---2011---2011---G-3-4---actual---001-Q20-001.svg' style='width:160px; height:auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "4",
+              "answerCodes": ["ek120a"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "6",
+              "answerCodes": ["ek120b"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "8",
+              "answerCodes": ["ek120c"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "9",
+              "answerCodes": ["ek120d"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "12",
+              "answerCodes": ["ek120e"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'><span class='em-answer'>12 is the correct answer.</span></span></p><p><span class='audio-enabled'>Cards: 6, 8, 9. The 6-card rotated becomes 9, and the 9-card rotated becomes 6. Possible digit sets: {6,8,9} → 6 arrangements; {9,8,9} → 3 arrangements; {6,8,6} → 3 arrangements. Total = 6 + 3 + 3 = <span class='em-answer'>12</span>.</span></p>"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 1.25,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Identify which tile shape could definitely not have been used to create Andrea's pattern",
+      "focusFirstInput": true,
+      "totalPoints": 5,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "VIS2D-TILE-PATTERN",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "© Mathematics Kangaroo / Math Kangaroo, Austria, 2011",
+      "tags": ["tiles", "patterns", "spatial-reasoning"],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Andrea made the pattern in the picture out of several identical tiles. None of the tiles overlap each other. Which of the following tiles could she definitely not have used?</span></p><img src='/assets/MATH-KANGAROO/ecolier/MATH-KANGAROO---ecolier---2011---2011---G-3-4---actual---001-Q21-001.svg' style='width:160px; height:auto;' class='mb-2' /><img src='/assets/MATH-KANGAROO/ecolier/MATH-KANGAROO---ecolier---2011---2011---G-3-4---actual---001-Q21-002.svg' style='width:480px; height:auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "A",
+              "answerCodes": ["ek121a"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "B",
+              "answerCodes": ["ek121b"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "C",
+              "answerCodes": ["ek121c"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "D",
+              "answerCodes": ["ek121d"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'><span class='em-answer'>D could definitely not have been used.</span></span></p><p><span class='audio-enabled'>The pattern is made of identical tiles fitting together without overlap. Tile D cannot tile the pattern without overlapping or leaving gaps, as its shape is incompatible with the structure shown.</span></p>"
+            },
+            {
+              "content": "E",
+              "answerCodes": ["ek121e"],
+              "allowedAnswers": [[[0]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 1.25,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Count total cubes used to build a fortress structure",
+      "focusFirstInput": true,
+      "totalPoints": 5,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "VIS3D-CUBE-COUNT",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "© Mathematics Kangaroo / Math Kangaroo, Austria, 2011",
+      "tags": ["3D", "cubes", "counting"],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The picture shows a Fortress made from cubes. How many cubes were used to make it?</span></p><img src='/assets/MATH-KANGAROO/ecolier/MATH-KANGAROO---ecolier---2011---2011---G-3-4---actual---001-Q22-001.svg' style='width:200px; height:auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "56",
+              "answerCodes": ["ek122a"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'><span class='em-answer'>56 is the correct answer.</span></span></p><p><span class='audio-enabled'>Counting layer by layer: the base and walls of the fortress structure account for a total of <span class='em-answer'>56 cubes</span>.</span></p>"
+            },
+            {
+              "content": "60",
+              "answerCodes": ["ek122b"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "64",
+              "answerCodes": ["ek122c"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "68",
+              "answerCodes": ["ek122d"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "72",
+              "answerCodes": ["ek122e"],
+              "allowedAnswers": [[[0]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 1.25,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find the sum of numbers in grey circles given numbers 1-5 placed so each side of square sums to 13",
+      "focusFirstInput": true,
+      "totalPoints": 5,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "MAGIC-FILL-MULTI",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "© Mathematics Kangaroo / Math Kangaroo, Austria, 2011",
+      "tags": ["magic-square", "algebra", "placement"],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Johannes wrote the numbers 6, 7 and 8 in the circles as shown. He wants to write the numbers 1, 2, 3, 4 and 5 in the remaining circles so that the sum of the numbers along each side of the square is 13. What will be the sum of the numbers in the grey circles?</span></p><img src='/assets/MATH-KANGAROO/ecolier/MATH-KANGAROO---ecolier---2011---2011---G-3-4---actual---001-Q23-001.svg' style='width:180px; height:auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "12",
+              "answerCodes": ["ek123a"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "13",
+              "answerCodes": ["ek123b"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "14",
+              "answerCodes": ["ek123c"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "15",
+              "answerCodes": ["ek123d"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "16",
+              "answerCodes": ["ek123e"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'><span class='em-answer'>16 is the correct answer.</span></span></p><p><span class='audio-enabled'>Each side of the square must sum to 13. With 6, 7, 8 fixed, solving for the remaining positions with 1–5 gives values for the grey (corner) circles. The sum of the grey circle values = <span class='em-answer'>16</span>.</span></p>"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 1.25,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find number of hexagons in the 5th pattern of a growing hexagon sequence",
+      "focusFirstInput": true,
+      "totalPoints": 5,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "PATTERN-NTH-ELEMENT",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "© Mathematics Kangaroo / Math Kangaroo, Austria, 2011",
+      "tags": ["hexagons", "pattern", "sequence"],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Sylvia draws patterns with hexagons as shown. If she carries on drawing in this way, how many hexagons will there be in the fifth pattern?</span></p><img src='/assets/MATH-KANGAROO/ecolier/MATH-KANGAROO---ecolier---2011---2011---G-3-4---actual---001-Q24-001.svg' style='width:260px; height:auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "37",
+              "answerCodes": ["ek124a"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "49",
+              "answerCodes": ["ek124b"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "57",
+              "answerCodes": ["ek124c"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "61",
+              "answerCodes": ["ek124d"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'><span class='em-answer'>61 is the correct answer.</span></span></p><p><span class='audio-enabled'>Pattern 1: 1 hexagon. Each new ring adds 6n hexagons (n = ring number). Pattern 2: 1+6=7. Pattern 3: 7+12=19. Pattern 4: 19+18=37. Pattern 5: 37+24 = <span class='em-answer'>61</span>.</span></p>"
+            },
+            {
+              "content": "64",
+              "answerCodes": ["ek124e"],
+              "allowedAnswers": [[[0]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    }
+  ]
+}

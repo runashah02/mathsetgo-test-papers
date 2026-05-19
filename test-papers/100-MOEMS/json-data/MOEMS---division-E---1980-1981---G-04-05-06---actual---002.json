@@ -1,0 +1,244 @@
+{
+  "paperTitle": "Olympiad 7",
+  "contestCode": "division-e",
+  "paperYear": 1980,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Palimage chain: 354 → X → Y → Z through repeated reversal-addition",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "isQuestionCopyrighted": true,
+      "tags": ["number-patterns", "digit-reversal", "addition"],
+      "skillCategoryCode": "PATTERN-DIGIT-BASED",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A palimage of a counting number is the number that has the same digits as the given number but in reverse order. For example, 659 and 956 are palimages; so are 1327 and 7231.</span></p><p><span class='audio-enabled'>Now add 354 and its palimage. Call this sum X. Add X and its palimage. Call this sum Y. Add Y and its palimage. Call this sum Z. What is the value of Z?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["7a01"],
+              "allowedAnswers": [[["6666"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>354 + 453 = 807 → X = 807</span></p><p><span class='audio-enabled'>807 + 708 = 1515 → Y = 1515</span></p><p><span class='audio-enabled'>1515 + 5151 = 6666 → Z = <span class='em-answer'>6666</span></span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "How many different sums can be recorded from drawing two coins from a set of 7",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "tags": ["combinations", "coin-problems", "counting"],
+      "skillCategoryCode": "PERM-COMB-LIST",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A boy has the following seven coins in his pocket: 2 pennies, 2 nickels, 2 dimes, and 1 quarter. He takes out two coins, records the sum of their values, and then puts them back with the other coins. He continues to take out two coins, record the sum of their values, and put them back. How many different sums can he record at most?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["7b01"],
+              "allowedAnswers": [[["9"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>The possible pairs of coins (by value in cents) are: (1,1), (1,5), (1,10), (1,25), (5,5), (5,10), (5,25), (10,10), (10,25).</span></p><p><span class='audio-enabled'>Their sums are: 2, 6, 11, 26, 10, 15, 30, 20, 35.</span></p><p><span class='audio-enabled'>Each pair gives a different sum. Therefore there are <span class='em-answer'>9</span> different sums.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Column letter for 1000 when counting numbers arranged in 7 columns A-G",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "isQuestionCopyrighted": true,
+      "tags": ["patterns", "division", "remainders", "columns"],
+      "skillCategoryCode": "DIVMOD-PATTERN-DIST",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Suppose all the counting numbers are arranged in columns as shown at the right. Under what column-letter will 1000 appear?</span></p><div class='scroller-h'><table class='tbl-blue-grid'><tr><td>A</td><td>B</td><td>C</td><td>D</td><td>E</td><td>F</td><td>G</td></tr><tr><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td></tr><tr><td>8</td><td>9</td><td>10</td><td>11</td><td>12</td><td>13</td><td>14</td></tr><tr><td>15</td><td>16</td><td>17</td><td>18</td><td>19</td><td>—</td><td>—</td></tr></table></div>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["7c01"],
+              "allowedAnswers": [[["F"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Each entry in column A has remainder 1 when divided by 7. Each column corresponds to a fixed remainder when divided by 7.</span></p><p><span class='audio-enabled'>When 1000 is divided by 7, the remainder is 6.</span></p><p><span class='audio-enabled'>Column A corresponds to remainder 1, B to 2, C to 3, D to 4, E to 5, F to 6, G to 0.</span></p><p><span class='audio-enabled'>Therefore 1000 will appear in column <span class='em-answer'>F</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Camping supplies last how many days when 3 more people join the group",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "isQuestionCopyrighted": true,
+      "tags": ["proportional-reasoning", "sharing", "word-problem"],
+      "skillCategoryCode": "TWOQ-EQUALIZE-ONE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Twelve people purchased supplies for a ten-day camping trip with the understanding that each of the twelve will get equal daily shares. They are then joined by three more people, but make no further purchases. How long will the supplies then last if the original daily share for each person is not changed?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["7d01"],
+              "allowedAnswers": [[["8", "8 days"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Each person of the original group had 10 daily shares, so the total supplies are equivalent to 12 × 10 = 120 daily shares.</span></p><p><span class='audio-enabled'>When 3 people join the group, the total number of people becomes 15.</span></p><p><span class='audio-enabled'>Each person in the new group will use 1 daily share per day, so the supplies will last 120 ÷ 15 = <span class='em-answer'>8</span> days.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Perimeter of U-shaped figure containing 11 equal squares with total area 176 sq in",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "tags": ["perimeter", "area", "composite-figures"],
+      "skillCategoryCode": "COMPPPERIM-STEP",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The U-shaped figure at the right contains 11 squares of the same size. The area of the U-shaped figure is 176 square inches. How many inches are in the perimeter of the U-shaped figure?</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---1980-1981---G-04-05-06---actual---002-Q05-001.svg' style='width:150px; height:auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["7e01"],
+              "allowedAnswers": [[["96"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>The area of each square is 176 ÷ 11 = 16 square inches.</span></p><p><span class='audio-enabled'>The length of each side of a square is √16 = 4 inches.</span></p><p><span class='audio-enabled'>The perimeter of the U-shaped figure is equivalent to the total length of 24 sides, or 24 × 4 = <span class='em-answer'>96</span> inches.</span></p>"
+    }
+  ]
+}

@@ -1,0 +1,302 @@
+{
+  "paperTitle": "Olympiad 3 (Div E), January 14, 2020",
+  "contestCode": "division-e",
+  "paperYear": 2020,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Adding six 6-digit numbers with shifting 2's: 202222 + 220222 + 222022 + 222202 + 222220",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 3,
+      "tags": [
+        "addition",
+        "place-value",
+        "digit-patterns"
+      ],
+      "skillCategoryCode": "PATTERN-DIGIT-BASED",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Find the sum:</span></p><div style='display: grid; grid-template-columns: repeat(2, auto);width: fit-content; gap: 1px;'><div></div><div>202222</div><div></div><div>220222</div><div></div><div>222022</div><div></div><div>222202</div><div>+</div><div>222220</div></div></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "3a01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "1088888",
+                    "1,088,888",
+                    "10,88,888"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><b>METHOD 1: Strategy: Find a pattern and use place value to find the sum.</b></span></p><p><span class='audio-enabled'>There are four 2's in the ones, tens, hundreds, thousands, and ten-thousands columns. The hundred-thousands column contains five 2's. The sum of each of the ones, tens, hundreds, thousands, and ten-thousands column is 8. The hundred-thousands column sums to 10. The resulting sum is <b>1088888</b>.</span></p><p><span class='audio-enabled'><b>METHOD 2: Strategy: Apply the standard algorithm for addition.</b></span></p><table><tr><td></td><td>2</td><td>0</td><td>2</td><td>2</td><td>2</td><td>2</td></tr> <tr><td></td><td>2</td><td>2</td><td>0</td><td>2</td><td>2</td><td>2</td></tr><tr><td></td><td>2</td><td>2</td><td>2</td><td>0</td><td>2</td><td>2</td></tr><tr><td></td><td>2</td><td>2</td><td>2</td><td>2</td><td>0</td><td>2</td></tr><tr><td>+</td><td>2</td><td>2</td><td>2</td><td>2</td><td>2</td><td>0</td></tr> <tr style='border-top: 2px solid #000000;'><td>1</td><td>0</td><td>8</td><td>8</td><td>8</td><td>8</td><td>8</td></tr></table>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Units digit of sum of arithmetic sequence 3, 8, 13, 18, ..., 98",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "tags": [
+        "arithmetic-sequence",
+        "units-digit",
+        "patterns"
+      ],
+      "skillCategoryCode": "DIVMOD-PATTERN-DIGIT",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In the list of numbers 3, 8, 13, 18, ..., 98, there are 20 numbers, and each number after the first is five more than the previous number. All of the numbers are added together to give a sum. What is the units digit of the sum?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "3b01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "0"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><b>METHOD 1: Strategy: Reason using number pairs.</b></span></p><p><span class='audio-enabled'>There are 20 numbers in the list and each subsequent number increases by 5, resulting in a pattern of 3, 8, 3, 8 ... in the units place. Add 3 + 8 = 11. Since there are 10 equal groups of 11, the units digit will be the units digit of the product 10 × 11 = 110, which equals <b>0</b>.</span></p><p><span class='audio-enabled'><b>METHOD 2: Strategy: Find the sum of the numbers and identify the units digit.</b></span></p><p><span class='audio-enabled'>A quick way to add all the numbers in the list is to write the numbers twice and add:</span></p><table><tr><td style='padding: 2px 6px; text-align: right;'></td><td style='padding: 2px 6px; text-align: right;'>3</td><td style='padding: 2px 4px;'>+</td><td style='padding: 2px 6px; text-align: right;'>8</td><td style='padding: 2px 4px;'>+</td><td style='padding: 2px 6px; text-align: right;'>13</td><td style='padding: 2px 4px;'>+</td><td style='padding: 2px 6px; text-align: right;'>23</td><td style='padding: 2px 4px;'>+</td><td style='padding: 2px 6px; text-align: right;'>…</td><td style='padding: 2px 4px;'>+</td><td style='padding: 2px 6px; text-align: right;'>83</td><td style='padding: 2px 4px;'>+</td><td style='padding: 2px 6px; text-align: right;'>88</td><td style='padding: 2px 4px;'>+</td><td style='padding: 2px 6px; text-align: right;'>93</td><td style='padding: 2px 4px;'>+</td><td style='padding: 2px 6px; text-align: right;'>98</td></tr><tr><td style='padding: 2px 6px; text-align: right;'></td><td style='padding: 2px 6px; text-align: right;'>98</td><td style='padding: 2px 4px;'>+</td><td style='padding: 2px 6px; text-align: right;'>93</td><td style='padding: 2px 4px;'>+</td><td style='padding: 2px 6px; text-align: right;'>88</td><td style='padding: 2px 4px;'>+</td><td style='padding: 2px 6px; text-align: right;'>83</td><td style='padding: 2px 4px;'>+</td><td style='padding: 2px 6px; text-align: right;'>…</td><td style='padding: 2px 4px;'>+</td><td style='padding: 2px 6px; text-align: right;'>23</td><td style='padding: 2px 4px;'>+</td><td style='padding: 2px 6px; text-align: right;'>13</td><td style='padding: 2px 4px;'>+</td><td style='padding: 2px 6px; text-align: right;'>8</td><td style='padding: 2px 4px;'>+</td><td style='padding: 2px 6px; text-align: right;'>3</td></tr><tr style='border-top: 2px solid #000000;'><td style='padding: 2px 6px; text-align: right;'></td><td style='padding: 2px 6px; text-align: right;'>101</td><td style='padding: 2px 4px;'>+</td><td style='padding: 2px 6px; text-align: right;'>101</td><td style='padding: 2px 4px;'>+</td><td style='padding: 2px 6px; text-align: right;'>101</td><td style='padding: 2px 4px;'>+</td><td style='padding: 2px 6px; text-align: right;'>101</td><td style='padding: 2px 4px;'>+</td><td style='padding: 2px 6px; text-align: right;'>…</td><td style='padding: 2px 4px;'>+</td><td style='padding: 2px 6px; text-align: right;'>101</td><td style='padding: 2px 4px;'>+</td><td style='padding: 2px 6px; text-align: right;'>101</td><td style='padding: 2px 4px;'>+</td><td style='padding: 2px 6px; text-align: right;'>101</td><td style='padding: 2px 4px;'>+</td><td style='padding: 2px 6px; text-align: right;'>101</td></tr></table><p><span class='audio-enabled'>The total will equal 20 × 101 = 2020. This is twice the total we need or 1010. Therefore, the units digit is <b>0</b>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Determining the oldest child using age relationships",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "logic",
+        "age-problem",
+        "deductive-reasoning"
+      ],
+      "skillCategoryCode": "AGE-DIRECT-RELATION",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In a family, there are four children. Adam's age is the sum of Beth's and Carol's. Four years ago, David's age was the sum of Beth's age then and Carol's age then. Eight years ago, Adam's age was twice David's age then. Who is the oldest child in this family?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "3c01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "Adam"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><b>METHOD 1: Strategy: Develop an organized list.</b></span></p><p><span class='audio-enabled'>Adam's age = Beth's + Carol's ages.</span></p><p><span class='audio-enabled'>David's age = Beth's + Carol's ages (4 years ago).</span></p><p><span class='audio-enabled'>Adam's age = 2 × David's age (8 years ago).</span></p><p><span class='audio-enabled'>Therefore, Beth and Carol are younger than both Adam and David. Since Adam's age was twice David's age 8 years ago, <b>Adam</b> must be the oldest child.</span></p><p><span class='audio-enabled'><b>METHOD 2: Strategy: Use the process of elimination.</b></span></p><p><span class='audio-enabled'>Could David be the oldest child? No, because Adam was twice David's age 4 years ago.</span></p><p><span class='audio-enabled'>Could Carol be the oldest child? No, since Adam's age is the sum of Carol's and Beth's ages.</span></p><p><span class='audio-enabled'>Could Beth be the oldest child? No, due to the reasoning same as above.</span></p><p><span class='audio-enabled'>Thus, <b>Adam</b> must be the oldest child.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Counting total squares in a diagram of squares arranged around a larger square",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": [
+        "counting",
+        "squares",
+        "geometry",
+        "spatial-reasoning"
+      ],
+      "skillCategoryCode": "CSHAPE-COMPOSITE-LARGE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In the given diagram, a series of identical squares are arranged around a larger square as shown. How many total squares (of any size) are in the diagram using only the existing lines?</span></p><img src='/assets/MOEMS/O2-19-20-Q4.svg' style='width:200px; height: auto;' class='mb-2 mt-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "3d01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "18"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><b>METHOD 1: Strategy: Count the number of each of the different sized squares.</b></span></p><p><span class='audio-enabled'>The number of 1 × 1 squares is 12.</span></p><p><span class='audio-enabled'>The number of 2 × 2 squares is 1 (the inner square).</span></p><p><span class='audio-enabled'>The number of 3 × 3 squares is 4.</span></p><p><span class='audio-enabled'>The number of 4 × 4 squares is 1 (the outermost square).</span></p><p><span class='audio-enabled'>The total number of squares is 12 + 1 + 4 + 1 = <b>18</b>.</span></p><p><span class='audio-enabled'><b>METHOD 2: Strategy: Consider 3 different location types.</b></span></p><p><span class='audio-enabled'>Count the number of squares that contain the upper left corner 1 × 1 square: there is the square itself, a 3 × 3, and a 4 × 4 square, for a total of 3 squares. Each corner square has the same property, but we do not wish to count the 4 × 4 square more than once. Therefore, there are 3 + 2 + 2 + 2 = 9 squares that contain corner squares.</span></p><p><span class='audio-enabled'>Count the number of squares that contain an edge square but no corner square: there are the 8 squares each measuring 1 × 1.</span></p><p><span class='audio-enabled'>Finally, the last square to count is one that does not contain either an edge or a corner square: there is only the one 2 × 2 square in the middle. Thus, we have a total of 9 + 8 + 1 = <b>18</b> squares.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Work rate: widgets built by 4 workers in 8 hours",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 7,
+      "tags": [
+        "work-rate",
+        "proportions",
+        "word-problem"
+      ],
+      "skillCategoryCode": "RATIO-WORK-COMBINED",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>It takes 12 workers exactly 2 hours to build a total of 60 widgets. Working at the same rate, how many widgets could 4 of those workers build in 8 hours?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "3e01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "80"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><b>METHOD 1: Strategy: Apply proportional reasoning.</b></span></p><p><span class='audio-enabled'>Find the rate for each worker, 60 widgets/12 workers = 5 widgets/worker in 2 hours. This means that each worker builds 5 widgets in 2 hours or 20 widgets in 8 hours. Therefore, 4 workers can build 4 × 20 = <b>80</b> widgets in 8 hours.</span></p><p><span class='audio-enabled'><b>METHOD 2: Strategy: Make a table.</b></span></p><p><span class='audio-enabled'>Make problem simpler by dividing by 3 to create a chart for 4 workers only.</span></p><table class='tbl-blue-grid'><tr><td>Number of Workers</td><td>Cumulative Hours</td><td>Number of Widgets completed every two hours</td></tr><tr><td>4</td><td>2</td><td>20</td></tr><tr><td>4</td><td>4</td><td>40</td></tr><tr><td>4</td><td>6</td><td>60</td></tr><tr><td>4</td><td>8</td><td>80</td></tr></table>"
+    }
+  ]
+}

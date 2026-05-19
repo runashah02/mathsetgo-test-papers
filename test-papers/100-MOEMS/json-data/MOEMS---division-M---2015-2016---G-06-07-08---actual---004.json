@@ -1,0 +1,307 @@
+{
+  "paperTitle": "Set 15: Olympiad 3",
+  "contestCode": "division-m",
+  "paperYear": 2015,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the 2015th figure in a repeating pattern of 6 shapes",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 3,
+      "tags": [
+        "pattern",
+        "sequence",
+        "repeating-pattern",
+        "modular-arithmetic"
+      ],
+      "skillCategoryCode": "DIVMOD-PATTERN-DIGIT",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The pattern of 6 individual figures shown below repeats indefinitely to form a sequence.</span></p><img src='/assets/MOEMS/division-m/MOEMS---division-M---2015-2016---G-06-07-08---actual---004-Q01-001.svg' style='width:250px; height: auto;' class='mb-2' /><p><span class='audio-enabled'>Sketch the 2015<sup>th</sup> individual figure in the sequence.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "3a01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "filled triangle",
+                    "solid triangle",
+                    "black triangle",
+                    "triangle"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Observe the repeating pattern.</em></span></p><p><span class='audio-enabled'>Since the sequence is repeated every 6 figures and 2015 ÷ 6 = 335 with a remainder of 5, the fifth symbol in the sequence, <strong>▲</strong>, will be the 2015<sup>th</sup> figure.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Apply the divisibility rule for 6.</em></span></p><p><span class='audio-enabled'>The sequence had a pattern of six figures. We are looking for the 2015<sup>th</sup> term of the sequence. Since 2015 is not even and the sum of the digits is 8, 2015 is not divisible by 6. However, 2016 is divisible by 6 since the sum of the digits is 9 and the number is even. Therefore, the 2016<sup>th</sup> term in the sequence would be ○. The 2015<sup>th</sup> term would be the figure before ○ which would be <strong>▲</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the whole number value of N in an algebraic equation using perfect square factoring",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "algebra",
+        "perfect-square",
+        "factoring",
+        "equations"
+      ],
+      "skillCategoryCode": "ALG-EXPAND-SIMPLIFY",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Find the whole number value of <em>N</em> when</span></p><p><span class='audio-enabled'>13² + 2 × 13 × <em>N</em> + <em>N</em>² = 18².</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "3b01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "5"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Factor algebraic expressions of the form x² + 2xy + y².</em></span></p><p><span class='audio-enabled'>Consider that (a + b)² = a² + 2ab + b². Therefore, 13² + 2 × 13 × <em>N</em> + <em>N</em>² = (13 + <em>N</em>)² = 18². It follows that 13 + <em>N</em> = 18 or 13 + <em>N</em> = −18. Since <em>N</em> must be a whole number <strong><em>N</em> = 5</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Multiply and combine like terms.</em></span></p><p><span class='audio-enabled'>13² + 2 × 13 × <em>N</em> + <em>N</em>² = 169 + 26<em>N</em> + <em>N</em>² = 324. Subtract 169 from each side of the equation: 26<em>N</em> + <em>N</em>² = 155. Factor each side of the equation <em>N</em>(26 + <em>N</em>) = 5 × 31. Since <em>N</em> is less than 26 + <em>N</em>, <strong><em>N</em> = 5</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the least number of edges to color red on a hexagonal pyramid so each face has at least one red edge",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "3D-geometry",
+        "pyramid",
+        "graph-coloring",
+        "optimization"
+      ],
+      "skillCategoryCode": "VIS3D-FACES-EDGES-VERTICES",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The pyramid shown has 7 vertices, 12 edges, and 7 faces (one of which is a hexagon). At least one of the edges on each of the faces is to be colored red. What will be the least number of edges colored red?</span></p><img src='/assets/MOEMS/division-m/MOEMS---division-M---2015-2016---G-06-07-08---actual---004-Q03-001.svg' style='width:120px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "3c01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "4"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Apply mathematical reasoning.</em></span></p><p><span class='audio-enabled'>There are six triangular faces. If three edges are colored red, each bordering on two triangles, and no two edges of any triangle are colored red, the hexagon would not have an edge colored red. So, if one of the edges of the hexagon is colored red, we have a total of 4 edges colored red. The least number of edges colored red is <strong>4</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Deform the pyramid and consider a \"top\" view.</em></span></p><p><span class='audio-enabled'>Looking down from the top you can see the hexagon and the six triangles. One possible coloring that would color at least one edge of each triangle and the hexagon can be seen in the diagram. Only <strong>4</strong> edges need to be colored red.</span></p><img src='/assets/MOEMS/division-m/MOEMS---division-M---2015-2016---G-06-07-08---actual---004-Q03-002.svg' style='width:100px; height: auto;' class='mb-2' />"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the least whole number value of B + C + D where fractions must be in lowest terms",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": [
+        "fractions",
+        "lowest-terms",
+        "algebra",
+        "optimization"
+      ],
+      "skillCategoryCode": "FRAC-EQUIV-SIMPLIFY",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Find the least whole number value of <em>B</em> + <em>C</em> + <em>D</em> so that</span></p><p><span class='audio-enabled'><math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"17/18\"><mstyle displaystyle=\"true\"><mfrac><mn>17</mn><mn>18</mn></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"B/3\"><mstyle displaystyle=\"true\"><mfrac><mi>B</mi><mn>3</mn></mfrac></mstyle></math> + <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"C/9\"><mstyle displaystyle=\"true\"><mfrac><mi>C</mi><mn>9</mn></mfrac></mstyle></math> + <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"D/18\"><mstyle displaystyle=\"true\"><mfrac><mi>D</mi><mn>18</mn></mfrac></mstyle></math> satisfies the two conditions:</span></p><p><span class='audio-enabled'>(1) Each of <em>B</em>, <em>C</em>, and <em>D</em> are positive whole numbers, and</span></p><p><span class='audio-enabled'>(2) Each of the fractions <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"B/3\"><mstyle displaystyle=\"true\"><mfrac><mi>B</mi><mn>3</mn></mfrac></mstyle></math>, <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"C/9\"><mstyle displaystyle=\"true\"><mfrac><mi>C</mi><mn>9</mn></mfrac></mstyle></math> and <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"D/18\"><mstyle displaystyle=\"true\"><mfrac><mi>D</mi><mn>18</mn></mfrac></mstyle></math> is in lowest terms.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "3d01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "5"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Find a common denominator and make a chart.</em></span></p><p><span class='audio-enabled'>The least common denominator for the fractions is 18 so <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"17/18\"><mstyle displaystyle=\"true\"><mfrac><mn>17</mn><mn>18</mn></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"B/3\"><mstyle displaystyle=\"true\"><mfrac><mi>B</mi><mn>3</mn></mfrac></mstyle></math> + <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"C/9\"><mstyle displaystyle=\"true\"><mfrac><mi>C</mi><mn>9</mn></mfrac></mstyle></math> + <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"D/18\"><mstyle displaystyle=\"true\"><mfrac><mi>D</mi><mn>18</mn></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"6B/18\"><mstyle displaystyle=\"true\"><mfrac><mrow><mn>6</mn><mi>B</mi></mrow><mn>18</mn></mfrac></mstyle></math> + <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"2C/18\"><mstyle displaystyle=\"true\"><mfrac><mrow><mn>2</mn><mi>C</mi></mrow><mn>18</mn></mfrac></mstyle></math> + <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"D/18\"><mstyle displaystyle=\"true\"><mfrac><mi>D</mi><mn>18</mn></mfrac></mstyle></math>.</span></p><p><span class='audio-enabled'>Therefore, 17 = 6<em>B</em> + 2<em>C</em> + <em>D</em>.</span></p><div class='scroller-h'><table class='tbl-blue-grid'><tr><th><em>B</em></th><th><em>C</em></th><th><em>D</em></th><th>Notes</th></tr><tr><td>1</td><td>1</td><td>9</td><td><math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"9/18\"><mstyle displaystyle=\"true\"><mfrac><mn>9</mn><mn>18</mn></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/2\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math>; not in lowest terms</td></tr><tr><td>1</td><td>2</td><td>7</td><td><em>B</em> + <em>C</em> + <em>D</em> = 10</td></tr><tr><td>1</td><td>3</td><td>5</td><td><math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"3/9\"><mstyle displaystyle=\"true\"><mfrac><mn>3</mn><mn>9</mn></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/3\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>3</mn></mfrac></mstyle></math>; not in lowest terms</td></tr><tr><td>1</td><td>4</td><td>3</td><td><math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"3/18\"><mstyle displaystyle=\"true\"><mfrac><mn>3</mn><mn>18</mn></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/6\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>6</mn></mfrac></mstyle></math>; not in lowest terms</td></tr><tr><td>1</td><td>5</td><td>1</td><td><em>B</em> + <em>C</em> + <em>D</em> = 7</td></tr><tr><td>2</td><td>1</td><td>3</td><td><math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"3/18\"><mstyle displaystyle=\"true\"><mfrac><mn>3</mn><mn>18</mn></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/6\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>6</mn></mfrac></mstyle></math>; not in lowest terms</td></tr><tr><td>2</td><td>2</td><td>1</td><td><em>B</em> + <em>C</em> + <em>D</em> = 5</td></tr></table></div><p><span class='audio-enabled'>The least whole number sum for <em>B</em> + <em>C</em> + <em>D</em> is <strong>5</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the number of white tiles on a square floor with black diagonal tiles",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 7,
+      "tags": [
+        "counting",
+        "tiles",
+        "diagonals",
+        "square-floor"
+      ],
+      "skillCategoryCode": "SYSCOUNT-CONSTRAINT",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A square floor is completely covered with non-overlapping 1 × 1 white and 1 × 1 black square tiles. The tiles along the two longest diagonals are black, while the remaining tiles are white. How many white tiles are there, if the completed floor contains 61 black tiles?</span></p><img src='/assets/MOEMS/division-m/MOEMS---division-M---2015-2016---G-06-07-08---actual---004-Q05-001.svg' style='width:120px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "3e01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "900"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Determine the number of tiles in each diagonal.</em></span></p><p><span class='audio-enabled'>Since the diagonals consist of 61 black tiles, each diagonal contains 31 tiles (the middle tile, and the remaining 60 divided by 2). Since the diagonals contain 31 tiles, each side of the floor has 31 tiles. The area (the total number of tiles) of the 31 by 31 floor is 961 tiles. The number of white tiles is 961 − 61 = <strong>900</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Make a table and find a pattern.</em></span></p><div class='scroller-h'><table class='tbl-blue-grid'><tr><th>Black Squares</th><th>Area</th><th>White Squares</th></tr><tr><td>5</td><td>3 × 3</td><td>9 − 5 = 4 = 2²</td></tr><tr><td>9</td><td>5 × 5</td><td>25 − 9 = 16 = 4²</td></tr><tr><td>13</td><td>7 × 7</td><td>49 − 13 = 36 = 6²</td></tr><tr><td>17</td><td>9 × 9</td><td>81 − 17 = 64 = 8²</td></tr></table></div><p><span class='audio-enabled'>Notice that (5 + 1) ÷ 2 = 3, (9 + 1) ÷ 2 = 5, (13 + 1) ÷ 2 = 7, and (17 + 1) ÷ 2 = 9. Therefore if we have 61 black squares a side of the floor will be (61 + 1) ÷ 2 = 31, the area will be 31 × 31 = 961 and the number of white tiles will be 961 − 61 = <strong>900</strong> or 30².</span></p>"
+    }
+  ]
+}

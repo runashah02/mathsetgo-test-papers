@@ -1,0 +1,32 @@
+[12:28:13] ══════════════════════════════════════════════════════════════════════
+[12:28:13] STARTUP
+[12:28:13] ══════════════════════════════════════════════════════════════════════
+[12:28:13] ✅ Anthropic client initialized (model: claude-sonnet-4-6)
+[12:28:13] ✅ General prompt loaded: ./general-prompt.txt
+[12:28:13] ✅ Extra prompt loaded: .\200-SOF-IMO\prompt\sof-imo-specific-prompt.txt
+[12:28:13]   📄 Loaded reference: required-data\question.model.js
+[12:28:13]   📄 Loaded reference: required-data\utility.js
+[12:28:13]   📄 Loaded sample: sample-test-papers\2014-15--MOEMS-Olympiad--1--E.json
+[12:28:13]   📄 Loaded sample: sample-test-papers\2014-15--MOEMS-Olympiad--2--E.json
+[12:28:13]   📄 Loaded sample: sample-test-papers\2014-15--MOEMS-Olympiad--3--E.json
+[12:28:13]   📄 Loaded sample: sample-test-papers\2019-20--MOEMS-Olympiad--1--E.json
+[12:28:13]   📄 Loaded sample: sample-test-papers\2019-20--MOEMS-Olympiad--2--E.json
+[12:28:13]   📄 Loaded sample: sample-test-papers\2024-24--SOF-SET--A--CLASS-4.json
+[12:28:13] 📂 Found 84 PDF(s) in 200-SOF-IMO\docs
+[12:28:13]   ⏭️  Already processed (skipping): SOF-IMO---class-1---2020-2021---G-1---actual---001.pdf
+[12:28:13]   ⏭️  Already processed (skipping): SOF-IMO---class-1---2020-2021---G-1---actual---002.pdf
+[12:28:13]   ⏭️  Already processed (skipping): SOF-IMO---class-1---2021-2022---G-1---actual---001.pdf
+[12:28:13] 
+[12:28:13] [1/81] 🔄 PROCESSING: SOF-IMO---class-1---2021-2022---G-1---actual---002.pdf
+[12:28:13]   [1/81] PDF loaded (1424.2 KB base64)
+[12:28:13]     [1/81] API attempt 1/5...
+[12:31:49]     [1/81] ✅ API call successful (216181ms)
+[12:31:49]   [1/81] ✅ Written: 200-SOF-IMO\json-data\SOF-IMO---class-1---2021-2022---G-1---actual---002.json
+[12:31:49]   [1/81] paperTitle: SOF International Mathematics Olympiad 2021-22, Class 1, Set-B
+[12:31:49]   [1/81] contestCode: class-1
+[12:31:49]   [1/81] paperYear: 2021
+[12:31:49]   [1/81] questions: 35
+[12:31:54] 
+[12:31:54] [2/81] 🔄 PROCESSING: SOF-IMO---class-1---2022-2023---G-1---actual---001.pdf
+[12:31:54]   [2/81] PDF loaded (1507.0 KB base64)
+[12:31:54]     [2/81] API attempt 1/5...

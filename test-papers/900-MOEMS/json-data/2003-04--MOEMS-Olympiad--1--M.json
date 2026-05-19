@@ -1,0 +1,307 @@
+{
+    "paperTitle": "Olympiad 1 (Div M), November, 2003",
+    "contestCode": "division-m",
+    "paperYear": 2003,
+    "actualPaper": true,
+    "paperByConductingBody": true,
+    "questions": [
+        {
+            "scoringPolicy": {
+                "points": 1,
+                "negativePoints": 0,
+                "unansweredPenalty": 0,
+                "allowPartialScoring": 0
+            },
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Find the sum of digits in a triangular pattern of 2s and 5s",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 4,
+            "tags": [
+                "digit-sum",
+                "triangular-array",
+                "pattern",
+                "arithmetic"
+            ],
+            "skillCategoryCode": "GAUSS-PAIRING-METHOD",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>Find the sum of the digits in the pattern below:</span></p><table style='border-collapse:collapse;'><tr><td style='padding:5px;'>2</td><td style='padding:5px;'></td><td style='padding:5px;'></td><td style='padding:5px;'></td><td style='padding:5px;'></td><td style='padding:5px;'></td><td style='padding:5px;'></td><td style='padding:5px;'></td><td style='padding:5px;'>5</td></tr><tr><td style='padding:5px;'>2</td><td style='padding:5px;'>2</td><td style='padding:5px;'></td><td style='padding:5px;'></td><td style='padding:5px;'></td><td style='padding:5px;'></td><td style='padding:5px;'></td><td style='padding:5px;'>5</td><td style='padding:5px;'>5</td></tr><tr><td style='padding:5px;'>2</td><td style='padding:5px;'>2</td><td style='padding:5px;'>2</td><td style='padding:5px;'></td><td style='padding:5px;'></td><td style='padding:5px;'></td><td style='padding:5px;'>5</td><td style='padding:5px;'>5</td><td style='padding:5px;'>5</td></tr><tr><td style='padding:5px;'>2</td><td style='padding:5px;'>2</td><td style='padding:5px;'>2</td><td style='padding:5px;'>2</td><td style='padding:5px;'></td><td style='padding:5px;'>5</td><td style='padding:5px;'>5</td><td style='padding:5px;'>5</td><td style='padding:5px;'>5</td></tr><tr><td style='padding:5px;'>2</td><td style='padding:5px;'>2</td><td style='padding:5px;'>2</td><td style='padding:5px;'>2</td><td style='padding:5px;'>7</td><td style='padding:5px;'>5</td><td style='padding:5px;'>5</td><td style='padding:5px;'>5</td><td style='padding:5px;'>5</td></tr><tr><td style='padding:5px;'>2</td><td style='padding:5px;'>2</td><td style='padding:5px;'>2</td><td style='padding:5px;'>7</td><td style='padding:5px;'>7</td><td style='padding:5px;'>7</td><td style='padding:5px;'>5</td><td style='padding:5px;'>5</td><td style='padding:5px;'>5</td></tr></table>",
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": [
+                        {
+                            "caseSensitive": false,
+                            "ignoreSpaces": true,
+                            "answerCodes": [
+                                "1a01"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        "147"
+                                    ]
+                                ]
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Combine 2s and 5s to create a triangular array of 7s.</em></span></p><p><span class='audio-enabled'>The array of 5s may be seen as a mirror image of the array of 2s. Reflect each 5 to the left and add it to its corresponding 2. Adding columns, 42 + 35 + 28 + 21 + 14 + 7 = 147. <strong>The sum of the digits is 147.</strong></span></p><table style='border-collapse:collapse;'><tr><td style='padding:5px;'>7</td><td style='padding:5px;'></td><td style='padding:5px;'></td><td style='padding:5px;'></td><td style='padding:5px;'></td><td style='padding:5px;'></td></tr><tr><td style='padding:5px;'>7</td><td style='padding:5px;'>7</td><td style='padding:5px;'></td><td style='padding:5px;'></td><td style='padding:5px;'></td><td style='padding:5px;'></td></tr><tr><td style='padding:5px;'>7</td><td style='padding:5px;'>7</td><td style='padding:5px;'>7</td><td style='padding:5px;'></td><td style='padding:5px;'></td><td style='padding:5px;'></td></tr><tr><td style='padding:5px;'>7</td><td style='padding:5px;'>7</td><td style='padding:5px;'>7</td><td style='padding:5px;'>7</td><td style='padding:5px;'></td><td style='padding:5px;'></td></tr><tr><td style='padding:5px;'>7</td><td style='padding:5px;'>7</td><td style='padding:5px;'>7</td><td style='padding:5px;'>7</td><td style='padding:5px;'>7</td><td style='padding:5px;'></td></tr><tr><td style='padding:5px;'>7</td><td style='padding:5px;'>7</td><td style='padding:5px;'>7</td><td style='padding:5px;'>7</td><td style='padding:5px;'>7</td><td style='padding:5px;'>7</td></tr></table><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Separate the digits into an array of 2s and an array of 5s.</em></span></p><table style='border-collapse:collapse;display:inline-table;'><tr><td style='padding:5px;'>2</td><td style='padding:5px;'></td><td style='padding:5px;'></td><td style='padding:5px;'></td><td style='padding:5px;'></td><td style='padding:5px;'></td></tr><tr><td style='padding:5px;'>2</td><td style='padding:5px;'>2</td><td style='padding:5px;'></td><td style='padding:5px;'></td><td style='padding:5px;'></td><td style='padding:5px;'></td></tr><tr><td style='padding:5px;'>2</td><td style='padding:5px;'>2</td><td style='padding:5px;'>2</td><td style='padding:5px;'></td><td style='padding:5px;'></td><td style='padding:5px;'></td></tr><tr><td style='padding:5px;'>2</td><td style='padding:5px;'>2</td><td style='padding:5px;'>2</td><td style='padding:5px;'>2</td><td style='padding:5px;'></td><td style='padding:5px;'></td></tr><tr><td style='padding:5px;'>2</td><td style='padding:5px;'>2</td><td style='padding:5px;'>2</td><td style='padding:5px;'>2</td><td style='padding:5px;'>2</td><td style='padding:5px;'></td></tr><tr><td colspan='6' style='padding:5px;text-align:center;border-top:1px solid black;'>21 × 2 = 42</td></tr></table>&nbsp;&nbsp;&nbsp;&nbsp;<table style='border-collapse:collapse;display:inline-table;'><tr><td style='padding:5px;'></td><td style='padding:5px;'></td><td style='padding:5px;'></td><td style='padding:5px;'></td><td style='padding:5px;'></td><td style='padding:5px;'>5</td></tr><tr><td style='padding:5px;'></td><td style='padding:5px;'></td><td style='padding:5px;'></td><td style='padding:5px;'></td><td style='padding:5px;'>5</td><td style='padding:5px;'>5</td></tr><tr><td style='padding:5px;'></td><td style='padding:5px;'></td><td style='padding:5px;'></td><td style='padding:5px;'>5</td><td style='padding:5px;'>5</td><td style='padding:5px;'>5</td></tr><tr><td style='padding:5px;'></td><td style='padding:5px;'></td><td style='padding:5px;'>5</td><td style='padding:5px;'>5</td><td style='padding:5px;'>5</td><td style='padding:5px;'>5</td></tr><tr><td style='padding:5px;'></td><td style='padding:5px;'>5</td><td style='padding:5px;'>5</td><td style='padding:5px;'>5</td><td style='padding:5px;'>5</td><td style='padding:5px;'>5</td></tr><tr><td colspan='6' style='padding:5px;text-align:center;border-top:1px solid black;'>21 × 5 = 105</td></tr></table><p><span class='audio-enabled'>21 &times; 2 = 42 and 21 &times; 5 = 105. The sum of the digits is 42 + 105 = 147.</span></p><p><span class='audio-enabled'><em>(Note: An alternative is (17 &times; 2) + (4 &times; 7) + (17 &times; 5) = 147.)</em></span></p>"
+        },
+        {
+            "scoringPolicy": {
+                "points": 2,
+                "negativePoints": 0,
+                "unansweredPenalty": 0,
+                "allowPartialScoring": 0
+            },
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Three candles A, B, C with different burning rates – greatest total minutes of light",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 5,
+            "tags": [
+                "rates",
+                "candles",
+                "combined-work",
+                "optimization"
+            ],
+            "skillCategoryCode": "RATIO-WORK-COMBINED",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>Megan has three candles of the same length to provide light. Candle <em>A</em> burns for exactly 72 minutes. Candle <em>B</em> burns twice as fast as candle <em>A</em>. Candle <em>C</em> burns three times as fast as candle <em>B</em>. What is the greatest total number of minutes of light that all three candles can provide?</span></p>",
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": [
+                        {
+                            "caseSensitive": false,
+                            "ignoreSpaces": true,
+                            "answerCodes": [
+                                "1b01"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        "120"
+                                    ]
+                                ]
+                            ],
+                            "answerUnit": "minutes"
+                        }
+                    ]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Find the time that each candle burns.</em></span></p><p><span class='audio-enabled'>Candle <em>B</em> burns at twice the rate of candle <em>A</em>, so candle <em>B</em> needs half the time that candle <em>A</em> does. </span></p><p><span class='audio-enabled'>Candle <em>B</em> burns for 72 &divide; 2 or 36 minutes. Similarly, candle <em>C</em> burns one-third of the time that candle <em>B</em> does or 12 minutes. <strong>The greatest number of minutes of light is</strong> provided when the candles burn in succession, for 72 + 36 + 12 or <strong>120 minutes.</strong></span></p>"
+        },
+        {
+            "scoringPolicy": {
+                "points": 3,
+                "negativePoints": 0,
+                "unansweredPenalty": 0,
+                "allowPartialScoring": 0
+            },
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Compare 2003/25 + 25 with (2003 + 25)/25 – how much greater",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 5,
+            "tags": [
+                "fractions",
+                "comparison",
+                "simplification",
+                "algebra"
+            ],
+            "skillCategoryCode": "FRAC-COMPARE",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>In lowest terms, how much greater is <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mn>2003</mn><mn>25</mn></mfrac></mstyle></math> + 25 than <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mrow><mn>2003</mn><mo>+</mo><mn>25</mn></mrow><mn>25</mn></mfrac></mstyle></math>&thinsp;?</span></p>",
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": [
+                        {
+                            "caseSensitive": false,
+                            "ignoreSpaces": true,
+                            "answerCodes": [
+                                "1c01"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        "24"
+                                    ]
+                                ]
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Write the second expression as two separate fractions.</em></span></p><p><span class='audio-enabled'>Rewrite <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mrow><mn>2003</mn><mo>+</mo><mn>25</mn></mrow><mn>25</mn></mfrac></mstyle></math> as <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mn>2003</mn><mn>25</mn></mfrac><mo>+</mo><mfrac><mn>25</mn><mn>25</mn></mfrac><mo>=</mo><mfrac><mn>2003</mn><mn>25</mn></mfrac><mo>+</mo><mn>1</mn></mstyle></math>. </span></p><p><span class='audio-enabled'>Then compare <math xmlns='http://www.w3.org/1998/Math/MathML'><mrow><mo>(</mo><mfrac><mn>2003</mn><mn>25</mn></mfrac><mo>+</mo><mn>25</mn><mo>)</mo></mrow></math> and <math xmlns='http://www.w3.org/1998/Math/MathML'><mrow><mo>(</mo><mfrac><mn>2003</mn><mn>25</mn></mfrac><mo>+</mo><mn>1</mn><mo>)</mo></mrow></math>. The difference is 24. </span></p><p><span class='audio-enabled'><strong>The first expression is greater than the second by 24.</strong></span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Write each expression as a simple fraction.</em></span></p><p><span class='audio-enabled'><math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mn>2003</mn><mn>25</mn></mfrac><mo>+</mo><mn>25</mn><mo>=</mo><mfrac><mn>2003</mn><mn>25</mn></mfrac><mo>+</mo><mfrac><mn>625</mn><mn>25</mn></mfrac><mo>=</mo><mfrac><mn>2628</mn><mn>25</mn></mfrac></mstyle></math> and <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mrow><mn>2003</mn><mo>+</mo><mn>25</mn></mrow><mn>25</mn></mfrac><mo>=</mo><mfrac><mn>2028</mn><mn>25</mn></mfrac></mstyle></math>. Then <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mn>2628</mn><mn>25</mn></mfrac><mo>&#x2212;</mo><mfrac><mn>2028</mn><mn>25</mn></mfrac><mo>=</mo><mfrac><mn>600</mn><mn>25</mn></mfrac><mo>=</mo><mn>24</mn></mstyle></math>. </span></p><p><span class='audio-enabled'>The first expression is greater than the second by 24.</span></p>"
+        },
+        {
+            "scoringPolicy": {
+                "points": 4,
+                "negativePoints": 0,
+                "unansweredPenalty": 0,
+                "allowPartialScoring": 0
+            },
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Five circles in a line – how many ways can exactly three be colored gray",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 6,
+            "tags": [
+                "combinatorics",
+                "counting",
+                "arrangements",
+                "symmetry"
+            ],
+            "skillCategoryCode": "SYSCOUNT-LIST-ALL",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>Five identical circles are arranged in a straight line on a strip of paper. In how many <u>different</u> ways can exactly <strong>three</strong> of these circles be colored gray?</span></p><p><span class='audio-enabled'><em>(Note: Consider the arrangements &#9679;&#9679;&#9679;&#9675;&#9675; and &#9675;&#9675;&#9679;&#9679;&#9679; as the same because the paper can be turned around.)</em></span></p>",
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": [
+                        {
+                            "caseSensitive": false,
+                            "ignoreSpaces": true,
+                            "answerCodes": [
+                                "1d01"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        "6"
+                                    ]
+                                ]
+                            ],
+                            "answerUnit": "ways"
+                        }
+                    ]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Make an exhaustive list.</em></span></p><p><span class='audio-enabled'>Three grey circles and two white circles can be arranged in the following orders:</span></p><p style='font-size:1.2em; letter-spacing:4px;'>&#9679;&#9679;&#9679;&#9675;&#9675;<br/>&#9679;&#9679;&#9675;&#9679;&#9675;<br/>&#9679;&#9679;&#9675;&#9675;&#9679;<br/>&#9679;&#9675;&#9679;&#9679;&#9675;<br/>&#9679;&#9675;&#9679;&#9675;&#9679;<br/>&#9675;&#9679;&#9679;&#9679;&#9675;</p><p><span class='audio-enabled'>All other arrangements can be obtained from these six by reversing their order (that is, by rotating the strip). <strong>There are 6 different ways that three circles can be colored gray.</strong></span></p>"
+        },
+        {
+            "scoringPolicy": {
+                "points": 5,
+                "negativePoints": 0,
+                "unansweredPenalty": 0,
+                "allowPartialScoring": 0
+            },
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Large rectangle composed of five congruent smaller rectangles – find area of large rectangle",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 2,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 6,
+            "tags": [
+                "area",
+                "perimeter",
+                "congruent-rectangles",
+                "composite-figure"
+            ],
+            "skillCategoryCode": "COMPAREA-WP",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>The large rectangle shown is composed of five congruent smaller rectangles, each with whole number dimensions. If the perimeter of each smaller rectangle is 20 cm, find the area of the entire large rectangle in sq cm.</span></p><img src='/assets/MOEMS/O1-3-4-Q5.svg' style='width:120px; height:auto;' class='mb-2' />",
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1,
+                    "requiredRepeats": 1,
+                    "displayRepeatCount": 0,
+                    "answerKeys": [
+                        {
+                            "caseSensitive": false,
+                            "ignoreSpaces": true,
+                            "answerCodes": [
+                                "1e01"
+                            ],
+                            "allowedAnswers": [
+                                [
+                                    [
+                                        "80"
+                                    ]
+                                ]
+                            ],
+                            "answerUnit": "sq cm"
+                        }
+                    ]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Find the dimensions of the smaller rectangles.</em></span></p><p><span class='audio-enabled'>The perimeter of each small rectangle is 20 cm, so its semiperimeter (the sum of one length and one width) is 10 cm. The diagram shows that the length is 4 times the width. Then, for each small rectangle, the width is 2 cm, its length is 8 cm, and the area is 2 &times; 8 = 16 sq cm. <strong>The area of the large rectangle is 5 &times; 16 = 80 sq cm.</strong></span></p><img src='/assets/MOEMS/O1-3-4-Q5.svg' style='width:100px; height: auto;' class='mb-2' /><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Create a &ldquo;unit&rdquo; length.</em></span></p><p><span class='audio-enabled'>Assume the width of a small rectangle is 1 unit. Then the bottom of the larger rectangle is 4 units, as shown, as is its top. Thus each small rectangle is 1 unit by 4 units, with a perimeter of 10 units. Since the perimeter is given as 20 cm, each unit equals 2 cm. Therefore, each small rectangle measures 2 cm by 8 cm, and the larger rectangle is 8 cm by 10 cm, with an area of 80 sq cm.</span></p><img src='/assets/MOEMS/O1-3-4-Q5-M-EXPLANATION.svg' style='width:100px; height: auto;' class='mb-2' />"
+        }
+    ]
+}

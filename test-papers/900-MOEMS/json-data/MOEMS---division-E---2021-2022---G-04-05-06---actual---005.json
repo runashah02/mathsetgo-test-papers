@@ -1,0 +1,302 @@
+{
+  "paperTitle": "Olympiad 5 (Div E), March 7, 2022",
+  "contestCode": "division-e",
+  "paperYear": 2022,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Evaluate sum of multiples of 11: 99 + 11 + 88 + 22 + 77 + 33 + 66 + 44 + 55",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 3,
+      "tags": [
+        "arithmetic",
+        "addition",
+        "grouping",
+        "multiples"
+      ],
+      "skillCategoryCode": "GAUSS-PAIRING-METHOD",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Evaluate 99 + 11 + 88 + 22 + 77 + 33 + 66 + 44 + 55.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "5a01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "495"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Group the addends to find a number pattern, then simplify.</em></span></p><p><span class='audio-enabled'>Rewrite 99 + 11 + 88 + 22 + 77 + 33 + 66 + 44 + 55 in the form (99 + 11) + (88 + 22) + (77 + 33) + (66 + 44) + 55 = 4 × 110 + 55 = <strong>495</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Factor out the common factor from each term.</em></span></p><p><span class='audio-enabled'>The common factor in each term is 11. 11(9 + 1 + 8 + 2 + 7 + 3 + 6 + 4 + 5) = 11(40 + 5) = 440 + 55 = <strong>495</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the difference between 22² and 21²",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "tags": [
+        "squares",
+        "difference-of-squares",
+        "algebra"
+      ],
+      "skillCategoryCode": "PATTERN-SQUARE-NUMBERS",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>How much greater than 21² is 22²?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "5b01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "43"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Use an area model.</em></span></p><p><span class='audio-enabled'>The difference of the products is the sum of the areas of the shaded regions: 21 + 21 + 1 = <strong>43</strong>.</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---2021-2022---G-04-05-06---actual---005-Q02-001.svg' style='width:150px; height: auto;' class='mb-2' /><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Create a distribution table for each product and subtract.</em></span></p><p><span class='audio-enabled'>Multiply (21 + 1)(21 + 1) and subtract the result of 21 × 21.</span></p><div class='scroller-h'><table class='tbl-blue-grid'><tr><td>products</td><td>21</td><td>1</td></tr><tr><td>21</td><td>21 × 21</td><td>21</td></tr><tr><td>1</td><td>21</td><td>1</td></tr></table></div><p><span class='audio-enabled'>It follows that 22² − 21² = (21 × 21) + 21 + 21 + 1 − (21 × 21) = <strong>43</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Cryptarithm: FUN + FUN + FUN = MATH where MATH is 3 times FUN",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "cryptarithm",
+        "addition",
+        "logic",
+        "digit-substitution"
+      ],
+      "skillCategoryCode": "CRYPT-MIXED-3ADD-SOME-REVEALED",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In a cryptarithm, each letter is assigned its own unique digit. In the cryptarithm shown (where MATH is 3 times FUN), FUN is a 3-digit number with its digits in consecutive and increasing order. What 3-digit number is FUN? [No leading digit can be 0.]</span></p><table class='tbl-blue' style='text-align:right;'><tr><td></td><td>F</td><td>U</td><td>N</td></tr><tr><td></td><td>F</td><td>U</td><td>N</td></tr><tr><td>+</td><td>F</td><td>U</td><td>N</td></tr><tr style='border-top: 2px solid black;'><td>M</td><td>A</td><td>T</td><td>H</td></tr></table>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "5c01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "678"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Use logic and a case-by-case approach in a table form.</em></span></p><p><span class='audio-enabled'>Using the given statement about the digits of FUN; FUN can only represent 123, 234, 456, 567, 678, or 789.</span></p><div class='scroller-h'><table class='tbl-blue-grid'><tr><td>FUN</td><td>123</td><td>234</td><td>345</td><td>456</td><td>567</td><td>678</td><td>789</td></tr><tr><td>3 × FUN</td><td>369</td><td>702</td><td>1035</td><td>1368</td><td>1701</td><td>2034</td><td>2367</td></tr></table></div><p><span class='audio-enabled'>Since different letters represent different digits, and no leading digit can equal 0, FUN = <strong>678</strong>. Notice that all other 4-digit products repeat at least one of the digits in the number FUN.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Apply number sense with guess and check.</em></span></p><p><span class='audio-enabled'>Beginning with the greatest values for FUN in consecutive, increasing order, 789 + 789 + 789 = 2367. H cannot have the same value as F. Before trying the next possible number, 678, determine first that 3N does not end in 6, 7 or 8. (3 × 8 = 24). 678 + 678 + 678 = 2034. Since none of the digits in the sum is 6, 7 or 8, and all digits have unique values, FUN is the three-digit number <strong>678</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Paper folding: find number of folds to reduce perimeter from 800 to 100 inches",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": [
+        "geometry",
+        "perimeter",
+        "paper-folding",
+        "pattern"
+      ],
+      "skillCategoryCode": "MENS-FIND-PERIMETER",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Start with a square as shown, whose perimeter is 800 inches. Penelope folds this in half along the horizontal dotted line. She then folds the result in half along the vertical dotted line shown, and so on, for some number of similar alternating folds (horizontal then vertical). How many folding-in-half steps does Penelope need to do in order to get the perimeter of the resulting quadrilateral to be 100 inches?</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---2021-2022---G-04-05-06---actual---005-Q04-001.svg' style='width:150px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "5d01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "6"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Find a pattern for the sides of the new smaller shape after performing each fold.</em></span></p><p><span class='audio-enabled'>Each side of the original square is 200 inches, and the square has perimeter 800\".</span></p><p><span class='audio-enabled'>After the first fold: The new rectangle is 100\" × 200\" and has perimeter 600\".</span></p><p><span class='audio-enabled'>After the second fold: The new square is 100\" × 100\" and has perimeter 400\".</span></p><p><span class='audio-enabled'>After the third fold: The new rectangle is 50\" × 100\" and has perimeter 300\".</span></p><p><span class='audio-enabled'>After the fourth fold: The new square is 50\" × 50\" and has perimeter 200\".</span></p><p><span class='audio-enabled'>After the fifth fold: The new rectangle is 25\" × 50\" and has perimeter 150\".</span></p><p><span class='audio-enabled'>After the sixth fold: The new square is 25\" × 25\" and has perimeter 100\".</span></p><p><span class='audio-enabled'>Therefore, <strong>6</strong> half folds are required.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Simplify complex fraction: 3/(3 + 1/3)",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "fractions",
+        "complex-fractions",
+        "simplification"
+      ],
+      "skillCategoryCode": "FRAC-SIMPLIFY",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Express the given fraction below in simplest form.</span></p><p><math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"3/(3+1/3)\"><mstyle displaystyle=\"true\"><mfrac><mn>3</mn><mrow><mn>3</mn><mo>+</mo><mfrac><mn>1</mn><mn>3</mn></mfrac></mrow></mfrac></mstyle></math></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "5e01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "9/10"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Simplify the denominator first.</em></span></p><p><span class='audio-enabled'><math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"3/(3+1/3)\"><mstyle displaystyle=\"true\"><mfrac><mn>3</mn><mrow><mn>3</mn><mo>+</mo><mfrac><mn>1</mn><mn>3</mn></mfrac></mrow></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"3/(9/3+1/3)\"><mstyle displaystyle=\"true\"><mfrac><mn>3</mn><mfrac><mn>10</mn><mn>3</mn></mfrac></mfrac></mstyle></math> = 3 ÷ <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"10/3\"><mstyle displaystyle=\"true\"><mfrac><mn>10</mn><mn>3</mn></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"3/1\"><mstyle displaystyle=\"true\"><mfrac><mn>3</mn><mn>1</mn></mfrac></mstyle></math> × <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"3/10\"><mstyle displaystyle=\"true\"><mfrac><mn>3</mn><mn>10</mn></mfrac></mstyle></math> = <strong><math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"9/10\"><mstyle displaystyle=\"true\"><mfrac><mn>9</mn><mn>10</mn></mfrac></mstyle></math></strong></span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Use a fraction model.</em></span></p><p><span class='audio-enabled'>The fraction model shows that you have 9 parts in the numerator and 10 parts in the denominator, so the fraction is equivalent to <strong>9/10</strong>.</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---2021-2022---G-04-05-06---actual---005-Q05-001.svg' style='width:150px; height: auto;' class='mb-2' /><p><span class='audio-enabled'><strong>METHOD 3:</strong> <em>Strategy: Multiply the numerator and denominator by the LCD.</em></span></p><p><span class='audio-enabled'><math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"3/(3+1/3)\"><mstyle displaystyle=\"true\"><mfrac><mn>3</mn><mrow><mn>3</mn><mo>+</mo><mfrac><mn>1</mn><mn>3</mn></mfrac></mrow></mfrac></mstyle></math> × <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"3/3\"><mstyle displaystyle=\"true\"><mfrac><mn>3</mn><mn>3</mn></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"9/(9+1)\"><mstyle displaystyle=\"true\"><mfrac><mn>9</mn><mrow><mn>9</mn><mo>+</mo><mn>1</mn></mrow></mfrac></mstyle></math> = <strong><math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"9/10\"><mstyle displaystyle=\"true\"><mfrac><mn>9</mn><mn>10</mn></mfrac></mstyle></math></strong></span></p>"
+    }
+  ]
+}

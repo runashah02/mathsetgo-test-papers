@@ -1,0 +1,164 @@
+{
+  "paperTitle": "Olympiad 51",
+  "contestCode": "division-e",
+  "paperYear": 1989,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": { "points": 1, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Count total x's in triangular x-pattern diagram",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["counting", "pattern", "triangular-numbers"],
+      "skillCategoryCode": "GAUSS-MANUAL-CALC",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>How many times does the letter x occur in the diagram at the right?</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---1989-1990---G-04-05-06---actual---001-Q01-001.svg' style='width:180px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Fa01"], "allowedAnswers": [[["71"]]] }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>Method 1:</strong> Count the number of x&rsquo;s in each row: 3 + 5 + 7 + 9 + 6 + 10 + 14 + 17 = <span class='em-answer'>71</span>.</span></p><p><span class='audio-enabled'><strong>Method 2:</strong> Suppose the missing x&rsquo;s in the &ldquo;triangular&rdquo; region were filled in. Then there is a total of 3 + 5 + 7 + 9 + 11 + 13 + 15 + 17 = 80 x&rsquo;s. Since the triangular region was filled with 5 + 3 + 1 = 9 x&rsquo;s, then there are 80 &minus; 9 = 71 x&rsquo;s in the diagram.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 2, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find least number of pennies divisible by 3, 4, 5, 6, 7, and 8",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["LCM", "divisibility", "word-problem"],
+      "skillCategoryCode": "DIVMOD-LCM-WP",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A jar contains a large number of pennies. The pennies can be divided into equal shares among 3, 4, 5, 6, 7, or 8 children with no pennies left over each time. What is the least number of pennies the jar could contain?</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Fb01"], "allowedAnswers": [[["840"]]] }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Find the least common multiple (LCM) of all the numbers. Factor each of the numbers into primes: 2, 3, 2<sup>2</sup>, 5, 2 &times; 3, 7, 2<sup>3</sup>. The LCM of these numbers is 2<sup>3</sup> &times; 3 &times; 5 &times; 7 = <span class='em-answer'>840</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 3, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find which consecutive perfect square is closer to 1000",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["perfect-squares", "estimation", "number-theory"],
+      "skillCategoryCode": "DIVMOD-PERFECT-SQUARE-FACTORS",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>If a counting number is multiplied by itself, the result is called a perfect square. Thus, 1, 4, 9, 16, 25, 36, 49, &hellip; are perfect squares and also consecutive because they follow in order. The number 1000 is between two consecutive perfect squares. Which one of these two squares is closer to 1000?</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Fc01"], "allowedAnswers": [[["1024", "32 squared", "32²"]]] }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>The two squares are between 30 &times; 30 = 900 and 40 &times; 40 = 1600. Since 1000 is closer to 900, try 31 &times; 31 = 961 and 32 &times; 32 = 1024. Notice that 961 and 1024 are consecutive perfect squares and 1000 is between them. Clearly, 1000 is closer to 1024 than it is to 961, so the answer is <span class='em-answer'>1024</span> or 32<sup>2</sup>.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 4, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find starting money when spending 2/3 at store A then 1/3 of remainder at store B leaving $4",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["fractions", "work-backwards", "word-problem"],
+      "skillCategoryCode": "BAR-FRAC-REMAINDER",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>I spent 2/3 of my money in store A. I then spent 1/3 of what remained in store B. When I left store B, I had $4. How much money did I have when I entered store A?</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Fd01"], "allowedAnswers": [[["$18", "18"]]] }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>Method 1 (Work backward):</strong> The $4 that remained when I left store B was 2/3 of what I had when I entered store B. Since 2/3 of what I had was $4, then 1/3 was $2, and 3/3 of what I had was $6. This $6 is 1/3 of what I had when I entered store A, so I had <span class='em-answer'>$18</span> when I entered store A.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 5, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find original two-digit number AB when 6 placed at right end gives AB6 = AB + 294",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["digits", "algebra", "number-puzzle"],
+      "skillCategoryCode": "DIGNUM-HINTS",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>If 6 is placed at the right end of a two-digit number AB, the value of the three-digit number thus formed is 294 more than AB. What is the original two-digit number AB?</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Fe01"], "allowedAnswers": [[["32"]]] }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Let AB represent the original two-digit number. Then AB6 is the three-digit number which results when 6 is placed at the right end of AB. It is given that AB6 is 294 more than AB. In the units column, it is clear that B = 2. It then follows that A = 3.</span></p><p><span class='audio-enabled'>The original two-digit number is <span class='em-answer'>32</span>.</span></p>"
+    }
+  ]
+}

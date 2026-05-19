@@ -1,0 +1,154 @@
+{
+    "paperTitle": "Division E Olympiads – Set 4, Olympiad 2",
+    "contestCode": "division-e",
+    "paperYear": 1998,
+    "actualPaper": true,
+    "paperByConductingBody": true,
+    "questions": [
+        {
+            "scoringPolicy": {"points": 1, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "5 darts on target scoring 2,4,6,8,10 – identify all impossible total scores from given list",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 5,
+            "tags": ["darts", "impossible-scores", "even-odd", "min-max", "systematic"],
+            "skillCategoryCode": "SYSCOUNT-CASES",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>Roberta throws five darts at the target shown. Each dart lands in a region of the target, scoring the points shown. Of the following total scores, list all that are <em>not</em> possible:</span></p><p><span class='audio-enabled'>6, 14, 17, 38, 42, 58</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---1998-1999---G-04-05-06---actual---002-Q01-001.svg' style='width:120px; height: auto;' class='mb-2' />",
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+                    "answerKeys": [{"caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["2a01"], "allowedAnswers": [[["6, 17, and 58", "6, 17, 58", "6, 58, and 17"]]]}]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Try to duplicate each total separately.</em></span></p><p><span class='audio-enabled'>The minimum score is 5 &times; 2 = 10. Therefore <strong>6 is not possible.</strong></span></p><p><span class='audio-enabled'>The maximum score is 5 &times; 10 = 50. Therefore <strong>58 is not possible.</strong></span></p><p><span class='audio-enabled'>Since each of the target scores are even, <strong>17 is not possible.</strong></span></p><p><span class='audio-enabled'>The remaining scores are all possible. One way is shown for each:</span></p><p><span class='audio-enabled'>14 = 2 + 2 + 2 + 2 + 4; &nbsp;&nbsp; 38 = 10 + 10 + 10 + 6 + 2; &nbsp;&nbsp; 42 = 10 + 10 + 10 + 10 + 2.</span></p><p><span class='audio-enabled'>Thus, <strong>6, 17, and 58 are not possible.</strong></span></p>"
+        },
+        {
+            "scoringPolicy": {"points": 2, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Kelly buys CD ($20, $6 change) and bracelet ($15, $3 change), has $28 left – find starting amount",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 0,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 4,
+            "tags": ["money", "work-backwards", "purchases", "word-problem"],
+            "skillCategoryCode": "WKBACK-WP-MONEY",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>Kelly made two purchases. She gave one cashier $20 for a compact disc and received $6 change. Then she gave another cashier $15 for a bracelet and received $3 change. After these purchases she had $28. How many dollars did she have before buying the compact disc and the bracelet?</span></p>",
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+                    "answerKeys": [{"caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["2b01"], "allowedAnswers": [[["54"]]], "answerUnit": "dollars"}]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Do one thing at a time.</em></span></p><p><span class='audio-enabled'>The CD costs 20 &minus; 6 = $14 and the bracelet costs 15 &minus; 3 = $12, so Kelly spent 14 + 12 = $26.</span></p><p><span class='audio-enabled'>Then $26 spent plus $28 remaining = $54 to start.</span></p><p><span class='audio-enabled'><strong>Kelly had $54 before buying the CD and the bracelet.</strong></span></p>"
+        },
+        {
+            "scoringPolicy": {"points": 3, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "100 cm stick: marks at 19, N, 99 cm; distance N to 99 is 3× distance from N to 19 – find N",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 5,
+            "tags": ["ratio", "distance", "linear", "number-line", "three-times"],
+            "skillCategoryCode": "CHAIN-ADD-SUB-EQ",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>On a 100 cm measuring stick, marks are made at 19, <em>N</em>, and 99 cm, from left to right. The distance between the marks at <em>N</em> and 99 cm is three times the distance between the marks at <em>N</em> and 19 cm. What number is <em>N</em>?</span></p>",
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+                    "answerKeys": [{"caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["2c01"], "allowedAnswers": [[["39"]]]}]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Use the definition of &ldquo;three times&rdquo;.</em></span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---1998-1999---G-04-05-06---actual---002-Q03-EXPLANATION-001.svg' style='width:320px; height: auto;' class='mb-2' /><p><span class='audio-enabled'>The interval from 19 to 99 is 80 cm. The diagram represents the distance from 19 to <em>N</em> as one part and from <em>N</em> to 99 as three parts. Then the entire interval from 19 to 99 consists of 1 + 3 = 4 equal parts. Therefore each part contains 80 &divide; 4 = 20 cm. Then, <strong><em>N</em> is 19 + 20 = 39.</strong></span></p><p><span class='audio-enabled'>Check: from 19 to 39 is 20 cm, from 39 to 99 is 60 cm, and 60 is 3 &times; 20. ✓</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Use algebra.</em></span></p><p><span class='audio-enabled'>Let <em>x</em> = distance from 19 to <em>N</em>. Then 3<em>x</em> = distance from <em>N</em> to 99. So <em>x</em> + 3<em>x</em> = 80, giving 4<em>x</em> = 80, <em>x</em> = 20. Then <em>N</em> = 19 + 20 = <strong>39.</strong></span></p>"
+        },
+        {
+            "scoringPolicy": {"points": 4, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Object of 6 congruent cubes – all outer faces including bottom painted blue – count painted faces",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 5,
+            "tags": ["3D-cubes", "painted-faces", "counting", "spatial-reasoning", "subtract-unpainted"],
+            "skillCategoryCode": "VIS3D-PAINT-CUBE",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>A cube has 6 faces: top, bottom, and all 4 sides. The object shown is made of six congruent cubes. Not all faces are visible. All outer faces of the object including the bottom are painted blue. How many faces of the cubes are painted blue?</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---1998-1999---G-04-05-06---actual---002-Q04-001.svg' style='width:140px; height: auto;' class='mb-2' />",
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+                    "answerKeys": [{"caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["2d01"], "allowedAnswers": [[["26"]]]}]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Subtract the number of unpainted faces from the total.</em></span></p><p><span class='audio-enabled'>Each cube has 6 faces, so 6 cubes have 36 faces. There are 5 places where 2 cubes touch face-to-face. Thus a total of 10 faces are <em>not</em> painted blue. Then 36 &minus; 10 = <strong>26 faces of the cubes are painted blue.</strong></span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Separate the faces by category.</em></span></p><p><span class='audio-enabled'>Top faces visible: 4; bottom faces not visible: 4; vertical faces visible: 9; vertical faces not visible: 9. Thus (2 &times; 4) + (2 &times; 9) = <strong>26 faces</strong> of the cubes are painted blue.</span></p>"
+        },
+        {
+            "scoringPolicy": {"points": 5, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Post office uses only 3¢ and 8¢ stamps – find greatest postage amount that CANNOT be made",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 2,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 7,
+            "tags": ["stamps", "Frobenius", "cannot-be-made", "modular-arithmetic", "remainder"],
+            "skillCategoryCode": "EXCESS-MONEY",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>Assume that a post office issues only 3&cent; and 8&cent; stamps and all postage is in whole numbers of cents. What is the greatest amount of postage in cents which <em>cannot</em> be made using only 3&cent; and 8&cent; stamps?</span></p>",
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+                    "answerKeys": [{"caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["2e01"], "allowedAnswers": [[["13"]]], "answerUnit": "cents"}]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Partition all numbers by remainder upon division by 3.</em></span></p><p><span class='audio-enabled'>All whole numbers leave a remainder of 0, 1, or 2 when divided by 3, so we divide them into three independent sets:</span></p><p><span class='audio-enabled'>&bull; Remainder 0: All multiples of 3 can be made using only 3&cent; stamps: 3, 6, 9, 12, 15, &hellip;</span></p><p><span class='audio-enabled'>&bull; Remainder 2: Use one 8&cent; stamp and any number of 3&cent; stamps. Beginning with 8&cent;, all multiples of 3 can then be made: 8, 11, 14, 17, etc. Amounts that cannot be made are 2 and 5.</span></p><p><span class='audio-enabled'>&bull; Remainder 1: Use two 8&cent; stamps and any number of 3&cent; stamps. Beginning with 16&cent;, all multiples of 3 can be made: 16, 19, 22, etc. Amounts that cannot be made are 1, 4, 7, 10, and <strong>13</strong>.</span></p><p><span class='audio-enabled'>Since amounts of 14&cent;, 15&cent;, and 16&cent; can be made, every whole number that follows can be made by merely adding 3&cent; stamps. <strong>Thus, the greatest amount of postage that can&rsquo;t be made is 13&cent;.</strong></span></p>"
+        }
+    ]
+}

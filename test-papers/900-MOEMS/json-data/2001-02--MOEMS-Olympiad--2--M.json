@@ -1,0 +1,327 @@
+{
+  "paperTitle": "Olympiad 2 (Div M), December, 2001",
+  "contestCode": "division-m",
+  "paperYear": 2001,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Arithmetic mean of all positive two-digit multiples of 4",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "tags": [
+        "average",
+        "multiples",
+        "arithmetic-sequence",
+        "gauss"
+      ],
+      "skillCategoryCode": "GAUSS-PAIRING-METHOD",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>What is the arithmetic mean (average) of all the positive two-digit multiples of 4?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "2a01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "54"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Pair the multiples so as to obtain a constant sum.</em></span></p><p><span class='audio-enabled'>The set of two-digit multiples of 4 is {12, 16, 20, &hellip;, 52, 56, &hellip;, 88, 92, 96}.</span></p><img src='/assets/MOEMS/O1-1-2-Q1-M-EXPLANATION.svg' style='width:320px; height: auto;' class='mb-2' /><p><span class='audio-enabled'>Notice that if we pair the numbers as shown above, the sum of each pair of numbers remains constant, namely 108. This is because as we switch from one pair to the next, the first member is increased by 4 and the second number is decreased by 4. Thus, the average of the entire set is the average of any one of these pairs, namely 54. <strong>The arithmetic mean of all the positive two-digit multiples of 4 is 54.</strong></span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "How many different five-digit palindromes are there",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "palindromes",
+        "counting",
+        "digits",
+        "systematic-counting"
+      ],
+      "skillCategoryCode": "SYSCOUNT-TABLE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>How many different five-digit palindromes are there?</span></p><p><span class='audio-enabled'><em>(Note: A palindrome is any number that reads the same forwards and backwards, such as 151 or 729927 or 88388.)</em></span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "2b01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "900"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Examine the digits from left to right.</em></span></p><p><span class='audio-enabled'>The form of the palindrome is <em>ABCBA</em>. Since 0 is never a leading digit, <em>A</em> (on the left) can be any digit from 1 through 9, and <em>B</em> (on the left) can be any digit from 0 through 9. For each of the 9 possible values of <em>A</em>, there are 10 possible values of <em>B</em>, a total of 9 &times; 10 = 90 different 2-digit numbers <em>AB</em>. Similarly, <em>C</em> can be any digit from 0 through 9. For each of the 90 possible values of <em>AB</em>, there are 10 possible values of <em>C</em>, a total of 90 &times; 10 = 900 different values of the 3-digit <em>ABC</em>. Since <em>B</em> and <em>A</em> (on the right) each have only 1 possible value, the same as the one on the left, <strong>there is a total of 9 &times; 10 &times; 10 &times; 1 &times; 1 = 900 five-digit palindromes.</strong></span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Friends share video game cost: $8 each gives $11 too much; $6 each gives $5 too little – find price",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "excess-shortage",
+        "word-problem",
+        "algebra",
+        "two-unknowns"
+      ],
+      "skillCategoryCode": "TWOQ-SUM-DIFF",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Some friends buy a video game, sharing the cost equally. If each friend pays $8, they will have $11 too much. If each friend pays $6, they will have $5 too little. What is the price of the video game in dollars?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "2c01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "53"
+                  ]
+                ],
+                [
+                  [
+                    "$53"
+                  ]
+                ]
+              ],
+              "unitPosition": "prefix",
+              "answerUnit": "$"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Reason, based on the differences of $11 and $5.</em></span></p><p><span class='audio-enabled'>The total difference between $11 over the cost and $5 under the cost is $16, and it is caused by a per-share difference of $8 &minus; $6 = $2 per person. Thus there are 16 &divide; 2 = 8 friends. If 8 friends pay $8 each and the total is over by $11, <strong>the price of the video game is $53.</strong> To check, multiply $6 by 8 people and then add $5.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Construct a table comparing cost in each of the two ways.</em></span></p><p><span class='audio-enabled'>In the table, row 2 shows the game's cost for 1 or 2 or 3 or ... friends, if each one pays $8. Row 3 shows the cost if each pays $6. Check for the same entry in both rows.</span></p><p><span class='audio-enabled'>Cost of Video Game:</span></p><div class='scroller-h'><table class='tbl-blue-grid' style='text-align:center;'><tr><td><strong>Number of friends</strong></td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td><strong>8</strong></td></tr><tr><td><strong>If each chips in $8</strong></td><td>&minus;</td><td>5</td><td>13</td><td>21</td><td>29</td><td>37</td><td>45</td><td><strong>53</strong></td></tr><tr><td><strong>If each chips in $6</strong></td><td>11</td><td>17</td><td>23</td><td>29</td><td>35</td><td>41</td><td>47</td><td><strong>53</strong></td></tr></table></div><p><span class='audio-enabled'>The price of the video game is $53. The conditions of the problem hold for 8 friends.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Express as single fraction: 7/19 × 13/44 + 7/19 × 19/44 + 7/19 × 25/44 + 7/19 × 31/44",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": [
+        "fractions",
+        "distributive-property",
+        "simplification",
+        "algebra"
+      ],
+      "skillCategoryCode": "ALGEBRA-WP",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Express as a single fraction in lowest terms:</span></p><p style='text-align:left;'><math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mn>7</mn><mn>19</mn></mfrac><mo>&times;</mo><mfrac><mn>13</mn><mn>44</mn></mfrac><mo>+</mo><mfrac><mn>7</mn><mn>19</mn></mfrac><mo>&times;</mo><mfrac><mn>19</mn><mn>44</mn></mfrac><mo>+</mo><mfrac><mn>7</mn><mn>19</mn></mfrac><mo>&times;</mo><mfrac><mn>25</mn><mn>44</mn></mfrac><mo>+</mo><mfrac><mn>7</mn><mn>19</mn></mfrac><mo>&times;</mo><mfrac><mn>31</mn><mn>44</mn></mfrac></mstyle></math></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": false,
+          "content": "<div class='fraction-display'>\n<div class='fraction-numerator'><input name=\"\" answer-code=\"2d01\" size=\"3\" class=\"form-control compact-input\"/></div>\n<div class='fraction-line'></div>\n<div class='fraction-denominator'><input name=\"\" answer-code=\"2d02\" size=\"3\" class=\"form-control compact-input\"/></div>\n</div>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "2d01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "14"
+                  ]
+                ]
+              ]
+            },
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "2d02"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "19"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Use the distributive property.</em></span></p><p><span class='audio-enabled'>Notice that <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mn>7</mn><mn>19</mn></mfrac></mstyle></math> is a factor of each of the four terms. Then <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mn>7</mn><mn>19</mn></mfrac><mo>&times;</mo><mfrac><mn>13</mn><mn>44</mn></mfrac><mo>+</mo><mfrac><mn>7</mn><mn>19</mn></mfrac><mo>&times;</mo><mfrac><mn>19</mn><mn>44</mn></mfrac><mo>+</mo><mfrac><mn>7</mn><mn>19</mn></mfrac><mo>&times;</mo><mfrac><mn>25</mn><mn>44</mn></mfrac><mo>+</mo><mfrac><mn>7</mn><mn>19</mn></mfrac><mo>&times;</mo><mfrac><mn>31</mn><mn>44</mn></mfrac></mstyle></math> can be rewritten as <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mn>7</mn><mn>19</mn></mfrac><mo>&times;</mo><mo>(</mo><mfrac><mn>13</mn><mn>44</mn></mfrac><mo>+</mo><mfrac><mn>19</mn><mn>44</mn></mfrac><mo>+</mo><mfrac><mn>25</mn><mn>44</mn></mfrac><mo>+</mo><mfrac><mn>31</mn><mn>44</mn></mfrac><mo>)</mo></mstyle></math>. The sum of the fractions in the parentheses is <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mn>88</mn><mn>44</mn></mfrac></mstyle></math>, or 2. Then <strong>the value of N is <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mn>7</mn><mn>19</mn></mfrac><mo>&times;</mo><mn>2</mn><mo>=</mo><mfrac><mn>14</mn><mn>19</mn></mfrac></mstyle></math>.</strong></span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Square 9-inch tiles cover 18 ft × 15 ft room; border tiles are white – how many tiles are white",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 7,
+      "tags": [
+        "tiling",
+        "border-tiles",
+        "area",
+        "unit-conversion"
+      ],
+      "skillCategoryCode": "COMPAREA-SUBTRACT",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Square tiles 9-inches on a side cover the floor of a rectangular room exactly. The border tiles are white and all other tiles are blue. The room measures 18 feet by 15 feet. How many tiles are white?</span></p><p><span class='audio-enabled'><em>(Note: One foot contains 12 inches.)</em></span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "2e01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "84"
+                  ]
+                ]
+              ],
+              "answerUnit": "tiles"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>The length of one side of each tile is <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mn>3</mn><mn>4</mn></mfrac></mstyle></math> of a foot. Thus, the floor is 18 feet &divide; <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mn>3</mn><mn>4</mn></mfrac></mstyle></math> foot = 24 tiles long and 15 &divide; <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mn>3</mn><mn>4</mn></mfrac></mstyle></math> = 20 tiles wide.</span></p><p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Convert to tiles and then subtract areas.</em></span></p><img src='/assets/MOEMS/O2-1-2-Q5-M-EXPLANATION-fig-1.svg' style='width:75px; height: auto;' class='mb-2' /><p><span class='audio-enabled'>See figure 1. The entire floor consists of 24 &times; 20 = 480 tiles. The blue portion of the floor consists of 22 &times; 18 = 396 tiles. Thus, 480 &minus; 396 = <strong>84 tiles are white.</strong></span></p><p><span class='audio-enabled'><strong>METHOD 2A:</strong> <em>Strategy: Count tiles along each edge.</em></span></p><img src='/assets/MOEMS/O2-1-2-Q5-M-EXPLANATION-fig-2a.svg' style='width:75px; height: auto;' class='mb-2' /><p><span class='audio-enabled'>See figure 2a. Counting tiles along the border produces 24 + 20 + 24 + 20 = 88 tiles. However, each of the 4 corner tiles was counted twice. Thus, 84 tiles are white.</span></p><p><span class='audio-enabled'><strong>METHOD 2B:</strong> <em>Strategy: Consider the longer and shorter sides separately.</em></span></p><img src='/assets/MOEMS/O2-1-2-Q5-M-EXPLANATION-fig-2b.svg' style='width:75px; height: auto;' class='mb-2' /><p><span class='audio-enabled'>See figure 2b. The shorter two sides of the border contain 20 tiles each. This includes the corner tiles. Thus, the longer two sides contain 24 &minus; 2 = 22 uncounted tiles each. Then the border contains 20 + 20 + 22 + 22 = 84 white tiles.</span></p>"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+[08:50:22] ══════════════════════════════════════════════════════════════════════
+[08:50:22] STARTUP
+[08:50:22] ══════════════════════════════════════════════════════════════════════
+[08:50:22] ✅ Anthropic client initialized (model: claude-opus-4-5-20251101)
+[08:50:22] ✅ General prompt loaded: ./general-prompt.txt
+[08:50:22] ✅ Extra prompt loaded: .\200-SOF-IMO\prompt\sof-imo-specific-prompt.txt
+[08:50:22]   📄 Loaded reference: required-data\adv-challenges--nep-2020-default-in.json
+[08:50:22]   📄 Loaded reference: required-data\core-exercises--nep-2020-default-in.json
+[08:50:22]   📄 Loaded reference: required-data\question.model.js
+[08:50:22]   📄 Loaded reference: required-data\utility.js
+[08:50:22]   📄 Loaded sample: sample-test-papers\SOF-IMO---class-1---2020-2021---G-1---actual---001.json
+[08:50:22]   📄 Loaded sample: sample-test-papers\SOF-IMO---class-4---2020-2021---G-4---actual---001.json
+[08:50:22] 📂 Found 84 PDF(s) in 200-SOF-IMO\docs
+[08:50:22]   ⏭️  Already processed (skipping): SOF-IMO---class-1---2020-2021---G-1---actual---001.pdf
+[08:50:22] 
+[08:50:22] [1/83] 🔄 PROCESSING: SOF-IMO---class-1---2020-2021---G-1---actual---002.pdf
+[08:50:22]   [1/83] PDF loaded (1427.4 KB base64)
+[08:50:22]     [1/83] API attempt 1/5...
+[08:50:23]     [1/83] ⚠️  Attempt 1 failed: 400 {"type":"error","error":{"type":"invalid_request_error","message":"prompt is too long: 208219 tokens > 200000 maximum"},"request_id":"req_011CavVeyuJnTaWKfhsdCT7w"}
+[08:50:27]     [1/83] API attempt 2/5...

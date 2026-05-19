@@ -1,0 +1,309 @@
+{
+  "paperTitle": "Set 14: Olympiad 1",
+  "contestCode": "division-m",
+  "paperYear": 2014,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Day of the week calculation using modular arithmetic",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 3,
+      "tags": [
+        "modular-arithmetic",
+        "days-of-week",
+        "division-remainder"
+      ],
+      "skillCategoryCode": "DIVMOD-PATTERN-DIGIT",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Suppose today is Monday. What day of the week will it be 2014 days later?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "1a01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "Saturday"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>Strategy:</strong> <em>Use the idea that the days of the week repeat after 7 days.</em></span></p><p><span class='audio-enabled'>Divide 2014 by 7. The result is 287 with a remainder of 5. That means that 2014 days after Monday is the same as 5 days after Monday. The fifth day after Monday is <strong>Saturday</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find least possible sum of whole numbers whose product is 40",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "tags": [
+        "factors",
+        "products",
+        "optimization",
+        "number-theory"
+      ],
+      "skillCategoryCode": "MF-FACTORS-MEANING",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The product of some whole numbers is 40. Find their least possible sum.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "1b01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "11"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>Strategy:</strong> <em>Systematically examine the factors.</em></span></p><p><span class='audio-enabled'>Make a table of products and examine sums of the factors. Be careful to include products with more than two factors as well.</span></p><div class='scroller-h'><table class='tbl-blue-grid'><tr><th colspan='2'>Two factors</th><th colspan='2'>More than two factors</th></tr><tr><td>40</td><td>Sum</td><td>40</td><td>Sum</td></tr><tr><td>1 × 40</td><td>41</td><td>2 × 2 × 10</td><td>14</td></tr><tr><td>2 × 20</td><td>22</td><td>2 × 4 × 5</td><td>11 least sum</td></tr><tr><td>4 × 20</td><td>14</td><td>2 × 2 × 2 × 5</td><td>11 least sum</td></tr><tr><td>5 × 8</td><td>13</td><td></td><td></td></tr></table></div><p><span class='audio-enabled'>Therefore, <strong>11</strong> is the smallest sum for the factors of 40. Notice that including an additional factor of 1 only increases the required sum, and replacing a 4 with 2 × 2 has no effect on the sum.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Points on a line with distance conditions – find sum of possible lengths",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "number-line",
+        "distance",
+        "logic",
+        "geometry"
+      ],
+      "skillCategoryCode": "LEN-NUMBERLINE-DISTANCES",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The five points P, Q, R, S, and T lie on a straight line, though not necessarily in order. Suppose PT = 20, and Q is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"4/5\"><mstyle displaystyle=\"true\"><mfrac><mn>4</mn><mn>5</mn></mfrac></mstyle></math> of the way from P to T. Additionally, R (between P and Q) is 4 units closer to P than to Q, and S is twice as far from P as it is from R. Find the sum of the two possible lengths of line segment RS.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "1c01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "8"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>Strategy:</strong> <em>Draw a diagram that satisfies the conditions.</em></span></p><p><span class='audio-enabled'>Draw a number line from 0 to 20 with P at 0 and T at 20. Since Q is 4/5 of the way from P to Q, place Q at 16. Now R is 4 units closer to P than to Q. If R were exactly in the middle of those two points it would be at 8. For each unit R moves toward P it is 2 units closer to P than to Q. Therefore, R must be at 6. Since S is twice as far from P as it is from R, S must be at 4 or 12.</span></p><p><span class='audio-enabled'>The sum of the two possible lengths of segments RS is 2 + 6 = <strong>8</strong>.</span></p><img src='/assets/MOEMS/division-m/MOEMS---division-M---2014-2015---G-06-07-08---actual---001-Q03-001.svg' style='width:400px; height: auto;' class='mb-2' />"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Magic square – find sum of variables",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": [
+        "magic-square",
+        "algebra",
+        "grid",
+        "sum"
+      ],
+      "skillCategoryCode": "TRAIL-GRID-PRODUCT",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In the square array shown, each row, column, and diagonal has the same sum. Find the numerical sum a + b + c + d + e + f.</span></p><table class='tbl-blue-grid'><tr><td>4</td><td><em>a</em></td><td><em>b</em></td></tr><tr><td><em>c</em></td><td>7</td><td><em>d</em></td></tr><tr><td><em>e</em></td><td>4</td><td><em>f</em></td></tr></table>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "1d01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "48"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Work systematically to find all the values of the variables.</em></span></p><p><span class='audio-enabled'>Since 4 + a + b = a + 7 + 4, b = 7. We know that 7 + 7 + f = c + 7 + 4 so f = 10. In addition we know that 4 + 7 + f = a + 7 + 4 so a = f = 10. Now it is easy to see that c = 10 and d = 4. The sum a + b + c + d + e + f = 10 + 7 + 10 + 4 + 7 + 10 = <strong>48</strong>.</span></p><table class='tbl-blue-grid'><tr><td>4</td><td>10</td><td>7</td></tr><tr><td>10</td><td>7</td><td>4</td></tr><tr><td>7</td><td>4</td><td>10</td></tr></table><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Find the sum without finding the value of each variable.</em></span></p><p><span class='audio-enabled'>This is a magic square by definition. The middle cell of any 3 × 3 magic square is the average of all 9 cells, so the sum of these nine cells is 7 × 9 = 63.</span></p><p><span class='audio-enabled'>The sum of a + b + c + d + e + f = 63 − 4(4 + 7 + 4) = <strong>48</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find three fractions in lowest terms satisfying given conditions",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 7,
+      "tags": [
+        "fractions",
+        "lowest-terms",
+        "inequalities",
+        "number-theory"
+      ],
+      "skillCategoryCode": "FRAC-COMPARE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>There are exactly <em>three</em> fractions <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"a/b\"><mstyle displaystyle=\"true\"><mfrac><mn><em>a</em></mn><mn><em>b</em></mn></mfrac></mstyle></math> in lowest terms having both of the following properties: (1) <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/5\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>5</mn></mfrac></mstyle></math> < <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"a/b\"><mstyle displaystyle=\"true\"><mfrac><mn><em>a</em></mn><mn><em>b</em></mn></mfrac></mstyle></math> < <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/4\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>4</mn></mfrac></mstyle></math> and (2) <em>b</em> is odd, with 10 < <em>b</em> < 20.</span></p><p><span class='audio-enabled'>Find all <em>three</em> fractions that satisfy both conditions.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "1e01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "3/13, 4/17, 4/19",
+                    "3/13 4/17 4/19",
+                    "3/13, 4/19, 4/17",
+                    "4/17, 3/13, 4/19",
+                    "4/17, 4/19, 3/13",
+                    "4/19, 3/13, 4/17",
+                    "4/19, 4/17, 3/13"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Consider fractions with a common numerator.</em></span></p><p><span class='audio-enabled'>Between <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"2/10\"><mstyle displaystyle=\"true\"><mfrac><mn>2</mn><mn>10</mn></mfrac></mstyle></math> and <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"2/8\"><mstyle displaystyle=\"true\"><mfrac><mn>2</mn><mn>8</mn></mfrac></mstyle></math> is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"2/9\"><mstyle displaystyle=\"true\"><mfrac><mn>2</mn><mn>9</mn></mfrac></mstyle></math>, but <em>b</em> < 10. Between <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"3/15\"><mstyle displaystyle=\"true\"><mfrac><mn>3</mn><mn>15</mn></mfrac></mstyle></math> and <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"3/12\"><mstyle displaystyle=\"true\"><mfrac><mn>3</mn><mn>12</mn></mfrac></mstyle></math> is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"3/13\"><mstyle displaystyle=\"true\"><mfrac><mn>3</mn><mn>13</mn></mfrac></mstyle></math> which is one acceptable fraction. Between <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"4/20\"><mstyle displaystyle=\"true\"><mfrac><mn>4</mn><mn>20</mn></mfrac></mstyle></math> and <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"4/16\"><mstyle displaystyle=\"true\"><mfrac><mn>4</mn><mn>16</mn></mfrac></mstyle></math> are <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"4/19\"><mstyle displaystyle=\"true\"><mfrac><mn>4</mn><mn>19</mn></mfrac></mstyle></math> and <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"4/17\"><mstyle displaystyle=\"true\"><mfrac><mn>4</mn><mn>17</mn></mfrac></mstyle></math> which are the other two acceptable fractions. All other possibilities done this way have <em>b</em> > 20. The three fractions that satisfy the conditions are <strong><math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"3/13\"><mstyle displaystyle=\"true\"><mfrac><mn>3</mn><mn>13</mn></mfrac></mstyle></math>, <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"4/17\"><mstyle displaystyle=\"true\"><mfrac><mn>4</mn><mn>17</mn></mfrac></mstyle></math>, and <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"4/19\"><mstyle displaystyle=\"true\"><mfrac><mn>4</mn><mn>19</mn></mfrac></mstyle></math></strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Consider the fractions with odd denominators between 10 and 20.</em></span></p><p><span class='audio-enabled'>The only possible values for <em>b</em> are 11, 13, 15, 17 and 19. Since <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/5\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>5</mn></mfrac></mstyle></math> < <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"a/b\"><mstyle displaystyle=\"true\"><mfrac><mn><em>a</em></mn><mn><em>b</em></mn></mfrac></mstyle></math> < <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/4\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>4</mn></mfrac></mstyle></math>, we know that .2 < <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"a/b\"><mstyle displaystyle=\"true\"><mfrac><mn><em>a</em></mn><mn><em>b</em></mn></mfrac></mstyle></math> < .25 and .2<em>b</em> < <em>a</em> < .25<em>b</em>. Create a table of values based upon the different values of <em>b</em>.</span></p><table class='tbl-blue-grid'><tr><td><em>b</em> = 11</td><td><em>b</em> = 13</td><td><em>b</em> = 15</td><td><em>b</em> = 17</td><td><em>b</em> = 19</td></tr><tr><td>2.2 < <em>a</em> < 2.75</td><td>2.6 < <em>a</em> < 3.25</td><td>3 < <em>a</em> < 3.75</td><td>3.4 < <em>a</em> < 4.25</td><td>3.8 < <em>a</em> < 4.75</td></tr></table><p><span class='audio-enabled'>There are no whole numbers for <em>a</em> when <em>b</em> = 11 or when <em>b</em> = 15. When <em>b</em> = 13, <em>a</em> = 3 and when <em>b</em> is either 17 or 19, <em>a</em> must be 4. The three fractions that satisfy the conditions are <strong><math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"3/13\"><mstyle displaystyle=\"true\"><mfrac><mn>3</mn><mn>13</mn></mfrac></mstyle></math>, <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"4/17\"><mstyle displaystyle=\"true\"><mfrac><mn>4</mn><mn>17</mn></mfrac></mstyle></math>, and <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"4/19\"><mstyle displaystyle=\"true\"><mfrac><mn>4</mn><mn>19</mn></mfrac></mstyle></math></strong>.</span></p>"
+    }
+  ]
+}

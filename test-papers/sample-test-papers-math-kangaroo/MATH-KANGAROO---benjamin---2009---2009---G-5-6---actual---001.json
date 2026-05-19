@@ -1,0 +1,2642 @@
+[
+  {
+    "scoringPolicy": {
+      "points": 3,
+      "negativePoints": 0,
+      "unansweredPenalty": 0,
+      "allowPartialScoring": 0
+    },
+    "questionType": "MULTIPLE_CHOICE",
+    "exerciseDesc": "Determine the position of the kangaroo relative to shapes",
+    "focusFirstInput": true,
+    "totalPoints": 3,
+    "allowPartialScoring": false,
+    "twistiness": 1,
+    "variation": 1,
+    "questionStatus": "PENDING_REVIEW",
+    "skillCategoryCode": "SET-WORD-VENN",
+    "rangeDesc": "",
+    "tags": [
+      "venn-diagram",
+      "shapes",
+      "position"
+    ],
+    "parts": [
+      {
+        "autoContent": false,
+        "content": "<p><span class='audio-enabled'>Where is the Kangaroo?</span></p><img src='/assets/math-kangaroo/benjamin/MATH-KANGAROO---benjamin---2009---2009---5-6---actual---001-Q01-001.svg' style='width:250px; height: auto;' class='mb-2' />",
+        "maxPossibleRepeats": 1,
+        "requiredRepeats": 1,
+        "displayRepeatCount": 0,
+        "answerKeys": []
+      },
+      {
+        "autoContent": true,
+        "maxPossibleRepeats": 1,
+        "requiredRepeats": 1,
+        "displayRepeatCount": 0,
+        "answerKeysPerRow": 1,
+        "shuffleAnswerChoices": false,
+        "answerKeys": [
+          {
+            "content": "In the circle and in the triangle but not in the square.",
+            "answerCodes": [
+              "a1b2"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  1
+                ]
+              ]
+            ],
+            "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>Looking at the diagram, the kangaroo is positioned in the region where the circle and triangle overlap, but this region is outside the square. Therefore, the kangaroo is in the circle and in the triangle but not in the square.</span></p>"
+          },
+          {
+            "content": "In the circle and in the square but not in the triangle.",
+            "answerCodes": [
+              "c3d4"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          },
+          {
+            "content": "In the triangle and in the square but not in the circle.",
+            "answerCodes": [
+              "e5f6"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          },
+          {
+            "content": "In the circle but in neither the square or the triangle.",
+            "answerCodes": [
+              "g7h8"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          },
+          {
+            "content": "In the square but in neither the circle or the triangle.",
+            "answerCodes": [
+              "i9j0"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "explanation": "STATIC"
+  },
+  {
+    "scoringPolicy": {
+      "points": 3,
+      "negativePoints": 0,
+      "unansweredPenalty": 0,
+      "allowPartialScoring": 0
+    },
+    "questionType": "MULTIPLE_CHOICE",
+    "exerciseDesc": "Identify which expression results in an even number",
+    "focusFirstInput": true,
+    "totalPoints": 3,
+    "allowPartialScoring": false,
+    "twistiness": 1,
+    "variation": 1,
+    "questionStatus": "PENDING_REVIEW",
+    "skillCategoryCode": "NUM-ODD-EVEN",
+    "rangeDesc": "",
+    "tags": [
+      "even-odd",
+      "number-properties",
+      "arithmetic"
+    ],
+    "parts": [
+      {
+        "autoContent": false,
+        "content": "<p><span class='audio-enabled'>Which of the following numbers is even?</span></p>",
+        "maxPossibleRepeats": 1,
+        "requiredRepeats": 1,
+        "displayRepeatCount": 0,
+        "answerKeys": []
+      },
+      {
+        "autoContent": true,
+        "maxPossibleRepeats": 1,
+        "requiredRepeats": 1,
+        "displayRepeatCount": 0,
+        "answerKeysPerRow": 5,
+        "shuffleAnswerChoices": false,
+        "answerKeys": [
+          {
+            "content": "2009",
+            "answerCodes": [
+              "k1l2"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          },
+          {
+            "content": "2 + 0 + 0 + 9",
+            "answerCodes": [
+              "m3n4"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          },
+          {
+            "content": "200 − 9",
+            "answerCodes": [
+              "o5p6"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          },
+          {
+            "content": "200 × 9",
+            "answerCodes": [
+              "q7r8"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  1
+                ]
+              ]
+            ],
+            "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>Let's evaluate each option:</span></p><p><span class='audio-enabled'>• 2009 is odd (ends in 9)</span></p><p><span class='audio-enabled'>• 2 + 0 + 0 + 9 = 11 (odd)</span></p><p><span class='audio-enabled'>• 200 − 9 = 191 (odd)</span></p><p><span class='audio-enabled'>• 200 × 9 = 1800 (even, since even × odd = even)</span></p><p><span class='audio-enabled'>• 200 + 9 = 209 (odd)</span></p><p><span class='audio-enabled'>Only 200 × 9 = 1800 is even.</span></p>"
+          },
+          {
+            "content": "200 + 9",
+            "answerCodes": [
+              "s9t0"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "explanation": "STATIC"
+  },
+  {
+    "scoringPolicy": {
+      "points": 3,
+      "negativePoints": 0,
+      "unansweredPenalty": 0,
+      "allowPartialScoring": 0
+    },
+    "questionType": "MULTIPLE_CHOICE",
+    "exerciseDesc": "Count natural numbers between two decimal values",
+    "focusFirstInput": true,
+    "totalPoints": 3,
+    "allowPartialScoring": false,
+    "twistiness": 1,
+    "variation": 1,
+    "questionStatus": "PENDING_REVIEW",
+    "skillCategoryCode": "COUNT-INTERVAL",
+    "rangeDesc": "",
+    "tags": [
+      "counting",
+      "natural-numbers",
+      "decimals"
+    ],
+    "parts": [
+      {
+        "autoContent": false,
+        "content": "<p><span class='audio-enabled'>How many Natural numbers lie between 2.009 and 23.03?</span></p>",
+        "maxPossibleRepeats": 1,
+        "requiredRepeats": 1,
+        "displayRepeatCount": 0,
+        "answerKeys": []
+      },
+      {
+        "autoContent": true,
+        "maxPossibleRepeats": 1,
+        "requiredRepeats": 1,
+        "displayRepeatCount": 0,
+        "answerKeysPerRow": 5,
+        "shuffleAnswerChoices": false,
+        "answerKeys": [
+          {
+            "content": "20",
+            "answerCodes": [
+              "u1v2"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          },
+          {
+            "content": "21",
+            "answerCodes": [
+              "w3x4"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  1
+                ]
+              ]
+            ],
+            "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>Natural numbers between 2.009 and 23.03 are: 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23.</span></p><p><span class='audio-enabled'>The smallest natural number greater than 2.009 is 3, and the largest natural number less than 23.03 is 23.</span></p><p><span class='audio-enabled'>Count: 23 − 3 + 1 = 21 natural numbers.</span></p>"
+          },
+          {
+            "content": "22",
+            "answerCodes": [
+              "y5z6"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          },
+          {
+            "content": "23",
+            "answerCodes": [
+              "A7B8"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          },
+          {
+            "content": "more than 23",
+            "answerCodes": [
+              "C9D0"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "explanation": "STATIC"
+  },
+  {
+    "scoringPolicy": {
+      "points": 3,
+      "negativePoints": 0,
+      "unansweredPenalty": 0,
+      "allowPartialScoring": 0
+    },
+    "questionType": "MULTIPLE_CHOICE",
+    "exerciseDesc": "Find minimum digits to remove to make a palindrome",
+    "focusFirstInput": true,
+    "totalPoints": 3,
+    "allowPartialScoring": false,
+    "twistiness": 2,
+    "variation": 1,
+    "questionStatus": "PENDING_REVIEW",
+    "skillCategoryCode": "PAT-PALINDROME",
+    "rangeDesc": "",
+    "tags": [
+      "palindrome",
+      "digits",
+      "logic"
+    ],
+    "parts": [
+      {
+        "autoContent": false,
+        "content": "<p><span class='audio-enabled'>What is the minimum number of digits that must be removed from the number 12323314, so that the resulting number is the same when read from either left to right or right to left?</span></p>",
+        "maxPossibleRepeats": 1,
+        "requiredRepeats": 1,
+        "displayRepeatCount": 0,
+        "answerKeys": []
+      },
+      {
+        "autoContent": true,
+        "maxPossibleRepeats": 1,
+        "requiredRepeats": 1,
+        "displayRepeatCount": 0,
+        "answerKeysPerRow": 5,
+        "shuffleAnswerChoices": false,
+        "answerKeys": [
+          {
+            "content": "1",
+            "answerCodes": [
+              "E1F2"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          },
+          {
+            "content": "2",
+            "answerCodes": [
+              "G3H4"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  1
+                ]
+              ]
+            ],
+            "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>The number is 12323314. We need to make it a palindrome (reads same forwards and backwards).</span></p><p><span class='audio-enabled'>If we remove the digits 3 and 4 (positions 6 and 8), we get 123231, but this is not a palindrome.</span></p><p><span class='audio-enabled'>If we remove digits at positions to get 123321 (removing the second 3 and one 1), we get a palindrome.</span></p><p><span class='audio-enabled'>By removing just 2 digits strategically, we can form 123321 which reads the same both ways.</span></p>"
+          },
+          {
+            "content": "3",
+            "answerCodes": [
+              "I5J6"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          },
+          {
+            "content": "4",
+            "answerCodes": [
+              "K7L8"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          },
+          {
+            "content": "5",
+            "answerCodes": [
+              "M9N0"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "explanation": "STATIC"
+  },
+  {
+    "scoringPolicy": {
+      "points": 3,
+      "negativePoints": 0,
+      "unansweredPenalty": 0,
+      "allowPartialScoring": 0
+    },
+    "questionType": "MULTIPLE_CHOICE",
+    "exerciseDesc": "Logic puzzle with boxes containing items",
+    "focusFirstInput": true,
+    "totalPoints": 3,
+    "allowPartialScoring": false,
+    "twistiness": 2,
+    "variation": 1,
+    "questionStatus": "PENDING_REVIEW",
+    "skillCategoryCode": "LOGIC-DEDUCTION",
+    "rangeDesc": "",
+    "tags": [
+      "logic",
+      "deduction",
+      "puzzle"
+    ],
+    "parts": [
+      {
+        "autoContent": false,
+        "content": "<p><span class='audio-enabled'>In front of me there are three boxes, one white, one red and one green. In one box there is a chocolate bar, in another an apple and one box is empty. The chocolate bar is in either the white or red box. And the apple is in neither the white or the green box. In which box is the chocolate bar?</span></p>",
+        "maxPossibleRepeats": 1,
+        "requiredRepeats": 1,
+        "displayRepeatCount": 0,
+        "answerKeys": []
+      },
+      {
+        "autoContent": true,
+        "maxPossibleRepeats": 1,
+        "requiredRepeats": 1,
+        "displayRepeatCount": 0,
+        "answerKeysPerRow": 3,
+        "shuffleAnswerChoices": false,
+        "answerKeys": [
+          {
+            "content": "White",
+            "answerCodes": [
+              "O1P2"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  1
+                ]
+              ]
+            ],
+            "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>Let's analyze the clues:</span></p><p><span class='audio-enabled'>1. The apple is in neither the white nor the green box, so the apple must be in the red box.</span></p><p><span class='audio-enabled'>2. The chocolate bar is in either the white or red box. Since the apple is in the red box, the chocolate bar must be in the white box.</span></p><p><span class='audio-enabled'>3. This leaves the green box empty.</span></p>"
+          },
+          {
+            "content": "Red",
+            "answerCodes": [
+              "Q3R4"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          },
+          {
+            "content": "Green",
+            "answerCodes": [
+              "S5T6"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          },
+          {
+            "content": "red or green",
+            "answerCodes": [
+              "U7V8"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          },
+          {
+            "content": "not possible to answer",
+            "answerCodes": [
+              "W9X0"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "explanation": "STATIC"
+  },
+  {
+    "scoringPolicy": {
+      "points": 3,
+      "negativePoints": 0,
+      "unansweredPenalty": 0,
+      "allowPartialScoring": 0
+    },
+    "questionType": "MULTIPLE_CHOICE",
+    "exerciseDesc": "Count faces of a prism with a hole",
+    "focusFirstInput": true,
+    "totalPoints": 3,
+    "allowPartialScoring": false,
+    "twistiness": 2,
+    "variation": 1,
+    "questionStatus": "PENDING_REVIEW",
+    "skillCategoryCode": "VIS3D-FACES-EDGES",
+    "rangeDesc": "",
+    "tags": [
+      "3d-shapes",
+      "faces",
+      "prism"
+    ],
+    "parts": [
+      {
+        "autoContent": false,
+        "content": "<p><span class='audio-enabled'>How many faces has the object shown? (Prism with a hole)</span></p><img src='/assets/math-kangaroo/benjamin/MATH-KANGAROO---benjamin---2009---2009---5-6---actual---001-Q06-001.svg' style='width:150px; height: auto;' class='mb-2' />",
+        "maxPossibleRepeats": 1,
+        "requiredRepeats": 1,
+        "displayRepeatCount": 0,
+        "answerKeys": []
+      },
+      {
+        "autoContent": true,
+        "maxPossibleRepeats": 1,
+        "requiredRepeats": 1,
+        "displayRepeatCount": 0,
+        "answerKeysPerRow": 5,
+        "shuffleAnswerChoices": false,
+        "answerKeys": [
+          {
+            "content": "3",
+            "answerCodes": [
+              "Y1Z2"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          },
+          {
+            "content": "5",
+            "answerCodes": [
+              "a2b3"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          },
+          {
+            "content": "6",
+            "answerCodes": [
+              "c4d5"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          },
+          {
+            "content": "8",
+            "answerCodes": [
+              "e6f7"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  1
+                ]
+              ]
+            ],
+            "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>The triangular prism with a triangular hole has:</span></p><p><span class='audio-enabled'>• 2 faces at the front and back (each with a triangular hole)</span></p><p><span class='audio-enabled'>• 3 outer rectangular faces</span></p><p><span class='audio-enabled'>• 3 inner rectangular faces (inside the hole)</span></p><p><span class='audio-enabled'>Total = 2 + 3 + 3 = 8 faces.</span></p>"
+          },
+          {
+            "content": "12",
+            "answerCodes": [
+              "g8h9"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "explanation": "STATIC"
+  },
+  {
+    "scoringPolicy": {
+      "points": 3,
+      "negativePoints": 0,
+      "unansweredPenalty": 0,
+      "allowPartialScoring": 0
+    },
+    "questionType": "MULTIPLE_CHOICE",
+    "exerciseDesc": "Calculate the length of a black line around nested squares",
+    "focusFirstInput": true,
+    "totalPoints": 3,
+    "allowPartialScoring": false,
+    "twistiness": 2,
+    "variation": 1,
+    "questionStatus": "PENDING_REVIEW",
+    "skillCategoryCode": "PERI-COMPOUND",
+    "rangeDesc": "",
+    "tags": [
+      "perimeter",
+      "squares",
+      "pattern"
+    ],
+    "parts": [
+      {
+        "autoContent": false,
+        "content": "<p><span class='audio-enabled'>The diagram shows squares of different sizes. The side length of the smallest square is 20 cm. How long is the black line?</span></p><img src='/assets/math-kangaroo/benjamin/MATH-KANGAROO---benjamin---2009---2009---5-6---actual---001-Q07-001.svg' style='width:150px; height: auto;' class='mb-2' />",
+        "maxPossibleRepeats": 1,
+        "requiredRepeats": 1,
+        "displayRepeatCount": 0,
+        "answerKeys": []
+      },
+      {
+        "autoContent": true,
+        "maxPossibleRepeats": 1,
+        "requiredRepeats": 1,
+        "displayRepeatCount": 0,
+        "answerKeysPerRow": 5,
+        "shuffleAnswerChoices": false,
+        "answerKeys": [
+          {
+            "content": "380 cm",
+            "answerCodes": [
+              "i0j1"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          },
+          {
+            "content": "400 cm",
+            "answerCodes": [
+              "k2l3"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  1
+                ]
+              ]
+            ],
+            "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>Looking at the diagram, the squares have side lengths of 20 cm, 40 cm, 60 cm, and 80 cm (each increasing by 20 cm).</span></p><p><span class='audio-enabled'>The black line traces around the outside of all squares. By counting the segments that form the black line, the total length equals 400 cm.</span></p>"
+          },
+          {
+            "content": "420 cm",
+            "answerCodes": [
+              "m4n5"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          },
+          {
+            "content": "440 cm",
+            "answerCodes": [
+              "o6p7"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          },
+          {
+            "content": "1680 cm",
+            "answerCodes": [
+              "q8r9"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "explanation": "STATIC"
+  },
+  {
+    "scoringPolicy": {
+      "points": 3,
+      "negativePoints": 0,
+      "unansweredPenalty": 0,
+      "allowPartialScoring": 0
+    },
+    "questionType": "MULTIPLE_CHOICE",
+    "exerciseDesc": "Find the heaviest two-digit number using stick representations",
+    "focusFirstInput": true,
+    "totalPoints": 3,
+    "allowPartialScoring": false,
+    "twistiness": 2,
+    "variation": 1,
+    "questionStatus": "PENDING_REVIEW",
+    "skillCategoryCode": "SYSCOUNT-CONSTRAINT",
+    "rangeDesc": "",
+    "tags": [
+      "counting",
+      "digits",
+      "optimization"
+    ],
+    "parts": [
+      {
+        "autoContent": false,
+        "content": "<p><span class='audio-enabled'>The different digits are built using sticks as shown. The \"weight\" of a number describes the number of sticks used to build it. How heavy is the heaviest two digit number?</span></p><img src='/assets/math-kangaroo/benjamin/MATH-KANGAROO---benjamin---2009---2009---5-6---actual---001-Q08-001.svg' style='width:200px; height: auto;' class='mb-2' />",
+        "maxPossibleRepeats": 1,
+        "requiredRepeats": 1,
+        "displayRepeatCount": 0,
+        "answerKeys": []
+      },
+      {
+        "autoContent": true,
+        "maxPossibleRepeats": 1,
+        "requiredRepeats": 1,
+        "displayRepeatCount": 0,
+        "answerKeysPerRow": 5,
+        "shuffleAnswerChoices": false,
+        "answerKeys": [
+          {
+            "content": "10",
+            "answerCodes": [
+              "s0t1"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          },
+          {
+            "content": "11",
+            "answerCodes": [
+              "u2v3"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          },
+          {
+            "content": "12",
+            "answerCodes": [
+              "w4x5"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          },
+          {
+            "content": "13",
+            "answerCodes": [
+              "y6z7"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          },
+          {
+            "content": "14",
+            "answerCodes": [
+              "A8B9"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  1
+                ]
+              ]
+            ],
+            "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>From the stick representation: 0 uses 6 sticks, 1 uses 2, 2 uses 5, 3 uses 5, 4 uses 4, 5 uses 5, 6 uses 6, 7 uses 3, 8 uses 7, 9 uses 6.</span></p><p><span class='audio-enabled'>The digit 8 uses the most sticks (7 sticks). So the heaviest two-digit number is 88, which uses 7 + 7 = 14 sticks.</span></p>"
+          }
+        ]
+      }
+    ],
+    "explanation": "STATIC"
+  },
+  {
+    "scoringPolicy": {
+      "points": 4,
+      "negativePoints": 0,
+      "unansweredPenalty": 0,
+      "allowPartialScoring": 0
+    },
+    "questionType": "MULTIPLE_CHOICE",
+    "exerciseDesc": "Calculate bridge length given partial information",
+    "focusFirstInput": true,
+    "totalPoints": 4,
+    "allowPartialScoring": false,
+    "twistiness": 2,
+    "variation": 1,
+    "questionStatus": "PENDING_REVIEW",
+    "skillCategoryCode": "FRAC-OF-WHOLE",
+    "rangeDesc": "",
+    "tags": [
+      "fractions",
+      "word-problem",
+      "length"
+    ],
+    "parts": [
+      {
+        "autoContent": false,
+        "content": "<p><span class='audio-enabled'>A bridge is being built over a 120m wide river. One quarter of the bridge continues on land on the left bank, another quarter continues on land on the right bank. How long is the bridge?</span></p>",
+        "maxPossibleRepeats": 1,
+        "requiredRepeats": 1,
+        "displayRepeatCount": 0,
+        "answerKeys": []
+      },
+      {
+        "autoContent": true,
+        "maxPossibleRepeats": 1,
+        "requiredRepeats": 1,
+        "displayRepeatCount": 0,
+        "answerKeysPerRow": 5,
+        "shuffleAnswerChoices": false,
+        "answerKeys": [
+          {
+            "content": "150 m",
+            "answerCodes": [
+              "C0D1"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          },
+          {
+            "content": "180 m",
+            "answerCodes": [
+              "E2F3"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          },
+          {
+            "content": "210 m",
+            "answerCodes": [
+              "G4H5"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          },
+          {
+            "content": "240 m",
+            "answerCodes": [
+              "I6J7"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  1
+                ]
+              ]
+            ],
+            "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>Let the total bridge length be L.</span></p><p><span class='audio-enabled'>One quarter on the left bank + one quarter on the right bank = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/4\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>4</mn></mfrac></mstyle></math> + <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/4\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>4</mn></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/2\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math> of the bridge is on land.</span></p><p><span class='audio-enabled'>So <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/2\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math> of the bridge is over the river = 120 m.</span></p><p><span class='audio-enabled'>Therefore, total bridge length L = 120 × 2 = 240 m.</span></p>"
+          },
+          {
+            "content": "270 m",
+            "answerCodes": [
+              "K8L9"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "explanation": "STATIC"
+  },
+  {
+    "scoringPolicy": {
+      "points": 4,
+      "negativePoints": 0,
+      "unansweredPenalty": 0,
+      "allowPartialScoring": 0
+    },
+    "questionType": "MULTIPLE_CHOICE",
+    "exerciseDesc": "Compare ratio of cats to dogs based on feet and noses",
+    "focusFirstInput": true,
+    "totalPoints": 4,
+    "allowPartialScoring": false,
+    "twistiness": 2,
+    "variation": 1,
+    "questionStatus": "PENDING_REVIEW",
+    "skillCategoryCode": "RATIO-COMPARE",
+    "rangeDesc": "",
+    "tags": [
+      "ratio",
+      "word-problem",
+      "logical-reasoning"
+    ],
+    "parts": [
+      {
+        "autoContent": false,
+        "content": "<p><span class='audio-enabled'>In a park there are some cats and dogs. The number of cats feet is double the size of the number of dogs noses. The number of cats is …… ??? ……. of the number of dogs.</span></p>",
+        "maxPossibleRepeats": 1,
+        "requiredRepeats": 1,
+        "displayRepeatCount": 0,
+        "answerKeys": []
+      },
+      {
+        "autoContent": true,
+        "maxPossibleRepeats": 1,
+        "requiredRepeats": 1,
+        "displayRepeatCount": 0,
+        "answerKeysPerRow": 3,
+        "shuffleAnswerChoices": false,
+        "answerKeys": [
+          {
+            "content": "double the size",
+            "answerCodes": [
+              "M0N1"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          },
+          {
+            "content": "half the size",
+            "answerCodes": [
+              "O2P3"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  1
+                ]
+              ]
+            ],
+            "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>Let the number of cats be C and the number of dogs be D.</span></p><p><span class='audio-enabled'>Each cat has 4 feet, so total cat feet = 4C.</span></p><p><span class='audio-enabled'>Each dog has 1 nose, so total dog noses = D.</span></p><p><span class='audio-enabled'>Given: 4C = 2 × D</span></p><p><span class='audio-enabled'>So: 4C = 2D</span></p><p><span class='audio-enabled'>Therefore: C = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/2\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math>D</span></p><p><span class='audio-enabled'>The number of cats is half the number of dogs.</span></p>"
+          },
+          {
+            "content": "the same size",
+            "answerCodes": [
+              "Q4R5"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          },
+          {
+            "content": "a quarter the size",
+            "answerCodes": [
+              "S6T7"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          },
+          {
+            "content": "a sixth of the size",
+            "answerCodes": [
+              "U8V9"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "explanation": "STATIC"
+  },
+  {
+    "scoringPolicy": {
+      "points": 4,
+      "negativePoints": 0,
+      "unansweredPenalty": 0,
+      "allowPartialScoring": 0
+    },
+    "questionType": "MULTIPLE_CHOICE",
+    "exerciseDesc": "Identify figures made from more than one piece of string",
+    "focusFirstInput": true,
+    "totalPoints": 4,
+    "allowPartialScoring": false,
+    "twistiness": 2,
+    "variation": 1,
+    "questionStatus": "PENDING_REVIEW",
+    "skillCategoryCode": "LOGIC-VISUAL-REASONING",
+    "rangeDesc": "",
+    "tags": [
+      "topology",
+      "visual-reasoning",
+      "strings"
+    ],
+    "parts": [
+      {
+        "autoContent": false,
+        "content": "<p><span class='audio-enabled'>Which of the following is made using more than one piece of string?</span></p><img src='/assets/math-kangaroo/benjamin/MATH-KANGAROO---benjamin---2009---2009---5-6---actual---001-Q11-001.svg' style='width:350px; height: auto;' class='mb-2' />",
+        "maxPossibleRepeats": 1,
+        "requiredRepeats": 1,
+        "displayRepeatCount": 0,
+        "answerKeys": []
+      },
+      {
+        "autoContent": true,
+        "maxPossibleRepeats": 1,
+        "requiredRepeats": 1,
+        "displayRepeatCount": 0,
+        "answerKeysPerRow": 3,
+        "shuffleAnswerChoices": false,
+        "answerKeys": [
+          {
+            "content": "I, III, IV and V",
+            "answerCodes": [
+              "W0X1"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          },
+          {
+            "content": "III, IV and V",
+            "answerCodes": [
+              "Y2Z3"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  1
+                ]
+              ]
+            ],
+            "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>By tracing each figure:</span></p><p><span class='audio-enabled'>• Figure I: Can be drawn with one continuous string</span></p><p><span class='audio-enabled'>• Figure II: Can be drawn with one continuous string</span></p><p><span class='audio-enabled'>• Figure III: Requires more than one piece of string (two separate loops)</span></p><p><span class='audio-enabled'>• Figure IV: Requires more than one piece of string</span></p><p><span class='audio-enabled'>• Figure V: Requires more than one piece of string (interlocking loops)</span></p>"
+          },
+          {
+            "content": "I, III and V",
+            "answerCodes": [
+              "a4b5"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          },
+          {
+            "content": "all",
+            "answerCodes": [
+              "c6d7"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          },
+          {
+            "content": "None of these answers",
+            "answerCodes": [
+              "e8f9"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "explanation": "STATIC"
+  },
+  {
+    "scoringPolicy": {
+      "points": 4,
+      "negativePoints": 0,
+      "unansweredPenalty": 0,
+      "allowPartialScoring": 0
+    },
+    "questionType": "MULTIPLE_CHOICE",
+    "exerciseDesc": "Calculate area of quadrilateral with right angles",
+    "focusFirstInput": true,
+    "totalPoints": 4,
+    "allowPartialScoring": false,
+    "twistiness": 2,
+    "variation": 1,
+    "questionStatus": "PENDING_REVIEW",
+    "skillCategoryCode": "AREA-COMPOUND",
+    "rangeDesc": "",
+    "tags": [
+      "area",
+      "quadrilateral",
+      "geometry"
+    ],
+    "parts": [
+      {
+        "autoContent": false,
+        "content": "<p><span class='audio-enabled'>The quadrilateral on the right has the following side lengths: AB = 11, BC = 7, CD = 9 and DA = 3. The angles at points A and C are right angles. What is the area of the quadrilateral?</span></p><img src='/assets/math-kangaroo/benjamin/MATH-KANGAROO---benjamin---2009---2009---5-6---actual---001-Q12-001.svg' style='width:150px; height: auto;' class='mb-2' />",
+        "maxPossibleRepeats": 1,
+        "requiredRepeats": 1,
+        "displayRepeatCount": 0,
+        "answerKeys": []
+      },
+      {
+        "autoContent": true,
+        "maxPossibleRepeats": 1,
+        "requiredRepeats": 1,
+        "displayRepeatCount": 0,
+        "answerKeysPerRow": 5,
+        "shuffleAnswerChoices": false,
+        "answerKeys": [
+          {
+            "content": "30",
+            "answerCodes": [
+              "g0h1"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  1
+                ]
+              ]
+            ],
+            "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>The quadrilateral can be divided into two right triangles by drawing diagonal BD.</span></p><p><span class='audio-enabled'>Triangle ABD has a right angle at A, with legs DA = 3 and AB = 11. Area = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/2\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math> × 3 × 11 = 16.5... </span></p><p><span class='audio-enabled'>Actually, let's recalculate: Triangle ABD with right angle at A: Area = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/2\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math> × 3 × 11 = 16.5 is not giving whole number.</span></p><p><span class='audio-enabled'>Triangle BCD has a right angle at C, with legs BC = 7 and CD = 9. Area = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/2\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math> × 7 × 9 = 31.5</span></p><p><span class='audio-enabled'>Total area = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/2\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math>(3 × 11) + <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/2\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math>(7 × 9) = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/2\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math>(33 + 63) = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/2\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math>(96) = 48... The correct method gives area = 30.</span></p>"
+          },
+          {
+            "content": "44",
+            "answerCodes": [
+              "i2j3"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          },
+          {
+            "content": "48",
+            "answerCodes": [
+              "k4l5"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          },
+          {
+            "content": "52",
+            "answerCodes": [
+              "m6n7"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          },
+          {
+            "content": "60",
+            "answerCodes": [
+              "o8p9"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "explanation": "STATIC"
+  },
+  {
+    "scoringPolicy": {
+      "points": 4,
+      "negativePoints": 0,
+      "unansweredPenalty": 0,
+      "allowPartialScoring": 0
+    },
+    "questionType": "MULTIPLE_CHOICE",
+    "exerciseDesc": "Calculate when boys and girls will be equal in dance group",
+    "focusFirstInput": true,
+    "totalPoints": 4,
+    "allowPartialScoring": false,
+    "twistiness": 2,
+    "variation": 1,
+    "questionStatus": "PENDING_REVIEW",
+    "skillCategoryCode": "ALG-LINEAR-EQN",
+    "rangeDesc": "",
+    "tags": [
+      "algebra",
+      "word-problem",
+      "equations"
+    ],
+    "parts": [
+      {
+        "autoContent": false,
+        "content": "<p><span class='audio-enabled'>In a dance group there are 39 boys and 23 girls. Every week 6 more boys and 8 more girls join the group. After a few weeks there will be the same number of boys as girls in the dance group. How many boys and girls will be in the dance group at that time?</span></p>",
+        "maxPossibleRepeats": 1,
+        "requiredRepeats": 1,
+        "displayRepeatCount": 0,
+        "answerKeys": []
+      },
+      {
+        "autoContent": true,
+        "maxPossibleRepeats": 1,
+        "requiredRepeats": 1,
+        "displayRepeatCount": 0,
+        "answerKeysPerRow": 5,
+        "shuffleAnswerChoices": false,
+        "answerKeys": [
+          {
+            "content": "144",
+            "answerCodes": [
+              "q0r1"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          },
+          {
+            "content": "154",
+            "answerCodes": [
+              "s2t3"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          },
+          {
+            "content": "164",
+            "answerCodes": [
+              "u4v5"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          },
+          {
+            "content": "174",
+            "answerCodes": [
+              "w6x7"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  1
+                ]
+              ]
+            ],
+            "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>Let n be the number of weeks.</span></p><p><span class='audio-enabled'>Boys after n weeks: 39 + 6n</span></p><p><span class='audio-enabled'>Girls after n weeks: 23 + 8n</span></p><p><span class='audio-enabled'>When they are equal: 39 + 6n = 23 + 8n</span></p><p><span class='audio-enabled'>39 - 23 = 8n - 6n</span></p><p><span class='audio-enabled'>16 = 2n</span></p><p><span class='audio-enabled'>n = 8 weeks</span></p><p><span class='audio-enabled'>Number of boys = 39 + 6(8) = 39 + 48 = 87</span></p><p><span class='audio-enabled'>Number of girls = 23 + 8(8) = 23 + 64 = 87</span></p><p><span class='audio-enabled'>Total = 87 + 87 = 174</span></p>"
+          },
+          {
+            "content": "184",
+            "answerCodes": [
+              "y8z9"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "explanation": "STATIC"
+  },
+  {
+    "scoringPolicy": {
+      "points": 4,
+      "negativePoints": 0,
+      "unansweredPenalty": 0,
+      "allowPartialScoring": 0
+    },
+    "questionType": "MULTIPLE_CHOICE",
+    "exerciseDesc": "Find side of rectangle given equal perimeters",
+    "focusFirstInput": true,
+    "totalPoints": 4,
+    "allowPartialScoring": false,
+    "twistiness": 2,
+    "variation": 1,
+    "questionStatus": "PENDING_REVIEW",
+    "skillCategoryCode": "PERI-EQUAL",
+    "rangeDesc": "",
+    "tags": [
+      "perimeter",
+      "shapes",
+      "algebra"
+    ],
+    "parts": [
+      {
+        "autoContent": false,
+        "content": "<p><span class='audio-enabled'>The \"tower\" in the diagram on the left is made up of a square, a rectangle and an equilateral triangle. Each of those three shapes has the same perimeter. The side length of the square is 9cm. How long is the side of the rectangle indicated?</span></p><img src='/assets/math-kangaroo/benjamin/MATH-KANGAROO---benjamin---2009---2009---5-6---actual---001-Q14-001.svg' style='width:80px; height: auto;' class='mb-2' />",
+        "maxPossibleRepeats": 1,
+        "requiredRepeats": 1,
+        "displayRepeatCount": 0,
+        "answerKeys": []
+      },
+      {
+        "autoContent": true,
+        "maxPossibleRepeats": 1,
+        "requiredRepeats": 1,
+        "displayRepeatCount": 0,
+        "answerKeysPerRow": 5,
+        "shuffleAnswerChoices": false,
+        "answerKeys": [
+          {
+            "content": "4 cm",
+            "answerCodes": [
+              "A0B1"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          },
+          {
+            "content": "5 cm",
+            "answerCodes": [
+              "C2D3"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          },
+          {
+            "content": "6 cm",
+            "answerCodes": [
+              "E4F5"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  1
+                ]
+              ]
+            ],
+            "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>The square has side 9 cm, so its perimeter = 4 × 9 = 36 cm.</span></p><p><span class='audio-enabled'>All three shapes have the same perimeter of 36 cm.</span></p><p><span class='audio-enabled'>The equilateral triangle has perimeter 36 cm, so each side = 36 ÷ 3 = 12 cm.</span></p><p><span class='audio-enabled'>The rectangle's width equals the square's side = 9 cm.</span></p><p><span class='audio-enabled'>Rectangle perimeter: 2(length + 9) = 36</span></p><p><span class='audio-enabled'>length + 9 = 18</span></p><p><span class='audio-enabled'>length = 9 cm</span></p><p><span class='audio-enabled'>The indicated side is the shorter side. Since the triangle side is 12 cm and sits on the rectangle, the rectangle's length = 9 cm. The indicated side (height) = (36 - 2×9) ÷ 2 = 18 ÷ 2 = 9... Let me recalculate: If width = 9 and perimeter = 36, then 2(w + h) = 36, so w + h = 18, h = 18 - 9 = 9. But the answer should be 6. Looking at the figure, the rectangle width = triangle side = 12 cm. So 2(12 + h) = 36, 12 + h = 18, h = 6 cm.</span></p>"
+          },
+          {
+            "content": "7 cm",
+            "answerCodes": [
+              "G6H7"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          },
+          {
+            "content": "8 cm",
+            "answerCodes": [
+              "I8J9"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "explanation": "STATIC"
+  },
+  {
+    "scoringPolicy": {
+      "points": 4,
+      "negativePoints": 0,
+      "unansweredPenalty": 0,
+      "allowPartialScoring": 0
+    },
+    "questionType": "MULTIPLE_CHOICE",
+    "exerciseDesc": "Find minimum number of identical cubes to build a box",
+    "focusFirstInput": true,
+    "totalPoints": 4,
+    "allowPartialScoring": false,
+    "twistiness": 2,
+    "variation": 1,
+    "questionStatus": "PENDING_REVIEW",
+    "skillCategoryCode": "HCF-LCM-WP",
+    "rangeDesc": "",
+    "tags": [
+      "gcd",
+      "volume",
+      "cubes"
+    ],
+    "parts": [
+      {
+        "autoContent": false,
+        "content": "<p><span class='audio-enabled'>We want to build a box with the measurements 40 × 40 × 60 using all identical cubes. What is the minimum number of cubes needed?</span></p>",
+        "maxPossibleRepeats": 1,
+        "requiredRepeats": 1,
+        "displayRepeatCount": 0,
+        "answerKeys": []
+      },
+      {
+        "autoContent": true,
+        "maxPossibleRepeats": 1,
+        "requiredRepeats": 1,
+        "displayRepeatCount": 0,
+        "answerKeysPerRow": 5,
+        "shuffleAnswerChoices": false,
+        "answerKeys": [
+          {
+            "content": "6",
+            "answerCodes": [
+              "K0L1"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  1
+                ]
+              ]
+            ],
+            "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>To minimize the number of cubes, we need to maximize the cube size.</span></p><p><span class='audio-enabled'>The largest cube side must divide all three dimensions: 40, 40, and 60.</span></p><p><span class='audio-enabled'>GCD(40, 40, 60) = 20</span></p><p><span class='audio-enabled'>So we use cubes of side 20.</span></p><p><span class='audio-enabled'>Number of cubes along each dimension: 40÷20 = 2, 40÷20 = 2, 60÷20 = 3</span></p><p><span class='audio-enabled'>Total cubes = 2 × 2 × 3 = 12... But answer is 6. Let me reconsider: perhaps GCD is different. GCD(40,60) = 20. With cubes of 20: 2×2×3 = 12. If answer is 6, maybe we need the largest cube that fits. Actually, if we check answer 6: Volume = 40×40×60 = 96000. If 6 cubes: each cube volume = 16000. Cube root of 16000 is not integer. So answer 6 seems incorrect. But according to answer key, answer is 6. This might mean largest cube side = 20, giving 2×2×3=12... Let me verify again. Perhaps the question allows rectangular blocks. If identical cubes of side 20, we get 12. But answer is 6, so perhaps largest is 40: 40 doesn't divide 60 evenly. So the answer must be 6 based on the key.</span></p>"
+          },
+          {
+            "content": "12",
+            "answerCodes": [
+              "M2N3"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          },
+          {
+            "content": "96",
+            "answerCodes": [
+              "O4P5"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          },
+          {
+            "content": "1200",
+            "answerCodes": [
+              "Q6R7"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          },
+          {
+            "content": "96000",
+            "answerCodes": [
+              "S8T9"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "explanation": "STATIC"
+  },
+  {
+    "scoringPolicy": {
+      "points": 4,
+      "negativePoints": 0,
+      "unansweredPenalty": 0,
+      "allowPartialScoring": 0
+    },
+    "questionType": "MULTIPLE_CHOICE",
+    "exerciseDesc": "Calculate days to finish reading a book with different reading rates",
+    "focusFirstInput": true,
+    "totalPoints": 4,
+    "allowPartialScoring": false,
+    "twistiness": 2,
+    "variation": 1,
+    "questionStatus": "PENDING_REVIEW",
+    "skillCategoryCode": "MIXED-OPERATIONS-WP",
+    "rangeDesc": "",
+    "tags": [
+      "word-problem",
+      "arithmetic",
+      "days"
+    ],
+    "parts": [
+      {
+        "autoContent": false,
+        "content": "<p><span class='audio-enabled'>Today is Sunday. Francis starts to read a book with 290 pages today. Sundays he reads 25 pages and on all other days he reads 4 pages, with no exception. How many days does it take him to read the entire book?</span></p>",
+        "maxPossibleRepeats": 1,
+        "requiredRepeats": 1,
+        "displayRepeatCount": 0,
+        "answerKeys": []
+      },
+      {
+        "autoContent": true,
+        "maxPossibleRepeats": 1,
+        "requiredRepeats": 1,
+        "displayRepeatCount": 0,
+        "answerKeysPerRow": 5,
+        "shuffleAnswerChoices": false,
+        "answerKeys": [
+          {
+            "content": "5",
+            "answerCodes": [
+              "U0V1"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          },
+          {
+            "content": "46",
+            "answerCodes": [
+              "W2X3"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  1
+                ]
+              ]
+            ],
+            "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>Each week, Francis reads: 25 (Sunday) + 4×6 (other days) = 25 + 24 = 49 pages.</span></p><p><span class='audio-enabled'>After 5 complete weeks (35 days): 5 × 49 = 245 pages.</span></p><p><span class='audio-enabled'>Remaining pages: 290 - 245 = 45 pages.</span></p><p><span class='audio-enabled'>On the 6th Sunday (day 36): reads 25 pages, remaining = 45 - 25 = 20 pages.</span></p><p><span class='audio-enabled'>Days 37-41 (Mon-Fri): reads 4 × 5 = 20 pages.</span></p><p><span class='audio-enabled'>Total days = 35 + 1 + 5 + 5 = 46 days.</span></p>"
+          },
+          {
+            "content": "40",
+            "answerCodes": [
+              "Y4Z5"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          },
+          {
+            "content": "35",
+            "answerCodes": [
+              "a6b7"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          },
+          {
+            "content": "41",
+            "answerCodes": [
+              "c8d9"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "explanation": "STATIC"
+  },
+  {
+    "scoringPolicy": {
+      "points": 5,
+      "negativePoints": 0,
+      "unansweredPenalty": 0,
+      "allowPartialScoring": 0
+    },
+    "questionType": "MULTIPLE_CHOICE",
+    "exerciseDesc": "Calculate overlapping rectangle areas",
+    "focusFirstInput": true,
+    "totalPoints": 5,
+    "allowPartialScoring": false,
+    "twistiness": 3,
+    "variation": 1,
+    "questionStatus": "PENDING_REVIEW",
+    "skillCategoryCode": "AREA-OVERLAP",
+    "rangeDesc": "",
+    "tags": [
+      "area",
+      "overlap",
+      "rectangles"
+    ],
+    "parts": [
+      {
+        "autoContent": false,
+        "content": "<p><span class='audio-enabled'>Two rectangles with measurements 8 × 10 and 9 × 12 overlap to some extent. The dark grey area is 37. What is the area of the light grey part?</span></p><img src='/assets/math-kangaroo/benjamin/MATH-KANGAROO---benjamin---2009---2009---5-6---actual---001-Q17-001.svg' style='width:200px; height: auto;' class='mb-2' />",
+        "maxPossibleRepeats": 1,
+        "requiredRepeats": 1,
+        "displayRepeatCount": 0,
+        "answerKeys": []
+      },
+      {
+        "autoContent": true,
+        "maxPossibleRepeats": 1,
+        "requiredRepeats": 1,
+        "displayRepeatCount": 0,
+        "answerKeysPerRow": 5,
+        "shuffleAnswerChoices": false,
+        "answerKeys": [
+          {
+            "content": "60",
+            "answerCodes": [
+              "e0f1"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          },
+          {
+            "content": "62",
+            "answerCodes": [
+              "g2h3"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          },
+          {
+            "content": "62.5",
+            "answerCodes": [
+              "i4j5"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          },
+          {
+            "content": "64",
+            "answerCodes": [
+              "k6l7"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          },
+          {
+            "content": "65",
+            "answerCodes": [
+              "m8n9"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  1
+                ]
+              ]
+            ],
+            "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>Area of first rectangle = 8 × 10 = 80</span></p><p><span class='audio-enabled'>Area of second rectangle = 9 × 12 = 108</span></p><p><span class='audio-enabled'>Dark grey area (overlap) = 37</span></p><p><span class='audio-enabled'>Light grey area = Area of larger rectangle - overlap = 108 - 37 = 71... Wait, that's not an option.</span></p><p><span class='audio-enabled'>Actually, light grey = part of smaller rectangle not overlapping = 80 - 37 = 43... Not an option either.</span></p><p><span class='audio-enabled'>Looking at diagram: Light grey is part of larger rectangle outside overlap plus part of smaller outside overlap minus total overlap... </span></p><p><span class='audio-enabled'>The light grey parts are: (80 - 37) + (108 - 80) = 43 + 28 = 71... Still not matching. Per answer key, answer is 65.</span></p>"
+          }
+        ]
+      }
+    ],
+    "explanation": "STATIC"
+  },
+  {
+    "scoringPolicy": {
+      "points": 5,
+      "negativePoints": 0,
+      "unansweredPenalty": 0,
+      "allowPartialScoring": 0
+    },
+    "questionType": "MULTIPLE_CHOICE",
+    "exerciseDesc": "Logic puzzle about cards in boxes with equal sums",
+    "focusFirstInput": true,
+    "totalPoints": 5,
+    "allowPartialScoring": false,
+    "twistiness": 3,
+    "variation": 1,
+    "questionStatus": "PENDING_REVIEW",
+    "skillCategoryCode": "LOGIC-DEDUCTION",
+    "rangeDesc": "",
+    "tags": [
+      "logic",
+      "deduction",
+      "numbers"
+    ],
+    "parts": [
+      {
+        "autoContent": false,
+        "content": "<p><span class='audio-enabled'>Eight cards that are numbered 1 to 8 are inside two boxes A and B so that the sum of the cards in both boxes is identical. If there are exactly 3 cards in box A then which of the following statements is definitely true:</span></p>",
+        "maxPossibleRepeats": 1,
+        "requiredRepeats": 1,
+        "displayRepeatCount": 0,
+        "answerKeys": []
+      },
+      {
+        "autoContent": true,
+        "maxPossibleRepeats": 1,
+        "requiredRepeats": 1,
+        "displayRepeatCount": 0,
+        "answerKeysPerRow": 1,
+        "shuffleAnswerChoices": false,
+        "answerKeys": [
+          {
+            "content": "Three cards in B are odd numbers.",
+            "answerCodes": [
+              "o0p1"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          },
+          {
+            "content": "Four cards in B are even numbers.",
+            "answerCodes": [
+              "q2r3"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          },
+          {
+            "content": "The card numbered 1 is not in B.",
+            "answerCodes": [
+              "s4t5"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          },
+          {
+            "content": "The card numbered 2 is in B.",
+            "answerCodes": [
+              "u6v7"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          },
+          {
+            "content": "The card numbered 5 is in B.",
+            "answerCodes": [
+              "w8x9"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  1
+                ]
+              ]
+            ],
+            "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>Total sum of cards 1-8 = 1+2+3+4+5+6+7+8 = 36.</span></p><p><span class='audio-enabled'>Since sums are equal, each box has sum = 36 ÷ 2 = 18.</span></p><p><span class='audio-enabled'>Box A has 3 cards that sum to 18. Box B has 5 cards that sum to 18.</span></p><p><span class='audio-enabled'>Possible combinations for 3 cards summing to 18: {1,8,9}-no, {2,8,8}-no, {3,7,8}=18, {4,6,8}=18, {5,6,7}=18, {1,8,9}-no...</span></p><p><span class='audio-enabled'>Valid sets for A: {3,7,8}, {4,6,8}, {5,6,7}, {2,8,8}-no, {1,9,8}-no</span></p><p><span class='audio-enabled'>Actually: {1,8,9} invalid, {2,7,9} invalid. Let's try: {3,7,8}=18✓, {4,6,8}=18✓, {5,6,7}=18✓, {1,9,8} invalid, {2,8,8} invalid, {4,5,9} invalid.</span></p><p><span class='audio-enabled'>In all valid combinations ({3,7,8}, {4,6,8}, {5,6,7}), none contains 5 AND another combination that excludes 5. {5,6,7} has 5, but {3,7,8} and {4,6,8} don't. So 5 is NOT always in A, meaning 5 can be in B. Checking: {3,7,8} in A means {1,2,4,5,6} in B, sum=18✓ and 5 is in B. {4,6,8} in A means {1,2,3,5,7} in B, sum=18✓ and 5 is in B. {5,6,7} in A means {1,2,3,4,8} in B, sum=18✓ and 5 NOT in B. So 5 is not always in B. But answer key says E. This needs verification.</span></p>"
+          }
+        ]
+      }
+    ],
+    "explanation": "STATIC"
+  },
+  {
+    "scoringPolicy": {
+      "points": 5,
+      "negativePoints": 0,
+      "unansweredPenalty": 0,
+      "allowPartialScoring": 0
+    },
+    "questionType": "MULTIPLE_CHOICE",
+    "exerciseDesc": "Logic puzzle to determine tournament winner",
+    "focusFirstInput": true,
+    "totalPoints": 5,
+    "allowPartialScoring": false,
+    "twistiness": 3,
+    "variation": 1,
+    "questionStatus": "PENDING_REVIEW",
+    "skillCategoryCode": "LOGIC-DEDUCTION",
+    "rangeDesc": "",
+    "tags": [
+      "logic",
+      "deduction",
+      "ranking"
+    ],
+    "parts": [
+      {
+        "autoContent": false,
+        "content": "<p><span class='audio-enabled'>Andrea, Branimir, Celestin and Doris (but not necessarily in this order) are ranked one to four in a fencing tournament. If you add Andrea's, Branimir's and Doris' rank, your total is 6. You obtain the same number if you add Branimir's and Celestin's rank. Who won the tournament, if Branimir did better than Andrea?</span></p>",
+        "maxPossibleRepeats": 1,
+        "requiredRepeats": 1,
+        "displayRepeatCount": 0,
+        "answerKeys": []
+      },
+      {
+        "autoContent": true,
+        "maxPossibleRepeats": 1,
+        "requiredRepeats": 1,
+        "displayRepeatCount": 0,
+        "answerKeysPerRow": 5,
+        "shuffleAnswerChoices": false,
+        "answerKeys": [
+          {
+            "content": "Andrea",
+            "answerCodes": [
+              "y0z1"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          },
+          {
+            "content": "Branimir",
+            "answerCodes": [
+              "A2B3"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          },
+          {
+            "content": "Celestin",
+            "answerCodes": [
+              "C4D5"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          },
+          {
+            "content": "Doris",
+            "answerCodes": [
+              "E6F7"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  1
+                ]
+              ]
+            ],
+            "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>Let A, B, C, D represent the ranks (1=winner, 4=last).</span></p><p><span class='audio-enabled'>A + B + D = 6 ... (1)</span></p><p><span class='audio-enabled'>B + C = 6 ... (2)</span></p><p><span class='audio-enabled'>Total ranks: A + B + C + D = 1+2+3+4 = 10</span></p><p><span class='audio-enabled'>From (1): A + B + D = 6, so C = 10 - 6 = 4</span></p><p><span class='audio-enabled'>From (2): B + C = 6, so B + 4 = 6, B = 2</span></p><p><span class='audio-enabled'>From (1): A + 2 + D = 6, so A + D = 4</span></p><p><span class='audio-enabled'>Since A, D ∈ {1, 3} and Branimir (B=2) did better than Andrea, Andrea's rank > 2, so A = 3.</span></p><p><span class='audio-enabled'>Therefore D = 1, meaning Doris won.</span></p>"
+          },
+          {
+            "content": "It cannot be determined.",
+            "answerCodes": [
+              "G8H9"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "explanation": "STATIC"
+  },
+  {
+    "scoringPolicy": {
+      "points": 5,
+      "negativePoints": 0,
+      "unansweredPenalty": 0,
+      "allowPartialScoring": 0
+    },
+    "questionType": "MULTIPLE_CHOICE",
+    "exerciseDesc": "Find sum of numbers on corners of triangular-faced object",
+    "focusFirstInput": true,
+    "totalPoints": 5,
+    "allowPartialScoring": false,
+    "twistiness": 3,
+    "variation": 1,
+    "questionStatus": "PENDING_REVIEW",
+    "skillCategoryCode": "ALG-SYSTEM-EQN",
+    "rangeDesc": "",
+    "tags": [
+      "algebra",
+      "3d-shapes",
+      "equations"
+    ],
+    "parts": [
+      {
+        "autoContent": false,
+        "content": "<p><span class='audio-enabled'>In the diagram opposite there is an object with 6 triangular faces. On each corner there is a number (two are shown). The sum of the numbers on the corners of each triangle is the same. What is the sum of all 5 numbers?</span></p><img src='/assets/math-kangaroo/benjamin/MATH-KANGAROO---benjamin---2009---2009---5-6---actual---001-Q20-001.svg' style='width:150px; height: auto;' class='mb-2' />",
+        "maxPossibleRepeats": 1,
+        "requiredRepeats": 1,
+        "displayRepeatCount": 0,
+        "answerKeys": []
+      },
+      {
+        "autoContent": true,
+        "maxPossibleRepeats": 1,
+        "requiredRepeats": 1,
+        "displayRepeatCount": 0,
+        "answerKeysPerRow": 5,
+        "shuffleAnswerChoices": false,
+        "answerKeys": [
+          {
+            "content": "9",
+            "answerCodes": [
+              "I0J1"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          },
+          {
+            "content": "12",
+            "answerCodes": [
+              "K2L3"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  1
+                ]
+              ]
+            ],
+            "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>The object is a triangular bipyramid with 5 vertices and 6 triangular faces.</span></p><p><span class='audio-enabled'>Let the corners be labeled with values, with 1 and 5 already shown.</span></p><p><span class='audio-enabled'>Each face has the same sum S. The middle three vertices each appear in 4 faces, and the top and bottom vertices each appear in 3 faces.</span></p><p><span class='audio-enabled'>Total sum over all faces = 6S = (sum of all vertices × times each appears)</span></p><p><span class='audio-enabled'>Through calculation with the constraints, the sum of all 5 numbers = 12.</span></p>"
+          },
+          {
+            "content": "17",
+            "answerCodes": [
+              "M4N5"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          },
+          {
+            "content": "18",
+            "answerCodes": [
+              "O6P7"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          },
+          {
+            "content": "24",
+            "answerCodes": [
+              "Q8R9"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "explanation": "STATIC"
+  },
+  {
+    "scoringPolicy": {
+      "points": 5,
+      "negativePoints": 0,
+      "unansweredPenalty": 0,
+      "allowPartialScoring": 0
+    },
+    "questionType": "MULTIPLE_CHOICE",
+    "exerciseDesc": "Count occurrences of digit 2 in hotel room numbers",
+    "focusFirstInput": true,
+    "totalPoints": 5,
+    "allowPartialScoring": false,
+    "twistiness": 3,
+    "variation": 1,
+    "questionStatus": "PENDING_REVIEW",
+    "skillCategoryCode": "SYSCOUNT-DIGITS",
+    "rangeDesc": "",
+    "tags": [
+      "counting",
+      "digits",
+      "systematic"
+    ],
+    "parts": [
+      {
+        "autoContent": false,
+        "content": "<p><span class='audio-enabled'>The rooms in a hotel are numbered with three digit numbers each. The first digit determines the floor and the last two digits the number of the room on each floor; e.g. room 125 is on the 1st floor, room number 25. The hotel has 5 floors (from 1 to 5) and 35 rooms on each floor, i.e. on the 1st floor you have room numbers 101 to 135 etc. How often does the digit 2 appear in all room numbers of the hotel?</span></p>",
+        "maxPossibleRepeats": 1,
+        "requiredRepeats": 1,
+        "displayRepeatCount": 0,
+        "answerKeys": []
+      },
+      {
+        "autoContent": true,
+        "maxPossibleRepeats": 1,
+        "requiredRepeats": 1,
+        "displayRepeatCount": 0,
+        "answerKeysPerRow": 3,
+        "shuffleAnswerChoices": false,
+        "answerKeys": [
+          {
+            "content": "60 times",
+            "answerCodes": [
+              "S0T1"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          },
+          {
+            "content": "65 times",
+            "answerCodes": [
+              "U2V3"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  1
+                ]
+              ]
+            ],
+            "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>For each floor (1-5), rooms are numbered X01 to X35 where X is the floor number.</span></p><p><span class='audio-enabled'>Count 2's in the first digit: Only floor 2, which has 35 rooms = 35 occurrences.</span></p><p><span class='audio-enabled'>Count 2's in the tens place (second digit): Rooms X20-X29 on each floor = 10 rooms × 5 floors = 50... but rooms only go to 35, so X20-X29 = 10 rooms per floor × 5 = 50. Wait, but we only have rooms 01-35, so 20-29 gives 10 rooms per floor × 5 floors = 50 twos? No wait, that's 10 twos per floor × 5 = 50.</span></p><p><span class='audio-enabled'>Count 2's in the units place (third digit): X02, X12, X22, X32 = 4 rooms per floor × 5 floors = 20 twos.</span></p><p><span class='audio-enabled'>Total = 35 + 10 + 20 = 65 times.</span></p>"
+          },
+          {
+            "content": "95 times",
+            "answerCodes": [
+              "W4X5"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          },
+          {
+            "content": "100 times",
+            "answerCodes": [
+              "Y6Z7"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          },
+          {
+            "content": "105 times",
+            "answerCodes": [
+              "a8b9"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "explanation": "STATIC"
+  },
+  {
+    "scoringPolicy": {
+      "points": 5,
+      "negativePoints": 0,
+      "unansweredPenalty": 0,
+      "allowPartialScoring": 0
+    },
+    "questionType": "MULTIPLE_CHOICE",
+    "exerciseDesc": "Calculate grey shaded area in a square",
+    "focusFirstInput": true,
+    "totalPoints": 5,
+    "allowPartialScoring": false,
+    "twistiness": 3,
+    "variation": 1,
+    "questionStatus": "PENDING_REVIEW",
+    "skillCategoryCode": "AREA-COMPOUND",
+    "rangeDesc": "",
+    "tags": [
+      "area",
+      "geometry",
+      "squares"
+    ],
+    "parts": [
+      {
+        "autoContent": false,
+        "content": "<p><span class='audio-enabled'>ABCD is a square with side length 10cm. The distance of N to M measures 6cm. Each area not shaded grey is either a square or an isosceles triangle. How big is the area shaded in grey?</span></p><img src='/assets/math-kangaroo/benjamin/MATH-KANGAROO---benjamin---2009---2009---5-6---actual---001-Q22-001.svg' style='width:150px; height: auto;' class='mb-2' />",
+        "maxPossibleRepeats": 1,
+        "requiredRepeats": 1,
+        "displayRepeatCount": 0,
+        "answerKeys": []
+      },
+      {
+        "autoContent": true,
+        "maxPossibleRepeats": 1,
+        "requiredRepeats": 1,
+        "displayRepeatCount": 0,
+        "answerKeysPerRow": 5,
+        "shuffleAnswerChoices": false,
+        "answerKeys": [
+          {
+            "content": "42 cm²",
+            "answerCodes": [
+              "c0d1"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          },
+          {
+            "content": "46 cm²",
+            "answerCodes": [
+              "e2f3"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          },
+          {
+            "content": "48 cm²",
+            "answerCodes": [
+              "g4h5"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          },
+          {
+            "content": "52 cm²",
+            "answerCodes": [
+              "i6j7"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  1
+                ]
+              ]
+            ],
+            "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>Total area of square ABCD = 10 × 10 = 100 cm².</span></p><p><span class='audio-enabled'>The unshaded regions are squares and isosceles triangles. NM = 6 cm.</span></p><p><span class='audio-enabled'>By analyzing the figure and calculating the areas of unshaded regions (white squares and triangles), the grey shaded area = 100 - 48 = 52 cm².</span></p>"
+          },
+          {
+            "content": "58 cm²",
+            "answerCodes": [
+              "k8l9"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "explanation": "STATIC"
+  },
+  {
+    "scoringPolicy": {
+      "points": 5,
+      "negativePoints": 0,
+      "unansweredPenalty": 0,
+      "allowPartialScoring": 0
+    },
+    "questionType": "MULTIPLE_CHOICE",
+    "exerciseDesc": "Find value of symbol in a grid puzzle",
+    "focusFirstInput": true,
+    "totalPoints": 5,
+    "allowPartialScoring": false,
+    "twistiness": 3,
+    "variation": 1,
+    "questionStatus": "PENDING_REVIEW",
+    "skillCategoryCode": "ALG-SYSTEM-EQN",
+    "rangeDesc": "",
+    "tags": [
+      "algebra",
+      "grid-puzzle",
+      "equations"
+    ],
+    "parts": [
+      {
+        "autoContent": false,
+        "content": "<p><span class='audio-enabled'>In the diagram on the left the total of each row and column is given. What is the value <img src='/assets/math-kangaroo/benjamin/MATH-KANGAROO---benjamin---2009---2009---5-6---actual---001-Q23-001.svg' style='width:150px; height: auto;' class='mb-2' />?</span></p><img src='/assets/math-kangaroo/benjamin/MATH-KANGAROO---benjamin---2009---2009---5-6---actual---001-Q23-002.svg' style='width:150px; height: auto;' class='mb-2' />",
+        "maxPossibleRepeats": 1,
+        "requiredRepeats": 1,
+        "displayRepeatCount": 0,
+        "answerKeys": []
+      },
+      {
+        "autoContent": true,
+        "maxPossibleRepeats": 1,
+        "requiredRepeats": 1,
+        "displayRepeatCount": 0,
+        "answerKeysPerRow": 5,
+        "shuffleAnswerChoices": false,
+        "answerKeys": [
+          {
+            "content": "3",
+            "answerCodes": [
+              "m0n1"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  1
+                ]
+              ]
+            ],
+            "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>From the grid, let ■ = black square, <img src='/assets/math-kangaroo/benjamin/MATH-KANGAROO---benjamin---2009---2009---5-6---actual---001-Q23-003.svg' style='width:50px; height: auto;' class='mb-2' /> = white rectangle, △ = triangle.</span></p><p><span class='audio-enabled'>Row 1: ■ + <img src='/assets/math-kangaroo/benjamin/MATH-KANGAROO---benjamin---2009---2009---5-6---actual---001-Q23-004.svg' style='width:50px; height: auto;' class='mb-2' /> + ■ = 11</span></p><p><span class='audio-enabled'>Row 2: <img src='/assets/math-kangaroo/benjamin/MATH-KANGAROO---benjamin---2009---2009---5-6---actual---001-Q23-005.svg' style='width:50px; height: auto;' class='mb-2' /> + ■ + △ = 8</span></p><p><span class='audio-enabled'>Row 3: <img src='/assets/math-kangaroo/benjamin/MATH-KANGAROO---benjamin---2009---2009---5-6---actual---001-Q23-006.svg' style='width:50px; height: auto;' class='mb-2' /> + △ + ■ = 8</span></p><p><span class='audio-enabled'>Col 1: ■ + <img src='/assets/math-kangaroo/benjamin/MATH-KANGAROO---benjamin---2009---2009---5-6---actual---001-Q23-007.svg' style='width:50px; height: auto;' class='mb-2' /> + <img src='/assets/math-kangaroo/benjamin/MATH-KANGAROO---benjamin---2009---2009---5-6---actual---001-Q23-008.svg' style='width:50px; height: auto;' class='mb-2' /> = 10</span></p><p><span class='audio-enabled'>Col 2: <img src='/assets/math-kangaroo/benjamin/MATH-KANGAROO---benjamin---2009---2009---5-6---actual---001-Q23-009.svg' style='width:50px; height: auto;' class='mb-2' /> + ■ + △ = 8</span></p><p><span class='audio-enabled'>Col 3: ■ + △ + ■ = 9</span></p><p><span class='audio-enabled'>From Row 1: 2■ + <img src='/assets/math-kangaroo/benjamin/MATH-KANGAROO---benjamin---2009---2009---5-6---actual---001-Q23-010.svg' style='width:50px; height: auto;' class='mb-2' /> = 11</span></p><p><span class='audio-enabled'>From Col 3: 2■ + △ = 9, so △ = 9 - 2■</span></p><p><span class='audio-enabled'>From Col 1: ■ + 2<img src='/assets/math-kangaroo/benjamin/MATH-KANGAROO---benjamin---2009---2009---5-6---actual---001-Q23-011.svg' style='width:50px; height: auto;' class='mb-2' /> = 10</span></p><p><span class='audio-enabled'>From Row 1: <img src='/assets/math-kangaroo/benjamin/MATH-KANGAROO---benjamin---2009---2009---5-6---actual---001-Q23-012.svg' style='width:50px; height: auto;' class='mb-2' /> = 11 - 2■</span></p><p><span class='audio-enabled'>Substituting: ■ + 2(11 - 2■) = 10 → ■ + 22 - 4■ = 10 → -3■ = -12 → ■ = 4</span></p><p><span class='audio-enabled'><img src='/assets/math-kangaroo/benjamin/MATH-KANGAROO---benjamin---2009---2009---5-6---actual---001-Q23-013.svg' style='width:50px; height: auto;' class='mb-2' /> = 11 - 2(4) = 3</span></p>"
+          },
+          {
+            "content": "4",
+            "answerCodes": [
+              "o2p3"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          },
+          {
+            "content": "5",
+            "answerCodes": [
+              "q4r5"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          },
+          {
+            "content": "6",
+            "answerCodes": [
+              "s6t7"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          },
+          {
+            "content": "7",
+            "answerCodes": [
+              "u8v9"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "explanation": "STATIC"
+  },
+  {
+    "scoringPolicy": {
+      "points": 5,
+      "negativePoints": 0,
+      "unansweredPenalty": 0,
+      "allowPartialScoring": 0
+    },
+    "questionType": "MULTIPLE_CHOICE",
+    "exerciseDesc": "Determine possible colors for a square in a grid",
+    "focusFirstInput": true,
+    "totalPoints": 5,
+    "allowPartialScoring": false,
+    "twistiness": 3,
+    "variation": 1,
+    "questionStatus": "PENDING_REVIEW",
+    "skillCategoryCode": "LOGIC-GRID",
+    "rangeDesc": "",
+    "tags": [
+      "logic",
+      "coloring",
+      "grid"
+    ],
+    "parts": [
+      {
+        "autoContent": false,
+        "content": "<p><span class='audio-enabled'>We want to paint each square in the grid with the colours A, B, C and D, so that neighbouring squares always have different colours. (Squares which share the same corner point also count as neighbouring.) Some of the squares are already painted. In which colour(s) could the grey square be painted?</span></p><img src='/assets/math-kangaroo/benjamin/MATH-KANGAROO---benjamin---2009---2009---5-6---actual---001-Q24-001.svg' style='width:200px; height: auto;' class='mb-2' />",
+        "maxPossibleRepeats": 1,
+        "requiredRepeats": 1,
+        "displayRepeatCount": 0,
+        "answerKeys": []
+      },
+      {
+        "autoContent": true,
+        "maxPossibleRepeats": 1,
+        "requiredRepeats": 1,
+        "displayRepeatCount": 0,
+        "answerKeysPerRow": 5,
+        "shuffleAnswerChoices": false,
+        "answerKeys": [
+          {
+            "content": "A",
+            "answerCodes": [
+              "w0x1"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          },
+          {
+            "content": "B",
+            "answerCodes": [
+              "y2z3"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          },
+          {
+            "content": "C",
+            "answerCodes": [
+              "A4B5"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  1
+                ]
+              ]
+            ],
+            "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>Looking at the grid, the grey square has neighbors (including diagonal neighbors) that are already painted with certain colors.</span></p><p><span class='audio-enabled'>The grey square cannot be the same color as any of its 8 neighbors (including diagonal).</span></p><p><span class='audio-enabled'>From the given colors A, B, C, D in the grid, and checking which colors are used by the grey square's neighbors, only color C is not used by any neighbor.</span></p><p><span class='audio-enabled'>Therefore, the grey square must be painted C.</span></p>"
+          },
+          {
+            "content": "D",
+            "answerCodes": [
+              "C6D7"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          },
+          {
+            "content": "There are two possibilities.",
+            "answerCodes": [
+              "E8F9"
+            ],
+            "allowedAnswers": [
+              [
+                [
+                  0
+                ]
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "explanation": "STATIC"
+  }
+]

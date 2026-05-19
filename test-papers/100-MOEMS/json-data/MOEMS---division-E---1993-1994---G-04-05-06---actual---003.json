@@ -1,0 +1,259 @@
+{
+  "paperTitle": "Olympiad 73",
+  "contestCode": "division-e",
+  "paperYear": 1993,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Even number between 200 and 300 divisible by 5 and 9 — find the number",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 3,
+      "tags": ["divisibility", "multiples", "LCM"],
+      "skillCategoryCode": "DIVMOD-2DIGIT-MULTI",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "Source: MOEMS (Mathematical Olympiads for Elementary and Middle Schools), Division E, 1993–1994",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>There is an even number between 200 and 300 that is divisible by 5 and also by 9. What is that number?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["h101"],
+              "allowedAnswers": [[["270"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Since the number is divisible by 2, 5, and 9, it is also divisible by the product 2 &times; 5 &times; 9 = 90.</span></p><p><span class='audio-enabled'>The multiple of 90 between 200 and 300 is <strong>270</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Kangaroo chasing rabbit with head start — find number of kangaroo leaps to catch up",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": ["speed", "catching-up", "head-start"],
+      "skillCategoryCode": "SPEED-HEAD-START",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "Source: MOEMS (Mathematical Olympiads for Elementary and Middle Schools), Division E, 1993–1994",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A kangaroo chases a rabbit which starts 150 feet ahead of the kangaroo. For every 12-foot leap of the kangaroo, the rabbit makes a 7-foot leap. How many leaps will the kangaroo have to make to catch up to the rabbit?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["h201"],
+              "allowedAnswers": [[["30"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>For every leap the kangaroo and rabbit make, the kangaroo gains 5 feet on the rabbit.</span></p><p><span class='audio-enabled'>Since the rabbit has a head start of 150 feet, the kangaroo has to make 150 &divide; 5 = <strong>30 leaps</strong> to catch up to the rabbit.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Count pairs of prime numbers that sum to 36",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": ["prime-numbers", "pairs", "sum"],
+      "skillCategoryCode": "PATTERN-PRIME",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "Source: MOEMS (Mathematical Olympiads for Elementary and Middle Schools), Division E, 1993–1994",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A prime number is a counting number greater than 1 that has no divisors other than 1 and the number itself. The first five prime numbers are: 2, 3, 5, 7, and 11. How many different pairs of prime numbers have a sum of 36 if the order of the numbers in a pair does not matter?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["h301"],
+              "allowedAnswers": [[["4"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Make a list L<sub>1</sub> of the prime numbers less than or equal to 1/2 of 36. Make another list L<sub>2</sub> of the numbers which need to be added to each of the primes in L<sub>1</sub> to yield a sum of 36.</span></p><p><span class='audio-enabled'>Since 34, 33, and 25 in the L<sub>2</sub> list are not primes, cross out the three lines which contain them. The remaining pairs satisfy the given condition.</span></p><div class='scroller-h'><table class='number-tbl'><tr><th>L<sub>1</sub></th><th>L<sub>2</sub></th></tr><tr><td><s>2</s></td><td><s>34</s></td></tr><tr><td><s>3</s></td><td><s>33</s></td></tr><tr><td>5</td><td>31</td></tr><tr><td>7</td><td>29</td></tr><tr><td><s>11</s></td><td><s>25</s></td></tr><tr><td>13</td><td>23</td></tr><tr><td>17</td><td>19</td></tr></table></div><p><span class='audio-enabled'>There are <strong>4</strong> pairs of prime numbers such that the sum of each pair is 36.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Figure divided into 8 congruent squares with area 72 sq ft — find darkened border length",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": ["area", "composite-figure", "perimeter"],
+      "skillCategoryCode": "COMPAREA-L-SHAPE",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "Source: MOEMS (Mathematical Olympiads for Elementary and Middle Schools), Division E, 1993–1994",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The figure at the right is divided into 8 congruent squares as shown. The area of the figure is 72 square feet. What is the length of the darkened border in feet?</span></p><div><img src='/assets/MOEMS/division-e/MOEMS---division-E---1993-1994---G-04-05-06---actual---003-Q04-001.svg' style='width:150px; height: auto;' class='mb-2' /></div>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["h401"],
+              "allowedAnswers": [[["48"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Find the length of a side of a small square. The interior of the figure has 8 small squares which are congruent to each other. Each small square has an area which is 1/8 of the total area of 72 square units, or 9 square units.</span></p><p><span class='audio-enabled'>The length of a side of a small square is 3 units.</span></p><p><span class='audio-enabled'>The length of the darkened border of the figure is equal to 16 times the length of a side of a small square, or 16 &times; 3 = <strong>48 units</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Car travels at 40 mph, arrives 15 min late to appointment 60 miles away — find departure time",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": ["speed", "distance", "time", "word-problem"],
+      "skillCategoryCode": "SPEED-WP",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "Source: MOEMS (Mathematical Olympiads for Elementary and Middle Schools), Division E, 1993–1994",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Peter had a 12:00 noon appointment that was 60 miles from his home. He drove from his home at an average rate of 40 miles per hour and arrived 15 minutes late. At what time did Peter leave home for the appointment?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["h501"],
+              "allowedAnswers": [[["10:45 AM", "10:45"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>At 40 miles per hour, a car will travel 60 miles in 1&frac12; hours.</span></p><p><span class='audio-enabled'>Since Peter arrived at 12:15, he must have left 1&frac12; hours before 12:15, which is equivalent to <strong>10:45 AM</strong>.</span></p>"
+    }
+  ]
+}

@@ -1,0 +1,322 @@
+{
+  "paperTitle": "Olympiad 3 (Div M), January, 2002",
+  "contestCode": "division-m",
+  "paperYear": 2002,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Express (28×26×24×22)/(11×12×13×14) as a single number in lowest terms",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 3,
+      "tags": [
+        "fraction-simplification",
+        "prime-factorization",
+        "cancellation",
+        "arithmetic"
+      ],
+      "skillCategoryCode": "MF-PRIME-FACTORIZATION",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Express as a single number in lowest terms:</span></p><p style='text-align:left;'><math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mrow><mn>28</mn><mo>&times;</mo><mn>26</mn><mo>&times;</mo><mn>24</mn><mo>&times;</mo><mn>22</mn></mrow><mrow><mn>11</mn><mo>&times;</mo><mn>12</mn><mo>&times;</mo><mn>13</mn><mo>&times;</mo><mn>14</mn></mrow></mfrac></mstyle></math></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "3a01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "16"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Use the Commutative Property, then separate the fractions.</em></span></p><p><span class='audio-enabled'>Rewriting the denominator (or the numerator) we have:</span></p><p><span class='audio-enabled'><math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mrow><mn>28</mn><mo>&times;</mo><mn>26</mn><mo>&times;</mo><mn>24</mn><mo>&times;</mo><mn>22</mn></mrow><mrow><mn>11</mn><mo>&times;</mo><mn>12</mn><mo>&times;</mo><mn>13</mn><mo>&times;</mo><mn>14</mn></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>22</mn><mo>&times;</mo><mn>24</mn><mo>&times;</mo><mn>26</mn><mo>&times;</mo><mn>28</mn></mrow><mrow><mn>11</mn><mo>&times;</mo><mn>12</mn><mo>&times;</mo><mn>13</mn><mo>&times;</mo><mn>14</mn></mrow></mfrac><mo>=</mo><mfrac><mn>22</mn><mn>11</mn></mfrac><mo>&times;</mo><mfrac><mn>24</mn><mn>12</mn></mfrac><mo>&times;</mo><mfrac><mn>26</mn><mn>13</mn></mfrac><mo>&times;</mo><mfrac><mn>28</mn><mn>14</mn></mfrac><mo>=</mo><mn>2</mn><mo>&times;</mo><mn>2</mn><mo>&times;</mo><mn>2</mn><mo>&times;</mo><mn>2</mn><mo>=</mo><mn>2</mn><sup>4</sup><mo>=</mo><strong><mn>16</mn></strong></mstyle></math>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Pages numbered 1 through 177 – probability a randomly chosen page number contains digit '1'",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "probability",
+        "digit-count",
+        "organized-counting",
+        "fractions"
+      ],
+      "skillCategoryCode": "DIGNUM-DIGIT-COUNT",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The pages of a book are numbered consecutively from 1 through 177, inclusive. If a page is chosen at random, what is the probability that the page number will contain the digit &ldquo;1&rdquo;?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": false,
+          "content": "<div class='fraction-display'>\n<div class='fraction-numerator'><input name=\"\" answer-code=\"3b01\" size=\"3\" class=\"form-control compact-input\"/></div>\n<div class='fraction-line'></div>\n<div class='fraction-denominator'><input name=\"\" answer-code=\"3b02\" size=\"3\" class=\"form-control compact-input\"/></div>\n</div>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "3b01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "97"
+                  ]
+                ]
+              ]
+            },
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "3b02"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "177"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Examine groups of pages separately.</em></span></p><p><span class='audio-enabled'>Number of pages written using the digit &ldquo;1&rdquo;:</span></p><div class='scroller-h'><table class='tbl-blue-grid' style='text-align:center;'><tr><td><strong>Page Number</strong></td><td><strong>Number of pages</strong></td></tr><tr><td>1 &ndash; 9</td><td>1</td></tr><tr><td>10 &ndash; 19</td><td>10</td></tr><tr><td>20 &ndash; 99</td><td>8</td></tr><tr><td>100 &ndash; 177</td><td>78</td></tr><tr><td><strong>Total</strong></td><td><strong>97</strong></td></tr></table></div><p><span class='audio-enabled'>If all outcomes are equally likely, a probability is a fraction in which the denominator is the number of total outcomes and the numerator is the number of favorable outcomes. In this case there are 177 equally likely total outcomes (the total number of pages) and there are 97 favorable outcomes (the number of pages whose page number contains the digit &ldquo;1&rdquo; at least once), as shown in the table. <strong>The probability that a page number contains the digit &ldquo;1&rdquo; is <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mn>97</mn><mn>177</mn></mfrac></mstyle></math>.</strong></span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "15 streetlights at equal distances; distance between 1st and 3rd is 600 m – distance between 1st and last",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "fence-post",
+        "equal-intervals",
+        "distance",
+        "counting"
+      ],
+      "skillCategoryCode": "FENCE-STRAIGHT-INTERVALS",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Fifteen streetlights are placed at equal distances along a road. The distance between the first and third lights is 600 meters, measured between their centers. What is the distance in meters between the first and last lights?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "3c01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "4200"
+                  ]
+                ]
+              ],
+              "answerUnit": "m"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Draw a diagram and examine the intervals.</em></span></p><img src='/assets/MOEMS/O3-1-2-Q3-M-EXPLANATION.svg' style='width:320px; height: auto;' class='mb-2' /><p><span class='audio-enabled'>The distance between streetlights 1 and 3 is 600 meters. Since there are two intervals between these lights, the distance in each interval is 300 m. Since 15 streetlights have fourteen intervals, <strong>the distance between the first and fifteenth streetlights is 14 &times; 300 = 4200 m.</strong></span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Courtney uses 9 unit triangles for 3-row triangle; how many unit triangles for 12-row triangle",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "triangular-patterns",
+        "perfect-squares",
+        "pattern",
+        "nth-term"
+      ],
+      "skillCategoryCode": "PATTERN-QUADRATIC",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Courtney uses 9 congruent &ldquo;unit&rdquo; triangles to form a large triangle of 3 rows, with no gaps and no overlaps (shown). How many unit triangles does Courtney need to form a similar large triangle of 12 rows in the same way?</span></p><img src='/assets/MOEMS/O3-1-2-Q5-M.svg' style='width:100px; height:auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "3d01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "144"
+                  ]
+                ]
+              ],
+              "answerUnit": "unit triangles"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Make a table of simpler cases and examine the totals.</em></span></p><p><span class='audio-enabled'>Draw a triangle with 1 row. Count the total number of unit triangles. Repeat for 2, 3, and 4 rows.</span></p><div class='scroller-h'><table class='tbl-blue-grid' style='text-align:center;'><tr><td><strong>Row Number</strong></td><td>1</td><td>2</td><td>3</td><td>4</td><td>&hellip;</td><td>12</td></tr><tr><td><strong>Number of Triangles in Row</strong></td><td>1</td><td>3</td><td>5</td><td>7</td><td>&hellip;</td><td>?</td></tr><tr><td><strong>Total Number of Triangles</strong></td><td>1</td><td>4</td><td>9</td><td>16</td><td>&hellip;</td><td>?</td></tr></table></div><p><span class='audio-enabled'>Every entry in the third line of the table is a perfect square. The first row contains 1 = 1<sup>2</sup> triangles, the first two rows contain 4 = 2<sup>2</sup> triangles, the first three rows contain 9 = 3<sup>2</sup> triangles, and so on. Extending the pattern, <strong>the first 12 rows contain 12<sup>2</sup> = 144 unit triangles.</strong></span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Make a table of simpler cases and examine each row separately.</em></span></p><p><span class='audio-enabled'>All the entries in the second line of the table above are consecutive odd numbers. The first row has 1 triangle, the second has 3 triangles, the third has 5, and so on. Each additional row has two more triangles than the row before. Thus we need to add the first twelve odd numbers: 1 + 3 + 5 + 7 + &hellip; + 19 + 21 + 23. One way to add easily is to group them: (1 + 23) + (3 + 21) + (5 + 19) + &hellip; + (11 + 13) = 6 &times; 24 = 144.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Motorist travels 120 miles at 40 mph, returns at M mph; average rate 48 mph – find M",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": [
+        "average-speed",
+        "round-trip",
+        "harmonic-mean",
+        "word-problem"
+      ],
+      "skillCategoryCode": "SPEED-ROUND-TRIP",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A motorist travels 120 miles from Antwerp to Brussels at an average of 40 mph. She returns over the same road at <em>M</em> mph. Her average rate for the whole trip is 48 mph. What is the value of <em>M</em>?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "3e01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "60"
+                  ]
+                ]
+              ],
+              "answerUnit": "mph"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Use the fact that the average rate = total distance &divide; total time.</em></span></p><div class='scroller-h'><table class='tbl-blue-grid' style='text-align:center;'><tr><td></td><td><strong>Rate</strong></td><td><strong>Time</strong></td><td><strong>Distance</strong></td></tr><tr><td>Going</td><td>40</td><td>?</td><td>120</td></tr><tr><td>Returning</td><td><em>M</em></td><td>?</td><td>?</td></tr><tr><td>Whole trip</td><td>48</td><td>?</td><td>?</td></tr></table></div><p><span class='audio-enabled'>In the table above, multiply left to right and add down. Thus, each distance is the product of the rate and time, and the total time and distance each is the sum of the individual legs of the trip. Rates cannot be added.</span></p><p><span class='audio-enabled'>The total trip is 240 miles, 120 miles each way. Since the average for the whole trip is 48 mph, the time for the whole trip is 240 &divide; 48 = 5 hours. </span></p><p><span class='audio-enabled'>The trip from Antwerp to Brussels takes 120 miles &divide; 40 mph = 3 hours. So the return trip of 120 miles takes 5 &minus; 3 = 2 hours. Hence <strong>the value of <em>M</em> is 60 mph.</strong></span></p><table class='tbl-blue-grid' style='text-align:center;'><tr><td></td><td><strong>Rate</strong></td><td><strong>Time</strong></td><td><strong>Distance</strong></td></tr><tr><td>Going</td><td>40</td><td>3</td><td>120</td></tr><tr><td>Returning</td><td><em>M</em></td><td>2</td><td>120</td></tr><tr><td>Whole trip</td><td>48</td><td>5</td><td>240</td></tr></table>"
+    }
+  ]
+}

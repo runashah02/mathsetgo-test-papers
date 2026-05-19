@@ -1,0 +1,30 @@
+[12:13:24] ══════════════════════════════════════════════════════════════════════
+[12:13:24] STARTUP
+[12:13:24] ══════════════════════════════════════════════════════════════════════
+[12:13:24] ✅ Anthropic client initialized (model: claude-sonnet-4-6)
+[12:13:24] ✅ General prompt loaded: ./general-prompt.txt
+[12:13:24] ✅ Extra prompt loaded: .\200-SOF-IMO\prompt\sof-imo-specific-prompt.txt
+[12:13:24]   📄 Loaded reference: required-data\question.model.js
+[12:13:24]   📄 Loaded reference: required-data\utility.js
+[12:13:24]   📄 Loaded sample: sample-test-papers\2014-15--MOEMS-Olympiad--1--E.json
+[12:13:24]   📄 Loaded sample: sample-test-papers\2014-15--MOEMS-Olympiad--2--E.json
+[12:13:24]   📄 Loaded sample: sample-test-papers\2014-15--MOEMS-Olympiad--3--E.json
+[12:13:24]   📄 Loaded sample: sample-test-papers\2019-20--MOEMS-Olympiad--1--E.json
+[12:13:24]   📄 Loaded sample: sample-test-papers\2019-20--MOEMS-Olympiad--2--E.json
+[12:13:24]   📄 Loaded sample: sample-test-papers\2024-24--SOF-SET--A--CLASS-4.json
+[12:13:24] 📂 Found 84 PDF(s) in 200-SOF-IMO\docs
+[12:13:24]   ⏭️  Already processed (skipping): SOF-IMO---class-1---2020-2021---G-1---actual---001.pdf
+[12:13:24] 
+[12:13:24] [1/83] 🔄 PROCESSING: SOF-IMO---class-1---2020-2021---G-1---actual---002.pdf
+[12:13:24]   [1/83] PDF loaded (1427.4 KB base64)
+[12:13:24]     [1/83] API attempt 1/5...
+[12:17:52]     [1/83] ✅ API call successful (267799ms)
+[12:17:52]   [1/83] ✅ Written: 200-SOF-IMO\json-data\SOF-IMO---class-1---2020-2021---G-1---actual---002.json
+[12:17:52]   [1/83] paperTitle: SOF INTERNATIONAL MATHEMATICS OLYMPIAD 2020-21, CLASS 1, QUESTION PAPER SET B
+[12:17:52]   [1/83] contestCode: class-1
+[12:17:52]   [1/83] paperYear: 2020
+[12:17:52]   [1/83] questions: 35
+[12:17:58] 
+[12:17:58] [2/83] 🔄 PROCESSING: SOF-IMO---class-1---2021-2022---G-1---actual---001.pdf
+[12:17:58]   [2/83] PDF loaded (1424.9 KB base64)
+[12:17:58]     [2/83] API attempt 1/5...

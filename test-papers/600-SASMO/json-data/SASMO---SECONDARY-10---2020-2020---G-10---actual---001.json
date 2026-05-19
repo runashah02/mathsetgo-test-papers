@@ -1,0 +1,564 @@
+{
+  "paperTitle": "SASMO 2020 Secondary 4 (Grade 10) Contest Questions",
+  "contestCode": "g-10",
+  "paperYear": 2020,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "questionNo": 1,
+      "section": "A",
+      "questionText": "Find the value of the following.<br>2020 &times; 999 &minus; 9999 &times; 202 + 9999",
+      "options": [
+        {
+          "label": "A",
+          "text": "8181"
+        },
+        {
+          "label": "B",
+          "text": "2020"
+        },
+        {
+          "label": "C",
+          "text": "&minus;1818"
+        },
+        {
+          "label": "D",
+          "text": "4047777"
+        },
+        {
+          "label": "E",
+          "text": "None of the above"
+        }
+      ],
+      "correctAnswer": "A",
+      "answerExplanation": "2020 &times; 999 &minus; 9999 &times; 202 + 9999 = 202 &times; (9990 &minus; 9999) + 9999 = 9999 &minus; 202 &times; 9 = 9999 &minus; 1818 = 8181.",
+      "skillCategoryCode": "",
+      "rangeDesc": ""
+    },
+    {
+      "questionNo": 2,
+      "section": "A",
+      "questionText": "How many digits are there in 5<sup>2020</sup> &times; 4<sup>1008</sup>?",
+      "options": [
+        {
+          "label": "A",
+          "text": "2020"
+        },
+        {
+          "label": "B",
+          "text": "1008"
+        },
+        {
+          "label": "C",
+          "text": "2016"
+        },
+        {
+          "label": "D",
+          "text": "2019"
+        },
+        {
+          "label": "E",
+          "text": "None of the above"
+        }
+      ],
+      "correctAnswer": "D",
+      "answerExplanation": "5<sup>2020</sup> &times; 4<sup>1008</sup> = 5<sup>2020</sup> &times; (2<sup>2</sup>)<sup>1008</sup> = 5<sup>2020</sup> &times; 2<sup>2016</sup> = 5<sup>4</sup> &times; (5&times;2)<sup>2016</sup> = 625 &times; 10<sup>2016</sup>.<br>625 &times; 10<sup>2016</sup> has 3 + 2016 = 2019 digits.",
+      "skillCategoryCode": "",
+      "rangeDesc": ""
+    },
+    {
+      "questionNo": 3,
+      "section": "A",
+      "questionText": "A standard 6-sided dice is rolled twice. Which of the following events has the highest probability of occurrence?",
+      "options": [
+        {
+          "label": "A",
+          "text": "The second number is twice the first."
+        },
+        {
+          "label": "B",
+          "text": "The second number is not greater than the first."
+        },
+        {
+          "label": "C",
+          "text": "At least one number is greater than 3."
+        },
+        {
+          "label": "D",
+          "text": "The sum of two numbers is a prime number."
+        },
+        {
+          "label": "E",
+          "text": "None of the above"
+        }
+      ],
+      "correctAnswer": "C",
+      "answerExplanation": "Total outcomes = 36.<br>A: 3 ways (1,2),(2,4),(3,6) &rarr; P = 3/36.<br>B: 21 ways &rarr; P = 21/36.<br>C: Complement (both &le;3) = 9 ways, so P = 1 &minus; 9/36 = 27/36.<br>D: 15 ways &rarr; P = 15/36.<br>Option C has the highest probability.",
+      "skillCategoryCode": "",
+      "rangeDesc": ""
+    },
+    {
+      "questionNo": 4,
+      "section": "A",
+      "questionText": "Each of six countries brought a team of 5 players to a tennis tournament. Each pair of players from different countries played once. How many games were there in the tournament?",
+      "options": [
+        {
+          "label": "A",
+          "text": "250"
+        },
+        {
+          "label": "B",
+          "text": "360"
+        },
+        {
+          "label": "C",
+          "text": "375"
+        },
+        {
+          "label": "D",
+          "text": "480"
+        },
+        {
+          "label": "E",
+          "text": "None of the above"
+        }
+      ],
+      "correctAnswer": "C",
+      "answerExplanation": "Total players = 30. All pairs = 30&times;29&divide;2 = 435. Intra-country games = 6&times;(5&times;4&divide;2) = 60. Tournament games = 435 &minus; 60 = 375.",
+      "skillCategoryCode": "",
+      "rangeDesc": ""
+    },
+    {
+      "questionNo": 5,
+      "section": "A",
+      "questionText": "A &ldquo;Nicely Seven&rdquo; is a two-digit positive integer such that it has only two factors and the sum of the factors is a multiple of 7. How many Nicely Seven numbers are there?",
+      "options": [
+        {
+          "label": "A",
+          "text": "8"
+        },
+        {
+          "label": "B",
+          "text": "13"
+        },
+        {
+          "label": "C",
+          "text": "3"
+        },
+        {
+          "label": "D",
+          "text": "4"
+        },
+        {
+          "label": "E",
+          "text": "None of the above"
+        }
+      ],
+      "correctAnswer": "D",
+      "answerExplanation": "A Nicely Seven number is prime. If <i>a</i> is prime, its factors are <i>a</i> and 1, so <i>a</i>+1 must be a multiple of 7. Checking two-digit multiples of 7 minus 1: 13, 41, 83, 97 are prime. There are 4 Nicely Seven numbers.",
+      "skillCategoryCode": "",
+      "rangeDesc": ""
+    },
+    {
+      "questionNo": 6,
+      "section": "A",
+      "questionText": "Given that <i>a</i> = 4<sup><math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mrow>1</mrow><mrow>3</mrow></mfrac></mstyle></math></sup> &minus; 2<sup><math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mrow>1</mrow><mrow>3</mrow></mfrac></mstyle></math></sup> + 1, what is the value of (<math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mrow>3&minus;<i>a</i></mrow><mrow><i>a</i></mrow></mfrac></mstyle></math>)<sup>6</sup>?",
+      "options": [
+        {
+          "label": "A",
+          "text": "4"
+        },
+        {
+          "label": "B",
+          "text": "2"
+        },
+        {
+          "label": "C",
+          "text": "64"
+        },
+        {
+          "label": "D",
+          "text": "(4<sup><math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mrow>1</mrow><mrow>3</mrow></mfrac></mstyle></math></sup> &minus; 2<sup><math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mrow>1</mrow><mrow>3</mrow></mfrac></mstyle></math></sup>)<sup>2</sup>"
+        },
+        {
+          "label": "E",
+          "text": "None of the above"
+        }
+      ],
+      "correctAnswer": "A",
+      "answerExplanation": "(2<sup><math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mrow>1</mrow><mrow>3</mrow></mfrac></mstyle></math></sup>)<sup>3</sup> + 1<sup>3</sup> = (2<sup><math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mrow>1</mrow><mrow>3</mrow></mfrac></mstyle></math></sup> + 1)(4<sup><math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mrow>1</mrow><mrow>3</mrow></mfrac></mstyle></math></sup> &minus; 2<sup><math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mrow>1</mrow><mrow>3</mrow></mfrac></mstyle></math></sup> + 1), so 3 = (2<sup><math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mrow>1</mrow><mrow>3</mrow></mfrac></mstyle></math></sup> + 1)<i>a</i>.<br>Thus <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mrow>3&minus;<i>a</i></mrow><mrow><i>a</i></mrow></mfrac></mstyle></math> = 2<sup><math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mrow>1</mrow><mrow>3</mrow></mfrac></mstyle></math></sup>, so (<math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mrow>3&minus;<i>a</i></mrow><mrow><i>a</i></mrow></mfrac></mstyle></math>)<sup>6</sup> = (2<sup><math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mrow>1</mrow><mrow>3</mrow></mfrac></mstyle></math></sup>)<sup>6</sup> = 2<sup>2</sup> = 4.",
+      "skillCategoryCode": "",
+      "rangeDesc": ""
+    },
+    {
+      "questionNo": 7,
+      "section": "A",
+      "questionText": "Find the greatest prime number <i>x</i> which satisfies the following inequality.<br>|<math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mrow>1</mrow><mrow>57 &minus; <i>x</i></mrow></mfrac></mstyle></math>| &lt; <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mrow>5</mrow><mrow><i>x</i><sup>2</sup></mrow></mfrac></mstyle></math>",
+      "options": [
+        {
+          "label": "A",
+          "text": "13"
+        },
+        {
+          "label": "B",
+          "text": "11"
+        },
+        {
+          "label": "C",
+          "text": "59"
+        },
+        {
+          "label": "D",
+          "text": "61"
+        },
+        {
+          "label": "E",
+          "text": "None of the above"
+        }
+      ],
+      "correctAnswer": "A",
+      "answerExplanation": "Case 1 (<i>x</i> &gt; 57): leads to <i>x</i><sup>2</sup> &minus; 5<i>x</i> + 285 &lt; 0, no real solutions.<br>Case 2 (<i>x</i> &lt; 57): leads to <i>x</i><sup>2</sup> + 5<i>x</i> &minus; 285 &lt; 0, so <i>x</i> &lt; <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mrow>&radic;1165 &minus; 5</mrow><mrow>2</mrow></mfrac></mstyle></math>.<br>The greatest prime satisfying this is 13.",
+      "skillCategoryCode": "",
+      "rangeDesc": ""
+    },
+    {
+      "questionNo": 8,
+      "section": "A",
+      "questionText": "The number 4 can be expressed as the sum of the digits 1 or 2 in five different ways as shown below.<br>4 = 1 + 1 + 1 + 1<br>4 = 1 + 1 + 2<br>4 = 1 + 2 + 1<br>4 = 2 + 1 + 1<br>4 = 2 + 2<br><br>How many ways can the number 9 be expressed as the sum of the digits 1 or 2?",
+      "options": [
+        {
+          "label": "A",
+          "text": "60"
+        },
+        {
+          "label": "B",
+          "text": "55"
+        },
+        {
+          "label": "C",
+          "text": "45"
+        },
+        {
+          "label": "D",
+          "text": "40"
+        },
+        {
+          "label": "E",
+          "text": "None of the above"
+        }
+      ],
+      "correctAnswer": "B",
+      "answerExplanation": "<div class='scroller-h'><table border='1' style='border-collapse:collapse;'><tr><th>Number of 2s</th><th>Number of 1s</th><th>Number of ways</th></tr><tr><td>4</td><td>1</td><td>5</td></tr><tr><td>3</td><td>3</td><td>20</td></tr><tr><td>2</td><td>5</td><td>21</td></tr><tr><td>1</td><td>7</td><td>8</td></tr><tr><td>0</td><td>9</td><td>1</td></tr></table></div>Total = 5 + 20 + 21 + 8 + 1 = 55.",
+      "skillCategoryCode": "",
+      "rangeDesc": ""
+    },
+    {
+      "questionNo": 9,
+      "section": "A",
+      "questionText": "In the diagram, points <i>E</i> and <i>D</i> are on the sides <i>AC</i> and <i>BC</i> such that <i>AE</i> = <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mrow>1</mrow><mrow>3</mrow></mfrac></mstyle></math><i>AC</i> and <i>BD</i> = <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mrow>1</mrow><mrow>3</mrow></mfrac></mstyle></math><i>BC</i>. What is the ratio of the area of triangle <i>AEF</i> to the area of triangle <i>ABC</i>?<br><img src='/assets/SASMO/g-10/SASMO---secondary---2020-2020---G-10---actual---001-Q09-001.svg' style='width:300px; height: auto;' class='mb-2' />",
+      "options": [
+        {
+          "label": "A",
+          "text": "<math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mrow>2</mrow><mrow>7</mrow></mfrac></mstyle></math>"
+        },
+        {
+          "label": "B",
+          "text": "<math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mrow>2</mrow><mrow>9</mrow></mfrac></mstyle></math>"
+        },
+        {
+          "label": "C",
+          "text": "<math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mrow>2</mrow><mrow>13</mrow></mfrac></mstyle></math>"
+        },
+        {
+          "label": "D",
+          "text": "<math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mrow>2</mrow><mrow>15</mrow></mfrac></mstyle></math>"
+        },
+        {
+          "label": "E",
+          "text": "None of the above"
+        }
+      ],
+      "correctAnswer": "D",
+      "answerExplanation": "Since <i>AE</i>:<i>EC</i> = 1:2, Area(<i>AEF</i>):Area(<i>CEF</i>) = 1:2. Similarly for BD.<br>Let Area(<i>AEF</i>) = <i>a</i> = Area(<i>BDF</i>). Then Area(<i>ABC</i>) = 7.5<i>a</i>.<br>Area(<i>AEF</i>):Area(<i>ABC</i>) = <i>a</i>:7.5<i>a</i> = <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mrow>2</mrow><mrow>15</mrow></mfrac></mstyle></math>.",
+      "skillCategoryCode": "",
+      "rangeDesc": ""
+    },
+    {
+      "questionNo": 10,
+      "section": "A",
+      "questionText": "Dennis wrote down all the 3-digit numbers in increasing order on a piece of paper. He used a red pen to write down the even numbers and a blue pen to write down the odd numbers. How many red digits &lsquo;6&rsquo; are there on the piece of paper?",
+      "options": [
+        {
+          "label": "A",
+          "text": "185"
+        },
+        {
+          "label": "B",
+          "text": "195"
+        },
+        {
+          "label": "C",
+          "text": "280"
+        },
+        {
+          "label": "D",
+          "text": "900"
+        },
+        {
+          "label": "E",
+          "text": "None of the above"
+        }
+      ],
+      "correctAnswer": "A",
+      "answerExplanation": "Hundreds place 6: 10 &times; 5 = 50. Tens place 6: 9 &times; 5 = 45. Units place 6: 9 &times; 10 = 90.<br>Total = 50 + 45 + 90 = 185.",
+      "skillCategoryCode": "",
+      "rangeDesc": ""
+    },
+    {
+      "questionNo": 11,
+      "section": "A",
+      "questionText": "It is given that <i>a</i>, <i>b</i>, and <i>c</i> are real numbers that satisfy the following equations.<br><div class='scroller-h'><table><tr><td><math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mrow><i>ab</i></mrow><mrow><i>a</i> + <i>b</i></mrow></mfrac></mstyle></math> = 4</td></tr><tr><td><math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mrow><i>bc</i></mrow><mrow><i>b</i> + <i>c</i></mrow></mfrac></mstyle></math> = 6</td></tr><tr><td><math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mrow><i>ac</i></mrow><mrow><i>a</i> + <i>c</i></mrow></mfrac></mstyle></math> = 12</td></tr></table></div>What is the value of <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mrow><i>abc</i></mrow><mrow><i>ab</i>+<i>bc</i>+<i>ac</i></mrow></mfrac></mstyle></math>?",
+      "options": [
+        {
+          "label": "A",
+          "text": "20"
+        },
+        {
+          "label": "B",
+          "text": "2"
+        },
+        {
+          "label": "C",
+          "text": "4"
+        },
+        {
+          "label": "D",
+          "text": "<math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mrow>1</mrow><mrow>4</mrow></mfrac></mstyle></math>"
+        },
+        {
+          "label": "E",
+          "text": "None of the above"
+        }
+      ],
+      "correctAnswer": "C",
+      "answerExplanation": "Rewriting: 1/a + 1/b = 1/4, 1/b + 1/c = 1/6, 1/c + 1/a = 1/12.<br>Adding all three: 2(1/a + 1/b + 1/c) = 1/4 + 1/6 + 1/12 = 1/2, so 1/a + 1/b + 1/c = 1/4.<br>abc/(ab+bc+ac) = 1/(1/a+1/b+1/c) = 1/(1/4) = 4.",
+      "skillCategoryCode": "",
+      "rangeDesc": ""
+    },
+    {
+      "questionNo": 12,
+      "section": "A",
+      "questionText": "How many pairs of two-digit positive integers <i>a</i> and <i>b</i> are there such that <i>a</i><sup>2</sup> + <i>b</i><sup>2</sup> = 2020?",
+      "options": [
+        {
+          "label": "A",
+          "text": "0"
+        },
+        {
+          "label": "B",
+          "text": "1"
+        },
+        {
+          "label": "C",
+          "text": "2"
+        },
+        {
+          "label": "D",
+          "text": "4"
+        },
+        {
+          "label": "E",
+          "text": "None of the above"
+        }
+      ],
+      "correctAnswer": "D",
+      "answerExplanation": "2020 &equiv; 0 (mod 4), so <i>a</i> and <i>b</i> must both be even. Let <i>a</i> = 2<i>x</i>, <i>b</i> = 2<i>y</i>: <i>x</i><sup>2</sup>+<i>y</i><sup>2</sup>=505.<br><i>x</i> and <i>y</i> have different parities. Solutions: (<i>x</i>,<i>y</i>) = (8,21),(12,19),(19,12),(21,8) &rarr; 4 pairs of (<i>a</i>,<i>b</i>).",
+      "skillCategoryCode": "",
+      "rangeDesc": ""
+    },
+    {
+      "questionNo": 13,
+      "section": "A",
+      "questionText": "In the figure below, the circle is centred at <i>A</i>. The segments <i>BE</i> and <i>BF</i> are tangents to the circle. Point <i>C</i> is on <i>AB</i> and on the circumference of the circle as shown. Point <i>D</i> is a point on <i>BE</i> such that <i>CD</i> is perpendicular to <i>BE</i>. If <i>BE</i> = 12 and <i>BC</i> = 8, find the length of <i>CD</i>.<br><img src='/assets/SASMO/g-10/SASMO---secondary---2020-2020---G-10---actual---001-Q13-001.svg' style='width:320px; height: auto;' class='mb-2' />",
+      "options": [
+        {
+          "label": "A",
+          "text": "<math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mrow>25</mrow><mrow>13</mrow></mfrac></mstyle></math>"
+        },
+        {
+          "label": "B",
+          "text": "<math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mrow>24</mrow><mrow>13</mrow></mfrac></mstyle></math>"
+        },
+        {
+          "label": "C",
+          "text": "<math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mrow>40</mrow><mrow>13</mrow></mfrac></mstyle></math>"
+        },
+        {
+          "label": "D",
+          "text": "<math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mrow>12</mrow><mrow>5</mrow></mfrac></mstyle></math>"
+        },
+        {
+          "label": "E",
+          "text": "None of the above"
+        }
+      ],
+      "correctAnswer": "C",
+      "answerExplanation": "Let radius = <i>r</i>. By Pythagoras in triangle <i>AEB</i>: <i>r</i><sup>2</sup> + 144 = (<i>r</i>+8)<sup>2</sup>, giving <i>r</i> = 5, <i>AB</i> = 13.<br>Triangles <i>AEB</i> and <i>CDB</i> are similar: <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mrow><i>AE</i></mrow><mrow><i>AB</i></mrow></mfrac></mstyle></math> = <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mrow><i>CD</i></mrow><mrow><i>BC</i></mrow></mfrac></mstyle></math> &Rightarrow; <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mrow>5</mrow><mrow>13</mrow></mfrac></mstyle></math> = <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mrow><i>CD</i></mrow><mrow>8</mrow></mfrac></mstyle></math> &Rightarrow; <i>CD</i> = <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mrow>40</mrow><mrow>13</mrow></mfrac></mstyle></math>.",
+      "skillCategoryCode": "",
+      "rangeDesc": ""
+    },
+    {
+      "questionNo": 14,
+      "section": "A",
+      "questionText": "Diana, Alexa, Jason, Tom and Michael are Secondary 2 or 4 students. They study in either Silver Oak Secondary School or Grand Mountain Secondary School. It is also given that:<br><ul><li>Tom and Michael are from different schools.</li><li>Diana and Jason go to the same school.</li><li>Three students go to Silver Oak Secondary School and the other two are from Grand Mountain Secondary School.</li><li>Alexa and Michael are from the same grade.</li><li>Jason and Tom study at different levels.</li><li>Three students study in Secondary 2 and the other two students in Secondary 4.</li></ul>If one of them is Secondary 4 student from Grand Mountain Secondary School, who is that person?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Diana"
+        },
+        {
+          "label": "B",
+          "text": "Alexa"
+        },
+        {
+          "label": "C",
+          "text": "Jason"
+        },
+        {
+          "label": "D",
+          "text": "Tom"
+        },
+        {
+          "label": "E",
+          "text": "Michael"
+        }
+      ],
+      "correctAnswer": "D",
+      "answerExplanation": "Diana and Jason go to Silver Oak (if they went to Grand Mountain, Tom and Michael would both be in Silver Oak, impossible). Alexa and Michael are Secondary 2. Tom is the Secondary 4 student from Grand Mountain Secondary School.",
+      "skillCategoryCode": "",
+      "rangeDesc": ""
+    },
+    {
+      "questionNo": 15,
+      "section": "A",
+      "questionText": "Thirty identical marbles are to be distributed to 6 boys. Each boy gets at least 3 marbles. How many ways are there to distribute the marbles to the boys?",
+      "options": [
+        {
+          "label": "A",
+          "text": "6188"
+        },
+        {
+          "label": "B",
+          "text": "15625"
+        },
+        {
+          "label": "C",
+          "text": "118755"
+        },
+        {
+          "label": "D",
+          "text": "<math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mrow>30!</mrow><mrow>6</mrow></mfrac></mstyle></math>"
+        },
+        {
+          "label": "E",
+          "text": "None of the above"
+        }
+      ],
+      "correctAnswer": "A",
+      "answerExplanation": "Let each boy receive <i>b</i><sub>i</sub> + 2 marbles (so <i>b</i><sub>i</sub> &ge; 1). Then &sum;<i>b</i><sub>i</sub> = 18.<br>Number of solutions = C(17,5) = <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mrow>17!</mrow><mrow>5! &times; 12!</mrow></mfrac></mstyle></math> = 6188.",
+      "skillCategoryCode": "",
+      "rangeDesc": ""
+    },
+    {
+      "questionNo": 16,
+      "section": "B",
+      "questionText": "Find the largest 4-digit multiple of 25 whose sum and product of its digits are both multiples of 25.",
+      "correctAnswer": "8575",
+      "answerExplanation": "Sum of digits must be 25 (only feasible multiple). Last 2 digits: 75 (only case where product can be multiple of 25). Hundreds+thousands digits sum to 13; for product to be multiple of 25, one must be 5. Largest is 8575 (digits: 8,5,7,5; sum=25, product=1400=25&times;56).",
+      "skillCategoryCode": "",
+      "rangeDesc": ""
+    },
+    {
+      "questionNo": 17,
+      "section": "B",
+      "questionText": "What is the value of the following expression?<br><math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mrow>3 &times; 111.111</mrow><mrow>6 &times; 1.001</mrow></mfrac></mstyle></math> + <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mrow>3 &times; 222.222</mrow><mrow>6 &times; 2.002</mrow></mfrac></mstyle></math> + <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mrow>3 &times; 333.333</mrow><mrow>6 &times; 3.003</mrow></mfrac></mstyle></math> + &hellip; + <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mrow>3 &times; 666.666</mrow><mrow>6 &times; 6.006</mrow></mfrac></mstyle></math>",
+      "correctAnswer": "333",
+      "answerExplanation": "Each term simplifies: <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mrow>3 &times; 111 &times; 1.001</mrow><mrow>6 &times; 1.001</mrow></mfrac></mstyle></math> = <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mrow>111</mrow><mrow>2</mrow></mfrac></mstyle></math>. There are 6 such terms, each equal to <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mrow>111</mrow><mrow>2</mrow></mfrac></mstyle></math>.<br>Total = 6 &times; <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mrow>111</mrow><mrow>2</mrow></mfrac></mstyle></math> = <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mrow>666</mrow><mrow>2</mrow></mfrac></mstyle></math> = 333.",
+      "skillCategoryCode": "",
+      "rangeDesc": ""
+    },
+    {
+      "questionNo": 18,
+      "section": "B",
+      "questionText": "The six-digit number 21A3B8 is divisible by 33. Find the value of A + B.",
+      "correctAnswer": "10",
+      "answerExplanation": "Divisibility by 11: |(2+A+B) &minus; (1+3+8)| = |A+B&minus;10| must be divisible by 11. Hence A+B = 10.",
+      "skillCategoryCode": "",
+      "rangeDesc": ""
+    },
+    {
+      "questionNo": 19,
+      "section": "B",
+      "questionText": "In the diagram, &ang;<i>ABC</i> = 90&deg; and <i>DEFG</i> is a square. If <i>AE</i> = 8 and <i>EF</i> = 12, find the area of quadrilateral <i>ACGD</i>.<br><img src='/assets/SASMO/g-10/SASMO---secondary---2020-2020---G-10---actual---001-Q19-001.svg' style='width:300px; height: auto;' class='mb-2' />",
+      "correctAnswer": "300",
+      "answerExplanation": "Triangles <i>AED</i> and <i>GFC</i> are similar. <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mrow><i>AE</i></mrow><mrow><i>DE</i></mrow></mfrac></mstyle></math> = <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mrow><i>GF</i></mrow><mrow><i>FC</i></mrow></mfrac></mstyle></math> &Rightarrow; <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mrow>8</mrow><mrow>12</mrow></mfrac></mstyle></math> = <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mrow>12</mrow><mrow><i>FC</i></mrow></mfrac></mstyle></math> &Rightarrow; <i>FC</i> = 18.<br><i>ACGD</i> is a trapezium. Area = <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mrow><i>DE</i> &times; (<i>GD</i> + <i>AC</i>)</mrow><mrow>2</mrow></mfrac></mstyle></math> = <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mrow>12 &times; (12 + 38)</mrow><mrow>2</mrow></mfrac></mstyle></math> = 300.",
+      "skillCategoryCode": "",
+      "rangeDesc": ""
+    },
+    {
+      "questionNo": 20,
+      "section": "B",
+      "questionText": "What is the greatest 2-digit number that can be written as the sum of 2 different prime numbers in exactly 2 different ways?",
+      "correctAnswer": "68",
+      "answerExplanation": "Testing from 98 downward, numbers 98, 96, 94, &hellip;, 70 can be written as sum of 2 different primes in more than 2 ways. The greatest with exactly 2 ways is 68 = 31+37 = 7+61.",
+      "skillCategoryCode": "",
+      "rangeDesc": ""
+    },
+    {
+      "questionNo": 21,
+      "section": "B",
+      "questionText": "What is the smallest positive integer that has exactly six odd divisors and 12 even divisors?",
+      "correctAnswer": "180",
+      "answerExplanation": "Total divisors = 18. Prime factorisation with exactly 6 odd divisors: <i>p</i><sup>2</sup>&times;<i>q</i><sup>2</sup>&times;<i>r</i> or <i>p</i><sup>2</sup>&times;<i>q</i><sup>5</sup>.<br>Smallest: 2<sup>2</sup> &times; 3<sup>2</sup> &times; 5 = 180.",
+      "skillCategoryCode": "",
+      "rangeDesc": ""
+    },
+    {
+      "questionNo": 22,
+      "section": "B",
+      "questionText": "If (x<sup>2</sup> + 1)(y<sup>2</sup> + 1) + 9 = 6(x + y), find the value of x<sup>2</sup> + y<sup>2</sup>.",
+      "correctAnswer": "7",
+      "answerExplanation": "Rearranging: (<i>xy</i>&minus;1)<sup>2</sup> + (<i>x</i>+<i>y</i>&minus;3)<sup>2</sup> = 0.<br>So <i>xy</i> = 1 and <i>x</i>+<i>y</i> = 3. Then x<sup>2</sup>+y<sup>2</sup> = (<i>x</i>+<i>y</i>)<sup>2</sup> &minus; 2<i>xy</i> = 9 &minus; 2 = 7.",
+      "skillCategoryCode": "",
+      "rangeDesc": ""
+    },
+    {
+      "questionNo": 23,
+      "section": "B",
+      "questionText": "What is the least number of weights required to weigh any objects of integer number of grams from 1 to 35 grams? The weights must be in integer number of grams.",
+      "correctAnswer": "4",
+      "answerExplanation": "Using weights on both sides of a scale, the set {1, 3, 9, 27} can weigh any integer from 1 to 40 g. The least number of weights required is 4.",
+      "skillCategoryCode": "",
+      "rangeDesc": ""
+    },
+    {
+      "questionNo": 24,
+      "section": "B",
+      "questionText": "In the following cryptarithm, all the different letters stand for different digits. Find the value of the sum C + I + R + C + L + E.<br><div class='scroller-h'><table style='font-family:monospace;text-align:right;border-collapse:collapse;'><tr><td style='padding:2px 4px;'>&nbsp;</td><td style='padding:2px 4px;'>C</td><td style='padding:2px 4px;'>I</td><td style='padding:2px 4px;'>R</td><td style='padding:2px 4px;'>C</td><td style='padding:2px 4px;'>L</td><td style='padding:2px 4px;'>E</td></tr><tr><td style='padding:2px 4px;'>&nbsp;</td><td style='padding:2px 4px;'>C</td><td style='padding:2px 4px;'>I</td><td style='padding:2px 4px;'>R</td><td style='padding:2px 4px;'>C</td><td style='padding:2px 4px;'>L</td><td style='padding:2px 4px;'>E</td></tr><tr><td style='padding:2px 4px;'>+</td><td style='padding:2px 4px;'>C</td><td style='padding:2px 4px;'>I</td><td style='padding:2px 4px;'>R</td><td style='padding:2px 4px;'>C</td><td style='padding:2px 4px;'>L</td><td style='padding:2px 4px;'>E</td></tr><tr><td colspan='7' style='border-top:2px solid #000;padding:2px 4px;'></td></tr><tr><td style='padding:2px 4px;'>S</td><td style='padding:2px 4px;'>P</td><td style='padding:2px 4px;'>H</td><td style='padding:2px 4px;'>E</td><td style='padding:2px 4px;'>R</td><td style='padding:2px 4px;'>E</td><td style='padding:2px 4px;'></td></tr></table></div>",
+      "correctAnswer": "24",
+      "answerExplanation": "Equivalently CIRCLE &times; 3 = SPHERE.<br>E = 5 (ones place: E&times;3 ends in E). C = 1 (product is 6-digit). L = 9, R = 8, H = 4, S = 3, I = 0.<br>C + I + R + C + L + E = 1+0+8+1+9+5 = 24.",
+      "skillCategoryCode": "",
+      "rangeDesc": ""
+    },
+    {
+      "questionNo": 25,
+      "section": "B",
+      "questionText": "Peter has seven different books of different subjects to be placed on a single-decked shelf. He does not want to place the Physics book next to the Biology one and the Geometry book next to the Chemistry one. In how many ways can he place all his books?",
+      "correctAnswer": "4560",
+      "answerExplanation": "Total arrangements = 7! = 5040.<br>Arrangements where Physics is next to Biology AND Geometry is next to Chemistry = 5! &times; 2 &times; 2 = 480.<br>Required arrangements = 5040 &minus; 480 = 4560.",
+      "skillCategoryCode": "",
+      "rangeDesc": ""
+    }
+  ]
+}

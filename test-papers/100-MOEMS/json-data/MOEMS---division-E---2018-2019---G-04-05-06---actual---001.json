@@ -1,0 +1,305 @@
+{
+  "paperTitle": "Olympiad 1 (Div E), November 13, 2018",
+  "contestCode": "division-e",
+  "paperYear": 2018,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the sum of numbers using grouping strategy",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 3,
+      "tags": [
+        "arithmetic",
+        "addition",
+        "grouping",
+        "mental-math"
+      ],
+      "skillCategoryCode": "GAUSS-PAIRING-METHOD",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Find the sum: 2 + 4 + 6 + 8 + 10 + 20 + 40 + 60 + 80 + 100.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "1a01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "330"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Group terms to get common sums.</em></span></p><p><span class='audio-enabled'>Notice, the sum of 2 and 8 is 10, and the sum of 4 and 6 is 10, so 2 + 4 + 6 + 8 + 10 = 3(10) = 30. Similarly, 20 + 80 = 40 + 60 = 100, so 20 + 40 + 60 + 80 + 100 = 3(100) = 300. Thus, the total sum is 30 + 300 = <strong>330</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Use place value.</em></span></p><p><span class='audio-enabled'>Add 2 + 4 + 6 + 8 + 10 = 30. Therefore 20 + 40 + 60 + 80 + 100 = 300. 300 + 30 = <strong>330</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Count 3-digit numbers with digit sum of 4",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "counting",
+        "digit-sum",
+        "number-theory",
+        "3-digit-numbers"
+      ],
+      "skillCategoryCode": "SYSCOUNT-CONSTRAINT",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>How many 3-digit numbers have a digit sum of 4?</span></p><p><span class='audio-enabled'>[Note: The hundreds digit cannot be 0.]</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "1b01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "10"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Make an organized list of three-digit numbers with a digit sum of 4.</em></span></p><p><span class='audio-enabled'>Begin with the least possible three-digit number, 100. Since the hundreds digit is 1, the tens and ones digits must sum to 3; this means they must be 0 and 3 or 1 and 2, resulting in 103, 130, 112, or 121. If the hundreds digit is 2, the tens and ones digits must sum to 2; this means they must be 0 and 2 or 1 and 1, resulting in 202, 220, or 211. Similarly for hundreds digits of 3 or 4, the resulting numbers are 301, 310, or 400. There are <strong>10</strong> three-digit numbers that have a sum of 4.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Make a tree diagram listing all possible 3-digit numbers.</em></span></p><p><span class='audio-enabled'>The hundred's digit can only be 1, 2, 3 or 4.</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---2018-2019---G-04-05-06---actual---001-Q02-001.svg' style='width:300px; height: auto;' class='mb-2' /><p><span class='audio-enabled'>There are 10 possible 3-digit numbers such that the sum of the digits is 4.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the area of the original rectangle after folding",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "area",
+        "rectangle",
+        "folding",
+        "geometry"
+      ],
+      "skillCategoryCode": "COMPAREA-OVERLAP",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Chloe has a rectangle made of construction paper. She folds the rectangle in half to form another rectangle. She folds the resulting rectangle in half to form a 3-cm-by-3-cm square. What is the number of square centimeters in the area of Chloe's original rectangle?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "1c01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "36"
+                  ]
+                ]
+              ],
+              "answerUnit": "sq cm"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Work backwards from the final figure.</em></span></p><p><span class='audio-enabled'>The final resulting rectangle is a 3-cm-by-3-cm square; therefore it has an area of 9 cm². Since the original rectangle was folded in half, twice, the final rectangle can be \"un-folded\" twice, to get back to the original. If it is unfolded once, the area will double, meaning 2(9) = 18 cm². If it is unfolded once more, the area will double again, that is 2(18) = <strong>36 sq cm</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Draw pictures.</em></span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---2018-2019---G-04-05-06---actual---001-Q03-001.svg' style='width:300px; height: auto;' class='mb-2' /><p><span class='audio-enabled'>The last square, is 3 × 3, which means the original rectangle was either a square or a rectangle. The dimensions of the original rectangle were either 6 × 6 or 3 × 12. In either case the area is <strong>36 cm²</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the 2-digit number AB given multiplication constraint",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": [
+        "cryptarithm",
+        "multiplication",
+        "digit-substitution",
+        "number-theory"
+      ],
+      "skillCategoryCode": "CRYPT-MIXED-3ADD-SOME-REVEALED",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In the multiplication AB × BA = 57B, A and B represent different digits, AB and BA are 2-digit numbers and 57B is a 3-digit number. If AB < BA, what is the 2-digit number AB?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "1d01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "14"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Use properties of multiplication to make educated guesses.</em></span></p><p><span class='audio-enabled'>Ask, what two 2-digit numbers when multiplied get you close to 570? We know that 20 × 30 = 600, which is too big. Therefore, one of the numbers is less than 20. Start with 15 × 51 = 765, which is also too big. Try 14 × 41 = 574. The two digits 1 and 4 meet the requirements of the problem. So AB = <strong>14</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Consider the multiplication procedure.</em></span></p><p><span class='audio-enabled'>Since the product is a 3-digit number, the value of A × B must be less than 10. Consider the 9 possible values for the digit B in the number 57B. If B = 1, A = B = 1 which is not possible. If B = 2, the numbers are 21 and 12 and the product is too small. If B = 3, the numbers are 31 and 13, still too small. When B = 4, the numbers must be 41 and 14. Since 41 × 14 = 574, AB = <strong>14</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the least multiple of 41 whose only digits are 1",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": [
+        "divisibility",
+        "multiples",
+        "repunit",
+        "number-theory"
+      ],
+      "skillCategoryCode": "MF-DIVISIBILITY-RULES",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Find the least multiple of 41 whose only digits are 1.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "1e01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "11111"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: List numbers with only ones as the digits and check for divisibility by 41.</em></span></p><p><span class='audio-enabled'>The least possible number whose only digit is the number 1, and is greater than 41, is 111. However, 111 is not divisible by 41 and neither is 1111. When 11,111 is divided by 41 the result is 271, which means <strong>11,111</strong> is the least multiple of 41 whose only digit is the number 1.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Divide 41 into 11111... until a remainder of '0' is a result.</em></span></p><p><span class='audio-enabled'>Start a division problem using 111 as the initial dividend. If a non-zero remainder results, append another 1 to the dividend. Continue this process until the remainder is zero. The final dividend is the solution.</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---2018-2019---G-04-05-06---actual---001-Q05-001.svg' style='width:100px; height: auto;' class='mb-2' />"
+    }
+  ]
+}

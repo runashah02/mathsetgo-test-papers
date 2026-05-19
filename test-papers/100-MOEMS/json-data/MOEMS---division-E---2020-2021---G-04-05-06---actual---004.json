@@ -1,0 +1,300 @@
+{
+  "paperTitle": "Olympiad 4 (Div E), February 9, 2021",
+  "contestCode": "division-e",
+  "paperYear": 2021,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Evaluate expression using order of operations with multiplication, addition and subtraction",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 3,
+      "tags": [
+        "order-of-operations",
+        "multiplication",
+        "addition",
+        "subtraction"
+      ],
+      "skillCategoryCode": "BODMAS-NO-BRACKET",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Evaluate: 13 × 20 − 15 × 9 + 20 × 7 − 6 × 15.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "4a01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "175"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Apply multiplication before addition and subtraction.</em></span></p><p><span class='audio-enabled'>Find the products: 13 × 20 = 260, 15 × 9 = 135, 20 × 7 = 140, and 6 × 15 = 90. The final result is 260 − 135 + 140 − 90 = <strong>175</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Use distributive properties with common factors.</em></span></p><p><span class='audio-enabled'>Apply commutative properties to rewrite the problem: (20 × 13) + (20 × 7) − (15 × 9) − (15 × 6) = 20(13 + 7) − 15(9 + 6) = 20 × 20 − 15 × 15 = 400 − 225 = <strong>175</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find a 4-digit PASSWORD given digit relationships and sum of digits",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "logic",
+        "digit-relationships",
+        "number-puzzle"
+      ],
+      "skillCategoryCode": "TRAIL-NUMBER-PUZZLE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Olivia's PASSWORD has four digits. The second digit is three times the first digit. The number formed by the last two digits is three times the second digit. The sum of the digits is 21. What is Olivia's PASSWORD?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "4b01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "3927"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Make an organized list of possible solutions.</em></span></p><div class='scroller-h'><table class='tbl-blue-grid'><tr><td>1st digit</td><td>2nd digit</td><td>3rd digit</td><td>4th digit</td><td>Sum</td><td>Correct?</td></tr><tr><td>1</td><td>3</td><td>0</td><td>9</td><td>13</td><td>NO</td></tr><tr><td>2</td><td>6</td><td>1</td><td>8</td><td>17</td><td>NO</td></tr><tr><td>3</td><td>9</td><td>2</td><td>7</td><td>21</td><td>YES</td></tr></table></div><p><span class='audio-enabled'>Therefore, the PASSWORD is <strong>3927</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Use the Guess, Check and Revise, and Repeat strategy.</em></span></p><p><span class='audio-enabled'>Step 1 - Since 4 × 3 = 12, the first digit must be less than 4.</span></p><p><span class='audio-enabled'>Step 2 - Try any number less than 4 for the first digit. Let's say you try 3. If the first digit is 3, then the second digit is 9 (3 × 3). The third and fourth digits are 2 and 7 (3 × 9) respectively. Add the digits to determine if the sum of the digits is 21: 3 + 9 + 2 + 7 = 21. The PASSWORD is <strong>3927</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find a 3-digit palindrome divisible by 18 and one less than a multiple of 5",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": [
+        "divisibility",
+        "palindrome",
+        "number-theory"
+      ],
+      "skillCategoryCode": "MF-DIVISIBILITY-RULES",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Kayla is thinking of a 3-digit number.</span></p><ul><li><span class='audio-enabled'>It is divisible by 18.</span></li><li><span class='audio-enabled'>It is a palindrome (It reads the same left-to-right as it does right-to-left, like 252 and 848).</span></li><li><span class='audio-enabled'>It is one less than a multiple of 5.</span></li></ul><p><span class='audio-enabled'>What is Kayla's number?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "4c01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "414"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Apply divisibility rules and logical reasoning.</em></span></p><p><span class='audio-enabled'>Step 1 - The number is \"one less than a multiple of 5\" so it must end in 4 or 9.</span></p><p><span class='audio-enabled'>Step 2 - The number is \"divisible by 18\" so it must be divisible by 2 and 9.</span></p><p><span class='audio-enabled'>Step 3 - Since the number is divisible by 2, it cannot end in a 9, so it must end in 4. Also, since it is a palindrome, it must begin with 4.</span></p><p><span class='audio-enabled'>Step 4 - Since the number is divisible by 9, the sum of the digits must be a multiple of 9 (9, 18, 27 ...). The only possible number that satisfies these conditions is <strong>414</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the sum of shapes in fourth row given sums of first three rows",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 7,
+      "tags": [
+        "algebra",
+        "symbol-equations",
+        "logical-reasoning"
+      ],
+      "skillCategoryCode": "CHAIN-SYMBOL-VALUE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In the diagram, each shape has a value and the sums of the shapes in each of the first three rows is given. Find the sum of the shapes in the fourth row.</span></p><p><span class='audio-enabled'>☐ ☐ ○ ○ ○ = 31</span></p><p><span class='audio-enabled'>☐ ○ ○ △ △ = 27</span></p><p><span class='audio-enabled'>☐ ○ △ △ △ = 24</span></p><p><span class='audio-enabled'>☐ ☐ ☐ ○ △ = ?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "4d01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "26"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Use number sense.</em></span></p><p><span class='audio-enabled'>Notice that if we subtract the first equation from the sum of the second and third equations, we eliminate the ☐ and the ○ leaving △ + △ + △ + △ + △ = (27 + 24) − 31 = 20. Thus, △ = 4. Substitute this into the second and third equations to get ☐ + ○ + ○ + 4 + 4 = 27 and ☐ + ○ + 4 + 4 + 4 = 24. Simplify these to get ☐ + ○ + ○ = 19 and ☐ + ○ = 12. Subtract the second result from the first result to eliminate the ☐: ○ = 7. Finally, in the first equation replace ○ with 7 to get ☐ + ☐ + 7 + 7 + 7 = 31 so ☐ = 5.</span></p><p><span class='audio-enabled'>Since values of each shape are determined, replace the pictures with the values in the last equation to get 5 + 5 + 5 + 7 + 4 = <strong>26</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Replace the pictures with letters and solve algebraically.</em></span></p><p><span class='audio-enabled'>Let s = ☐, c = ○, and t = △. The given equations may now be written as (1) 2s + 3c = 31, (2) s + 2c + 2t = 27, and (3) s + c + 3t = 24. We wish to find the value of 3s + c + t. Multiply equation (2) by 3 and equation (1) by 2 and then subtract: 3(s + 2c + 2t = 27) → 3s + 6c + 6t = 81 and 2(s + c + 3t = 24) → 2s + 2c + 6t = 48. Subtract: (3s + 6c + 6t = 81) − (2s + 2c + 6t = 48) → s + 4c = 33. Multiply this result by 2 to get 2s + 8c = 66 and then subtract equation (1) from this result: (2s + 8c = 66) − (2s + 3c = 31) → 5c = 35 so c = 7. Substitute this back into equation (1) so 2s + 3(7) = 3 → 2s = 10 and s = 5. Substitute the values of c and s into equation (2) so 5 + 2(7) + 2t = 27 → 19 + 2t = 27 → 2t = 8 and t = 4.</span></p><p><span class='audio-enabled'>Finally, substitute all 3 values into the expression 3s + c + t = 3(5) + 7 + 4 = <strong>26</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find greatest number of L-shaped blocks that can be packed in a box",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 8,
+      "tags": [
+        "3D-geometry",
+        "spatial-reasoning",
+        "packing"
+      ],
+      "skillCategoryCode": "VIS3D-CUBE-BUILD",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>There is an ample supply of identical blocks (as shown). Each block is constructed from four 1 × 1 × 1 unit-cubes glued whole face to whole face. What is the greatest number of such blocks that can be packed into a box that is 6 units tall, 7 units wide, and 8 units deep without exceeding the height of the box?</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---2020-2021---G-04-05-06---actual---004-Q05-001.svg' style='width:100px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "4e01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "80"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Apply spatial reasoning.</em></span></p><p><span class='audio-enabled'>Notice that 2 of the original blocks may be arranged to form a 2 × 2 × 2 cube. Since the box is 6 units high, we can fit 3 of these cubes on top of each other. Since the box is 8 units wide, we can fit 4 layers across the width. Since the length of the box is 7, we can fit 3 layers along the length. Thus, there will be 3 × 4 × 3 = 36 cubes of size 2 × 2 × 2 in the box or 2 × 36 = 72 of the original blocks in the box. Unfortunately, this is not the maximum number of blocks.</span></p><p><span class='audio-enabled'>By arranging 4 blocks in a 3 × 3 × 2 block, with a 1 × 2 hole in the middle we can use six of the 2 × 2 × 2 blocks and two of the 3 × 3 × 2 blocks to fill one layer of the box whose area is 6 × 7. Since the box is 8 units high, we can fill the box with 4 of the described layers. This will result in 4(6 × 2 + 2 × 4) = <strong>80</strong> of the original cubes packed in the box.</span></p>"
+    }
+  ]
+}

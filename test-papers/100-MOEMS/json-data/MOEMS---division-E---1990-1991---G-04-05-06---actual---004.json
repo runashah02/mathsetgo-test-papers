@@ -1,0 +1,164 @@
+{
+  "paperTitle": "Olympiad 59",
+  "contestCode": "division-e",
+  "paperYear": 1990,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": { "points": 1, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find day of week 100 days from today given two-days-before-yesterday is Wednesday",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 3,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["calendar", "modular-arithmetic", "days-of-week"],
+      "skillCategoryCode": "DIVMOD-CALENDAR",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Suppose two days before yesterday was Wednesday. What day of the week will it be 100 days from today?</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Na01"], "allowedAnswers": [[["Monday"]]] }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Two days before yesterday is Wednesday, so yesterday is Friday and today is Saturday. Saturdays occur 7, 14, 21, &hellip; days after today. Find the largest multiple of 7 that is less than 100. That number is 98. Then 98 days from today is Saturday. It follows that 100 days from today is <span class='em-answer'>Monday</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 2, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find sum of first 15 multiples of 6",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["multiples", "arithmetic-series", "Gauss-sum"],
+      "skillCategoryCode": "GAUSS-PAIRING-METHOD",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The first fifteen multiples of 6 are: 6, 12, 18, 24, &hellip;, 84, 90. What is the sum of these multiples of 6?</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Nb01"], "allowedAnswers": [[["720"]]] }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>Method 1:</strong> The average of the 15 multiples of 6 is the middle number, which is the 8th number. The eighth number is 8 &times; 6 = 48. Then the sum of the 15 multiples is 15 &times; 48 = <span class='em-answer'>720</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 3, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Solve division cryptarithm BC ÷ AB = quotient ending in 4 remainder 0 — find A, B, C",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 7,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["cryptarithm", "division", "digit-substitution"],
+      "skillCategoryCode": "CRYPT-SKELETON-DIV-DIVISOR-KNOWN",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A, B, and C represent different digits, C &ne; 0, and a blank space may represent any digit in the division problem at the right. What digits do A, B, and C each represent?</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---1990-1991---G-04-05-06---actual---004-Q03-001.svg' style='width:120px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Nc01"], "allowedAnswers": [[["A=1, B=8, C=5", "A=1 B=8 C=5"]]] }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>The first partial product (fpp) equals AB &times; B. Since the product ends in 4, B must be either 2 or 8. In either case, C must be 5 for the second partial product (spp) to end in 0. Since the spp is a two-digit number obtained from AB &times; C and C = 5, A must be 1. Otherwise the spp will be a three-digit number. If B = 2, the fpp is 12&times;2 = 24, a two-digit number. Therefore <span class='em-answer'>B = 8, A = 1, and C = 5</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 4, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find largest factor of 2520 that is not divisible by 6",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["factors", "prime-factorization", "divisibility"],
+      "skillCategoryCode": "DIVMOD-PERFECT-SQUARE-FACTORS",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Find the largest factor of 2520 that is not divisible by 6.</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Nd01"], "allowedAnswers": [[["315"]]] }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Rewrite 2520 as a product of prime factors: 2520 = 2&times;2&times;2&times;3&times;3&times;5&times;7. The largest factor not divisible by 6 cannot contain a 2 and a 3 as factors. Therefore the largest factor either has no 2s or no 3s. Since 3&times;3 = 9 and 2&times;2&times;2 = 8, eliminate 2&times;2&times;2. The largest factor not divisible by 6 is 3&times;3&times;5&times;7 = <span class='em-answer'>315</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 5, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find largest number of different sums from choosing 3 of 5 disks numbered 1,2,4,8,16",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["combinations", "counting", "sums"],
+      "skillCategoryCode": "SYSCOUNT-LIST-ALL",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Five disks, numbered 1, 2, 4, 8, and 16, are placed in a bag. Three disks are withdrawn from the bag, the sum of their numbers is recorded, and the three disks are then returned to the bag. Suppose this process is repeated indefinitely. What is the largest number of different sums that can be recorded?</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Ne01"], "allowedAnswers": [[["10"]]] }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>The possible values of the three selected disks are: (1,2,4), (1,2,8), (1,2,16), (1,4,8), (1,4,16), (1,8,16), (2,4,8), (2,4,16), (2,8,16), (4,8,16). Each triple has a different sum. Therefore there are <span class='em-answer'>10</span> different sums possible.</span></p>"
+    }
+  ]
+}

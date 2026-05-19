@@ -1,0 +1,304 @@
+{
+  "paperTitle": "Olympiad 3 (Div E), January 13, 2015",
+  "contestCode": "division-e",
+  "paperYear": 2015,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Alternating addition and subtraction – regrouping strategy",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "tags": [
+        "arithmetic",
+        "alternating-series",
+        "regrouping",
+        "addition-subtraction"
+      ],
+      "skillCategoryCode": "GAUSS-PAIRING-ADD-SUB",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Compute: 100 + 91 &minus; 82 + 73 &minus; 64 + 55 &minus; 46 + 37 &minus; 28 + 19 &minus; 10.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "3a01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "145"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Regroup and then add.</em></span></p><p><span class='audio-enabled'>Regroup as follows: 100 + (91 &minus; 82) + (73 &minus; 64) + (55 &minus; 46) + (37 &minus; 28) + (19 &minus; 10). The required sum becomes 100 + 5 &times; 9 = <strong>145</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Add and subtract from left to right.</em></span></p><p><span class='audio-enabled'>100 + 91 &minus; 82 + 73 &minus; 64 + 55 &minus; 46 + 37 &minus; 28 + 19 &minus; 10 = <strong>145</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Chain multiplication of fractions using cancellation",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "fractions",
+        "multiplication",
+        "cancellation",
+        "chain"
+      ],
+      "skillCategoryCode": "FRAC-MULT-FRAC",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>What is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/3\">\n<mstyle displaystyle=\"true\">\n<mfrac>\n<mn>1</mn>\n<mn>3</mn>\n</mfrac>\n</mstyle>\n</math> of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"2/4\">\n<mstyle displaystyle=\"true\">\n<mfrac>\n<mn>2</mn>\n<mn>4</mn>\n</mfrac>\n</mstyle>\n</math> of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"3/5\">\n<mstyle displaystyle=\"true\">\n<mfrac>\n<mn>3</mn>\n<mn>5</mn>\n</mfrac>\n</mstyle>\n</math> of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"4/6\">\n<mstyle displaystyle=\"true\">\n<mfrac>\n<mn>4</mn>\n<mn>6</mn>\n</mfrac>\n</mstyle>\n</math> of 3000?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "3b01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "200"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Recall that the word &ldquo;of&rdquo; in this context means multiplication.</em></span></p><p><span class='audio-enabled'>Since &ldquo;of&rdquo; means multiplication when used with fractions, cancel first and then multiply the remaining terms: <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/3\">\n<mstyle displaystyle=\"true\">\n<mfrac>\n<mn>1</mn>\n<mn>3</mn>\n</mfrac>\n</mstyle>\n</math> &times; <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"2/4\">\n<mstyle displaystyle=\"true\">\n<mfrac>\n<mn>2</mn>\n<mn>4</mn>\n</mfrac>\n</mstyle>\n</math> &times; <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"3/5\">\n<mstyle displaystyle=\"true\">\n<mfrac>\n<mn>3</mn>\n<mn>5</mn>\n</mfrac>\n</mstyle>\n</math> &times; <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"4/6\">\n<mstyle displaystyle=\"true\">\n<mfrac>\n<mn>4</mn>\n<mn>6</mn>\n</mfrac>\n</mstyle>\n</math> &times; 3000 = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/15\">\n<mstyle displaystyle=\"true\">\n<mfrac>\n<mn>1</mn>\n<mn>15</mn>\n</mfrac>\n</mstyle>\n</math> &times; 3000 = <strong>200</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Work backwards and use a table.</em></span></p><p><span class='audio-enabled'>1. Find <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"4/6\">\n<mstyle displaystyle=\"true\">\n<mfrac>\n<mn>4</mn>\n<mn>6</mn>\n</mfrac>\n</mstyle>\n</math> of 3000 = 2000. </span></p><p><span class='audio-enabled'>2. Find <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"3/5\">\n<mstyle displaystyle=\"true\">\n<mfrac>\n<mn>3</mn>\n<mn>5</mn>\n</mfrac>\n</mstyle>\n</math> of 2000 = 1200. </span></p><p><span class='audio-enabled'>3. Find <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"2/4\">\n<mstyle displaystyle=\"true\">\n<mfrac>\n<mn>2</mn>\n<mn>4</mn>\n</mfrac>\n</mstyle>\n</math> of 1200 = 600. </span></p><p><span class='audio-enabled'>4. Find <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/3\">\n<mstyle displaystyle=\"true\">\n<mfrac>\n<mn>1</mn>\n<mn>3</mn>\n</mfrac>\n</mstyle>\n</math> of 600 = <strong>200</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Fewest boxes of tiles to fill an H-shaped figure",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "area",
+        "composite-figures",
+        "H-shape",
+        "tiling"
+      ],
+      "skillCategoryCode": "COMPAREA-L-SHAPE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In the figure shown, the &ldquo;H&rdquo; has been formed by removing two 2 &times; 4 rectangles from the top middle and bottom middle of a 6 &times; 10 rectangle. The &ldquo;H&rdquo; is to be completely tiled with 1 &times; 1 tiles, which come in boxes of 6. What is the fewest number of boxes of tiles that must be bought to tile the &ldquo;H&rdquo;?</span></p><img src='/assets/MOEMS/O3-14-15-Q3.svg' style='width:200px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "3c01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "8"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Divide the shape into smaller more familiar shapes.</em></span></p><p><span class='audio-enabled'>Separate the &ldquo;H&rdquo; into two 10 &times; 2 rectangles and one 2 &times; 2 square. The sum of the areas is 2(20) + 4 = 44 square units. Since each box contains 6 square units and <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"44/6\">\n<mstyle displaystyle=\"true\">\n<mfrac>\n<mn>44</mn>\n<mn>6</mn>\n</mfrac>\n</mstyle>\n</math> = 7<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"2/6\">\n<mstyle displaystyle=\"true\">\n<mfrac>\n<mn>2</mn>\n<mn>6</mn>\n</mfrac>\n</mstyle>\n</math>, the fewest number of boxes needed to tile the &ldquo;H&rdquo; is <strong>8</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Subtract the area of the regions from the rectangle to find the total area.</em></span></p><p><span class='audio-enabled'>Find the area of the 6 &times; 10 rectangle and subtract from it the areas of the two 2 &times; 4 rectangles. The total area of the &ldquo;H&rdquo; is 6 &times; 10 &minus; 2(2 &times; 4) = 60 &minus; 16 = 44 square units. Find the number of required boxes of tiles using the division in Method 1. The answer is <strong>8</strong> boxes.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find number of girls on a softball team given strawberry-sharing conditions",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 7,
+      "tags": [
+        "algebra",
+        "word-problem",
+        "modular-arithmetic",
+        "remainders"
+      ],
+      "skillCategoryCode": "EXCESS-REAL-WORLD",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The girls on a softball team are sharing a bag of fresh strawberries. If every girl has 5 whole strawberries, there are 3 left over. If, instead, the girls decide to share the strawberries evenly among themselves and their four coaches, and everyone takes 4 whole strawberries each, there are none left over. How many girls are on the softball team?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "3d01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "13"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Work backwards and use a table.</em></span></p><p><span class='audio-enabled'>The number of strawberries must be a multiple of 4 and also 3 more than a multiple of 5. </span></p><div class='scroller-h'><table class='number-tbl'><tr><td># on Team</td><td># of strawberries</td><td>Team + 4 coaches</td><td># of strawberries</td><td>Check</td></tr><tr><td>17</td><td>17 × 5 + 3 = 88</td><td>21</td><td>21 × 4 = 84</td><td>88 ≠ 84</td></tr><tr><td>16</td><td>16 × 5 + 3 = 83</td><td>20</td><td>20 × 4 = 80</td><td>83 ≠ 80</td></tr><tr><td>15</td><td>15 × 5 + 3 = 78</td><td>19</td><td>19 × 4 = 76</td><td>78 ≠ 76</td></tr><tr><td>14</td><td>14 × 5 + 3 = 73</td><td>18</td><td>18 × 4 = 72</td><td>73 ≠ 72</td></tr><tr><td>13</td><td>13 × 5 + 3 = 68</td><td>17</td><td>17 × 4 = 68</td><td>68 = 68</td></tr></table></div><p><span class='audio-enabled'>The number of girls on the team is <strong>13</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Use algebra.</em></span></p><p><span class='audio-enabled'>Let G be the number of girls on the team. Then 5G + 3 = 4(G + 4). Apply the distributive property to get 5G + 3 = 4G + 16. So G = <strong>13</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find A+B where 10-digit number is divisible by 36 and A, B are even digits",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 7,
+      "tags": [
+        "divisibility",
+        "number-theory",
+        "digits",
+        "even-numbers"
+      ],
+      "skillCategoryCode": "MF-DIVISIBILITY-RULES",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The ten-digit number 3872649<em>A</em>0<em>B</em> is divisible by 36. The letters <em>A</em> and <em>B</em> each represent single digit even numbers. Find the sum <em>A</em> + <em>B</em>.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "3e01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "6"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Apply the divisibility rules.</em></span></p><p><span class='audio-enabled'>A number is divisible by 36 when it is divisible by both 4 and 9.</span></p><p><span class='audio-enabled'>A number is divisible by 4 when the number formed by the last two digits is a multiple of 4. Since 0<em>B</em> is the number formed by the last 2 digits, <em>B</em> must be 0 or 4 or 8.</span></p><p><span class='audio-enabled'>A number is divisible by 9 when the sum of all its digits is a multiple of 9. The sum of the known digits is 3 + 8 + 7 + 2 + 6 + 4 + 9 + 0 = 39. The sum of the remaining two digits <em>A</em> and <em>B</em> must either be 6 to create a total of 45 or 15 to result in a sum of 54. Any sum greater than 15 cannot be the result of adding two single digit numbers.</span></p><p><span class='audio-enabled'>If <em>B</em> = 0, then <em>A</em> = 6 to have <em>A</em> + <em>B</em> = 6. The sum of 15 would not be possible. If <em>B</em> = 4, then <em>A</em> = 2 to have <em>A</em> + <em>B</em> = 6. The sum of 15 would not be possible. If <em>B</em> = 8, then <em>A</em> = 7 to have <em>A</em> + <em>B</em> = 15. The sum of 6 would not be possible. This last case violates the given information that <em>A</em> and <em>B</em> are both even. Therefore the sum <em>A</em> + <em>B</em> = <strong>6</strong>.</span></p>"
+    }
+  ]
+}

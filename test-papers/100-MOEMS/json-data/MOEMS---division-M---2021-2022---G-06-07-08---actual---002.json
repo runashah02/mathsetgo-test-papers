@@ -1,0 +1,204 @@
+{
+  "paperTitle": "Set 10: Olympiad 2 (Division M), 2021–2022",
+  "contestCode": "division-m",
+  "paperYear": 2022,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": { "points": 1, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "How many whole numbers are greater than (20−4×3) and less than (20−4+3)?",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 3,
+      "isStarQuestion": false,
+      "tags": ["order-of-operations", "BODMAS", "counting-integers", "number-line"],
+      "skillCategoryCode": "CHAIN-EVALUATE",
+      "rangeDesc": "",
+      "credit": "MOEMS Division M, 2021–2022, Olympiad 2, Problem 2A",
+      "isQuestionCopyrighted": true,
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>How many whole numbers are:</span></p><p><span class='audio-enabled'>&bull; greater than (20 &minus; 4 &times; 3), and</span></p><p><span class='audio-enabled'>&bull; less than (20 &minus; 4 + 3)?</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false, "ignoreSpaces": true,
+              "answerCodes": ["2a01"],
+              "allowedAnswers": [[["10"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1</strong> <em>Strategy: Use order of operations.</em></span></p><p><span class='audio-enabled'>20 &minus; 4 &times; 3 = 20 &minus; 12 = 8. &nbsp; 20 &minus; 4 + 3 = 16 + 3 = 19. There are <strong>10</strong> whole numbers greater than 8 and less than 19: {9, 10, 11, 12, 13, 14, 15, 16, 17, 18}.</span></p><p><span class='audio-enabled'><strong>METHOD 2</strong> <em>Strategy: Find a pattern.</em></span></p><p><span class='audio-enabled'>The number of whole numbers strictly between two values is one less than their difference: (19 &minus; 8) &minus; 1 = <strong>10</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 2, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "2022 = 2×3×337, find least positive integer N so that 2022×N is a perfect square",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isStarQuestion": false,
+      "tags": ["prime-factorization", "perfect-squares", "number-theory", "algebra"],
+      "skillCategoryCode": "DIVMOD-PRIME-FACTOR",
+      "rangeDesc": "",
+      "credit": "MOEMS Division M, 2021–2022, Olympiad 2, Problem 2B",
+      "isQuestionCopyrighted": true,
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>When factored into primes, 2022 = 2 &times; 3 &times; 337.</span></p><p><span class='audio-enabled'>Find the least positive integer value of N, so that 2022 &times; N is a perfect square.</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false, "ignoreSpaces": true,
+              "answerCodes": ["2b01"],
+              "allowedAnswers": [[["2022"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1</strong> <em>Strategy: Use number sense.</em></span></p><p><span class='audio-enabled'>A perfect square can be expressed as K &times; K where K is an integer. Since 2022 &times; N = K &times; K and 2022 = 2 &times; 3 &times; 337, K must be a multiple of 2, then of 3, then of 337. Let K = 2 &times; 3 &times; 337 &times; C. Then N = C &times; 2 &times; 3 &times; 337 &times; C. To find the least positive integer value of N, let C = 1: N = 1 &times; 2 &times; 3 &times; 337 &times; 1 = <strong>2022</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2</strong> <em>Strategy: Use number sense (alternative method).</em></span></p><p><span class='audio-enabled'>Since 2022 &times; 2022 is a perfect square, N could be 2022. The only perfect square factor of 2022 &times; 2022 that also has 2022 as a factor is (2 &times; 3 &times; 337)<sup>2</sup>. Since the smallest such value is 2022, the least positive integer value of N is <strong>2022</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 3, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Jack picks up 144 tiles from two consecutive triangular figures – how many from the larger?",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "isStarQuestion": false,
+      "tags": ["triangular-numbers", "sequences", "pattern", "consecutive-figures"],
+      "skillCategoryCode": "PATTERN-NTH-ELEMENT",
+      "rangeDesc": "",
+      "credit": "MOEMS Division M, 2021–2022, Olympiad 2, Problem 2C",
+      "isQuestionCopyrighted": true,
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Each figure in the sequence shown is made of identical square tiles.</span></p><img src='/assets/MOEMS/division-m/MOEMS---division-M---2021-2022---G-06-07-08---actual---002-Q03-001.svg' style='width:220px; height: auto;' class='mb-2' /><p><span class='audio-enabled'>Jack picked up all the tiles that made two consecutive figures.</span></p><p><span class='audio-enabled'>If Jack picked up 144 tiles, how many tiles were from the larger of the two figures?</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false, "ignoreSpaces": true,
+              "answerCodes": ["2c01"],
+              "allowedAnswers": [[["78"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1</strong> <em>Strategy: Build a table.</em></span></p><p><span class='audio-enabled'>The nth figure contains <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"n(n+1)/2\"><mstyle displaystyle=\"true\"><mfrac><mrow><mi>n</mi><mo>(</mo><mi>n</mi><mo>+</mo><mn>1</mn><mo>)</mo></mrow><mn>2</mn></mfrac></mstyle></math> tiles (1, 3, 6, 10, 15, 21, 28, 36, 45, 55, 66, 78, &hellip;). The sum of tiles in figures n and n+1 gives: figures 11 and 12 → 66 + 78 = <strong>144</strong>. Jack must have picked up <strong>78</strong> tiles from the larger (12th) figure.</span></p><p><span class='audio-enabled'><strong>METHOD 2</strong> <em>Strategy: Convert the figure to a more convenient form.</em></span></p><p><span class='audio-enabled'>Combining two consecutive sets of tiles results in a square configuration. Two consecutive sets can be arranged into a square. To total 144 tiles, Jack must have picked up the 11th and 12th sets: (n+1)<sup>2</sup> = 144, so n+1 = 12. The 12th set contained <strong>78</strong> tiles.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 4, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Two rectangles with perimeters 16 cm and 10 cm joined with common side – find smallest perimeter of ABFE",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 7,
+      "isStarQuestion": false,
+      "tags": ["perimeter", "rectangles", "optimization", "integer-sides"],
+      "skillCategoryCode": "COMPPERIM-MISSING",
+      "rangeDesc": "",
+      "credit": "MOEMS Division M, 2021–2022, Olympiad 2, Problem 2D",
+      "isQuestionCopyrighted": true,
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The two rectangles shown have:</span></p><p><span class='audio-enabled'>&bull; sides which are an integer number of centimeters long, and</span></p><p><span class='audio-enabled'>&bull; perimeters of 16 cm and 10 cm.</span></p><img src='/assets/MOEMS/division-m/MOEMS---division-M---2021-2022---G-06-07-08---actual---002-Q04-001.svg' style='width:200px; height: auto;' class='mb-2' /><p><span class='audio-enabled'>They are joined with a common side, to form the larger rectangle ABFE.</span></p><p><span class='audio-enabled'>Find the smallest possible perimeter of ABFE, in centimeters.</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false, "ignoreSpaces": true,
+              "answerCodes": ["2d01"],
+              "allowedAnswers": [[["18"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Build a table.</em></span></p><p><span class='audio-enabled'>Let CD = x, BC = y, CF = z. Since ABCD is a rectangle: BA = CD = x and AD = BC = y. Since CDEF is a rectangle: FE = CD = x and DE = CF = z. From the perimeters: 2x + 2y = 16 &rArr; y = 8 &minus; x; and 2x + 2z = 10 &rArr; z = 5 &minus; x. The perimeter of ABFE = 2(x + y + z) = 2(x + 8 &minus; x + 5 &minus; x) = 2(13 &minus; x). To minimize, maximize x. Since z = 5 &minus; x &ge; 1, we need x &le; 4. When x = 4: perimeter = 2(13 &minus; 4) = <strong>18 cm</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2</strong> <em>Strategy: Reason logically.</em></span></p><p><span class='audio-enabled'>The perimeter of ABFE equals the sum of the perimeters of ABCD and CDEF, minus twice the length CD = x. This equals 16 + 10 &minus; 4x = 26 &minus; 4x. To minimize, maximize x = 4 (since z must be at least 1). Minimum perimeter = 26 &minus; 4(4) = <strong>18 cm</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 5, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "6 teams in tennis league, each plays every other team 3 times – total games played",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isStarQuestion": false,
+      "tags": ["combinations", "round-robin", "counting", "tournament"],
+      "skillCategoryCode": "COMB-HANDSHAKE",
+      "rangeDesc": "",
+      "credit": "MOEMS Division M, 2021–2022, Olympiad 2, Problem 2E",
+      "isQuestionCopyrighted": true,
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>There are 6 teams in a senior tennis league.</span></p><p><span class='audio-enabled'>During the regular season, each team plays every other team exactly three times.</span></p><p><span class='audio-enabled'>In total, how many games are played during the season?</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false, "ignoreSpaces": true,
+              "answerCodes": ["2e01"],
+              "allowedAnswers": [[["45"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1</strong> <em>Strategy: Draw a diagram.</em></span></p><p><span class='audio-enabled'>T1 plays 5 &times; 3 = 15 games. T2 plays 4 &times; 3 = 12 games (not counting T1). T3 plays 3 &times; 3 = 9 games. T4 plays 2 &times; 3 = 6 games. T5 plays 1 &times; 3 = 3 games. In total: 15 + 12 + 9 + 6 + 3 = <strong>45</strong> games.</span></p><p><span class='audio-enabled'><strong>METHOD 2</strong> <em>Strategy: Build a table.</em></span></p><p><span class='audio-enabled'>Every team plays 5 other teams. This method double-counts every combination of 2 teams. The number of pairings = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"6x5/2\"><mstyle displaystyle=\"true\"><mfrac><mrow><mn>6</mn><mo>&times;</mo><mn>5</mn></mrow><mn>2</mn></mfrac></mstyle></math> = 15. Each pairing plays 3 games. With 15 pairings, there are 15 &times; 3 = <strong>45</strong> games during the season.</span></p>"
+    }
+  ]
+}

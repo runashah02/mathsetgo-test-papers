@@ -1,0 +1,244 @@
+{
+  "paperTitle": "Olympiad 15",
+  "contestCode": "division-e",
+  "paperYear": 1981,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "After how many stops will a train be full if it picks up 1, 2, 3, ... passengers successively (capacity 78)",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "isQuestionCopyrighted": true,
+      "tags": ["sequences", "triangular-numbers", "sum"],
+      "skillCategoryCode": "GAUSS-FIND-N-FROM-SUM",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A train can hold 78 passengers. The train starts out empty and picks up 1 passenger at the first stop, 2 passengers at the second stop, 3 passengers at the third stop, and so forth. After how many stops will the train be full?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["15a01"],
+              "allowedAnswers": [[["12"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Sum the consecutive counting numbers beginning with 1 until a total of 78 is reached.</span></p><p><span class='audio-enabled'>1 + 2 + 3 + 4 + 5 + 6 + 7 + 8 + 9 + 10 + 11 + 12 = 78.</span></p><p><span class='audio-enabled'>Therefore the train will be full after <span class='em-answer'>12</span> stops.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "How many 1-inch cubes have no paint when a painted 4-inch cube is cut into unit cubes",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "tags": ["3d-geometry", "cubes", "spatial-reasoning"],
+      "skillCategoryCode": "VIS3D-IDENTIFY-NET",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The complete outside including the bottom of a wooden 4 inch cube is painted red. The painted cube is then cut into 1 inch cubes. How many of the 1 inch cubes do not have red paint on any face?</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---1981-1982---G-04-05-06---actual---005-Q02-001.svg' style='width:120px; height:auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["15b01"],
+              "allowedAnswers": [[["8"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Each of the outer cubes of the 4-inch cube has paint on one or more faces. If these cubes are removed, the remaining figure is a 2-inch cube.</span></p><p><span class='audio-enabled'>A 2-inch cube contains 2 × 2 × 2 = 8 one-inch cubes.</span></p><p><span class='audio-enabled'>Each of these 8 inner cubes does not have paint on any of its faces.</span></p><p><span class='audio-enabled'>The answer is <span class='em-answer'>8</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find cost of purchase: number of $2 bills needed is 9 more than number of $5 bills needed",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "tags": ["algebra", "money", "equations"],
+      "skillCategoryCode": "TWOQ-SUM-DIFF",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The number of two-dollar bills I need to pay for a purchase is 9 more than the number of five-dollar bills I need to pay for the same purchase. What is the cost of the purchase?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["15c01"],
+              "allowedAnswers": [[["30", "$30"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Let N represent the number of five-dollar bills needed for the purchase. Then N + 9 is the number of two-dollar bills needed.</span></p><p><span class='audio-enabled'>The value of the purchase is 5N or 2(N + 9).</span></p><p><span class='audio-enabled'>5N = 2N + 18, so 3N = 18, therefore N = 6.</span></p><p><span class='audio-enabled'>Since 6 five-dollar bills are needed, the value of the purchase is <span class='em-answer'>$30</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Tank capacity given 3/4 is filled by 24 gallons",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "isQuestionCopyrighted": true,
+      "tags": ["fractions", "proportional-reasoning", "word-problem"],
+      "skillCategoryCode": "AGE-FRACTIONS",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>If 24 gallons of water are poured into an empty tank, then <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"3/4\"><mstyle displaystyle=\"true\"><mfrac><mn>3</mn><mn>4</mn></mfrac></mstyle></math> of the tank is filled. How many gallons does a full tank hold?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["15d01"],
+              "allowedAnswers": [[["32"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>If <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"3/4\"><mstyle displaystyle=\"true\"><mfrac><mn>3</mn><mn>4</mn></mfrac></mstyle></math> of the tank contains 24 gallons, then <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/4\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>4</mn></mfrac></mstyle></math> of the tank contains <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/3\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>3</mn></mfrac></mstyle></math> of 24 = 8 gallons.</p><p><span class='audio-enabled'>Therefore <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"4/4\"><mstyle displaystyle=\"true\"><mfrac><mn>4</mn><mn>4</mn></mfrac></mstyle></math>, being a full tank, contains 4 × 8 = <span class='em-answer'>32</span> gallons.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "What digit does a multiplication string of thirty-five 3s end in (pattern of powers of 3)",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "isQuestionCopyrighted": true,
+      "tags": ["powers", "patterns", "last-digit", "modular-arithmetic"],
+      "skillCategoryCode": "DIVMOD-LAST-DIGIT",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>3×3, 3×3×3, and 3×3×3×3 are \"multiplication strings\" of two 3s, three 3s, and four 3s respectively. When each string multiplication is done, 3×3 ends in 9, 3×3×3 ends in 7, and 3×3×3×3 ends in 1. In what digit will a multiplication string of thirty-five 3s end?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["15e01"],
+              "allowedAnswers": [[["7"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Make a table of the end-digits of completed multiplication strings:</span></p><div class='scroller-h'><table class='tbl-blue-grid'><tr><td><b>String</b></td><td><b>End-Digit</b></td></tr><tr><td>3</td><td>3</td></tr><tr><td>3×3</td><td>9</td></tr><tr><td>3×3×3</td><td>7</td></tr><tr><td>3×3×3×3</td><td>1</td></tr><tr><td>3×3×3×3×3</td><td>3</td></tr></table></div><p><span class='audio-enabled'>Notice that the end-digits repeat in groups of four: 3, 9, 7, 1, 3, 9, 7, 1, …</span></p><p><span class='audio-enabled'>Since thirty-five equals 8 groups of 4 plus 3, the end-digit will be the same as the end-digit of line 3 (a string of three 3s), which is <span class='em-answer'>7</span>.</span></p>"
+    }
+  ]
+}

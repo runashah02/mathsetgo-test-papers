@@ -1,0 +1,154 @@
+{
+    "paperTitle": "Division E Olympiads – Set 3, Olympiad 2",
+    "contestCode": "division-e",
+    "paperYear": 1997,
+    "actualPaper": true,
+    "paperByConductingBody": true,
+    "questions": [
+        {
+            "scoringPolicy": {"points": 1, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Find the sum of 20 repeated additions of 123",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 0,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 3,
+            "tags": ["repeated-addition", "multiplication", "counting", "arithmetic"],
+            "skillCategoryCode": "GAUSS-MANUAL-CALC",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>What is the value of the following?</span></p><p><span class='audio-enabled'>123 + 123 + 123 + 123 + 123 +<br/>123 + 123 + 123 + 123 + 123 +<br/>123 + 123 + 123 + 123 + 123 +<br/>123 + 123 + 123 + 123 + 123</span></p>",
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+                    "answerKeys": [{"caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["2a01"], "allowedAnswers": [[["2460"]]]}]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Use the definition of multiplication.</em></span></p><p><span class='audio-enabled'>A repeated addition of twenty 123s is equivalent to multiplying 123 by 20. Thus, 123 + 123 + 123 + &hellip; + 123 = 20 &times; 123 = <strong>2460</strong>.</span></p>"
+        },
+        {
+            "scoringPolicy": {"points": 2, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Find perimeter of rectangular pool from two partial walking distances",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 5,
+            "tags": ["perimeter", "rectangle", "two-paths", "word-problem", "algebra"],
+            "skillCategoryCode": "TWOQ-SUM-DIFF",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>Lee walks along the edges of a rectangular pool (shown) from point <em>A</em> to <em>B</em> to <em>C</em> to <em>D</em>, a distance of 38 meters. Marina walks along the edges of the same pool from <em>B</em> to <em>C</em> to <em>D</em> to <em>A</em>, a distance of 31 meters. What is the perimeter of the pool, in meters?</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---1997-1998---G-04-05-06---actual---002-Q02-001.svg' style='width:180px; height: auto;' class='mb-2' />",
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+                    "answerKeys": [{"caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["2b01"], "allowedAnswers": [[["46"]]], "answerUnit": "meters"}]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Add Marina&rsquo;s distance to Lee&rsquo;s distance.</em></span></p><p><span class='audio-enabled'>Since Lee travels further, he covers 2 lengths and 1 width. Marina covers 1 length and 2 widths. Together, they cover a total of 3 lengths and 3 widths; since 38 + 31 = 69 meters, we have:</span></p><p><span class='audio-enabled'>3 lengths plus 3 widths = 69 meters.</span></p><p><span class='audio-enabled'>Divide by three: 1 length plus 1 width = 23 meters.</span></p><p><span class='audio-enabled'>Multiply by two: 2 lengths plus 2 widths = 46 meters.</span></p><p><span class='audio-enabled'><strong>The perimeter of the pool is 46 meters.</strong></span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Subtract Marina&rsquo;s distance from Lee&rsquo;s distance.</em></span></p><p><span class='audio-enabled'>Both cover 1 length plus 1 width plus something. By subtraction, the second length that Lee covers is 7 more than the second width that Marina covers. Then the length and two widths that Marina covers is the same distance as (one width plus 7 meters) plus two widths. That is, three widths plus 7 meters is 31 meters. So three widths alone is 31 &minus; 7 = 24 meters and the pool is 8 meters wide and 8 + 7 = 15 meters long. The perimeter of the pool is 8 + 15 + 8 + 15 = <strong>46 meters</strong>.</span></p>"
+        },
+        {
+            "scoringPolicy": {"points": 3, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Terry drives 20 miles at 50 mph, Sherry at 40 mph – find M fewer minutes for Terry",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 5,
+            "tags": ["speed", "time", "distance", "difference", "word-problem"],
+            "skillCategoryCode": "SPEED-FORMULA",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>Terry drives 20 miles at an average rate of 50 miles per hour while Sherry drives 20 miles at an average rate of 40 miles per hour. Neither person stops. Terry needs <em>M</em> fewer minutes to complete the trip than Sherry does. What is the value of <em>M</em>?</span></p>",
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+                    "answerKeys": [{"caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["2c01"], "allowedAnswers": [[["6"]]]}]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Find the time each driver needs.</em></span></p><p><span class='audio-enabled'>To drive 40 miles Sherry needs 60 minutes, so to drive 20 miles she needs 30 minutes. To drive 50 miles Terry needs 60 minutes, so for every 5 miles she drives he needs 6 minutes. Thus to drive 20 miles Terry needs 6 &times; 4 = 24 minutes. Therefore, <strong>Terry needs 30 &minus; 24 = 6 fewer minutes than Sherry.</strong></span></p>"
+        },
+        {
+            "scoringPolicy": {"points": 4, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "System: 5 circles + 1 square = 20¢, 2 circles + 3 squares = 21¢ – find 12 circles + 5 squares",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 2,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 6,
+            "tags": ["simultaneous-equations", "two-unknowns", "word-problem", "cost", "manipulation"],
+            "skillCategoryCode": "TWOQ-WP",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>At the Math Store each circle costs one amount and each square costs another amount. Five circles plus one square cost 20&cent;. Two circles plus three squares cost 21&cent;. At these prices, how many cents does twelve circles plus five squares cost?</span></p>",
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+                    "answerKeys": [{"caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["2d01"], "allowedAnswers": [[["61"]]], "answerUnit": "cents"}]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Separate the items bought. Eliminate one cost through comparisons.</em></span></p><p><span class='audio-enabled'>If the same number of squares are bought using each given example, we can compare costs for the circles. Since 5 circles and 1 square cost 20&cent;, then 15 circles and 3 squares would cost three times as much, 60&cent;. But 2 circles and 3 squares cost 21&cent;, so those 13 additional circles cost an additional 39&cent;. Thus each circle costs 3&cent;.</span></p><p><span class='audio-enabled'>Since 5 circles and a square costs 20&cent;, 5 circles cost 15&cent; and a square costs 20 &minus; 15 = 5&cent;. Thus 12 circles cost 36&cent; and 5 squares cost 25&cent;, and <strong>the total cost is 36 + 25 = 61&cent;.</strong></span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Manipulate the total purchases to get 12 circles.</em></span></p><p><span class='audio-enabled'>Make the first purchase twice and the second purchase once:</span></p><p><span class='audio-enabled'>First purchase: 5 circles + 1 square costs 20&cent;</span></p><p><span class='audio-enabled'>First purchase: 5 circles + 1 square costs 20&cent;</span></p><p><span class='audio-enabled'>Second purchase: 2 circles + 3 squares costs 21&cent;</span></p><p><span class='audio-enabled'>Total: 12 circles + 5 squares costs <strong>61&cent;</strong></span></p>"
+        },
+        {
+            "scoringPolicy": {"points": 5, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "15 darts scoring 3, 5, or 7 points total 75 – find number of different ways",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 2,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 7,
+            "tags": ["counting", "systematic", "darts", "combinations", "compensation"],
+            "skillCategoryCode": "SYSCOUNT-CASES",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>Fifteen darts have landed on the dartboard shown. Each dart scores 3, 5, or 7 points. In how many different ways can the fifteen darts score a total of 75 points?</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---1997-1998---G-04-05-06---actual---002-Q05-001.svg' style='width:100px; height: auto;' class='mb-2' />",
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+                    "answerKeys": [{"caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["2e01"], "allowedAnswers": [[["8"]]]}]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Find one solution. Then make a change and compensate.</em></span></p><p><span class='audio-enabled'>Suppose all 15 darts land in the 5-ring. The total score would be the required 75 points. That is one solution.</span></p><p><span class='audio-enabled'>Now suppose one dart is moved from the 5-ring to the 7-circle and another dart is moved from the 5-ring to the 3-ring. The total score would still be 75 points. This is because 5 + 5 = 3 + 7. We now have a second way to score 75 points using all 15 darts.</span></p><p><span class='audio-enabled'>All other ways to score 75 points are found by removing 2 darts at a time from the five-ring and replacing them with 1 in the three-ring and 1 in the seven-circle. Removing darts 2 at a time from the original 15 darts can be done a maximum of 7 times. Hence <strong>there are 8 solutions.</strong></span></p><p><span class='audio-enabled'>They may be represented as (0 threes, 15 fives, 0 sevens), (1, 13, 1), (2, 11, 2), (3, 9, 3), (4, 7, 4), (5, 5, 5), (6, 3, 6), and (7, 1, 7).</span></p>"
+        }
+    ]
+}

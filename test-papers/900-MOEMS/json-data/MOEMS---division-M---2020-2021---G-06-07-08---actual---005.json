@@ -1,0 +1,254 @@
+{
+  "paperTitle": "Set 9: Olympiad 5 (Division M), 2020–2021",
+  "contestCode": "division-m",
+  "paperYear": 2021,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Blaise typed 1 − (−2)³ incorrectly and got 27 – find the difference from the correct answer",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "isStarQuestion": false,
+      "tags": ["integers", "exponents", "negative-numbers", "order-of-operations"],
+      "skillCategoryCode": "CHAIN-EVALUATE",
+      "rangeDesc": "",
+      "credit": "MOEMS Division M, 2020–2021, Olympiad 5, Problem 5A",
+      "isQuestionCopyrighted": true,
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Blaise was trying to work out the answer to 1 &minus; (&minus;2)<sup>3</sup>.</span></p><p><span class='audio-enabled'>He made a mistake while typing it into his calculator, and ended up with an answer of 27.</span></p><p><span class='audio-enabled'>What is the difference between 27 and the correct answer?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["5a01"],
+              "allowedAnswers": [[["18"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Reason logically.</em></span></p><p><span class='audio-enabled'>(&minus;2)<sup>3</sup> = (&minus;2) &times; (&minus;2) &times; (&minus;2). (&minus;2) &times; (&minus;2) = +4 (taking away two &minus;2s is the same as adding +4). (+4) &times; (&minus;2) = &minus;8 (taking away two +4s is the same as adding &minus;8). Having determined that (&minus;2)<sup>3</sup> = &minus;8, we now solve 1 &minus; (&minus;2)<sup>3</sup>. We can represent &minus;(&minus;8) as taking away &minus;8, which is the same as adding +8. Therefore 1 &minus; (&minus;2)<sup>3</sup> = 1 &minus; (&minus;8) = 1 + (+8) = <strong>9</strong>.</span></p><p><span class='audio-enabled'>Blaise&rsquo;s answer was 27, and the correct answer is 9. The difference between Blaise&rsquo;s answer and the correct answer is 27 &minus; 9 = <strong>18</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Cycled letters in phrase BLACK SOCKS THEY NEVER GET DIRTY – find line number for second appearance",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "isStarQuestion": false,
+      "tags": ["LCM", "cycles", "patterns", "divisibility"],
+      "skillCategoryCode": "DIVMOD-COMMON-MULTIPLE",
+      "rangeDesc": "",
+      "credit": "MOEMS Division M, 2020–2021, Olympiad 5, Problem 5B",
+      "isQuestionCopyrighted": true,
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The letters in each word of &ldquo;BLACK SOCKS THEY NEVER GET DIRTY&rdquo; are cycled separately as shown below.</span></p><p><span class='audio-enabled'>Line 1: &nbsp; BLACK &nbsp; SOCKS &nbsp; THEY &nbsp; NEVER &nbsp; GET &nbsp; DIRTY</span></p><p><span class='audio-enabled'>Line 2: &nbsp; LACKB &nbsp; OCKSS &nbsp; HEYT &nbsp; EVERN &nbsp; ETG &nbsp; IRTYD</span></p><p><span class='audio-enabled'>Line 3: &nbsp; ACKBL &nbsp; CKSSO &nbsp; EYTH &nbsp; VERNE &nbsp; TGE &nbsp; RTYDI &nbsp; &hellip; etc.</span></p><p><span class='audio-enabled'>Find the line number where &ldquo;BLACK SOCKS THEY NEVER GET DIRTY&rdquo; appears for the second time.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["5b01"],
+              "allowedAnswers": [[["61"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1</strong> <em>Strategy: Build a table.</em></span></p><p><span class='audio-enabled'>Since it takes 5 lines to cycle through the letters in BLACK, it will appear correctly on every 5th line. SOCKS, NEVER, and DIRTY also have 5 letters, so every time BLACK appears correctly, those words will also be correct. THEY has 4 letters, so BLACK and THEY will both be correct 20 lines later, on line 21, and then every 20th line. GET has 3 letters, so BLACK, THEY and GET are all correct 60 lines later, on line 61. The line where &ldquo;BLACK SOCKS THEY NEVER GET DIRTY&rdquo; appears for the second time is line <strong>61</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2</strong> <em>Strategy: Find the lowest common multiple of 3, 4, and 5.</em></span></p><p><span class='audio-enabled'>The words are either 3, 4, or 5 letters long. The number of lines between instances where the entire phrase is correct must be a multiple of 3, 4, and 5. Both 3 and 5 are prime; the prime factorisation of 4 = 2 &times; 2. Therefore, the LCM is 2 &times; 2 &times; 3 &times; 5 = 60. The line on which the phrase will next appear is 1 + 60 = <strong>61</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "7 identical cubes stacked, block painted all over – count unpainted faces of original cubes",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "isStarQuestion": false,
+      "tags": ["3D-visualization", "cubes", "painted-faces", "spatial-reasoning"],
+      "skillCategoryCode": "VIS3D-PAINT-CUBE",
+      "rangeDesc": "",
+      "credit": "MOEMS Division M, 2020–2021, Olympiad 5, Problem 5C",
+      "isQuestionCopyrighted": true,
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>7 identical cubes are stacked directly on top of each other in the arrangement shown at the right.</span></p><img src='/assets/MOEMS/division-m/MOEMS---division-M---2020-2021---G-06-07-08---actual---005-Q03-001.svg' style='width:100px; height: auto;' class='mb-2' /><p><span class='audio-enabled'>The resulting block, including the base, is painted all over.</span></p><p><span class='audio-enabled'>How many of the faces of the 7 original cubes remain unpainted?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["5c01"],
+              "allowedAnswers": [[["18"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1</strong> <em>Strategy: Build a table.</em></span></p><p><span class='audio-enabled'>Divide the object into two prisms: one square-based and one with an L-shaped base. Between the square-based prism and the L-shaped prism there are 3 + 3 = 6 unpainted faces; between the cubes in the L-shaped prism there are 2 + 2 = 4 unpainted faces; between the cubes in the square-based prism there are 2 + 2 + 2 + 2 = 8 unpainted faces. Therefore there are 6 + 4 + 8 = <strong>18</strong> unpainted faces.</span></p><p><span class='audio-enabled'><strong>METHOD 2</strong> <em>Strategy: Consider the number of painted faces.</em></span></p><p><span class='audio-enabled'>There are 4 faces oriented in each of 6 directions, giving 6 &times; 4 = 24 painted faces. With 7 separate cubes, there are 7 &times; 6 = 42 faces in total. There would be 42 &minus; 24 = <strong>18</strong> faces that remain unpainted.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Lattice points on segment AB joining A(−22, 14) and B(20, −21) including endpoints",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 7,
+      "isStarQuestion": false,
+      "tags": ["coordinate-geometry", "lattice-points", "GCD", "gradient"],
+      "skillCategoryCode": "DIVMOD-COMMON-FACTOR",
+      "rangeDesc": "",
+      "credit": "MOEMS Division M, 2020–2021, Olympiad 5, Problem 5D",
+      "isQuestionCopyrighted": true,
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A lattice point is a point on a Cartesian plane where both the x and y co-ordinates are integers.</span></p><img src='/assets/MOEMS/division-m/MOEMS---division-M---2020-2021---G-06-07-08---actual---005-Q04-001.svg' style='width:200px; height: auto;' class='mb-2' /><p><span class='audio-enabled'>The interval <span style='text-decoration:overline'>AB</span> joins the points A(&minus;22, 14) and B(20, &minus;21).</span></p><p><span class='audio-enabled'>Including endpoints A and B, how many lattice points lie on <span style='text-decoration:overline'>AB</span>?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["5d01"],
+              "allowedAnswers": [[["8"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1</strong> <em>Strategy: Consider the gradient of AB.</em></span></p><p><span class='audio-enabled'>Construct C with the same x-value as A and the same y-value as B. Rise CA = 14 &minus; (&minus;21) = 35. Run BC = &minus;22 &minus; 20 = &minus;42. The gradient of AB is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"35/-42\"><mstyle displaystyle=\"true\"><mfrac><mn>35</mn><mrow><mo>-</mo><mn>42</mn></mrow></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"-5/6\"><mstyle displaystyle=\"true\"><mfrac><mrow><mo>-</mo><mn>5</mn></mrow><mn>6</mn></mfrac></mstyle></math>. Therefore there is a lattice point 6 units to the left and 5 units up from B(20, &minus;21), giving a lattice point at (14, &minus;16). Continuing every 6 units left and 5 up, the lattice points are at x = 20, 14, 8, 2, &minus;4, &minus;10, &minus;16, &minus;22. Including A and B, there are <strong>8</strong> lattice points on AB.</span></p><p><span class='audio-enabled'><strong>METHOD 2</strong> <em>Strategy: Build a table and find a pattern.</em></span></p><p><span class='audio-enabled'>The line through A(&minus;22, 14) and B(20, &minus;21) has equation y = &minus;<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"5/6\"><mstyle displaystyle=\"true\"><mfrac><mn>5</mn><mn>6</mn></mfrac></mstyle></math>x &minus; <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"13/3\"><mstyle displaystyle=\"true\"><mfrac><mn>13</mn><mn>3</mn></mfrac></mstyle></math>. Checking y for every integer x shows a lattice point occurs for every 6th integral x-value: x = &minus;22, &minus;16, &minus;10, &minus;4, 2, 8, 14, 20. Therefore there are <strong>8</strong> lattice points on AB.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Cryptarithm LIL + LIL = BIG – how many possible whole number values for BIG",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 8,
+      "isStarQuestion": true,
+      "tags": ["cryptarithm", "digits", "algebra", "carrying", "impossible"],
+      "skillCategoryCode": "CRYPT-ALPHA-ADD-2-DIGIT",
+      "rangeDesc": "",
+      "credit": "MOEMS Division M, 2020–2021, Olympiad 5, Problem 5E",
+      "isQuestionCopyrighted": true,
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In the given cryptarithm, different letters represent different digits.</span></p><div class='scroller-h'><table style='font-family:monospace;font-size:1.1em;text-align:right;min-width:80px'><tr><td style='padding:2px 6px'>&nbsp;L</td><td style='padding:2px 6px'>I</td><td style='padding:2px 6px'>L</td></tr><tr><td style='padding:2px 6px'>+ L</td><td style='padding:2px 6px'>I</td><td style='padding:2px 6px'>L</td></tr><tr><td style='border-top:2px solid #333;padding:2px 6px'>B</td><td style='border-top:2px solid #333;padding:2px 6px'>I</td><td style='border-top:2px solid #333;padding:2px 6px'>G</td></tr></table></div><p><span class='audio-enabled'>How many possible whole number values are there for BIG?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["5e01"],
+              "allowedAnswers": [[["0"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1</strong> <em>Strategy: Consider the hundreds column first.</em></span></p><p><span class='audio-enabled'>In the hundreds column, L + L = B, where B is a single digit, so L &lt; 5. The L in the ones column has the same value as the L in the hundreds column. With this value, we can also determine G. G and B must represent different values, so B = G + 1, which would occur if the sum of the values in the tens column is greater than 9. But this means I + I = 10 + I, and so I = 10, which is impossible since I must be a single digit. There are <strong>0</strong> possible whole number values for BIG.</span></p><p><span class='audio-enabled'><strong>METHOD 2</strong> <em>Strategy: Consider the tens column first.</em></span></p><p><span class='audio-enabled'>There are four ways for I + I = I to occur: (1) No re-grouping: I = 0, but then L cannot be 0 (B and G are different), impossible. (2) Re-grouping from ones but not tens: I = &minus;1, impossible. (3) Re-grouping from tens but not ones: I = 10, impossible (single digit). (4) Re-grouping from both: I = 9, then L + L + 1 = B, and since 10 + G = B &minus; 1 and L + L + 1 = B, we get B = G + 11, which is impossible for single-digit B and G. So there are <strong>0</strong> possible whole number values for BIG.</span></p>"
+    }
+  ]
+}

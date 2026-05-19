@@ -1,0 +1,83 @@
+[04:40:22] ══════════════════════════════════════════════════════════════════════
+[04:40:22] STARTUP
+[04:40:22] ══════════════════════════════════════════════════════════════════════
+[04:40:22] ✅ Anthropic client initialized (model: claude-opus-4-6)
+[04:40:22] ✅ General prompt loaded: ./general-prompt.txt
+[04:40:22]   📄 Loaded reference: required-data\question.model.js
+[04:40:22]   📄 Loaded reference: required-data\utility.js
+[04:40:22]   📄 Loaded sample: sample-test-papers\UNIMO---class-1---2014-2015---G-1---actual---001.json
+[04:40:22]   📄 Loaded sample: sample-test-papers\UNIMO---class-1---2015-2016---G-1---actual---001.json
+[04:40:22]   📄 Loaded sample: sample-test-papers\UNIMO---class-1---2016-2017---G-1---actual---001.json
+[04:40:22] ✅ Extra prompt loaded: .\500-NSTSE-UIMO\prompts\extra-prompt.txt
+[04:40:22] 📂 Found 64 PDF(s) in 500-NSTSE-UIMO\docs
+[04:40:22]   ⏭️  Already processed (skipping): UNIMO---class-1---2014-2015---G-1---actual---001.pdf
+[04:40:22]   ⏭️  Already processed (skipping): UNIMO---class-1---2015-2016---G-1---actual---001.pdf
+[04:40:22]   ⏭️  Already processed (skipping): UNIMO---class-1---2016-2017---G-1---actual---001.pdf
+[04:40:22]   ⏭️  Already processed (skipping): UNIMO---class-1---2017-2018---G-1---actual---001.pdf
+[04:40:22]   ⏭️  Already processed (skipping): UNIMO---class-1---2018-2019---G-1---actual---001.pdf
+[04:40:22]   ⏭️  Already processed (skipping): UNIMO---class-1---2019-2020---G-1---actual---001.pdf
+[04:40:22]   ⏭️  Already processed (skipping): UNIMO---class-1---2020-2021---G-1---actual---001.pdf
+[04:40:22]   ⏭️  Already processed (skipping): UNIMO---class-1---2020-2021---G-1---sample---001.pdf
+[04:40:22]   ⏭️  Already processed (skipping): UNIMO---class-2---2014-2015---G-2---actual---001.pdf
+[04:40:22]   ⏭️  Already processed (skipping): UNIMO---class-2---2015-2016---G-2---actual---001.pdf
+[04:40:22]   ⏭️  Already processed (skipping): UNIMO---class-2---2016-2017---G-2---actual---001.pdf
+[04:40:22]   ⏭️  Already processed (skipping): UNIMO---class-2---2017-2018---G-2---actual---001.pdf
+[04:40:22]   ⏭️  Already processed (skipping): UNIMO---class-2---2018-2019---G-2---actual---001.pdf
+[04:40:22]   ⏭️  Already processed (skipping): UNIMO---class-2---2019-2020---G-2---actual---001.pdf
+[04:40:22]   ⏭️  Already processed (skipping): UNIMO---class-2---2020-2021---G-2---actual---001.pdf
+[04:40:22]   ⏭️  Already processed (skipping): UNIMO---class-2---2020-2021---G-2---sample---001.pdf
+[04:40:22]   ⏭️  Already processed (skipping): UNIMO---class-3---2014-2015---G-3---actual---001.pdf
+[04:40:22]   ⏭️  Already processed (skipping): UNIMO---class-3---2015-2016---G-3---actual---001.pdf
+[04:40:22]   ⏭️  Already processed (skipping): UNIMO---class-3---2016-2017---G-3---actual---001.pdf
+[04:40:22]   ⏭️  Already processed (skipping): UNIMO---class-3---2017-2018---G-3---actual---001.pdf
+[04:40:22]   ⏭️  Already processed (skipping): UNIMO---class-3---2018-2019---G-3---actual---001.pdf
+[04:40:22]   ⏭️  Already processed (skipping): UNIMO---class-3---2019-2020---G-3---actual---001.pdf
+[04:40:22]   ⏭️  Already processed (skipping): UNIMO---class-3---2020-2021---G-3---actual---001.pdf
+[04:40:22]   ⏭️  Already processed (skipping): UNIMO---class-3---2020-2021---G-3---sample---001.pdf
+[04:40:22]   ⏭️  Already processed (skipping): UNIMO---class-4---2014-2015---G-4---actual---001.pdf
+[04:40:22]   ⏭️  Already processed (skipping): UNIMO---class-4---2015-2016---G-4---actual---001.pdf
+[04:40:22]   ⏭️  Already processed (skipping): UNIMO---class-4---2016-2017---G-4---actual---001.pdf
+[04:40:22]   ⏭️  Already processed (skipping): UNIMO---class-4---2017-2018---G-4---actual---001.pdf
+[04:40:22]   ⏭️  Already processed (skipping): UNIMO---class-4---2018-2019---G-4---actual---001.pdf
+[04:40:22]   ⏭️  Already processed (skipping): UNIMO---class-4---2019-2020---G-4---actual---001.pdf
+[04:40:22]   ⏭️  Already processed (skipping): UNIMO---class-4---2020-2021---G-4---actual---001.pdf
+[04:40:22]   ⏭️  Already processed (skipping): UNIMO---class-4---2020-2021---G-4---sample---001.pdf
+[04:40:22]   ⏭️  Already processed (skipping): UNIMO---class-5---2014-2015---G-5---actual---001.pdf
+[04:40:22]   ⏭️  Already processed (skipping): UNIMO---class-5---2015-2016---G-5---actual---001.pdf
+[04:40:22]   ⏭️  Already processed (skipping): UNIMO---class-5---2016-2017---G-5---actual---001.pdf
+[04:40:22]   ⏭️  Already processed (skipping): UNIMO---class-5---2017-2018---G-5---actual---001.pdf
+[04:40:22]   ⏭️  Already processed (skipping): UNIMO---class-5---2018-2019---G-5---actual---001.pdf
+[04:40:22]   ⏭️  Already processed (skipping): UNIMO---class-5---2019-2020---G-5---actual---001.pdf
+[04:40:22]   ⏭️  Already processed (skipping): UNIMO---class-5---2020-2021---G-5---actual---001.pdf
+[04:40:22]   ⏭️  Already processed (skipping): UNIMO---class-5---2020-2021---G-5---sample---001.pdf
+[04:40:22] 
+[04:40:22] [1/24] 🔄 PROCESSING: UNIMO---class-6---2014-2015---G-6---actual---001.pdf
+[04:40:22]   [1/24] PDF loaded (870.8 KB base64)
+[04:40:22]     [1/24] API attempt 1/5...
+[04:46:53]     [1/24] ⚠️  Attempt 1 failed: {"type":"error","error":{"details":null,"type":"api_error","message":"Internal server error"},"request_id":"req_011Cb7XSqWE8sYmokgnreRfP"}
+[04:46:57]     [1/24] API attempt 2/5...
+[04:53:03]     [1/24] ⚠️  Attempt 2 failed: {"type":"error","error":{"details":null,"type":"api_error","message":"Internal server error"},"request_id":"req_011Cb7XwwsH2Ta9nLFQLvbuS"}
+[04:53:11]     [1/24] API attempt 3/5...
+[04:59:15]     [1/24] ⚠️  Attempt 3 failed: {"type":"error","error":{"details":null,"type":"api_error","message":"Internal server error"},"request_id":"req_011Cb7YRUWGTjFaNBKZTDgi8"}
+[04:59:32]     [1/24] API attempt 4/5...
+[05:05:45]     [1/24] ⚠️  Attempt 4 failed: {"type":"error","error":{"details":null,"type":"api_error","message":"Internal server error"},"request_id":"req_011Cb7YuXrhmrCL3cFKKpBS2"}
+[05:06:17]     [1/24] API attempt 5/5...
+[05:12:18]     [1/24] ⚠️  Attempt 5 failed: {"type":"error","error":{"details":null,"type":"api_error","message":"Internal server error"},"request_id":"req_011Cb7ZRS33qwbEhD3PADRse"}
+[05:12:18] ❌ [1/24] FAILED: UNIMO---class-6---2014-2015---G-6---actual---001.pdf
+[05:12:18]    Error: API failed after 5 attempts: {"type":"error","error":{"details":null,"type":"api_error","message":"Internal server error"},"request_id":"req_011Cb7ZRS33qwbEhD3PADRse"}
+[05:12:23] 
+[05:12:23] [2/24] 🔄 PROCESSING: UNIMO---class-6---2015-2016---G-6---actual---001.pdf
+[05:12:23]   [2/24] PDF loaded (2255.3 KB base64)
+[05:12:23]     [2/24] API attempt 1/5...
+[05:19:29]     [2/24] ✅ API call successful (425180ms)
+[05:19:29]   [2/24] ✅ Written: 500-NSTSE-UIMO\json-data\UNIMO---class-6---2015-2016---G-6---actual---001.json
+[05:19:29]   [2/24] paperTitle: N/A
+[05:19:29]   [2/24] contestCode: N/A
+[05:19:29]   [2/24] paperYear: N/A
+[05:19:29]   [2/24] questions: 0
+[05:19:34] 
+[05:19:34] [3/24] 🔄 PROCESSING: UNIMO---class-6---2016-2017---G-6---actual---001.pdf
+[05:19:34]   [3/24] PDF loaded (1410.7 KB base64)
+[05:19:34]     [3/24] API attempt 1/5...
+[05:26:14]     [3/24] ⚠️  Attempt 1 failed: {"type":"error","error":{"details":null,"type":"api_error","message":"Internal server error"},"request_id":"req_011Cb7aS9DucG1jeL99FTxqh"}
+[05:26:18]     [3/24] API attempt 2/5...

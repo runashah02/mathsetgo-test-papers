@@ -1,0 +1,308 @@
+{
+  "paperTitle": "Olympiad 5 (Div E), March 3, 2015",
+  "contestCode": "division-e",
+  "paperYear": 2015,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Sum of nine addends by decomposing into hundreds and units",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 3,
+      "tags": [
+        "arithmetic",
+        "addition",
+        "pairing",
+        "number-decomposition"
+      ],
+      "skillCategoryCode": "GAUSS-PAIRING-METHOD",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Add: 102 + 203 + 304 + 405 + 506 + 607 + 708 + 809 + 901.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "5a01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "4545"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Re-write the problem.</em></span></p><p><span class='audio-enabled'>Decompose the addends using base ten. 100 + 200 + 300 + 400 + 500 + 600 + 700 + 800 + 900 = 4500. 2 + 3 + 4 + 5 + 6 + 7 + 8 + 9 + 1 = 45. Now add 4500 + 45 to get <strong>4545</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Form pairs of equal values.</em></span></p><p><span class='audio-enabled'>Note that the sum of 102 + 809 = 911 and 203 + 708 = 911. There are four such pairs of 911. Therefore the sum of the eight addends is 4 &times; 911 = 3644. Now add the last addend to get 3644 + 901 = <strong>4545</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find N from a box pattern where first times second plus third equals bottom",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "tags": [
+        "pattern",
+        "arithmetic-rule",
+        "number-sequence",
+        "logic"
+      ],
+      "skillCategoryCode": "PATTERN-3-RELATED",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In each box, the three numbers on the top row are used to obtain the number in the bottom row. If the same pattern is used in each box, what is the value of <em>N</em>?</span></p><div class='d-flex g-3' style=' flex-wrap: wrap; gap: 14px;'><div><table class='number-tbl'><tr><td>2</td><td>4</td><td>3</td></tr><tr><td colspan='3' style='text-align:center'>11</td></tr></table></div><div><table class='number-tbl'><tr><td>3</td><td>2</td><td>7</td></tr><tr><td colspan='3' style='text-align:center'>13</td></tr></table></div><div><table class='number-tbl'><tr><td>5</td><td>5</td><td>1</td></tr><tr><td colspan='3' style='text-align:center'>26</td></tr></table></div><div><table class='number-tbl'><tr><td>7</td><td>2</td><td>3</td></tr><tr><td colspan='3' style='text-align:center'>N</td></tr></table></div></div>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "5b01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "17"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Find the pattern.</em></span></p><p><span class='audio-enabled'>The first number times the second number plus the third number equals the number in the bottom row. Therefore, 7 &times; 2 + 3 = 14 + 3 = <strong>17</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Count possible values of quarters when total is $3.45 with more quarters than dimes",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": [
+        "coins",
+        "systematic-counting",
+        "table",
+        "word-problem"
+      ],
+      "skillCategoryCode": "SYSCOUNT-TABLE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Tracy has <em>A</em> quarters and <em>B</em> dimes with a total value of $3.45. Tracy has more quarters than dimes. How many different values of <em>A</em> can Tracy have?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "5c01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "2"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Make a table.</em></span></p><p><span class='audio-enabled'>The value of the number of quarters has to be a multiple of $.25. The number of quarters has to be odd since the total ends in a 5. Since the number of quarters is greater than the number of dimes, start the table with 13 quarters.</span></p><table class='tbl-blue-grid' style='text-align:center;'><tr><td><em>A</em> (Number of quarters)</td><td>13</td><td>11</td><td>9</td></tr><tr><td><em>B</em> (Number of dimes)</td><td>2</td><td>7</td><td>12</td></tr><tr><td>Total amount</td><td>$3.45</td><td>$3.45</td><td>$3.45</td></tr></table><p><span class='audio-enabled'>Since the number of quarters (9) is not more than the number of dimes (12) in the last column, there are only <strong>2</strong> possible values for <em>A</em>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Time to fill a pool using two hoses with different rates",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 7,
+      "tags": [
+        "work-rate",
+        "pipes",
+        "fractions",
+        "algebra"
+      ],
+      "skillCategoryCode": "RATIO-PIPES-COMBINED",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Jimmy is filling up a pool using a large hose and a small hose. The large hose, working alone, could fill the pool in 3 hours. The small hose, working alone, could fill the pool in 5 hours. The small hose is turned on and allowed to run for an hour. Then the large hose is turned on, and both run until the pool is full. How many hours did it take to fill the pool?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "5d01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "2.5"
+                  ],
+                  [
+                    "2 1/2"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Draw a diagram.</em></span></p><p><span class='audio-enabled'>In the first hour, the small hose fills 1/5 or 3/15 of the pool. In the next hour, the small hose will again fill 1/5 of the pool (light grey) while the large hose fills 1/3 or 5/15 of the pool (diagonal lines) in that same hour. The white region still needs to be filled while the small hose and the large hose are both turned on. The white portion is 4/15 of the pool. The amount filled by both devices in 1 hour is 8/15 of the pool. Therefore to fill 4/15 of the pool it will take 1/2 hour. The total time to fill the pool is 1 + 1&frac12; hours or <strong>2&frac12; hours</strong> all together.</span></p><img src='/assets/MOEMS/O5-14-15-Q4-EXPLANATION.svg' style='width:200px; height: auto;' class='mb-2' /><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Apply some algebra.</em></span></p><p><span class='audio-enabled'>Let <em>t</em> be the number of hours the small hose is running. </span></p><p><span class='audio-enabled'>Then <em>t</em> &minus; 1 is the number of hours the large hose is running. </span></p><p><span class='audio-enabled'>In <em>t</em> hours the small hose fills (1/5) &times; <em>t</em> of the pool. </span></p><p><span class='audio-enabled'>In <em>t</em> &minus; 1 hours, the large hose will fill (1/3) &times; (<em>t</em> &minus; 1). </span></p><p><span class='audio-enabled'>Together (1/5) &times; <em>t</em> + (1/3) &times; (<em>t</em> &minus; 1) = 1 full pool. If we multiply by 15 we get 3<em>t</em> + 5(<em>t</em> &minus; 1) = 15 so 8<em>t</em> &minus; 5 = 15, 8<em>t</em> = 20, and <em>t</em> = 20/8 = <strong>2.5 hours</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Area of shaded region in square ABCD composed of 36 equal smaller squares",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 7,
+      "tags": [
+        "area",
+        "shaded-region",
+        "composite-figures",
+        "geometry"
+      ],
+      "skillCategoryCode": "COMPAREA-SHADED",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Square <em>ABCD</em> is composed of 36 squares of the same size, as shown. The area of square <em>ABCD</em> is 180 square centimeters. What is the area, in square centimeters, of the shaded region?</span></p><img src='/assets/MOEMS/O5-14-15-Q5.svg' style='width:200px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "5e01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "100"
+                  ]
+                ]
+              ],
+              "answerUnit": "sq cm"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Subtract the area of the non-shaded regions from the total area.</em></span></p><p><span class='audio-enabled'>Since the area of the square is 180 square centimeters and there are 36 squares, the area of each square is 180/36 = 5 square centimeters. Count the number of unshaded squares and triangles. There are 8 squares and 16 triangles. Since two triangles can form one square, the total unshaded area is 8 &times; 5 + 8 &times; 5 = 80 square centimeters. Thus the shaded area is 180 &minus; 80 = <strong>100 sq cm</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Count the shaded areas.</em></span></p><p><span class='audio-enabled'>Find the area of each square as in Method 1. Then count the number of squares and triangles in the shaded region. There are 12 squares and 16 triangles. Since two triangles can be used to form a square, the total area is 12 &times; 5 + 8 &times; 5 = 60 + 40 = <strong>100 square centimeters</strong>.</span></p>"
+    }
+  ]
+}

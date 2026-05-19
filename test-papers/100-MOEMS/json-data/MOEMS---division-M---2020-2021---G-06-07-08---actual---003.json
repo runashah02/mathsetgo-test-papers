@@ -1,0 +1,254 @@
+{
+  "paperTitle": "Set 9: Olympiad 3 (Division M), 2020–2021",
+  "contestCode": "division-m",
+  "paperYear": 2021,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Fibonacci-like sequence ..., M, N, 322, 521, 843, ... – find value of M",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "isStarQuestion": false,
+      "tags": ["sequences", "fibonacci", "working-backwards", "algebra"],
+      "skillCategoryCode": "FIB-BACKWARDS",
+      "rangeDesc": "",
+      "credit": "MOEMS Division M, 2020–2021, Olympiad 3, Problem 3A",
+      "isQuestionCopyrighted": true,
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The following is part of a sequence of terms:</span></p><p><span class='audio-enabled'>&hellip;, M, N, 322, 521, 843, &hellip;</span></p><p><span class='audio-enabled'>Each term in this sequence is the sum of the previous two terms.</span></p><p><span class='audio-enabled'>Find the value of M.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["3a01"],
+              "allowedAnswers": [[["123"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1</strong> <em>Strategy: Work backwards, using arithmetic.</em></span></p><p><span class='audio-enabled'>N + 322 = 521, so N = 521 &minus; 322 = 199. M + N = 322, so M = 322 &minus; 199 = <strong>123</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2</strong> <em>Strategy: Find a pattern.</em></span></p><p><span class='audio-enabled'>Since each term is the sum of the previous two terms, for each set of three consecutive numbers we can write an equivalent subtraction sentence. For example: 322 + 521 = 843, and also 843 &minus; 521 = 322. Working backwards: 843 &minus; 521 = 322; 521 &minus; 322 = 199 (= N); 322 &minus; 199 = <strong>123</strong> (= M).</span></p><p><span class='audio-enabled'><strong>METHOD 3</strong> <em>Strategy: Use simultaneous equations.</em></span></p><p><span class='audio-enabled'>M + N = 322 and N + 322 = 521, so N = 199. Substituting: M + 199 = 322, so M = <strong>123</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Rectangle ABCD with points X, Y, Z on sides – find sum of areas of shaded triangles",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 7,
+      "isStarQuestion": true,
+      "tags": ["geometry", "area", "triangles", "rectangle", "shaded-region"],
+      "skillCategoryCode": "COMPAREA-SHADED",
+      "rangeDesc": "",
+      "credit": "MOEMS Division M, 2020–2021, Olympiad 3, Problem 3B",
+      "isQuestionCopyrighted": true,
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Rectangle ABCD has points X, Y, and Z on its sides as shown.</span></p><img src='/assets/MOEMS/division-m/MOEMS---division-M---2020-2021---G-06-07-08---actual---003-Q02-001.svg' style='width:180px; height: auto;' class='mb-2' /><p><span class='audio-enabled'>AB is 28 cm long. BC is 16 cm long.</span></p><p><span class='audio-enabled'>Find, in square centimeters, the sum of the areas of the shaded triangles.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["3b01"],
+              "allowedAnswers": [[["224"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1</strong> <em>Strategy: Divide a complex shape.</em></span></p><p><span class='audio-enabled'>The area of the triangle on the left is half the area of its bounding rectangle. The area of the triangle on the right is likewise half the area of its bounding rectangle. Removing an identical smaller triangle from the opposite corner of the rectangle creates a bounding parallelogram for the middle triangle; the middle triangle is half of this bounding parallelogram, and by positioning the two smaller triangles together, its area is half of a rectangle with the same base and perpendicular height as the parallelogram. To find the sum of the areas, replace the middle triangle with a different triangle of equal area. The three triangles each have half the area of their respective bounding rectangles. The sum of the areas is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/2\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math> &times; 28 &times; 16 = <strong>224 cm<sup>2</sup></strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2</strong> <em>Strategy: Redraw the diagram for convenience.</em></span></p><p><span class='audio-enabled'>By dividing the rectangle into squares with 4 cm sides and repositioning the resulting shapes, we can form 14 complete squares, each with area 4 cm &times; 4 cm = 16 cm<sup>2</sup>. With 14 complete squares, the total area is 14 &times; 16 cm<sup>2</sup> = <strong>224 cm<sup>2</sup></strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Triangular array of consecutive odd numbers – find sum of row starting with 57",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "isStarQuestion": false,
+      "tags": ["odd-numbers", "triangular-array", "sum", "patterns", "cube-numbers"],
+      "skillCategoryCode": "GAUSS-PAIRING-METHOD",
+      "rangeDesc": "",
+      "credit": "MOEMS Division M, 2020–2021, Olympiad 3, Problem 3C",
+      "isQuestionCopyrighted": true,
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Consecutive odd numbers are arranged in a triangular array. The diagram shows the first three rows:</span></p><div class='scroller-h'><table class='tbl-blue' style='text-align:center;min-width:180px'><tr><td style='padding:4px 10px'>1</td></tr><tr><td style='padding:4px 10px'>3</td><td style='padding:4px 10px'>5</td></tr><tr><td style='padding:4px 10px'>7</td><td style='padding:4px 10px'>9</td><td style='padding:4px 10px'>11</td></tr></table></div><p><span class='audio-enabled'>Find the sum of all of the numbers that will be in the row that begins with the number 57.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["3c01"],
+              "allowedAnswers": [[["512"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1</strong> <em>Strategy: Complete the array.</em></span></p><p><span class='audio-enabled'>The row beginning with 57 contains: 57, 59, 61, 63, 65, 67, 69, 71. Using the &ldquo;Rainbow&rdquo; method, combine pairs: 57 + 71 = 128, 59 + 69 = 128, 61 + 67 = 128, 63 + 65 = 128. Each pair sums to 128, and there are 4 pairs. The sum is 4 &times; 128 = <strong>512</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2</strong> <em>Strategy: Find a pattern.</em></span></p><p><span class='audio-enabled'>Looking at the sums of the first four rows: 1 = 1<sup>3</sup>; 3 + 5 = 8 = 2<sup>3</sup>; 7 + 9 + 11 = 27 = 3<sup>3</sup>; 13 + 15 + 17 + 19 = 64 = 4<sup>3</sup>. The pattern shows the sum of the n-th row is n<sup>3</sup>. Since 57 is the 1st number of the 8th row (as the row starting numbers are 1, 3, 7, 13, 21, 31, 43, 57), the sum of that row is 8<sup>3</sup> = <strong>512</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "P and Q prime, P × Q = 2021, P − Q = 4 – find P + Q",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "isStarQuestion": false,
+      "tags": ["prime-numbers", "factorization", "product", "difference", "sum"],
+      "skillCategoryCode": "DIVMOD-PRIME-FACTOR",
+      "rangeDesc": "",
+      "credit": "MOEMS Division M, 2020–2021, Olympiad 3, Problem 3D",
+      "isQuestionCopyrighted": true,
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>P and Q are both prime numbers.</span></p><p><span class='audio-enabled'>P &times; Q = 2021.</span></p><p><span class='audio-enabled'>P &minus; Q = 4.</span></p><p><span class='audio-enabled'>Find the value of P + Q.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["3d01"],
+              "allowedAnswers": [[["90"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1</strong> <em>Strategy: Consider prime numbers that differ by 4.</em></span></p><p><span class='audio-enabled'>Using the Sieve of Eratosthenes to find primes, look for pairs differing by 4 and test their products: 3 &times; 7 = 21; 7 &times; 11 = 77; 13 &times; 17 = 221; 19 &times; 23 = 437; 37 &times; 41 = 1517; <strong>43 &times; 47 = 2021</strong>. Since 43 &times; 47 = 2021, the sum of the two primes is 43 + 47 = <strong>90</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2</strong> <em>Strategy: Consider &ldquo;close together&rdquo; numbers that multiply to about 2021.</em></span></p><p><span class='audio-enabled'>Since P &minus; Q = 4, P = Q + 4. Testing values: when Q = 40, P &times; Q = 44 &times; 40 = 1760; when Q = 50, P &times; Q = 54 &times; 50 = 2700. So Q lies between 40 and 50. Testing Q = 43 (prime): P = 47 (prime), and 43 &times; 47 = 2021. Therefore Q = 43, P = 47, and P + Q = 47 + 43 = <strong>90</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Dart board with regions 3, 5, 10 – probability score is prime when 3 darts thrown",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 8,
+      "isStarQuestion": true,
+      "tags": ["probability", "prime-numbers", "systematic-counting", "tree-diagram"],
+      "skillCategoryCode": "PERM-PROBABILITY",
+      "rangeDesc": "",
+      "credit": "MOEMS Division M, 2020–2021, Olympiad 3, Problem 3E",
+      "isQuestionCopyrighted": true,
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The diagram shows a dart board divided into three regions.</span></p><img src='/assets/MOEMS/division-m/MOEMS---division-M---2020-2021---G-06-07-08---actual---003-Q05-001.svg' style='width:110px; height: auto;' class='mb-2' /><p><span class='audio-enabled'>There is an equal probability of Thelma landing a dart in each region.</span></p><p><span class='audio-enabled'>Thelma throws 3 darts on to the board, and adds the three numbers to make up her score.</span></p><p><span class='audio-enabled'>Express, as a fraction in lowest terms, the probability that her score is a prime number.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["3e01"],
+              "allowedAnswers": [[["1/3"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1</strong> <em>Strategy: Use a tree diagram.</em></span></p><p><span class='audio-enabled'>With 3 darts and 3 regions, there are 3<sup>3</sup> = 27 possible outcomes. The possible totals for 3 darts from regions {3, 5, 10} are: 9, 11, 16, 11, 13, 18, 16, 18, 23, 11, 13, 18, 13, 15, 20, 18, 20, 25, 16, 18, 23, 18, 20, 25, 23, 25, 30. The prime totals are: 11, 11, 13, 11, 13, 23, 13, 23, 23 &mdash; giving 9 prime results out of 27 possibilities. The probability that Thelma&rsquo;s score is prime is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"9/27\"><mstyle displaystyle=\"true\"><mfrac><mn>9</mn><mn>27</mn></mfrac></mstyle></math> = <strong><math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/3\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>3</mn></mfrac></mstyle></math></strong>.</span></p>"
+    }
+  ]
+}

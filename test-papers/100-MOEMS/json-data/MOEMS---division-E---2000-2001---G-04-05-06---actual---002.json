@@ -1,0 +1,243 @@
+{
+  "paperTitle": "SET 6 OLYMPIAD 2",
+  "contestCode": "division-e",
+  "paperYear": 2000,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "isQuestionCopyrighted": true,
+  "credit": "Math Olympiads for Elementary and Middle Schools (MOEMS), Division E, 2000–2001",
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find an odd 3-digit number satisfying digit conditions between 301 and 370",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "tags": ["digits", "number-theory", "odd-numbers", "digit-sum"],
+      "skillCategoryCode": "DIGNUMS-HINTS",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>An odd number between 301 and 370 has three different digits. If the sum of its digits is five times the hundreds digit, find the number.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["2a01"],
+              "allowedAnswers": [[["357"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Utilize one concept at a time to eliminate possibilities.</em></span></p><p><span class='audio-enabled'>Any number between 301 and 370 has a hundreds digit of 3. The sum of the digits is 5 &times; 3 = 15. The sum of the tens digit and the units digit is 15 &minus; 3 = 12. The number is odd, so the units digit is odd. Test 339, 357, 375, and 393: 339 does not have 3 different digits; 375 and 393 are greater than 370. Only 357 satisfies all the conditions.</span></p><p><span class='audio-enabled'>The number is <strong>357</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Solve a subtraction cryptarithmetic problem to find the value of PR5T",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "tags": ["cryptarithmetic", "subtraction", "algebra", "digits"],
+      "skillCategoryCode": "CRYPT-FIND-DIGIT-SUB-WITH-BORROW",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In this subtraction, <em>PR5T</em> and 47<em>Y</em>6 represent 4-digit numbers. What number does <em>PR5T</em> represent?</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---2000-2001---G-04-05-06---actual---002-Q02-001.svg' style='width:120px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["2b01"],
+              "allowedAnswers": [[["6754"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Make a much simpler problem.</em></span></p><p><span class='audio-enabled'>If we subtract 2 from 47<em>Y</em>6, the difference will be 2 greater than 1998. Then 47<em>Y</em>4 + 2000 = <em>PR5T</em> = 67<em>Y</em>4. So <em>P</em> = 6, <em>R</em> = 7, <em>T</em> = 4, <em>Y</em> = 5. Therefore <em>PR5T</em> = <strong>6754</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Change subtraction into addition.</em></span></p><p><span class='audio-enabled'>Add the difference and the subtrahend to find the minuend. Start with the ones: 8 + 6 = 14, so <em>T</em> = 4. Then 9 + 1 + <em>Y</em> ends in 5, so <em>Y</em> = 5. Since <em>R</em> = 7 and <em>P</em> = 6, the number <em>PR5T</em> represents <strong>6754</strong>. Check: 6754 &minus; 4756 = 1998.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find original position of last remaining person after circular elimination",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 7,
+      "tags": ["logic", "circular-arrangement", "elimination", "counting"],
+      "skillCategoryCode": "LOGIC-RANK-CIRCULAR",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Ten people stand in line. The first goes to the back of the line and the next person sits down, so that the person who was third is now first in line. Now that person goes to the back of the line and the next person sits down. This process is repeated until only one person remains. What was the original position in line of the only remaining person?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["2c01"],
+              "allowedAnswers": [[["5"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Place the numbers around a circle.</em></span></p><p><span class='audio-enabled'>Since the first person in line goes to the end of the line, the line of people can be thought of as a circle of people. Write the numbers 1 through 10 around a circle. Beginning with the number 2, eliminate every second number. In order, eliminate 2, 4, 6, 8, 10, 3, 7, 1, 9. The last remaining number is 5. The last remaining person occupied the <strong>5th position</strong> originally.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Use 10 numbered slips to act out the movements.</em></span></p><p><span class='audio-enabled'>1 2 3 4 5 6 7 8 9 T &rarr; [1 goes to back, 2 sits down] &rarr; 3 4 5 6 7 8 9 T 1 &rarr; [3 goes to back, 4 sits down] &rarr; and so on. The last remaining person was <strong>5th</strong> in the original line.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find length of 2 cm wide tape needed to cover all faces of a 10 cm cube",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": ["surface-area", "3D-geometry", "cube", "tape-coverage"],
+      "skillCategoryCode": "VIS3D-PAINT-CUBE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Tape, two centimeters wide, is used to completely cover a cube 10 centimeters on each edge. Find the length of tape needed, in centimeters, if there is no overlap of the tape.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["2d01"],
+              "allowedAnswers": [[["300"]]],
+              "answerUnit": "cm"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Find the total surface area of the cube.</em></span></p><p><span class='audio-enabled'>A 10-cm cube has a surface area of 100 square centimeters on each of its 6 faces, making a total of 600 sq cm to be covered. To get an area of 600 sq cm of tape which is 2 cm wide, divide 600 sq cm by 2 cm. The length of tape needed to cover the entire cube is <strong>300 cm of tape</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Find the length of tape needed to cover one face of the cube.</em></span></p><p><span class='audio-enabled'>One face of a cube is 10 cm by 10 cm. To cover it with 2-cm tape, 5 pieces are needed, each 10 cm long. That is a total of 50 cm of tape. Since a cube has 6 faces, the length of tape needed to cover the entire cube is 6 &times; 50 = <strong>300 cm of tape</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find computer price given savings when new members join a club",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 7,
+      "tags": ["algebra", "two-unknowns", "cost-sharing", "LCM"],
+      "skillCategoryCode": "BAR-TWO-UNKNOWNS",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The five members of the computer club decided to buy a used computer, dividing up the cost equally. Later three new members joined the club and agreed to pay their fair share of the purchase price. This resulted in a saving of $15 for each of the original five members. What was the price of the used computer in dollars?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["2e01"],
+              "allowedAnswers": [[["200"]]],
+              "answerUnit": "$"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: First determine how much each new member paid.</em></span></p><p><span class='audio-enabled'>When 3 new members joined the club, the five original members each saved $15, for a total of $75. Thus the three new members paid a total of $75, which was $25 each. Since, therefore, each of the eight members paid $25, the price of the used computer was <strong>$200</strong>. As a check, the five original members would have paid $40 each for a total of $200.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Find the multiples of 5 and 8.</em></span></p><p><span class='audio-enabled'>Since both five people and eight people can share the cost equally, the total cost has to be a multiple of both 5 and 8. For the least common multiple, 40, the savings is 15 &divide; 5 = $3 per person. To get savings of 5 times that amount, multiply 40 &times; 5 for an original price of <strong>$200</strong>.</span></p>"
+    }
+  ]
+}

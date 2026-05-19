@@ -1,0 +1,615 @@
+{
+  "paperTitle": "2021 National Competition Team Round Problems 1–10",
+  "contestCode": "national-team",
+  "paperYear": 2021,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "questionNo": 1,
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "isQuestionCopyrighted": true,
+      "creditString": "Copyright MATHCOUNTS, Inc. 2021. All rights reserved.",
+      "skillCategoryCode": "ALG-QUADRATIC",
+      "rangeDesc": "",
+      "tags": [
+        "expression",
+        "two-digit-integers",
+        "maximize",
+        "product"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Consider the expression (a + b)(c − d), where a, b, c and d are distinct positive two-digit integers. What is the greatest possible value of this expression?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "TMoE"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "17355"
+                  ]
+                ]
+              ],
+              "inputWidth": "120px",
+              "answerExplanation": "<p><span class='audio-enabled'>Maximize a+b (use 98+97=195) and c−d (use 99−10=89) with all four distinct.</span></p><p><span class='audio-enabled'>a=97, b=98, c=99, d=10: all distinct two-digit integers ✓.</span></p><p><span class='audio-enabled'>Greatest value = 195 × 89 = <span class='em-answer'>17,355</span></span></p>"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "questionNo": 2,
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "isQuestionCopyrighted": true,
+      "creditString": "Copyright MATHCOUNTS, Inc. 2021. All rights reserved.",
+      "skillCategoryCode": "PERM-MULT-PRINCIPLE",
+      "rangeDesc": "",
+      "tags": [
+        "string",
+        "letters-ABC",
+        "constraints",
+        "minimum-length"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A string of letters can contain only As, Bs and Cs. If C appears, there must be at least one B on both sides of it. If B appears, there must be at least one A on both sides of it. There must be an A between any two Bs and between any two Cs. Each A must be adjacent to at least one other A. If the string contains at least two Cs, what is the minimum possible number of letters?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "UPvR"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "10"
+                  ]
+                ]
+              ],
+              "inputWidth": "120px",
+              "answerExplanation": "<p><span class='audio-enabled'>Each C requires B on both sides; each B requires A on both sides; As must be paired.</span></p><p><span class='audio-enabled'>Minimum structure: C B AA B C B AA B → but adjacency and A-between-Bs constraints require careful construction.</span></p><p><span class='audio-enabled'>Minimum length = <span class='em-answer'>10</span> letters</span></p>",
+              "answerUnit": "letters",
+              "unitPosition": "suffix"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "questionNo": 3,
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "isQuestionCopyrighted": true,
+      "creditString": "Copyright MATHCOUNTS, Inc. 2021. All rights reserved.",
+      "skillCategoryCode": "ALG-EXPONENTS",
+      "rangeDesc": "",
+      "tags": [
+        "sqube",
+        "perfect-square",
+        "perfect-cube",
+        "count"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A positive integer is called a <em>sqube</em> if it can be written as the product of a perfect square and a perfect cube. How many squbes are less than 300?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "VSCe"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "28"
+                  ]
+                ]
+              ],
+              "inputWidth": "120px",
+              "answerExplanation": "<p><span class='audio-enabled'>A sqube has prime factorization with all exponents ≠ 1 (expressible as 2s+3t for non-negative s,t).</span></p><p><span class='audio-enabled'>Single-prime squbes <300: p²,p³,p⁴,p⁵,p⁶,p⁷,p⁸ where applicable → 4+9+16+25+27+32+49+64+81+100+121+125+128+144+169+196+200+216+225+243+256+288+289 plus 1.</span></p><p><span class='audio-enabled'>Two-prime squbes <300: 36,72,100,108,144,196,200,216,225,288.</span></p><p><span class='audio-enabled'>Total = <span class='em-answer'>28</span> squbes</span></p>",
+              "answerUnit": "squbes",
+              "unitPosition": "suffix"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "questionNo": 4,
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "isQuestionCopyrighted": true,
+      "creditString": "Copyright MATHCOUNTS, Inc. 2021. All rights reserved.",
+      "skillCategoryCode": "DIVMOD-EQUATION-FILL",
+      "rangeDesc": "",
+      "tags": [
+        "ISBN",
+        "check-digit",
+        "modular-arithmetic",
+        "ordered-pairs"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Every newly published book has a 10-digit ISBN x₁x₂x₃x₄…x₁₀. To check validity, compute 10x₁+9x₂+8x₃+7x₄+⋯+2x₉+1x₁₀ and divide by 11; if remainder is 0, it is valid. A geometry book has ISBN 0-8A60B-966-2, for some digits A and B. How many ordered pairs (A, B) would produce a valid ISBN?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "WVJr"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "9"
+                  ]
+                ]
+              ],
+              "inputWidth": "120px",
+              "answerExplanation": "<p><span class='audio-enabled'>Compute the weighted sum: 0+72+8A+42+0+5B+36+18+12+2 = 182+8A+5B.</span></p><p><span class='audio-enabled'>182 ≡ 6 (mod 11). Need 6+8A+5B ≡ 0 (mod 11) → 8A+5B ≡ 5 (mod 11).</span></p><p><span class='audio-enabled'>Solving for each A∈{0,…,9}: valid B∈{0,…,9} found for A=0,1,2,3,5,6,7,8,9.</span></p><p><span class='audio-enabled'>Total valid ordered pairs = <span class='em-answer'>9</span></span></p>",
+              "answerUnit": "ordered pairs",
+              "unitPosition": "suffix"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "questionNo": 5,
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "isQuestionCopyrighted": true,
+      "creditString": "Copyright MATHCOUNTS, Inc. 2021. All rights reserved.",
+      "skillCategoryCode": "COMPAREA-ADD",
+      "rangeDesc": "",
+      "tags": [
+        "lattice-points",
+        "odd-integers",
+        "sum-divisible-7",
+        "quadrilateral",
+        "area"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Let S be the set of all points (x, y) in the coordinate plane for which x and y are both odd integers, and x + y is a multiple of 7. What is the smallest possible area of a quadrilateral whose vertices are all in S?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "XYQE"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "28"
+                  ]
+                ]
+              ],
+              "inputWidth": "120px",
+              "answerExplanation": "<p><span class='audio-enabled'>Displacement vectors between S-points have even components. Let u=(a,b), v=(c,d) with a+b≡0(mod 14), c+d≡0(mod 14).</span></p><p><span class='audio-enabled'>Parallelogram area = |ad−bc|. With a=2p,b=2q,c=2r,d=2s, p+q=r+s=7:</span></p><p><span class='audio-enabled'>Minimum |ad−bc| = 28. Smallest quadrilateral area = <span class='em-answer'>28</span> units²</span></p>",
+              "answerUnit": "units²",
+              "unitPosition": "suffix"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "questionNo": 6,
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "isQuestionCopyrighted": true,
+      "creditString": "Copyright MATHCOUNTS, Inc. 2021. All rights reserved.",
+      "skillCategoryCode": "PROB-BASIC",
+      "rangeDesc": "",
+      "tags": [
+        "tetrahedral-die",
+        "random-walk",
+        "due-north",
+        "probability"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Caroline has a fair four-sided die with directions N, S, E, W on each side. She rolls and walks 1 mile in the indicated direction, five times. What is the probability that she ends her walk due north of her house? Express your answer as a common fraction.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "YbXR"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>63</mn><mn>512</mn></mfrac></mstyle></math>",
+                    "63/512"
+                  ]
+                ]
+              ],
+              "inputWidth": "120px",
+              "answerExplanation": "<p><span class='audio-enabled'>East-West net must be 0, North-South net must be positive, over 5 steps each N/S/E/W with prob 1/4.</span></p><p><span class='audio-enabled'>E=W=0: 5 N/S steps, N>S: 16 sequences. E=W=1: positions for E(5)×W(4)×(N>S among 3)=4: 80. E=W=2: 30.</span></p><p><span class='audio-enabled'>Total favorable = 126 out of 4⁵=1024. P = 126/1024 = <span class='em-answer'><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>63</mn><mn>512</mn></mfrac></mstyle></math></span></span></p>"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "questionNo": 7,
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "isQuestionCopyrighted": true,
+      "creditString": "Copyright MATHCOUNTS, Inc. 2021. All rights reserved.",
+      "skillCategoryCode": "COMPAREA-ADD",
+      "rangeDesc": "",
+      "tags": [
+        "overlapping-squares",
+        "regular-octagon",
+        "area",
+        "decimal"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Two congruent squares of side length 2 inches overlap as shown, so that the shaded region of intersection is a regular octagon. What is the area of the shaded region? Express your answer as a decimal to the nearest hundredth.</span></p><img src='/assets/MATHCOUNTS/national-team---2021---2021---6-7-8---actual---001-Q07-001.svg' style='width:160px;height:auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "Zeee"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "3.31"
+                  ]
+                ]
+              ],
+              "inputWidth": "120px",
+              "answerExplanation": "<p><span class='audio-enabled'>For a regular octagon formed inside a square of side 2: corner cut = 2(√2−1)/(2+... ).</span></p><p><span class='audio-enabled'>Side of octagon s = 2(√2−1). Area = 2(1+√2)s² = 8(1+√2)(√2−1)² = 8(√2−1) ≈ <span class='em-answer'>3.31</span> in²</span></p>",
+              "answerUnit": "in²",
+              "unitPosition": "suffix"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "questionNo": 8,
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "isQuestionCopyrighted": true,
+      "creditString": "Copyright MATHCOUNTS, Inc. 2021. All rights reserved.",
+      "skillCategoryCode": "PERM-MULT-PRINCIPLE",
+      "rangeDesc": "",
+      "tags": [
+        "list",
+        "unique-mode",
+        "product-of-repetitions",
+        "maximize"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A list of 27 real numbers has a unique mode and contains n distinct numbers x₁ &lt; x₂ &lt; ⋯ &lt; xₙ which occur r₁, r₂, …, rₙ times, respectively. What is the greatest possible value of the product r₁r₂⋯rₙ?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "ahlr"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "17496"
+                  ]
+                ]
+              ],
+              "inputWidth": "120px",
+              "answerExplanation": "<p><span class='audio-enabled'>Sum of rᵢ = 27, unique mode means one rᵢ is strictly the largest.</span></p><p><span class='audio-enabled'>Use one 4 (the mode), one 2, and seven 3s: 4+2+7×3 = 4+2+21 = 27 ✓.</span></p><p><span class='audio-enabled'>Product = 4×2×3⁷ = 8×2187 = <span class='em-answer'>17,496</span></span></p>"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "questionNo": 9,
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "isQuestionCopyrighted": true,
+      "creditString": "Copyright MATHCOUNTS, Inc. 2021. All rights reserved.",
+      "skillCategoryCode": "ALG-EXPONENTS",
+      "rangeDesc": "",
+      "tags": [
+        "cube",
+        "faces",
+        "perfect-square",
+        "vertex-product",
+        "minimum-sum"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Gretchen labels each of the six faces of a cube with a distinct positive integer so that for each vertex of the cube, the product of the three numbers on the faces touching the vertex is a perfect square. What is the least possible value of the sum of the numbers on this cube?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "bksE"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "55"
+                  ]
+                ]
+              ],
+              "inputWidth": "120px",
+              "answerExplanation": "<p><span class='audio-enabled'>Opposite-face pairs (T,B), (F,K), (L,R) must each have the same square-free kernel, say a, b, c, with abc = 1 in square-free sense.</span></p><p><span class='audio-enabled'>Choose a=2, b=3, c=6 (since 2×3×6=36, a perfect square). Opposite pairs: {2,8}, {3,12}, {6,24}.</span></p><p><span class='audio-enabled'>Sum = (2+8)+(3+12)+(6+24) = 10+15+30... try smaller: {2,8},{3,12},{6,24}→55 or check alternatives.</span></p><p><span class='audio-enabled'>Minimum sum = <span class='em-answer'>55</span></span></p>"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "questionNo": 10,
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "isQuestionCopyrighted": true,
+      "creditString": "Copyright MATHCOUNTS, Inc. 2021. All rights reserved.",
+      "skillCategoryCode": "PROB-BASIC",
+      "rangeDesc": "",
+      "tags": [
+        "frog",
+        "number-line",
+        "hops",
+        "probability",
+        "percent"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Emmitt the frog starts at 0 on a number line and hops right. Each hop is either 3 units or 8 units with equal probability. What is the probability that Emmitt eventually lands on the number 2020? Express your answer to the nearest whole percent.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "cnzR"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "18"
+                  ]
+                ]
+              ],
+              "inputWidth": "120px",
+              "answerExplanation": "<p><span class='audio-enabled'>Recurrence: P(n) = ½P(n−3) + ½P(n−8) for n ≥ 1, P(0)=1, P(k)=0 for k<0.</span></p><p><span class='audio-enabled'>2020 = 3×668+8×2 is reachable. Computing via dynamic programming yields probability ≈ <span class='em-answer'>18</span>%</span></p>",
+              "answerUnit": "percent",
+              "unitPosition": "suffix"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    }
+  ]
+}

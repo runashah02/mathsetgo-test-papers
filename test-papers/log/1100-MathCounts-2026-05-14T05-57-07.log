@@ -1,0 +1,496 @@
+[05:57:07] ══════════════════════════════════════════════════════════════════════
+[05:57:07] STARTUP
+[05:57:07] ══════════════════════════════════════════════════════════════════════
+[05:57:07] ✅ Anthropic client initialized (model: claude-opus-4-5-20251101)
+[05:57:07] ✅ General prompt loaded: ./general-prompt.txt
+[05:57:07]   📄 Loaded reference: required-data\question.model.js
+[05:57:07]   📄 Loaded reference: required-data\utility.js
+[05:57:07]   📄 Loaded sample: sample-test-papers\2014-15--MOEMS-Olympiad--1--E.json
+[05:57:07]   📄 Loaded sample: sample-test-papers\MATH-KANGAROO---benjamin---2009---2009---G-5-6---actual---001.json
+[05:57:07]   📄 Loaded sample: sample-test-papers\MATH-KANGAROO---benjamin---2010---2010---G-5-6---actual---001.json
+[05:57:07]   📄 Loaded sample: sample-test-papers\MATHCOUNTS---chapter-countdown---2015---2015---6-7-8---actual---001.json
+[05:57:07] ✅ Extra prompt loaded: .\1100-MathCounts\prompts\mathcounts-extra-prompt.txt
+[05:57:07] 📂 Found 46 PDF(s) in 1100-MathCounts\docs
+[05:57:07]   ⏭️  Already processed (skipping): MATHCOUNTS---chapter-countdown---2015---2015---6-7-8---actual---001.pdf
+[05:57:07] 
+[05:57:07] [1/45] 🔄 PROCESSING: MATHCOUNTS---chapter-countdown---2020---2020---6-7-8---actual---001.pdf
+[05:57:07]   [1/45] PDF loaded (452.8 KB base64)
+[05:57:07]     [1/45] API attempt 1/5...
+[06:04:11]     [1/45] ✅ API call successful (423872ms)
+[06:04:11]   [1/45] ✅ Written: 1100-MathCounts\json-data\MATHCOUNTS---chapter-countdown---2020---2020---6-7-8---actual---001.json
+[06:04:11]   [1/45] paperTitle: 2020 Chapter Competition Countdown Round Problems 1−80
+[06:04:11]   [1/45] contestCode: chapter-countdown
+[06:04:11]   [1/45] paperYear: 2020
+[06:04:11]   [1/45] questions: 80
+[06:04:16] 
+[06:04:16] [2/45] 🔄 PROCESSING: MATHCOUNTS---chapter-countdown---2026---2026---6-7-8---actual---001.pdf
+[06:04:16]   [2/45] PDF loaded (900.2 KB base64)
+[06:04:16]     [2/45] API attempt 1/5...
+[06:11:48]     [2/45] ✅ API call successful (451843ms)
+[06:11:48]     [2/45] ⚠️  Direct parse failed, trying brace extraction...
+[06:11:48] ❌ [2/45] FAILED: MATHCOUNTS---chapter-countdown---2026---2026---6-7-8---actual---001.pdf
+[06:11:48]    Error: Could not extract valid JSON from response
+[06:11:53] 
+[06:11:53] [3/45] 🔄 PROCESSING: MATHCOUNTS---chapter-sprint---1990---1990---6-7-8---actual---001.pdf
+[06:11:53]   [3/45] PDF loaded (521.0 KB base64)
+[06:11:53]     [3/45] API attempt 1/5...
+[06:15:16]     [3/45] ✅ API call successful (202601ms)
+[06:15:16]   [3/45] ✅ Written: 1100-MathCounts\json-data\MATHCOUNTS---chapter-sprint---1990---1990---6-7-8---actual---001.json
+[06:15:16]   [3/45] paperTitle: 1989-90 Chapter Competition Sprint Round
+[06:15:16]   [3/45] contestCode: chapter-sprint
+[06:15:16]   [3/45] paperYear: 1990
+[06:15:16]   [3/45] questions: 30
+[06:15:16] 
+[06:15:16] ⏸️  BATCH PAUSE — processed 3 PDFs
+[06:15:16]    Waiting 60s...
+[06:16:16] 
+[06:16:16] [4/45] 🔄 PROCESSING: MATHCOUNTS---chapter-sprint---1995---1995---6-7-8---actual---001.pdf
+[06:16:16]   [4/45] PDF loaded (865.6 KB base64)
+[06:16:16]     [4/45] API attempt 1/5...
+[06:20:35]     [4/45] ✅ API call successful (259277ms)
+[06:20:35]   [4/45] ✅ Written: 1100-MathCounts\json-data\MATHCOUNTS---chapter-sprint---1995---1995---6-7-8---actual---001.json
+[06:20:35]   [4/45] paperTitle: 1994-95 Chapter Competition Sprint Round
+[06:20:35]   [4/45] contestCode: chapter-sprint
+[06:20:35]   [4/45] paperYear: 1995
+[06:20:35]   [4/45] questions: 30
+[06:20:41] 
+[06:20:41] [5/45] 🔄 PROCESSING: MATHCOUNTS---chapter-sprint---2011---2011---6-7-8---actual---001.pdf
+[06:20:41]   [5/45] PDF loaded (1163.2 KB base64)
+[06:20:41]     [5/45] API attempt 1/5...
+[06:24:46]     [5/45] ✅ API call successful (245286ms)
+[06:24:46]   [5/45] ✅ Written: 1100-MathCounts\json-data\MATHCOUNTS---chapter-sprint---2011---2011---6-7-8---actual---001.json
+[06:24:46]   [5/45] paperTitle: 2011 Chapter Competition Sprint Round Problems 1–30
+[06:24:46]   [5/45] contestCode: chapter-sprint
+[06:24:46]   [5/45] paperYear: 2011
+[06:24:46]   [5/45] questions: 30
+[06:24:51] 
+[06:24:51] [6/45] 🔄 PROCESSING: MATHCOUNTS---chapter-sprint---2015---2015---6-7-8---actual---001.pdf
+[06:24:51]   [6/45] PDF loaded (1347.6 KB base64)
+[06:24:51]     [6/45] API attempt 1/5...
+[06:28:52]     [6/45] ✅ API call successful (240567ms)
+[06:28:52]   [6/45] ✅ Written: 1100-MathCounts\json-data\MATHCOUNTS---chapter-sprint---2015---2015---6-7-8---actual---001.json
+[06:28:52]   [6/45] paperTitle: 2015 Chapter Competition Sprint Round Problems 1−30
+[06:28:52]   [6/45] contestCode: chapter-sprint
+[06:28:52]   [6/45] paperYear: 2015
+[06:28:52]   [6/45] questions: 30
+[06:28:52] 
+[06:28:52] ⏸️  BATCH PAUSE — processed 3 PDFs
+[06:28:52]    Waiting 60s...
+[06:29:52] 
+[06:29:52] [7/45] 🔄 PROCESSING: MATHCOUNTS---chapter-sprint---2019---2019---6-7-8---actual---001.pdf
+[06:29:52]   [7/45] PDF loaded (1108.9 KB base64)
+[06:29:52]     [7/45] API attempt 1/5...
+[06:34:02]     [7/45] ✅ API call successful (250337ms)
+[06:34:02]   [7/45] ✅ Written: 1100-MathCounts\json-data\MATHCOUNTS---chapter-sprint---2019---2019---6-7-8---actual---001.json
+[06:34:02]   [7/45] paperTitle: 2019 Chapter Competition Sprint Round Problems 1−30
+[06:34:02]   [7/45] contestCode: chapter-sprint
+[06:34:02]   [7/45] paperYear: 2019
+[06:34:02]   [7/45] questions: 30
+[06:34:07] 
+[06:34:07] [8/45] 🔄 PROCESSING: MATHCOUNTS---chapter-sprint---2023---2023---6-7-8---actual---001.pdf
+[06:34:07]   [8/45] PDF loaded (2111.7 KB base64)
+[06:34:07]     [8/45] API attempt 1/5...
+[06:37:58]     [8/45] ✅ API call successful (230371ms)
+[06:37:58]   [8/45] ✅ Written: 1100-MathCounts\json-data\MATHCOUNTS---chapter-sprint---2023---2023---6-7-8---actual---001.json
+[06:37:58]   [8/45] paperTitle: 2023 Chapter Competition Sprint Round Problems 1−30
+[06:37:58]   [8/45] contestCode: chapter-sprint
+[06:37:58]   [8/45] paperYear: 2023
+[06:37:58]   [8/45] questions: 30
+[06:38:03] 
+[06:38:03] [9/45] 🔄 PROCESSING: MATHCOUNTS---chapter-sprint---2024---2024---6-7-8---actual---001.pdf
+[06:38:03]   [9/45] PDF loaded (844.0 KB base64)
+[06:38:03]     [9/45] API attempt 1/5...
+[06:42:04]     [9/45] ✅ API call successful (240826ms)
+[06:42:04]   [9/45] ✅ Written: 1100-MathCounts\json-data\MATHCOUNTS---chapter-sprint---2024---2024---6-7-8---actual---001.json
+[06:42:04]   [9/45] paperTitle: 2024 Chapter Competition Sprint Round Problems 1−30
+[06:42:04]   [9/45] contestCode: chapter-sprint
+[06:42:04]   [9/45] paperYear: 2024
+[06:42:04]   [9/45] questions: 30
+[06:42:04] 
+[06:42:04] ⏸️  BATCH PAUSE — processed 3 PDFs
+[06:42:04]    Waiting 60s...
+[06:43:04] 
+[06:43:04] [10/45] 🔄 PROCESSING: MATHCOUNTS---chapter-sprint---2025---2025---6-7-8---actual---001.pdf
+[06:43:04]   [10/45] PDF loaded (981.9 KB base64)
+[06:43:04]     [10/45] API attempt 1/5...
+[06:46:57]     [10/45] ✅ API call successful (232968ms)
+[06:46:57]   [10/45] ✅ Written: 1100-MathCounts\json-data\MATHCOUNTS---chapter-sprint---2025---2025---6-7-8---actual---001.json
+[06:46:57]   [10/45] paperTitle: 2025 Chapter Competition Sprint Round Problems 1−30
+[06:46:57]   [10/45] contestCode: chapter-sprint
+[06:46:57]   [10/45] paperYear: 2025
+[06:46:57]   [10/45] questions: 30
+[06:47:02] 
+[06:47:02] [11/45] 🔄 PROCESSING: MATHCOUNTS---chapter-sprint---2026---2026---6-7-8---actual---001.pdf
+[06:47:02]   [11/45] PDF loaded (1249.2 KB base64)
+[06:47:02]     [11/45] API attempt 1/5...
+[06:51:29]     [11/45] ✅ API call successful (266773ms)
+[06:51:29]   [11/45] ✅ Written: 1100-MathCounts\json-data\MATHCOUNTS---chapter-sprint---2026---2026---6-7-8---actual---001.json
+[06:51:29]   [11/45] paperTitle: 2026 Chapter Competition Sprint Round Problems 1−30
+[06:51:29]   [11/45] contestCode: chapter-sprint
+[06:51:29]   [11/45] paperYear: 2026
+[06:51:29]   [11/45] questions: 30
+[06:51:34] 
+[06:51:34] [12/45] 🔄 PROCESSING: MATHCOUNTS---chapter-target---2020---2020---6-7-8---actual---001.pdf
+[06:51:34]   [12/45] PDF loaded (1260.6 KB base64)
+[06:51:34]     [12/45] API attempt 1/5...
+[06:53:22]     [12/45] ✅ API call successful (107431ms)
+[06:53:22]   [12/45] ✅ Written: 1100-MathCounts\json-data\MATHCOUNTS---chapter-target---2020---2020---6-7-8---actual---001.json
+[06:53:22]   [12/45] paperTitle: 2020 Chapter Competition Target Round
+[06:53:22]   [12/45] contestCode: chapter-target
+[06:53:22]   [12/45] paperYear: 2020
+[06:53:22]   [12/45] questions: 8
+[06:53:22] 
+[06:53:22] ⏸️  BATCH PAUSE — processed 3 PDFs
+[06:53:22]    Waiting 60s...
+[06:54:22] 
+[06:54:22] [13/45] 🔄 PROCESSING: MATHCOUNTS---chapter-target---2024---2024---6-7-8---actual---001.pdf
+[06:54:22]   [13/45] PDF loaded (1222.6 KB base64)
+[06:54:22]     [13/45] API attempt 1/5...
+[06:55:57]     [13/45] ✅ API call successful (95681ms)
+[06:55:58]   [13/45] ✅ Written: 1100-MathCounts\json-data\MATHCOUNTS---chapter-target---2024---2024---6-7-8---actual---001.json
+[06:55:58]   [13/45] paperTitle: 2024 Chapter Competition Target Round
+[06:55:58]   [13/45] contestCode: chapter-target
+[06:55:58]   [13/45] paperYear: 2024
+[06:55:58]   [13/45] questions: 8
+[06:56:03] 
+[06:56:03] [14/45] 🔄 PROCESSING: MATHCOUNTS---chapter-target---2026---2026---6-7-8---actual---001.pdf
+[06:56:03]   [14/45] PDF loaded (497.5 KB base64)
+[06:56:03]     [14/45] API attempt 1/5...
+[06:57:36]     [14/45] ✅ API call successful (93587ms)
+[06:57:36]   [14/45] ✅ Written: 1100-MathCounts\json-data\MATHCOUNTS---chapter-target---2026---2026---6-7-8---actual---001.json
+[06:57:36]   [14/45] paperTitle: 2026 Chapter Competition Target Round Problems 1−8
+[06:57:36]   [14/45] contestCode: chapter-target
+[06:57:36]   [14/45] paperYear: 2026
+[06:57:36]   [14/45] questions: 8
+[06:57:42] 
+[06:57:42] [15/45] 🔄 PROCESSING: MATHCOUNTS---chapter-team---2014---2014---6-7-8---actual---001.pdf
+[06:57:42]   [15/45] PDF loaded (564.7 KB base64)
+[06:57:42]     [15/45] API attempt 1/5...
+[06:59:31]     [15/45] ✅ API call successful (109799ms)
+[06:59:31]   [15/45] ✅ Written: 1100-MathCounts\json-data\MATHCOUNTS---chapter-team---2014---2014---6-7-8---actual---001.json
+[06:59:31]   [15/45] paperTitle: 2014 Chapter Competition Team Round Problems 1−10
+[06:59:31]   [15/45] contestCode: chapter-team
+[06:59:31]   [15/45] paperYear: 2014
+[06:59:31]   [15/45] questions: 10
+[06:59:31] 
+[06:59:31] ⏸️  BATCH PAUSE — processed 3 PDFs
+[06:59:31]    Waiting 60s...
+[07:00:32] 
+[07:00:32] [16/45] 🔄 PROCESSING: MATHCOUNTS---chapter-team---2024---2024---6-7-8---actual---001.pdf
+[07:00:32]   [16/45] PDF loaded (610.2 KB base64)
+[07:00:32]     [16/45] API attempt 1/5...
+[07:02:20]     [16/45] ✅ API call successful (107911ms)
+[07:02:20]   [16/45] ✅ Written: 1100-MathCounts\json-data\MATHCOUNTS---chapter-team---2024---2024---6-7-8---actual---001.json
+[07:02:20]   [16/45] paperTitle: 2024 Chapter Competition Team Round Problems 1−10
+[07:02:20]   [16/45] contestCode: chapter-team
+[07:02:20]   [16/45] paperYear: 2024
+[07:02:20]   [16/45] questions: 10
+[07:02:25] 
+[07:02:25] [17/45] 🔄 PROCESSING: MATHCOUNTS---chapter-team---2026---2026---6-7-8---actual---001.pdf
+[07:02:25]   [17/45] PDF loaded (402.4 KB base64)
+[07:02:25]     [17/45] API attempt 1/5...
+[07:04:22]     [17/45] ✅ API call successful (116570ms)
+[07:04:22]   [17/45] ✅ Written: 1100-MathCounts\json-data\MATHCOUNTS---chapter-team---2026---2026---6-7-8---actual---001.json
+[07:04:22]   [17/45] paperTitle: 2026 Chapter Competition Team Round Problems 1−10
+[07:04:22]   [17/45] contestCode: chapter-team
+[07:04:22]   [17/45] paperYear: 2026
+[07:04:22]   [17/45] questions: 10
+[07:04:27] 
+[07:04:27] [18/45] 🔄 PROCESSING: MATHCOUNTS---national-countdown---2010---2010---6-7-8---actual---001.pdf
+[07:04:27]   [18/45] PDF loaded (1583.8 KB base64)
+[07:04:27]     [18/45] API attempt 1/5...
+[07:07:41]     [18/45] ✅ API call successful (193712ms)
+[07:07:41]   [18/45] ✅ Written: 1100-MathCounts\json-data\MATHCOUNTS---national-countdown---2010---2010---6-7-8---actual---001.json
+[07:07:41]   [18/45] paperTitle: 2010 National Competition Countdown Round Problems 1-25
+[07:07:41]   [18/45] contestCode: national-countdown
+[07:07:41]   [18/45] paperYear: 2010
+[07:07:41]   [18/45] questions: 25
+[07:07:41] 
+[07:07:41] ⏸️  BATCH PAUSE — processed 3 PDFs
+[07:07:41]    Waiting 60s...
+[07:08:41] 
+[07:08:41] [19/45] 🔄 PROCESSING: MATHCOUNTS---national-sprint---1995---1995---6-7-8---actual---001.pdf
+[07:08:41]   [19/45] PDF loaded (675.5 KB base64)
+[07:08:41]     [19/45] API attempt 1/5...
+[07:13:10]     [19/45] ✅ API call successful (269117ms)
+[07:13:10]   [19/45] ✅ Written: 1100-MathCounts\json-data\MATHCOUNTS---national-sprint---1995---1995---6-7-8---actual---001.json
+[07:13:10]   [19/45] paperTitle: 1994-95 National Competition Sprint Round
+[07:13:10]   [19/45] contestCode: national-sprint
+[07:13:10]   [19/45] paperYear: 1995
+[07:13:10]   [19/45] questions: 30
+[07:13:15] 
+[07:13:15] [20/45] 🔄 PROCESSING: MATHCOUNTS---national-sprint---2012---2012---6-7-8---actual---001.pdf
+[07:13:15]   [20/45] PDF loaded (1905.9 KB base64)
+[07:13:15]     [20/45] API attempt 1/5...
+[07:18:26]     [20/45] ✅ API call successful (311053ms)
+[07:18:26]   [20/45] ✅ Written: 1100-MathCounts\json-data\MATHCOUNTS---national-sprint---2012---2012---6-7-8---actual---001.json
+[07:18:26]   [20/45] paperTitle: 2012 National Competition Sprint Round Problems 1-30
+[07:18:26]   [20/45] contestCode: national-sprint
+[07:18:26]   [20/45] paperYear: 2012
+[07:18:26]   [20/45] questions: 30
+[07:18:31] 
+[07:18:31] [21/45] 🔄 PROCESSING: MATHCOUNTS---national-sprint---2014---2014---6-7-8---actual---001.pdf
+[07:18:31]   [21/45] PDF loaded (816.6 KB base64)
+[07:18:31]     [21/45] API attempt 1/5...
+[07:23:32]     [21/45] ✅ API call successful (300805ms)
+[07:23:32]   [21/45] ✅ Written: 1100-MathCounts\json-data\MATHCOUNTS---national-sprint---2014---2014---6-7-8---actual---001.json
+[07:23:32]   [21/45] paperTitle: 2014 National Competition Sprint Round Problems 1−30
+[07:23:32]   [21/45] contestCode: national-sprint
+[07:23:32]   [21/45] paperYear: 2014
+[07:23:32]   [21/45] questions: 30
+[07:23:32] 
+[07:23:32] ⏸️  BATCH PAUSE — processed 3 PDFs
+[07:23:32]    Waiting 60s...
+[07:24:32] 
+[07:24:32] [22/45] 🔄 PROCESSING: MATHCOUNTS---national-sprint---2017---2017---6-7-8---actual---001.pdf
+[07:24:32]   [22/45] PDF loaded (655.0 KB base64)
+[07:24:32]     [22/45] API attempt 1/5...
+[07:29:20]     [22/45] ✅ API call successful (287526ms)
+[07:29:20]   [22/45] ✅ Written: 1100-MathCounts\json-data\MATHCOUNTS---national-sprint---2017---2017---6-7-8---actual---001.json
+[07:29:20]   [22/45] paperTitle: 2017 National Competition Sprint Round Problems 1−30
+[07:29:20]   [22/45] contestCode: national-sprint
+[07:29:20]   [22/45] paperYear: 2017
+[07:29:20]   [22/45] questions: 30
+[07:29:25] 
+[07:29:25] [23/45] 🔄 PROCESSING: MATHCOUNTS---national-sprint--national-target--national-team---2021---2021---6-7-8---actual---001.pdf
+[07:29:25]   [23/45] PDF loaded (1006.1 KB base64)
+[07:29:25]     [23/45] API attempt 1/5...
+[07:35:30]     [23/45] ✅ API call successful (364550ms)
+[07:35:30]     [23/45] ⚠️  Direct parse failed, trying brace extraction...
+[07:35:30] ❌ [23/45] FAILED: MATHCOUNTS---national-sprint--national-target--national-team---2021---2021---6-7-8---actual---001.pdf
+[07:35:30]    Error: Could not extract valid JSON from response
+[07:35:35] 
+[07:35:35] [24/45] 🔄 PROCESSING: MATHCOUNTS---school-sprint---2000---2000---6-7-8---actual---001.pdf
+[07:35:35]   [24/45] PDF loaded (404.9 KB base64)
+[07:35:35]     [24/45] API attempt 1/5...
+[07:39:38]     [24/45] ✅ API call successful (243045ms)
+[07:39:38]   [24/45] ✅ Written: 1100-MathCounts\json-data\MATHCOUNTS---school-sprint---2000---2000---6-7-8---actual---001.json
+[07:39:38]   [24/45] paperTitle: 1999-2000 School Competition Sprint Round Problems 1-30
+[07:39:38]   [24/45] contestCode: school-sprint
+[07:39:38]   [24/45] paperYear: 2000
+[07:39:38]   [24/45] questions: 30
+[07:39:38] 
+[07:39:38] ⏸️  BATCH PAUSE — processed 3 PDFs
+[07:39:38]    Waiting 60s...
+[07:40:38] 
+[07:40:38] [25/45] 🔄 PROCESSING: MATHCOUNTS---school-sprint---2016---2016---6-7-8---actual---001.pdf
+[07:40:38]   [25/45] PDF loaded (1148.4 KB base64)
+[07:40:38]     [25/45] API attempt 1/5...
+[07:44:22]     [25/45] ✅ API call successful (224398ms)
+[07:44:22]   [25/45] ✅ Written: 1100-MathCounts\json-data\MATHCOUNTS---school-sprint---2016---2016---6-7-8---actual---001.json
+[07:44:22]   [25/45] paperTitle: 2016 School Competition Sprint Round Problems 1−30
+[07:44:22]   [25/45] contestCode: school-sprint
+[07:44:22]   [25/45] paperYear: 2016
+[07:44:22]   [25/45] questions: 30
+[07:44:28] 
+[07:44:28] [26/45] 🔄 PROCESSING: MATHCOUNTS---school-sprint---2018---2018---6-7-8---actual---001.pdf
+[07:44:28]   [26/45] PDF loaded (2109.0 KB base64)
+[07:44:28]     [26/45] API attempt 1/5...
+[07:48:06]     [26/45] ✅ API call successful (217956ms)
+[07:48:06]   [26/45] ✅ Written: 1100-MathCounts\json-data\MATHCOUNTS---school-sprint---2018---2018---6-7-8---actual---001.json
+[07:48:06]   [26/45] paperTitle: 2018 School Competition Sprint Round Problems 1−30
+[07:48:06]   [26/45] contestCode: school-sprint
+[07:48:06]   [26/45] paperYear: 2018
+[07:48:06]   [26/45] questions: 30
+[07:48:11] 
+[07:48:11] [27/45] 🔄 PROCESSING: MATHCOUNTS---school-sprint---2019---2019---6-7-8---actual---001.pdf
+[07:48:11]   [27/45] PDF loaded (2630.7 KB base64)
+[07:48:11]     [27/45] API attempt 1/5...
+[07:52:10]     [27/45] ✅ API call successful (238492ms)
+[07:52:10]   [27/45] ✅ Written: 1100-MathCounts\json-data\MATHCOUNTS---school-sprint---2019---2019---6-7-8---actual---001.json
+[07:52:10]   [27/45] paperTitle: 2019 School Competition Sprint Round Problems 1−30
+[07:52:10]   [27/45] contestCode: school-sprint
+[07:52:10]   [27/45] paperYear: 2019
+[07:52:10]   [27/45] questions: 30
+[07:52:10] 
+[07:52:10] ⏸️  BATCH PAUSE — processed 3 PDFs
+[07:52:10]    Waiting 60s...
+[07:53:10] 
+[07:53:10] [28/45] 🔄 PROCESSING: MATHCOUNTS---school-target---2017---2017---6-7-8---actual---001.pdf
+[07:53:10]   [28/45] PDF loaded (796.4 KB base64)
+[07:53:10]     [28/45] API attempt 1/5...
+[07:54:28]     [28/45] ✅ API call successful (78287ms)
+[07:54:28]   [28/45] ✅ Written: 1100-MathCounts\json-data\MATHCOUNTS---school-target---2017---2017---6-7-8---actual---001.json
+[07:54:28]   [28/45] paperTitle: 2017 School Competition Target Round
+[07:54:28]   [28/45] contestCode: school-target
+[07:54:28]   [28/45] paperYear: 2017
+[07:54:28]   [28/45] questions: 8
+[07:54:33] 
+[07:54:33] [29/45] 🔄 PROCESSING: MATHCOUNTS---state-countdown---2002---2002---6-7-8---actual---001.pdf
+[07:54:33]   [29/45] PDF loaded (69.1 KB base64)
+[07:54:33]     [29/45] API attempt 1/5...
+[08:01:57]     [29/45] ✅ API call successful (443614ms)
+[08:01:57]     [29/45] ⚠️  Direct parse failed, trying brace extraction...
+[08:01:57] ❌ [29/45] FAILED: MATHCOUNTS---state-countdown---2002---2002---6-7-8---actual---001.pdf
+[08:01:57]    Error: Could not extract valid JSON from response
+[08:02:02] 
+[08:02:02] [30/45] 🔄 PROCESSING: MATHCOUNTS---state-countdown---2005---2005---6-7-8---actual---001.pdf
+[08:02:02]   [30/45] PDF loaded (337.0 KB base64)
+[08:02:02]     [30/45] API attempt 1/5...
+[08:09:31]     [30/45] ✅ API call successful (448765ms)
+[08:09:31]     [30/45] ⚠️  Direct parse failed, trying brace extraction...
+[08:09:31] ❌ [30/45] FAILED: MATHCOUNTS---state-countdown---2005---2005---6-7-8---actual---001.pdf
+[08:09:31]    Error: Could not extract valid JSON from response
+[08:09:31] 
+[08:09:31] ⏸️  BATCH PAUSE — processed 3 PDFs
+[08:09:31]    Waiting 60s...
+[08:10:31] 
+[08:10:31] [31/45] 🔄 PROCESSING: MATHCOUNTS---state-countdown---2011---2011---6-7-8---actual---001.pdf
+[08:10:31]   [31/45] PDF loaded (621.8 KB base64)
+[08:10:31]     [31/45] API attempt 1/5...
+[08:17:50]     [31/45] ✅ API call successful (438952ms)
+[08:17:50]     [31/45] ⚠️  Direct parse failed, trying brace extraction...
+[08:17:50] ❌ [31/45] FAILED: MATHCOUNTS---state-countdown---2011---2011---6-7-8---actual---001.pdf
+[08:17:50]    Error: Could not extract valid JSON from response
+[08:17:55] 
+[08:17:55] [32/45] 🔄 PROCESSING: MATHCOUNTS---state-countdown---2026---2026---6-7-8---actual---001.pdf
+[08:17:55]   [32/45] PDF loaded (933.3 KB base64)
+[08:17:55]     [32/45] API attempt 1/5...
+[08:25:12]     [32/45] ✅ API call successful (436733ms)
+[08:25:12]     [32/45] ⚠️  Direct parse failed, trying brace extraction...
+[08:25:12] ❌ [32/45] FAILED: MATHCOUNTS---state-countdown---2026---2026---6-7-8---actual---001.pdf
+[08:25:12]    Error: Could not extract valid JSON from response
+[08:25:18] 
+[08:25:18] [33/45] 🔄 PROCESSING: MATHCOUNTS---state-sprint---1996---1996---6-7-8---actual---001.pdf
+[08:25:18]   [33/45] PDF loaded (685.9 KB base64)
+[08:25:18]     [33/45] API attempt 1/5...
+[08:29:10]     [33/45] ✅ API call successful (232917ms)
+[08:29:10]   [33/45] ✅ Written: 1100-MathCounts\json-data\MATHCOUNTS---state-sprint---1996---1996---6-7-8---actual---001.json
+[08:29:10]   [33/45] paperTitle: 1995-96 State Competition Sprint Round
+[08:29:10]   [33/45] contestCode: state-sprint
+[08:29:10]   [33/45] paperYear: 1996
+[08:29:10]   [33/45] questions: 30
+[08:29:10] 
+[08:29:10] ⏸️  BATCH PAUSE — processed 3 PDFs
+[08:29:10]    Waiting 60s...
+[08:30:11] 
+[08:30:11] [34/45] 🔄 PROCESSING: MATHCOUNTS---state-sprint---2010---2010---6-7-8---actual---001.pdf
+[08:30:11]   [34/45] PDF loaded (695.7 KB base64)
+[08:30:11]     [34/45] API attempt 1/5...
+[08:34:47]     [34/45] ✅ API call successful (276060ms)
+[08:34:47]   [34/45] ✅ Written: 1100-MathCounts\json-data\MATHCOUNTS---state-sprint---2010---2010---6-7-8---actual---001.json
+[08:34:47]   [34/45] paperTitle: 2010 State Competition Sprint Round Problems 1–30
+[08:34:47]   [34/45] contestCode: state-sprint
+[08:34:47]   [34/45] paperYear: 2010
+[08:34:47]   [34/45] questions: 30
+[08:34:52] 
+[08:34:52] [35/45] 🔄 PROCESSING: MATHCOUNTS---state-sprint---2011---2011---6-7-8---actual---001.pdf
+[08:34:52]   [35/45] PDF loaded (720.0 KB base64)
+[08:34:52]     [35/45] API attempt 1/5...
+[08:40:19]     [35/45] ✅ API call successful (326778ms)
+[08:40:19]   [35/45] ✅ Written: 1100-MathCounts\json-data\MATHCOUNTS---state-sprint---2011---2011---6-7-8---actual---001.json
+[08:40:19]   [35/45] paperTitle: 2011 State Competition Sprint Round Problems 1–30
+[08:40:19]   [35/45] contestCode: state-sprint
+[08:40:19]   [35/45] paperYear: 2011
+[08:40:19]   [35/45] questions: 30
+[08:40:24] 
+[08:40:24] [36/45] 🔄 PROCESSING: MATHCOUNTS---state-sprint---2012---2012---6-7-8---actual---001.pdf
+[08:40:24]   [36/45] PDF loaded (1558.3 KB base64)
+[08:40:24]     [36/45] API attempt 1/5...
+[08:44:34]     [36/45] ✅ API call successful (249374ms)
+[08:44:34]   [36/45] ✅ Written: 1100-MathCounts\json-data\MATHCOUNTS---state-sprint---2012---2012---6-7-8---actual---001.json
+[08:44:34]   [36/45] paperTitle: 2012 State Competition Sprint Round Problems 1–30
+[08:44:34]   [36/45] contestCode: state-sprint
+[08:44:34]   [36/45] paperYear: 2012
+[08:44:34]   [36/45] questions: 30
+[08:44:34] 
+[08:44:34] ⏸️  BATCH PAUSE — processed 3 PDFs
+[08:44:34]    Waiting 60s...
+[08:45:34] 
+[08:45:34] [37/45] 🔄 PROCESSING: MATHCOUNTS---state-sprint---2018---2018---6-7-8---actual---001.pdf
+[08:45:34]   [37/45] PDF loaded (844.3 KB base64)
+[08:45:34]     [37/45] API attempt 1/5...
+[08:49:48]     [37/45] ✅ API call successful (254083ms)
+[08:49:48]   [37/45] ✅ Written: 1100-MathCounts\json-data\MATHCOUNTS---state-sprint---2018---2018---6-7-8---actual---001.json
+[08:49:48]   [37/45] paperTitle: 2018 State Competition Sprint Round Problems 1−30
+[08:49:48]   [37/45] contestCode: state-sprint
+[08:49:48]   [37/45] paperYear: 2018
+[08:49:48]   [37/45] questions: 30
+[08:49:54] 
+[08:49:54] [38/45] 🔄 PROCESSING: MATHCOUNTS---state-sprint---2024---2024---6-7-8---actual---001.pdf
+[08:49:54]   [38/45] PDF loaded (988.7 KB base64)
+[08:49:54]     [38/45] API attempt 1/5...
+[08:54:09]     [38/45] ✅ API call successful (255618ms)
+[08:54:09]   [38/45] ✅ Written: 1100-MathCounts\json-data\MATHCOUNTS---state-sprint---2024---2024---6-7-8---actual---001.json
+[08:54:09]   [38/45] paperTitle: 2024 State Competition Sprint Round Problems 1−30
+[08:54:09]   [38/45] contestCode: state-sprint
+[08:54:09]   [38/45] paperYear: 2024
+[08:54:09]   [38/45] questions: 30
+[08:54:15] 
+[08:54:15] [39/45] 🔄 PROCESSING: MATHCOUNTS---state-sprint---2026---2026---6-7-8---actual---001.pdf
+[08:54:15]   [39/45] PDF loaded (1055.3 KB base64)
+[08:54:15]     [39/45] API attempt 1/5...
+[08:58:10]     [39/45] ✅ API call successful (234860ms)
+[08:58:10]   [39/45] ✅ Written: 1100-MathCounts\json-data\MATHCOUNTS---state-sprint---2026---2026---6-7-8---actual---001.json
+[08:58:10]   [39/45] paperTitle: 2026 State Competition Sprint Round Problems 1–30
+[08:58:10]   [39/45] contestCode: state-sprint
+[08:58:10]   [39/45] paperYear: 2026
+[08:58:10]   [39/45] questions: 30
+[08:58:10] 
+[08:58:10] ⏸️  BATCH PAUSE — processed 3 PDFs
+[08:58:10]    Waiting 60s...
+[08:59:10] 
+[08:59:10] [40/45] 🔄 PROCESSING: MATHCOUNTS---state-target---2010---2010---6-7-8---actual---001.pdf
+[08:59:10]   [40/45] PDF loaded (143.6 KB base64)
+[08:59:10]     [40/45] API attempt 1/5...
+[09:01:39]     [40/45] ✅ API call successful (149230ms)
+[09:01:39]   [40/45] ✅ Written: 1100-MathCounts\json-data\MATHCOUNTS---state-target---2010---2010---6-7-8---actual---001.json
+[09:01:39]   [40/45] paperTitle: 2010 State Competition Target Round
+[09:01:39]   [40/45] contestCode: state-target
+[09:01:39]   [40/45] paperYear: 2010
+[09:01:39]   [40/45] questions: 8
+[09:01:45] 
+[09:01:45] [41/45] 🔄 PROCESSING: MATHCOUNTS---state-target---2024---2024---6-7-8---actual---001.pdf
+[09:01:45]   [41/45] PDF loaded (786.3 KB base64)
+[09:01:45]     [41/45] API attempt 1/5...
+[09:03:37]     [41/45] ✅ API call successful (112235ms)
+[09:03:37]   [41/45] ✅ Written: 1100-MathCounts\json-data\MATHCOUNTS---state-target---2024---2024---6-7-8---actual---001.json
+[09:03:37]   [41/45] paperTitle: 2024 State Competition Target Round
+[09:03:37]   [41/45] contestCode: state-target
+[09:03:37]   [41/45] paperYear: 2024
+[09:03:37]   [41/45] questions: 8
+[09:03:42] 
+[09:03:42] [42/45] 🔄 PROCESSING: MATHCOUNTS---state-target---2026---2026---6-7-8---actual---001.pdf
+[09:03:42]   [42/45] PDF loaded (705.8 KB base64)
+[09:03:42]     [42/45] API attempt 1/5...
+[09:05:50]     [42/45] ✅ API call successful (128187ms)
+[09:05:50]   [42/45] ✅ Written: 1100-MathCounts\json-data\MATHCOUNTS---state-target---2026---2026---6-7-8---actual---001.json
+[09:05:50]   [42/45] paperTitle: 2026 State Competition Target Round Problems 1−8
+[09:05:50]   [42/45] contestCode: state-target
+[09:05:50]   [42/45] paperYear: 2026
+[09:05:50]   [42/45] questions: 8
+[09:05:50] 
+[09:05:50] ⏸️  BATCH PAUSE — processed 3 PDFs
+[09:05:50]    Waiting 60s...
+[09:06:51] 
+[09:06:51] [43/45] 🔄 PROCESSING: MATHCOUNTS---state-team---2024---2024---6-7-8---actual---001.pdf
+[09:06:51]   [43/45] PDF loaded (541.7 KB base64)
+[09:06:51]     [43/45] API attempt 1/5...
+[09:09:12]     [43/45] ✅ API call successful (141300ms)
+[09:09:12]   [43/45] ✅ Written: 1100-MathCounts\json-data\MATHCOUNTS---state-team---2024---2024---6-7-8---actual---001.json
+[09:09:12]   [43/45] paperTitle: 2024 State Competition Team Round Problems 1−10
+[09:09:12]   [43/45] contestCode: state-team
+[09:09:12]   [43/45] paperYear: 2024
+[09:09:12]   [43/45] questions: 10
+[09:09:17] 
+[09:09:17] [44/45] 🔄 PROCESSING: MATHCOUNTS---state-team---2025---2025---6-7-8---actual---001.pdf
+[09:09:17]   [44/45] PDF loaded (322.7 KB base64)
+[09:09:17]     [44/45] API attempt 1/5...
+[09:11:59]     [44/45] ⚠️  Attempt 1 failed: terminated
+[09:12:04]     [44/45] API attempt 2/5...
+[09:14:18]     [44/45] ✅ API call successful (134156ms)
+[09:14:18]   [44/45] ✅ Written: 1100-MathCounts\json-data\MATHCOUNTS---state-team---2025---2025---6-7-8---actual---001.json
+[09:14:18]   [44/45] paperTitle: 2025 State Competition Team Round Problems 1−10
+[09:14:18]   [44/45] contestCode: state-team
+[09:14:18]   [44/45] paperYear: 2025
+[09:14:18]   [44/45] questions: 10
+[09:14:23] 
+[09:14:23] [45/45] 🔄 PROCESSING: MATHCOUNTS---state-team---2026---2026---6-7-8---actual---001.pdf
+[09:14:23]   [45/45] PDF loaded (697.6 KB base64)
+[09:14:23]     [45/45] API attempt 1/5...
+[09:16:54]     [45/45] ✅ API call successful (150706ms)
+[09:16:54]   [45/45] ✅ Written: 1100-MathCounts\json-data\MATHCOUNTS---state-team---2026---2026---6-7-8---actual---001.json
+[09:16:54]   [45/45] paperTitle: 2026 State Competition Team Round Problems 1−10
+[09:16:54]   [45/45] contestCode: state-team
+[09:16:54]   [45/45] paperYear: 2026
+[09:16:54]   [45/45] questions: 10

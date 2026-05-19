@@ -1,0 +1,304 @@
+{
+  "paperTitle": "Olympiad 22",
+  "contestCode": "division-e",
+  "paperYear": 1983,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the day of the week 365 days from today given two days ago was Sunday",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 3,
+      "isQuestionCopyrighted": true,
+      "tags": [
+        "calendar",
+        "days-of-week",
+        "modular-arithmetic"
+      ],
+      "skillCategoryCode": "DIVMOD-CALENDAR",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Suppose two days ago was Sunday. What day of the week will 365 days from today then be?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "22a01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "Wednesday"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Two days ago was Sunday, so today is Tuesday.</span></p><p><span class='audio-enabled'>365 days = 52 weeks + 1 day. 52 weeks from today is still Tuesday. One more day = <span class='em-answer'>Wednesday</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the starting number in a flow diagram: Start → ×4 → +8 → ÷3 → 28",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "tags": [
+        "inverse-operations",
+        "work-backwards",
+        "algebra"
+      ],
+      "skillCategoryCode": "CHAIN-DIRECT-REL",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>What should the starting number be in the above diagram?</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---1983-1984---G-04-05-06---actual---002-Q02-001.svg' style='width:380px; height:auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "22a02"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "19"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Work backward from the result 28.</span></p><p><span class='audio-enabled'>Before ÷3: 28 × 3 = 84. Before +8: 84 − 8 = 76. Before ×4: 76 ÷ 4 = <span class='em-answer'>19</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the minimum number of 2×3 inch tiles to cover a 2-foot square region",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "tags": [
+        "area",
+        "tiling",
+        "unit-conversion"
+      ],
+      "skillCategoryCode": "IQ-PERIMETER",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A rectangular tile is 2 inches by 3 inches. What is the least number of tiles that are needed to completely cover a square region 2 feet on each side?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "22a03"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "96"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>2 feet = 24 inches. Area of square = 24 × 24 = 576 square inches.</span></p><p><span class='audio-enabled'>Area of one tile = 2 × 3 = 6 square inches.</span></p><p><span class='audio-enabled'>Number of tiles = 576 ÷ 6 = <span class='em-answer'>96</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Determine which total score is possible when 6 arrows land on a target with regions worth 3, 5, 7",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "isQuestionCopyrighted": true,
+      "tags": [
+        "parity",
+        "combinations",
+        "target"
+      ],
+      "skillCategoryCode": "PERM-COMB-LIST",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Six arrows land on the target shown at the right. Each arrow is in one of the regions of the target. Which of the following total scores is possible: 16, 19, 26, 31, 41, 44?</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---1983-1984---G-04-05-06---actual---002-Q04-001.svg' style='width:160px; height:auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "22a04"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "26"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Total score range: 6 × 3 = 18 (min) to 6 × 7 = 42 (max). So 16 and 44 are impossible.</span></p><p><span class='audio-enabled'>Each region value (3, 5, 7) is odd, so the sum of any two scores is even. The sum of 6 scores (3 pairs) is also even. So 19, 31, and 41 (odd sums) are impossible.</span></p><p><span class='audio-enabled'>Only <span class='em-answer'>26</span> is possible, e.g., (3,3,3,3,7,7).</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the largest N that divides both 17 and 30 with the same remainder",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "isQuestionCopyrighted": true,
+      "tags": [
+        "remainder",
+        "divisors",
+        "number-theory"
+      ],
+      "skillCategoryCode": "DIVMOD-CRT-SAME-R",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A number N divides each of 17 and 30 with the same remainder in each case. What is the largest value N can have?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "22a05"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "13"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>If N divides 17 and 30 with the same remainder R, then N divides their difference: 30 − 17 = 13.</span></p><p><span class='audio-enabled'>The largest divisor of 13 (which is prime) is 13 itself. Check: 17 ÷ 13 = 1 remainder 4; 30 ÷ 13 = 2 remainder 4. ✓</span></p><p><span class='audio-enabled'>The largest value N can have is <span class='em-answer'>13</span>.</span></p>"
+    }
+  ]
+}

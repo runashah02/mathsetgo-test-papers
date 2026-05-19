@@ -1,0 +1,259 @@
+{
+  "paperTitle": "Olympiad 74",
+  "contestCode": "division-e",
+  "paperYear": 1993,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "30 bikers on bicycles and tandems, total 23 vehicles — find number of tandems",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 3,
+      "tags": ["chicken-rabbit", "algebra", "two-quantities"],
+      "skillCategoryCode": "CHICK-REPLACE",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "Source: MOEMS (Mathematical Olympiads for Elementary and Middle Schools), Division E, 1993–1994",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A group of 30 bikers went on a trip. Some rode bicycles and the others rode &ldquo;tandems&rdquo;. (A tandem is a bicycle that is ridden by 2 people at the same time.) If the total number of bicycles and tandems was 23, how many tandems were used?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["i101"],
+              "allowedAnswers": [[["7"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>If there were no tandems on the trip, only 23 people could have gone on the trip. Then 7 people of the 30 would have been left out.</span></p><p><span class='audio-enabled'>There must have been <strong>7 tandems</strong> for the 7 extra people.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Arithmetic sequence starting at 7 with common difference 3 — find 100th term",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": ["arithmetic-sequence", "nth-term", "pattern"],
+      "skillCategoryCode": "PATTERN-NTH-ELEMENT",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "Source: MOEMS (Mathematical Olympiads for Elementary and Middle Schools), Division E, 1993–1994",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The following number sequence is formed by starting with 7 and then adding 3 to each term to get the next term: 7, 10, 13, 16, 19, &hellip; . The 1st term of the sequence is 7, the 2nd term is 10, and so forth. What is the 100th term?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["i201"],
+              "allowedAnswers": [[["304"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Make a table and look for a pattern. Since successive numbers of the sequence increase by 3, show the associated multiples of 3, M(3), in the table. Notice that the 100th multiple of 3 corresponds to the missing term of the sequence.</span></p><div class='scroller-h'><table class='number-tbl'><tr><th>Order</th><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>&hellip;</td><td>100</td></tr><tr><th>Sequence</th><td>7</td><td>10</td><td>13</td><td>16</td><td>19</td><td>&hellip;</td><td>?</td></tr><tr><th>M(3)</th><td>3</td><td>6</td><td>9</td><td>12</td><td>15</td><td>&hellip;</td><td>300</td></tr></table></div><p><span class='audio-enabled'>Also notice that each number of the sequence is 4 more than the corresponding multiple of 3. The required number is 300 + 4 = <strong>304</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Sunglasses and case together cost $10, sunglasses cost $9 more — find cost of case",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": ["sum-difference", "algebra", "two-quantities"],
+      "skillCategoryCode": "TWOQ-SUM-DIFF",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "Source: MOEMS (Mathematical Olympiads for Elementary and Middle Schools), Division E, 1993–1994",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The cost of sunglasses and a case for them is $10. If the sunglasses cost $9 more than the case, what is the cost of the case?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["i301"],
+              "allowedAnswers": [[["$0.50", "50 cents", "0.50", "50¢"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>Method 1:</strong> Suppose the cost of the case is C dollars. Then the cost of the sunglasses is C + 9 dollars. Together the cost is C + C + 9 dollars, which has to be $10. Clearly C + C is $1, so C must be a half-dollar or <strong>$0.50</strong>.</span></p><p><span class='audio-enabled'><strong>Method 2:</strong> If the total cost of two objects is $10, the average cost of each is $5. Since the costs of the sunglasses and the case differ by $9, each must differ from the average by $4.50. The case costs $5 &minus; $4.50 = <strong>$0.50</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Staircase tower of unit cubes — count unit cubes not visible",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": ["3D-visualization", "cube-count", "hidden-cubes"],
+      "skillCategoryCode": "VIS3D-CUBE-COUNT",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "Source: MOEMS (Mathematical Olympiads for Elementary and Middle Schools), Division E, 1993–1994",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The tower shown at the right is made of unit cubes stacked on top of each other. Some of the unit cubes are not visible. How many unit cubes are not visible?</span></p><div><img src='/assets/MOEMS/division-e/MOEMS---division-E---1993-1994---G-04-05-06---actual---004-Q04-001.svg' style='width:150px; height: auto;' class='mb-2' /></div>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["i401"],
+              "allowedAnswers": [[["20"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>Method 1:</strong> Make a table of the number of cubes hidden from view in each layer from the top down. The sum of the numbers of hidden cubes in each layer is 20.</span></p><div class='scroller-h'><table class='number-tbl'><tr><th>Layer</th><th>Number of cubes hidden</th></tr><tr><td>1</td><td>0</td></tr><tr><td>2</td><td>1 = 1</td></tr><tr><td>3</td><td>1+2 = 3</td></tr><tr><td>4</td><td>1+2+3 = 6</td></tr><tr><td>5</td><td>1+2+3+4 = 10</td></tr><tr><td colspan='2'>Total = <strong>20</strong></td></tr></table></div><p><span class='audio-enabled'><strong>Method 2:</strong> Calculate the total number of cubes in the tower (35). Count the number of visible cubes (15). The difference is the number of cubes which are not visible: 35 &minus; 15 = <strong>20</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Greatest number of intersection points from 2 circles and 2 straight lines",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": ["intersections", "circles", "lines", "geometry"],
+      "skillCategoryCode": "CSHAPE-SIMPLE-SMALL",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "Source: MOEMS (Mathematical Olympiads for Elementary and Middle Schools), Division E, 1993–1994",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>What is the greatest number of points of intersection that can occur when 2 different circles and 2 different straight lines are drawn on the same piece of paper?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["i501"],
+              "allowedAnswers": [[["11"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>Method 1:</strong> Make a diagram. Two geometric figures intersect if they have one or more points in common. Draw two circles which intersect in 2 points. Draw a line which intersects the two circles in 4 points. Draw another line which intersects the two circles in 4 points and also intersects the first line. There are 11 points of intersection.</span></p><p><span class='audio-enabled'><strong>Method 2:</strong> Make a table of the maximum number of points of intersection.</span></p><div class='scroller-h'><table class='number-tbl'><tr><th>Geometric Figures</th><th>Number of Common Points</th></tr><tr><td>2 Circles</td><td>2</td></tr><tr><td>Line (1) and 2 circles</td><td>4</td></tr><tr><td>Line (2) and 2 circles</td><td>4</td></tr><tr><td>2 lines</td><td>1</td></tr><tr><td><strong>Total</strong></td><td><strong>11</strong></td></tr></table></div>"
+    }
+  ]
+}

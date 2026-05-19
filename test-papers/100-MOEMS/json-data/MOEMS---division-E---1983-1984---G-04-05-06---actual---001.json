@@ -1,0 +1,306 @@
+{
+  "paperTitle": "Olympiad 21",
+  "contestCode": "division-e",
+  "paperYear": 1983,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the number of nickels when $6 is exchanged for equal numbers of nickels and dimes",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "isQuestionCopyrighted": true,
+      "tags": [
+        "coins",
+        "money",
+        "algebra"
+      ],
+      "skillCategoryCode": "TWOQ-DIOPHANTINE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Six dollars were exchanged for nickels and dimes. The number of nickels was the same as the number of dimes. How many nickels were there in the change?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "21a01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "40"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>One nickel and one dime together are worth 15¢. $6.00 ÷ $0.15 = 40.</span></p><p><span class='audio-enabled'>There are <span class='em-answer'>40</span> nickels (and 40 dimes).</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the sum A+B+H in the multiplication BA × 7 = HAA where A, B, H are different digits",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "isQuestionCopyrighted": true,
+      "tags": [
+        "cryptarithmetic",
+        "multiplication",
+        "digit-puzzle"
+      ],
+      "skillCategoryCode": "CRYPT-MULT",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In the multiplication example at the right, A, B, and H represent different digits. What is the sum of A, B, and H?</span></p><div class='scroller-h'><table style='border-collapse:collapse; margin:8px auto; font-size:1.1em;'><tr><td style='text-align:right; padding:2px 10px;'>B A</td></tr><tr><td style='text-align:right; padding:2px 10px;'>× 7</td></tr><tr><td style='text-align:right; padding:2px 10px; border-top:2px solid #333;'>H A A</td></tr></table></div>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "21a02"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "15"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>A × 7 must end in A. Only 0 and 5 satisfy this. Since A and B are different, A ≠ 0, so A = 5.</span></p><p><span class='audio-enabled'>The carry from A × 7 = 35 is 3. B × 7 + 3 must end in 5 (the tens digit A). So B × 7 = 42, meaning B = 6.</span></p><p><span class='audio-enabled'>BA × 7 = 65 × 7 = 455. So HAA = 455, meaning H = 4.</span></p><p><span class='audio-enabled'>A + B + H = 5 + 6 + 4 = <span class='em-answer'>15</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find total selling price of 350 lb of cheese packaged in 1¾ lb boxes at $1.75 each",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "tags": [
+        "division",
+        "fractions",
+        "money"
+      ],
+      "skillCategoryCode": "DIVMOD-RATE-SHARE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A total of 350 pounds of cheese is packaged into boxes each containing 1¾ pounds of cheese. Each box is then sold for $1.75. What is the total selling price of all of the boxes of cheese?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "21a03"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "$350",
+                    "350"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Number of boxes = 350 ÷ 1¾ = 350 ÷ 7/4 = 350 × 4/7 = 200 boxes.</span></p><p><span class='audio-enabled'>Total selling price = 200 × $1.75 = <span class='em-answer'>$350</span>. (Note: 1¾ = 1.75 = $1.75, so price per box equals weight per box in dollars.)</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find how many of the 16 cubes from a 4×4×1 painted block have an even number of red faces",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "isQuestionCopyrighted": true,
+      "tags": [
+        "painted-cube",
+        "counting",
+        "3d-visualization"
+      ],
+      "skillCategoryCode": "VIS3D-IDENTIFY-NET",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A wooden block is 4 inches long, 4 inches wide, and 1 inch high. The block is painted red on all six sides and then cut into sixteen 1-inch cubes. How many of the cubes each have a total number of red faces that is an even number?</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---1983-1984---G-04-05-06---actual---001-Q04-001.svg' style='width:200px; height:auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "21a04"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "8"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Each of the 4 corner cubes has 4 red faces (top + bottom + 2 sides) → even. ✓</span></p><p><span class='audio-enabled'>Each of the 8 edge non-corner cubes has 3 red faces (top + bottom + 1 side) → odd. ✗</span></p><p><span class='audio-enabled'>Each of the 4 interior cubes has 2 red faces (top + bottom) → even. ✓</span></p><p><span class='audio-enabled'>Total with even number of red faces: 4 + 4 = <span class='em-answer'>8</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the youngest brother's share when $1200 is divided so each gets $100 more than the next younger",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "isQuestionCopyrighted": true,
+      "tags": [
+        "arithmetic-sequence",
+        "sharing",
+        "algebra"
+      ],
+      "skillCategoryCode": "GAUSS-FIND-SEQ-FROM-SUM",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>$1,200 is divided among four brothers so that each gets $100 more than the brother who is his next younger brother. How much does the youngest brother get?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "21a05"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "$150",
+                    "150"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Let the youngest brother&#39;s share be Y. The four shares are Y, Y+100, Y+200, Y+300.</span></p><p><span class='audio-enabled'>Total: 4Y + 600 = 1200, so 4Y = 600 and Y = 150.</span></p><p><span class='audio-enabled'>The youngest brother gets <span class='em-answer'>$150</span>.</span></p>"
+    }
+  ]
+}

@@ -1,0 +1,249 @@
+{
+  "paperTitle": "Olympiad 41",
+  "contestCode": "division-e",
+  "paperYear": 1987,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find what time a 12-hour clock shows 1000 hours from 2 o'clock",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 3,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["clocks", "modular-arithmetic", "remainder"],
+      "skillCategoryCode": "DIVMOD-CALENDAR",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Suppose the time is now 2 o&rsquo;clock on a twelve-hour clock which runs continuously. What time will it show 1,000 hours from now?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["6a01"],
+              "allowedAnswers": [[["6 o'clock", "6", "6:00"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>The time 2 o&rsquo;clock is repeated every twelve hours. There are 83 twelves in 1000 plus a remainder of 4. Therefore the clock will show a time of <span class='em-answer'>6 o&rsquo;clock</span> 1000 hours from now.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the number removed from a set of five when average changes",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["mean", "average", "word-problem"],
+      "skillCategoryCode": "GAUSS-WP-MANUAL-CALC",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The average of five numbers is 6. If one of the five numbers is removed, the average of the four remaining numbers is 7. What is the value of the number that was removed?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["6b01"],
+              "allowedAnswers": [[["2"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>The sum of the five numbers is 5 &times; 6 = 30. After the number is removed, the sum of the remaining four numbers is 4 &times; 7 = 28. The number removed is 30 &minus; 28 = <span class='em-answer'>2</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find N, the position of 528 in the sequence 3, 10, 17, ... counting by 7s",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["arithmetic-sequence", "pattern", "nth-term"],
+      "skillCategoryCode": "PATTERN-NTH-ELEMENT",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>If you start with 3 and count by 7s, you get the terms of the sequence 3, 10, 17, &hellip;, 528 where 3 is the 1st term, 10 is the 2nd term, 17 is the 3rd term, and so forth up to 528 which is the Nth term. What is the value of N?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["6c01"],
+              "allowedAnswers": [[["76"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Compare each term of the sequence with its corresponding multiple of 7. Notice that each multiple of 7 is 4 more than the corresponding term of the sequence. The multiple of 7 that corresponds to 528 is 528 + 4 = 532. Since 532 = 7 &times; 76, 528 is the 76th term of the sequence.</span></p><p><span class='audio-enabled'>Therefore <span class='em-answer'>N = 76</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Count perfect squares less than 10,000",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["perfect-squares", "counting", "number-theory"],
+      "skillCategoryCode": "DIVMOD-PERFECT-SQUARE-FACTORS",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>When a counting number is multiplied by itself, the result is a perfect square. For example 1, 4, and 9 are perfect squares because 1 &times; 1 = 1, 2 &times; 2 = 4, and 3 &times; 3 = 9. How many perfect squares are less than 10,000?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["6d01"],
+              "allowedAnswers": [[["99"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Since 10,000 = 100 &times; 100, each of the perfect squares 1 &times; 1, 2 &times; 2, 3 &times; 3, &hellip;, 99 &times; 99 is less than 100 &times; 100. There are <span class='em-answer'>99</span> numbers in the above sequence.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find number of 2-person tables in restaurant with 30 tables seating 81 people",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["simultaneous-equations", "word-problem", "chicken-rabbit"],
+      "skillCategoryCode": "CHICK-STRATEGY-ASSUME-REPLACE",
+      "rangeDesc": "more than 10 animals",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A restaurant has a total of 30 tables which are of two types. The first type seats two people at each table; the second type seats five people at each table. A total of 81 people are seated when all seats are occupied. How many tables for two are there?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["6e01"],
+              "allowedAnswers": [[["23"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>Method 1:</strong> Suppose just 2 people were seated at each of the 30 tables. Then a total of 60 people would be seated. Since the seating capacity is 81, there would be 21 vacant seats. Each of the tables for 5 people has 3 vacant seats. There must be 7 tables that seat 5 people. Thus there must be <span class='em-answer'>23 tables</span> that seat 2 people.</span></p><p><span class='audio-enabled'><strong>Method 2 (Algebra):</strong> Let T = number of tables for 2 and F = number of tables for 5. T + F = 30 and 2T + 5F = 81. Multiply first equation by 5: 5T + 5F = 150. Subtract second equation: 3T = 69. Therefore T = 23.</span></p>"
+    }
+  ]
+}

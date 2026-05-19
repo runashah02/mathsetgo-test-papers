@@ -1,0 +1,304 @@
+{
+  "paperTitle": "Set 14: Olympiad 3",
+  "contestCode": "division-m",
+  "paperYear": 2014,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the sum of missing digits in incomplete long division",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 3,
+      "tags": [
+        "long-division",
+        "missing-digits",
+        "arithmetic"
+      ],
+      "skillCategoryCode": "CRYPT-LONG-DIVISION",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Using the incomplete division shown, find the sum of the missing digits in the four empty boxes.</span></p><img src='/assets/MOEMS/division-m/MOEMS---division-M---2014-2015---G-06-07-08---actual---003-Q01-001.svg' style='width:150px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "3a01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "21"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Use the rules for long division.</em></span></p><p><span class='audio-enabled'>The 1 in the quotient multiplies the 3□ in the divisor to get 36. Thus the □ must be filled with a 6.</span></p><p><span class='audio-enabled'>When 36 is subtracted from 5□ the result is 22. Thus the □ must be filled with 8.</span></p><p><span class='audio-enabled'>When 2□6 is subtracted from 226 the result is 10. Thus □ must be filled with a 1.</span></p><p><span class='audio-enabled'>The number in the □ in the quotient multiplies by 36 results in 216. Thus the □ is filled with a 6.</span></p><p><span class='audio-enabled'>The sum of the four unknown numbers is 6 + 8 + 1 + 6 = <strong>21</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Mirror reflection of clock - find minutes until next shown time",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "tags": [
+        "mirror-image",
+        "clock",
+        "time"
+      ],
+      "skillCategoryCode": "SYM-MIRROR-LETTER",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Soshana looks in a mirror and sees the reflection of a clock behind her as shown in the figure. How many <strong>minutes</strong> later will the reflection in the mirror of the same clock next show the image shown in figure B?</span></p><img src='/assets/MOEMS/division-m/MOEMS---division-M---2014-2015---G-06-07-08---actual---003-Q02-001.svg' style='width:250px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "3b01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "95"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Since the clocks are mirror images of the real time, consider the hands of the clock moving counter-clockwise.</em></span></p><p><span class='audio-enabled'>If the hands of the clock in figure A move counter-clockwise to end at the position in figure B, the time will change from 2:25 to 12:50. This will take <strong>95 minutes</strong>.</span></p><p><span class='audio-enabled'>[1 hour and 35 minutes is unacceptable]</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Reflect each clock over a vertical line connecting 12 and 6.</em></span></p><p><span class='audio-enabled'>Reflecting the clock in figure A results in the time 9:35 and reflecting the clock in figure B results in 11:10. The number of minutes from 9:35 to 11:10 is <strong>95 minutes</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Count different squares formed by connecting dots on a grid",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "counting",
+        "squares",
+        "grid",
+        "geometry"
+      ],
+      "skillCategoryCode": "SYSCOUNT-CONSTRAINT",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Thirteen dots are arranged on a square grid in the pattern shown at the right.</span></p><p><span class='audio-enabled'>How many different squares can be formed by connecting at least four of these dots?</span></p><img src='/assets/MOEMS/division-m/MOEMS---division-M---2014-2015---G-06-07-08---actual---003-Q03-001.svg' style='width:100px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "3c01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "11"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Draw all possible squares.</em></span></p><img src='/assets/MOEMS/division-m/MOEMS---division-M---2014-2015---G-06-07-08---actual---003-Q03-002.svg' style='width:400px; height: auto;' class='mb-2' /><p><span class='audio-enabled'>2 + 4 + 4 + 1 = <strong>11</strong> different squares</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Label the dots and make a chart.</em></span></p><p><span class='audio-enabled'>Label the dots as seen in the diagram:</span></p><img src='/assets/MOEMS/division-m/MOEMS---division-M---2014-2015---G-06-07-08---actual---003-Q03-003.svg' style='width:100px; height: auto;' class='mb-2' /><div class='scroller-h'><table class='tbl-blue-grid'><tr><td>ABDG</td><td>AEMI</td><td>BCGF</td><td>BDLJ</td><td>BEJG</td><td>CDHG</td></tr><tr><td>CFKH</td><td>DGLI</td><td>FGKJ</td><td>GHLK</td><td>GJML</td><td></td></tr></table></div><p><span class='audio-enabled'>Therefore, there are a total of <strong>11</strong> squares that can be formed by thirteen dots.</span></p><p><span class='audio-enabled'><strong>METHOD 3:</strong> <em>Strategy: Simplify the problem.</em></span></p><p><span class='audio-enabled'>Label the dots as in Method 2. Consider the 9 dots B, C, D, F, G, H, J, K, and L. Four small squares can now be formed in addition to one larger square CFKH and the large square BDLJ, for a total of 6 squares. Next consider the 9 dots E, B, A, J, G, D, M, L and I. Again there are the four small squares but only one large square AEMI, for a total of 5 squares. Finally, 6 + 5 = <strong>11</strong> squares in total.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find difference between fastest and slowest hiker speeds from chart",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "rate",
+        "speed",
+        "distance",
+        "time",
+        "graph"
+      ],
+      "skillCategoryCode": "RATE-SPEED-DISTANCE-TIME",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Five hikers, A, B, C, D and E recorded their time and distance progress over various trails. The chart shown summarizes their results.</span></p><p><span class='audio-enabled'>Find the difference [in miles per hour] between the fastest and slowest speeds recorded by the hikers.</span></p><img src='/assets/MOEMS/division-m/MOEMS---division-M---2014-2015---G-06-07-08---actual---003-Q04-001.svg' style='width:200px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "3d01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "3.5",
+                    "3 1/2"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Calculate each rate using the formula: rate = distance ÷ time.</em></span></p><div class='scroller-h'><table class='tbl-blue-grid'><tr><td>Hiker</td><td>A</td><td>B</td><td>C</td><td>D</td><td>E</td></tr><tr><td>Distance (miles)</td><td>1</td><td>4</td><td>5</td><td>3</td><td>2</td></tr><tr><td>Time (hours)</td><td>1</td><td>1</td><td>2</td><td>3</td><td>4</td></tr><tr><td>Rate (mph)</td><td>1 ÷ 1 = 1</td><td>4 ÷ 1 = 4</td><td>5 ÷ 2 = 2.5</td><td>3 ÷ 3 = 1</td><td>2 ÷ 4 = .5</td></tr></table></div><p><span class='audio-enabled'>Hiker B travels the fastest at 4 mph. Hiker E travels the slowest at .5 mph. The difference in their speeds is 4 - .5 = <strong>3.5 mph</strong></span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: See the rate of the hikers as the slope of a line.</em></span></p><p><span class='audio-enabled'>The slopes of the lines that connect the origin to each of the points give the rate of each hiker. The slope is rise over run or distance ÷ time. The steepest line had the greatest slope and the least steep line has the least slope. The steepest line connects the origin to hiker B and has a slope of 4 and the least steep line connects the origin to hiker E and has a slope of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/2\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math>. The difference in these two numbers is 4 - <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/2\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math> = <strong>3<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/2\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math></strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Probability of odd sum with wacky dice",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 7,
+      "tags": [
+        "probability",
+        "dice",
+        "odd-even",
+        "fractions"
+      ],
+      "skillCategoryCode": "PROB-FAIR-DICE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In a pair of fair wacky Dice, the red die has 1, 1, 1, 2, 3, and 3 on its six faces, while the green die has 2, 3, 3, 3, 5, and 5 on its six faces. If a pair of wacky Dice is rolled, what is the probability the sum is odd? [Express your result as a fraction in lowest terms.]</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "3e01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "5/18"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Apply the laws of probability.</em></span></p><p><span class='audio-enabled'>The sum of two whole numbers is odd when one number is odd and the other is even. The probability of an odd on the red die and an even on the green die is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"5/6\"><mstyle displaystyle=\"true\"><mfrac><mn>5</mn><mn>6</mn></mfrac></mstyle></math> × <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/6\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>6</mn></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"5/36\"><mstyle displaystyle=\"true\"><mfrac><mn>5</mn><mn>36</mn></mfrac></mstyle></math>. The probability of an even on the red die and an odd on the green die is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/6\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>6</mn></mfrac></mstyle></math> × <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"5/6\"><mstyle displaystyle=\"true\"><mfrac><mn>5</mn><mn>6</mn></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"5/36\"><mstyle displaystyle=\"true\"><mfrac><mn>5</mn><mn>36</mn></mfrac></mstyle></math>. Therefore the probability of an odd sum is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"5/36\"><mstyle displaystyle=\"true\"><mfrac><mn>5</mn><mn>36</mn></mfrac></mstyle></math> + <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"5/36\"><mstyle displaystyle=\"true\"><mfrac><mn>5</mn><mn>36</mn></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"10/36\"><mstyle displaystyle=\"true\"><mfrac><mn>10</mn><mn>36</mn></mfrac></mstyle></math>, reduced to <strong><math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"5/18\"><mstyle displaystyle=\"true\"><mfrac><mn>5</mn><mn>18</mn></mfrac></mstyle></math></strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Make a chart of all possibilities.</em></span></p><div class='scroller-h'><table class='tbl-blue-grid'><tr><td>Red \\ Blue</td><td>2</td><td>3</td><td>3</td><td>3</td><td>5</td><td>5</td></tr><tr><td>1</td><td>X</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>1</td><td>X</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>1</td><td>X</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>2</td><td></td><td>X</td><td>X</td><td>X</td><td>X</td><td>X</td></tr><tr><td>3</td><td>X</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>3</td><td>X</td><td></td><td></td><td></td><td></td><td></td></tr></table></div><p><span class='audio-enabled'>As shown there are 36 possible pairs for the two dice. The 10 odd sums are each indicated with an X. The probability that the sum is odd is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"10/36\"><mstyle displaystyle=\"true\"><mfrac><mn>10</mn><mn>36</mn></mfrac></mstyle></math> = <strong><math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"5/18\"><mstyle displaystyle=\"true\"><mfrac><mn>5</mn><mn>18</mn></mfrac></mstyle></math></strong>.</span></p>"
+    }
+  ]
+}

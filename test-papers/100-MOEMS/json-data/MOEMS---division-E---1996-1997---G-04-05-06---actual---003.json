@@ -1,0 +1,154 @@
+{
+    "paperTitle": "Division E Olympiads – Set 2, Olympiad 3",
+    "contestCode": "division-e",
+    "paperYear": 1996,
+    "actualPaper": true,
+    "paperByConductingBody": true,
+    "questions": [
+        {
+            "scoringPolicy": {"points": 1, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Find N: 1×2×3×4×5×6×7 = 8×9×10×N using cancellation",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 5,
+            "tags": ["factorial", "cancellation", "product-equation", "simplification"],
+            "skillCategoryCode": "CHAIN-MULTIPLY-EQ",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'><em>N</em> is a number such that 1 &times; 2 &times; 3 &times; 4 &times; 5 &times; 6 &times; 7 = 8 &times; 9 &times; 10 &times; <em>N</em>. What is the value of <em>N</em>?</span></p>",
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+                    "answerKeys": [{"caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["3a01"], "allowedAnswers": [[["7"]]]}]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Divide both sides by common factors to simplify the question.</em></span></p><p><span class='audio-enabled'>If we divide two equal quantities by the same number, our results will be equal.</span></p><p><span class='audio-enabled'>Original statement: 1 &times; 2 &times; 3 &times; 4 &times; 5 &times; 6 &times; 7 = 8 &times; 9 &times; 10 &times; <em>N</em></span></p><p><span class='audio-enabled'>Divide both sides by 2: 1 &times; 3 &times; 4 &times; 5 &times; 6 &times; 7 = 4 &times; 9 &times; 10 &times; <em>N</em></span></p><p><span class='audio-enabled'>Divide both sides by 3: 1 &times; 4 &times; 5 &times; 6 &times; 7 = 4 &times; 3 &times; 10 &times; <em>N</em></span></p><p><span class='audio-enabled'>Divide both sides by 4: 1 &times; 5 &times; 6 &times; 7 = 1 &times; 3 &times; 10 &times; <em>N</em></span></p><p><span class='audio-enabled'>Divide both sides by 5: 1 &times; 6 &times; 7 = 3 &times; 2 &times; <em>N</em></span></p><p><span class='audio-enabled'>Divide both sides by 3: 2 &times; 7 = 1 &times; 2 &times; <em>N</em></span></p><p><span class='audio-enabled'>Divide both sides by 2: 1 &times; 7 = 1 &times; <em>N</em></span></p><p><span class='audio-enabled'>Thus, 7 = <em>N</em>, therefore <strong>the value of <em>N</em> is 7.</strong></span></p>"
+        },
+        {
+            "scoringPolicy": {"points": 2, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Find a number between 121 and 149 that is exactly divisible by both 3 and 5",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 0,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 3,
+            "tags": ["LCM", "divisibility", "multiples-of-15", "range"],
+            "skillCategoryCode": "DIVMOD-CALENDAR",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>What number between 121 and 149 is exactly divisible by both 3 and 5?</span></p>",
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+                    "answerKeys": [{"caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["3b01"], "allowedAnswers": [[["135"]]]}]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Examine common multiples of 3 and 5.</em></span></p><p><span class='audio-enabled'>Any multiple of 3 and 5 is also a multiple of 15, their least common multiple. Look at all multiples of 15 between 121 and 149. Since 15 &times; 8 = 120 and 15 &times; 10 = 150 are not between 121 and 149, 15 &times; 9 = 135 is the only possibility. <strong>The number is 135.</strong></span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Construct a table of multiples.</em></span></p><p><span class='audio-enabled'>Multiples of 3: 123, 126, 129, 132, <strong>135</strong>, 138, 141, 144, 147</span></p><p><span class='audio-enabled'>Multiples of 5: 125, 130, <strong>135</strong>, 140, 145</span></p><p><span class='audio-enabled'>Only <strong>135</strong> appears on each list.</span></p>"
+        },
+        {
+            "scoringPolicy": {"points": 3, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Rachel left at 7:45 am, returned at 4:05 pm – how long was she gone?",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 0,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 5,
+            "tags": ["elapsed-time", "hours-minutes", "clock", "time-difference"],
+            "skillCategoryCode": "CLOCK-WP",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>Rachel left home for school at 7:45 one morning. She returned home at 4:05 that afternoon. How many hours and minutes was she gone?</span></p><p><span class='audio-enabled'>(The number of minutes in your answer must be less than 60.)</span></p>",
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+                    "answerKeys": [{"caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["3c01"], "allowedAnswers": [[["8 hours 20 minutes", "8 hrs 20 min", "8h 20min", "8:20", "8 hours and 20 minutes"]]]}]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Count up, using round numbers to keep it simple.</em></span></p><p><span class='audio-enabled'>From 7:45 am to 8:00 am: 0 hrs. 15 min</span></p><p><span class='audio-enabled'>From 8:00 am to 12 noon: 4 hrs. 0 min</span></p><p><span class='audio-enabled'>From 12: noon to 4:00 pm: 4 hrs. 0 min</span></p><p><span class='audio-enabled'>From 4:00 pm to 4:05 pm: 0 hrs. 5 min</span></p><p><span class='audio-enabled'><strong>She is gone for 8 hrs. 20 min.</strong></span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Subtract, using regrouping techniques.</em></span></p><div class='scroller-h'><table class='number-tbl'><tr><td>4: 05 pm</td><td>&rarr;</td><td>16:05</td><td>&rarr;</td><td>&ldquo;15:65&rdquo;</td></tr><tr><td>&minus; 7: 45 am</td><td></td><td>&minus; 7:45</td><td></td><td>&minus; 7:45</td></tr><tr><td></td><td></td><td></td><td></td><td>8:20</td></tr></table></div>"
+        },
+        {
+            "scoringPolicy": {"points": 4, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Square area = 36 sq cm; rectangle has same perimeter, length = 2× width – find rectangle area",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 6,
+            "tags": ["perimeter", "area", "rectangle", "square", "two-unknowns"],
+            "skillCategoryCode": "TWOQ-WP",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>The area of a square is 36 square centimeters. A rectangle has the same perimeter as the square. The length of the rectangle is twice its width. What is the area of the rectangle in square cm?</span></p>",
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+                    "answerKeys": [{"caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["3d01"], "allowedAnswers": [[["32"]]], "answerUnit": "sq cm"}]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Use the perimeter of the square to find the perimeter of the rectangle.</em></span></p><p><span class='audio-enabled'>For the square, the area is 36. Then the length of one side is 6 and the perimeter is 24. For the rectangle, a perimeter of 24 implies that the sum of the length and width (the semiperimeter) is 12. The length is twice the width, so the length is 8 and the width is 4. Thus the area is 8 &times; 4 = 32.</span></p><p><span class='audio-enabled'><strong>The number of square cm in the area of the rectangle is 32.</strong></span></p>"
+        },
+        {
+            "scoringPolicy": {"points": 5, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Rows of *s: row 1 has 1, each row has 2 more than above – total *s in first 20 rows",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 7,
+            "tags": ["sum-of-odd-numbers", "perfect-square", "pattern", "arithmetic-sequence", "Gauss-sum"],
+            "skillCategoryCode": "GAUSS-PAIRING-METHOD",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>Each row of &lowast;s has two more &lowast;s than the row immediately above it, as shown. Altogether, how many &lowast;s are contained in the first twenty rows?</span></p><p><span class='audio-enabled'>&lowast;<br/>&lowast; &lowast; &lowast;<br/>&lowast; &lowast; &lowast; &lowast; &lowast;<br/>&lowast; &lowast; &lowast; &lowast; &lowast; &lowast; &lowast;<br/><em>and so on.</em></span></p>",
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+                    "answerKeys": [{"caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["3e01"], "allowedAnswers": [[["400"]]]}]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Use &ldquo;Gaussian Addition&rdquo;.</em></span></p><p><span class='audio-enabled'>The twentieth even counting number is 40, so the twentieth odd counting number is 39. The first twenty odd numbers are 1, 3, 5, &hellip;, 39. Then combine 1 + 3 + 5 + &hellip; + 35 + 37 + 39 in pairs from the outside inward: (1 + 39) + (3 + 37) + (5 + 35) + &hellip; + (19 + 21). The result is 10 sums, each equal to 40. <strong>The first twenty rows contain 400 stars.</strong></span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Work from simpler cases.</em></span></p><div class='scroller-h'><table class='number-tbl'><tr><td>Number of Rows</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>&hellip;</td><td><strong>20</strong></td></tr><tr><td>Total Number of Stars</td><td>1</td><td>4</td><td>9</td><td>16</td><td>25</td><td>&hellip;</td><td><strong>?</strong></td></tr></table></div><p><span class='audio-enabled'>Note that 1 &times; 1 = 1, 2 &times; 2 = 4, 3 &times; 3 = 9, 4 &times; 4 = 16, and so on. The total number of stars by the end of each row is the square of the number of rows to that point. By this pattern, the first 20 rows will have a total of 20 &times; 20 = <strong>400 stars.</strong></span></p>"
+        }
+    ]
+}

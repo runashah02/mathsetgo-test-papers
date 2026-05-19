@@ -1,0 +1,259 @@
+{
+  "paperTitle": "Olympiad 71",
+  "contestCode": "division-e",
+  "paperYear": 1993,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Place digits 3,5,6,7,9 in □□□ − □□ to get smallest difference",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": ["digit-placement", "subtraction", "optimization"],
+      "skillCategoryCode": "CRYPT-SUB-SOME",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "Source: MOEMS (Mathematical Olympiads for Elementary and Middle Schools), Division E, 1993–1994",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In the subtraction problem at the right, all five of the digits 3, 5, 6, 7, and 9 are to be placed, one in each box. What is the smallest difference that can be the result?</span></p><div class='scroller-h'><table class='number-tbl'><tr><td style='text-align:right;border:1px solid;width:30px;'>&nbsp;</td><td style='text-align:right;border:1px solid;width:30px;'>&nbsp;</td><td style='text-align:right;border:1px solid;width:30px;'>&nbsp;</td></tr><tr><td style='text-align:right;'>&minus;</td><td style='text-align:right;border:1px solid;width:30px;'>&nbsp;</td><td style='text-align:right;border:1px solid;width:30px;'>&nbsp;</td></tr><tr><td colspan='3' style='border-top:1px solid;'></td></tr></table></div>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["f101"],
+              "allowedAnswers": [[["259"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Make the 3-digit number as small as possible and the 2-digit number as large as possible.</span></p><p><span class='audio-enabled'>The smallest possible difference is 356 &minus; 97 = <strong>259</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Five brothers share $100: each older brother gets $5 more — find youngest brother's share",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": ["arithmetic-sequence", "distribution", "algebra"],
+      "skillCategoryCode": "GAUSS-PAIRING-METHOD",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "Source: MOEMS (Mathematical Olympiads for Elementary and Middle Schools), Division E, 1993–1994",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Five brothers, each born in a different year, share a gift of $100 according to the following arrangement: each boy, except the youngest, gets $5 more than his next younger brother. How much does the youngest boy get?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["f201"],
+              "allowedAnswers": [[["10", "$10"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>Method 1:</strong> The average amount received by the 5 boys is $20. In order of age, the third boy receives the average amount of $20. The youngest receives $10 less than the third boy. Therefore, the youngest receives <strong>$10</strong>.</span></p><p><span class='audio-enabled'><strong>Method 2 (Algebra):</strong> Let Y represent the amount received by the youngest boy. Then the amounts received are Y, Y+5, Y+10, Y+15, and Y+20. Their sum is 5Y + 50 = 100, so 5Y = 50 and Y = <strong>$10</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Working backwards through a number machine to find start value",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": ["working-backwards", "number-machine", "operations"],
+      "skillCategoryCode": "WKBACK-MULTI-STEP",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "Source: MOEMS (Mathematical Olympiads for Elementary and Middle Schools), Division E, 1993–1994",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>What number in the &ldquo;start&rdquo; box will yield the result 40?</span></p><div class='scroller-h'><table class='number-tbl'><tr><td style='border:1px solid;padding:5px;background:#b7e7fb;'>START<br>?</td><td style='padding:5px;'>&rarr;</td><td style='border:1px solid;padding:5px;'>SUBTRACT<br>3</td><td style='padding:5px;'>&rarr;</td><td style='border:1px solid;padding:5px;'>MULTIPLY<br>BY 4</td><td style='padding:5px;'>&rarr;</td><td style='border:1px solid;padding:5px;'>ADD<br>8</td><td style='padding:5px;'>&rarr;</td><td style='border:1px solid;padding:5px;background:#b7e7fb;'>RESULT<br>40</td></tr></table></div>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["f301"],
+              "allowedAnswers": [[["11"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Change each of the original operations to its opposite and work backward.</span></p><p><span class='audio-enabled'>Since (40 &minus; 8) &divide; 4 + 3 = 11, the starting number is <strong>11</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Count triples of counting numbers with sum 11 (excluding given (1,1,9))",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": ["systematic-counting", "triples", "combinatorics"],
+      "skillCategoryCode": "SYSCOUNT-LIST-ALL",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "Source: MOEMS (Mathematical Olympiads for Elementary and Middle Schools), Division E, 1993–1994",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>(1,1,9) is a triple of counting numbers whose sum is 11. We consider (1,1,9), (1,9,1) and (9,1,1) to be the same triple because each triple has the same three numbers. How many other triples of counting numbers have a sum of 11?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["f401"],
+              "allowedAnswers": [[["9"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Make an organized list of the triples with the elements of each triple in order of magnitude.</span></p><div class='scroller-h'><table class='number-tbl'><tr><td>(1,2,8)</td><td>(1,3,7)</td><td>(1,4,6)</td><td>(1,5,5)</td></tr><tr><td>(2,2,7)</td><td>(2,3,6)</td><td>(2,4,5)</td><td></td></tr><tr><td>(3,3,5)</td><td>(3,4,4)</td><td></td><td></td></tr></table></div><p><span class='audio-enabled'>There are <strong>9</strong> triples other than (1,1,9) which have a sum of 11.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "4×4×4 cube painted red then cut into 1×1×1 — count cubes with exactly 2 red faces",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": ["3D-visualization", "painted-cube", "counting"],
+      "skillCategoryCode": "VIS3D-PAINT-CUBE",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "Source: MOEMS (Mathematical Olympiads for Elementary and Middle Schools), Division E, 1993–1994",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>At the right is a 4&times;4&times;4 cubic block of wood. Suppose all six faces of the cube are painted red and the cube is then cut into 1&times;1&times;1 cubes along the lines shown. How many 1&times;1&times;1 cubes will have red paint on just two faces?</span></p><div><img src='/assets/MOEMS/division-e/MOEMS---division-E---1993-1994---G-04-05-06---actual---001-Q05-001.svg' style='width:150px; height: auto;' class='mb-2' /></div>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["f501"],
+              "allowedAnswers": [[["24"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Only two cubes on each edge of the cube have just 2 red faces. Since the cube has 12 distinct edges, the number of cubes having just 2 red faces is 12 &times; 2 = <strong>24</strong>.</span></p>"
+    }
+  ]
+}

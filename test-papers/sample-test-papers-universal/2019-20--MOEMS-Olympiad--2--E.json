@@ -1,0 +1,305 @@
+{
+  "paperTitle": "Olympiad 2 (Div E), December 10, 2019",
+  "contestCode": "division-e",
+  "paperYear": 2019,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Evaluating alternating addition and subtraction: 98−87+76−65+54−43+32−21",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 3,
+      "tags": [
+        "arithmetic",
+        "grouping",
+        "mental-math",
+        "alternating-operations"
+      ],
+      "skillCategoryCode": "GAUSS-PAIRING-ADD-SUB",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Evaluate: 98 − 87 + 76 − 65 + 54 − 43 + 32 − 21.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "2a01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "44"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><b>METHOD 1: Strategy: Select optimal groupings.</b></span></p><p><span class='audio-enabled'>(98 − 87) + (76 − 65) + (54 − 43) + (32 − 21) = 11 + 11 + 11 + 11 = 4 × 11 = <b>44</b>.</span></p><p><span class='audio-enabled'><b>METHOD 2: Strategy: Group the \"plusses\" and the \"minuses\"; then subtract.</b></span></p><p><span class='audio-enabled'>Plusses: 98 + 76 + 54 + 32 = (90 + 70 + 50 + 30) + (8 + 6 + 4 + 2) = 240 + 20 = 260. Minuses: 87 + 65 + 43 + 21 = (80 + 60 + 40 + 20) + (7 + 5 + 3 + 1) = 200 + 16 = 216. Subtract: 260 − 216 = 44.</span></p><p><span class='audio-enabled'><b>METHOD 3: Strategy: Work the tens and ones columns separately.</b></span></p><p><span class='audio-enabled'>10 × ((9 − 8) + (7 − 6) + (5 − 4) + (3 − 2)) = 40. (8 − 7) + (6 − 5) + (4 − 3) + (2 − 1) = 4. Therefore 98 − 87 + 76 − 65 + 54 − 43 + 32 − 21 = <b>44</b>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Counting squares with even sums in a 3×3 grid numbered 1-9",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "tags": [
+        "counting",
+        "odd-even",
+        "squares",
+        "grid"
+      ],
+      "skillCategoryCode": "SYSCOUNT-CONSTRAINT",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In the figure, how many squares (of any size) can be drawn along existing lines such that the number in a square or the sum of the numbers inside each larger square is even?</span></p><table class='tbl-blue-grid'><tr><td>1</td><td>2</td><td>3</td></tr><tr><td>4</td><td>5</td><td>6</td></tr><tr><td>7</td><td>8</td><td>9</td></tr></table>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "2b01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "8"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><b>METHOD 1: Strategy: Recall rules for adding odds and evens.</b></span></p><p><span class='audio-enabled'>For a sum to be even, there needs to be an even number of odd numbers (and it does not matter how many even numbers there are). The only 1 × 1 squares are 2, 4, 6, and 8. Then, all of the 2 × 2 squares have two odds apiece, on a diagonal. Note: the 3 × 3 square has five odd numbers and would not have an even number sum. So, there is a total of 4 + 4 + 0 = <b>8</b> squares.</span></p><p><span class='audio-enabled'><b>METHOD 2: Strategy: Carefully remove rows and columns from the whole figure.</b></span></p><p><span class='audio-enabled'>Draw the squares that meet the criteria.</span></p><div class='d-flex scroller-h' style='gap:10px;'><table class='tbl-blue-grid'><tr><td>1</td><td>2</td></tr><tr><td>4</td><td>5</td></tr></table><table class='tbl-blue-grid'><tr><td>2</td><td>3</td></tr><tr><td>5</td><td>6</td></tr></table><table class='tbl-blue-grid'><tr><td>5</td><td>6</td></tr><tr><td>8</td><td>9</td></tr></table><table class='tbl-blue-grid'><tr><td>4</td><td>5</td></tr><tr><td>7</td><td>8</td></tr></table> <table class='tbl-blue-grid'><tr><td>2</td></tr></table><table class='tbl-blue-grid'><tr><td>4</td></tr></table><table class='tbl-blue-grid'><tr><td>6</td></tr></table><table class='tbl-blue-grid'><tr><td>8</td></tr></table></div><p><span class='audio-enabled'>Plus the four individual even squares: 2, 4, 6, 8. Total = 4 + 4 = <b>8</b>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Evaluating 1974×6 + 1969×4 + 45×6 + 50×4 using distributive property",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "distributive-property",
+        "factoring",
+        "mental-math"
+      ],
+      "skillCategoryCode": "IQ-CUSTOM-OP",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>What is the value of 1974 × 6 + 1969 × 4 + 45 × 6 + 50 × 4?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "2c01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "20190",
+                    "20,190"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><b>METHOD 1: Strategy: Set up \"like multiples\" (distributive factors) in the process.</b></span></p><p><span class='audio-enabled'>(1974 × 6) + (45 × 6) + (1969 × 4) + (50 × 4) = (1974 + 45) × 6 + (1969 + 50) × 4 = 2019 × 6 + 2019 × 4 = 2019 × (6 + 4) = 2019 × 10 = <b>20190</b>.</span></p><p><span class='audio-enabled'><b>METHOD 2: Strategy: Visualize products as areas and rearrange them into a convenient shape.</b></span></p><p><span class='audio-enabled'>Lining up the products (as areas), we almost get a 4038 × 6 rectangle. The area of the shaded rectangle (2019 × 2 = 4038) needs to be removed. In total, (4038 × 6) − (4038 × 1) = 4038 × (6 − 1) = 4038 × 5 = (2 × 2019) × (½ × 10) = (2 × ½) × (2019 × 10) = 1 × 20190 = <b>20190</b>.</span></p><img src='/assets/MOEMS/O2-19-20-Q3-EXPLANATION.svg' style='width:200px; height: auto;' class='mb-2 mt-2' />"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Finding cost of one lunch from two meal combinations",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": [
+        "systems-of-equations",
+        "word-problem",
+        "elimination"
+      ],
+      "skillCategoryCode": "TWOQ-SUM-DIFF",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>At the corner diner, lunches have one set price and dinners have another set price. Five lunches and three dinners cost $70, and three lunches and five dinners cost $74. Determine the cost of one lunch.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "2d01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "8"
+                  ]
+                ]
+              ],
+              "answerUnit": "$"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><b>METHOD 1: Strategy: Find the difference in cost between a lunch and a dinner.</b></span></p><p><span class='audio-enabled'>If turning two lunches into dinners raises the cost $4 then a dinner must cost $2 more than a lunch. Then turning three dinners into lunches should reduce the cost by $6. It follows that eight lunches should cost $64. Therefore one lunch should cost <b>$8</b>.</span></p><p><span class='audio-enabled'><b>METHOD 2: Strategy: Combine the information to set up a symmetry.</b></span></p><p><span class='audio-enabled'>In total, there are (5 + 3) = 8 lunches, (3 + 5) = 8 dinners, and together the cost is ($70 + $74) = $144. Divide $144 by 8 to get that 1 lunch + 1 dinner = $18. So, 3 lunches + 3 dinners = (3 × $18) = $54. Compare this with the cost of 5 lunches + 3 dinners = $70 to see that the extra (5 − 3) = 2 lunches cost ($70 − $54) = $16, or that one lunch costs <b>$8</b>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Cryptarithm: STUB + TOE = OUCH, find greatest value of OUCH",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 7,
+      "tags": [
+        "cryptarithm",
+        "addition",
+        "logic",
+        "maximize"
+      ],
+      "skillCategoryCode": "CRYPT-ALPHA-ADD-3-PLUS-DIGIT",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In the following cryptarithm, each letter represents its own digit. Determine the greatest value of the 4-digit number OUCH.</span></p><table class='tbl-blue' style='text-align:right;'><tr><td></td><td>S</td><td>T</td><td>U</td><td>B</td></tr><tr><td>+</td><td></td><td>T</td><td>O</td><td>E</td></tr><tr style='border-top: 2px solid black;'><td></td><td>O</td><td>U</td><td>C</td><td>H</td></tr></table>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "2e01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "9543",
+                    "9,543"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><b>METHOD 1: Strategy: Identify necessary relationships in the addition (such as regrouping).</b></span></p><p><span class='audio-enabled'>To maximize OUCH, let O = 9, so S = 8. U cannot be 7 or 6 because it would make T = 8 = S. Let U = 5, so T = 7. In the tens place, U + O = C becomes 5 + 9 = 14, so C = 4. Of the remaining digits: 0, 1, 2, 3, and 6, only H = 3 (from 1 + 2) works. Thus, OUCH = <b>9543</b>.</span></p><p><span class='audio-enabled'><b>METHOD 2: Strategy: Try highest values first. Test cases.</b></span></p><p><span class='audio-enabled'>First try: OUCH = 9876 which results in S = U = 8. (In fact, if O = 9, then S = 8.) Second try: OUCH = 9765 with S = 8. But the only way to get U = 7 is if T = 8 (which is already S) or T = 3 (which fails to cause regrouping in the thousands place). Third try: OUCH = 9675 with S = 8. Similarly, there is no good value for T. Fourth try: OUCH = 9576 with S = 8. Here, T = 7 would work if C wasn't 7. So, adjust to try OUCH = 9564 with S = 8 and T = 7. Here, 875B + 79E = 9564. That doesn't work. Adjust again to try OUCH = 9546 with S = 8 and T = 7. Here, 875B + 79E = 9546. There are no possible pairs of B and E that work. Adjust again to try OUCH = 9543 with S = 8 and T = 7. Here, 875B + 79E = 9543, which works because B and E can be 1 and 2, in some order.</span></p>"
+    }
+  ]
+}

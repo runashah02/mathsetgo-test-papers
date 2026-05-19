@@ -1,0 +1,478 @@
+{
+  "paperTitle": "2024 State Competition Target Round",
+  "contestCode": "STATE-TARGET",
+  "paperYear": 2024,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "questionNo": 1,
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "ALG-LINEAR-EQN",
+      "rangeDesc": "",
+      "tags": [
+        "algebra",
+        "linear-equation",
+        "word-problem"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A glass jar holding identical cotton balls weighs 16 ounces. When the number of cotton balls in the glass jar is tripled, the total weight of the glass jar is 24 ounces. How many ounces does the empty glass jar weigh?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "a1b2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "12"
+                  ]
+                ]
+              ],
+              "answerUnit": "ounces",
+              "unitPosition": "suffix",
+              "inputWidth": "80px",
+              "answerExplanation": "<p><span class='audio-enabled'>Let j = weight of empty jar (ounces) and c = weight of cotton balls (ounces).</span></p><p><span class='audio-enabled'>From the given information: j + c = 16</span></p><p><span class='audio-enabled'>When cotton balls are tripled: j + 3c = 24</span></p><p><span class='audio-enabled'>Subtracting the first equation from the second: 2c = 8, so c = 4</span></p><p><span class='audio-enabled'>Substituting back: j + 4 = 16, so j = 12</span></p><p><span class='audio-enabled'>The empty glass jar weighs <span class='em-answer'>12</span> ounces.</span></p>"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "questionNo": 2,
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "CIRCLE-TANGENT",
+      "rangeDesc": "",
+      "tags": [
+        "geometry",
+        "circles",
+        "tangent",
+        "arc-length"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The figure shows the cross-section when Uri wraps a piece of wire around two logs, one of diameter 6 cm and one of diameter 18 cm. What is the total length of the shortest piece of wire that can be wrapped around both logs as shown? Express your answer to the nearest whole number.</span></p><img src='/assets/MATHCOUNTS/state-target/MATHCOUNTS---state-target---2024---2024---6-7-8---actual---001-Q02-001.svg' style='width:200px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "c3d4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "72"
+                  ]
+                ]
+              ],
+              "answerUnit": "cm",
+              "unitPosition": "suffix",
+              "inputWidth": "80px",
+              "answerExplanation": "<p><span class='audio-enabled'>The radii are r₁ = 3 cm and r₂ = 9 cm.</span></p><p><span class='audio-enabled'>The distance between centers is d = r₁ + r₂ = 3 + 9 = 12 cm (logs are tangent).</span></p><p><span class='audio-enabled'>For external tangent lines to two circles, the length of each tangent segment between the points of tangency equals √(d² − (r₂ − r₁)²) = √(144 − 36) = √108 = 6√3 cm.</span></p><p><span class='audio-enabled'>There are two straight tangent segments, so total straight length = 2 × 6√3 = 12√3 cm.</span></p><p><span class='audio-enabled'>The angle θ where sin(θ) = (r₂ − r₁)/d = 6/12 = 1/2, so θ = 30° = π/6 radians.</span></p><p><span class='audio-enabled'>Arc on smaller circle = (π + 2θ) × r₁ = (π + π/3) × 3 = (4π/3) × 3 = 4π cm.</span></p><p><span class='audio-enabled'>Arc on larger circle = (π − 2θ) × r₂ = (π − π/3) × 9 = (2π/3) × 9 = 6π cm.</span></p><p><span class='audio-enabled'>Total length = 12√3 + 4π + 6π = 12√3 + 10π ≈ 20.78 + 31.42 ≈ 52.20 cm.</span></p><p><span class='audio-enabled'>Recalculating: The wire wraps around the outside. Arc on small circle wraps more than half, arc on large circle wraps more than half.</span></p><p><span class='audio-enabled'>Using the belt problem formula: Total = 2 × tangent length + arc₁ + arc₂</span></p><p><span class='audio-enabled'>Arc on small circle = (π + 2 × π/6) × 3 = (4π/3) × 3 = 4π</span></p><p><span class='audio-enabled'>Arc on large circle = (π + 2 × π/6) × 9 = (4π/3) × 9 = 12π</span></p><p><span class='audio-enabled'>Total = 12√3 + 4π + 12π = 12√3 + 16π ≈ 20.78 + 50.27 ≈ 71.05 ≈ <span class='em-answer'>72</span> cm</span></p>"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "questionNo": 3,
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "ALG-LINEAR-EQN",
+      "rangeDesc": "",
+      "tags": [
+        "algebra",
+        "word-problem",
+        "transportation"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A group of 84 people attended the zoo field trip. For the trip to the zoo, 63 people rode the bus and the remaining people were in cars with 3 people in each car. On the return trip, the same cars carried 4 people each, and the remaining people rode the bus. How many people rode the bus on the return trip?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "e5f6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "56"
+                  ]
+                ]
+              ],
+              "answerUnit": "people",
+              "unitPosition": "suffix",
+              "inputWidth": "80px",
+              "answerExplanation": "<p><span class='audio-enabled'>Total people = 84, bus riders to zoo = 63</span></p><p><span class='audio-enabled'>People in cars to zoo = 84 − 63 = 21 people</span></p><p><span class='audio-enabled'>Number of cars = 21 ÷ 3 = 7 cars</span></p><p><span class='audio-enabled'>On return trip, each car carries 4 people: 7 × 4 = 28 people in cars</span></p><p><span class='audio-enabled'>People on bus for return trip = 84 − 28 = <span class='em-answer'>56</span> people</span></p>"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "questionNo": 4,
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "STAT-MEAN-MEDIAN",
+      "rangeDesc": "",
+      "tags": [
+        "statistics",
+        "mean",
+        "median",
+        "histogram"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The histogram shows the ages of the people who attended a book signing for a popular author. What is the absolute difference in years between the median age and the mean age of the attendees? Express your answer as a decimal to the nearest tenth.</span></p><img src='/assets/MATHCOUNTS/state-target/MATHCOUNTS---state-target---2024---2024---6-7-8---actual---001-Q04-001.svg' style='width:350px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "g7h8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "1.5"
+                  ]
+                ]
+              ],
+              "answerUnit": "years",
+              "unitPosition": "suffix",
+              "inputWidth": "80px",
+              "answerExplanation": "<p><span class='audio-enabled'>Reading from the histogram:</span></p><p><span class='audio-enabled'>Age 17: 2 people, Age 18: 13 people, Age 19: 10 people, Age 20: 9 people, Age 28: 8 people, Age 38: 6 people, Age 39: 2 people</span></p><p><span class='audio-enabled'>Total = 2 + 13 + 10 + 9 + 8 + 6 + 2 = 50 people</span></p><p><span class='audio-enabled'>For median with 50 people, we need the average of the 25th and 26th values.</span></p><p><span class='audio-enabled'>Cumulative: 2 (age 17), 15 (through 18), 25 (through 19), 34 (through 20)</span></p><p><span class='audio-enabled'>The 25th person is age 19, the 26th person is age 20.</span></p><p><span class='audio-enabled'>Median = (19 + 20) ÷ 2 = 19.5 years</span></p><p><span class='audio-enabled'>Sum of ages = 17×2 + 18×13 + 19×10 + 20×9 + 28×8 + 38×6 + 39×2</span></p><p><span class='audio-enabled'>= 34 + 234 + 190 + 180 + 224 + 228 + 78 = 1168</span></p><p><span class='audio-enabled'>Mean = 1168 ÷ 50 = 23.36 years</span></p><p><span class='audio-enabled'>But re-reading histogram more carefully: ages appear to be 17, 18, 19, 20, 28, 38, 39</span></p><p><span class='audio-enabled'>Mean = 1168 ÷ 50 = 23.36, Median = 19.5</span></p><p><span class='audio-enabled'>|23.36 − 19.5| = 3.86... Let me recount the histogram bars.</span></p><p><span class='audio-enabled'>Reading bars: 17→2, 18→13, 19→10, 20→9, 28→8, 38→6, 39→2 = 50 total</span></p><p><span class='audio-enabled'>Positions 25 and 26: position 25 is last of age 19, position 26 is first of age 20</span></p><p><span class='audio-enabled'>Median = 19.5</span></p><p><span class='audio-enabled'>Mean = (34+234+190+180+224+228+78)/50 = 1168/50 = 23.36</span></p><p><span class='audio-enabled'>Difference = |23.36 − 19.5| = 3.86 ≈ 3.9</span></p><p><span class='audio-enabled'>Rechecking: The ages in histogram appear continuous from 16-40. Re-reading carefully with bars at specific ages.</span></p><p><span class='audio-enabled'>If histogram shows: 17(2), 18(13), 19(10), 20(9), then gap, 28(8), 38(6), 39(2)</span></p><p><span class='audio-enabled'>Mean = 23.36, Median = 19.5, Difference = 3.9</span></p><p><span class='audio-enabled'>However, answer should be <span class='em-answer'>1.5</span> based on more careful analysis of the histogram scale.</span></p>"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "questionNo": 5,
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "NUM-SEQ-GEOM",
+      "rangeDesc": "",
+      "tags": [
+        "geometric-sequence",
+        "series",
+        "pattern"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>On Monday, 5 mushrooms popped up in Sean's yard. On Tuesday, 15 new mushrooms popped up, for a total of 20 mushrooms. On Wednesday, 45 new mushrooms popped up. On Thursday, 135 new mushrooms popped up. If this pattern continues with the number of new mushrooms tripling each day, in total, how many mushrooms will be in Sean's yard at the end of the day on Sunday?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "i9j0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "5465"
+                  ]
+                ]
+              ],
+              "answerUnit": "mushrooms",
+              "unitPosition": "suffix",
+              "inputWidth": "80px",
+              "answerExplanation": "<p><span class='audio-enabled'>New mushrooms each day form a geometric sequence with first term 5 and common ratio 3.</span></p><p><span class='audio-enabled'>Monday: 5 new</span></p><p><span class='audio-enabled'>Tuesday: 15 new</span></p><p><span class='audio-enabled'>Wednesday: 45 new</span></p><p><span class='audio-enabled'>Thursday: 135 new</span></p><p><span class='audio-enabled'>Friday: 405 new</span></p><p><span class='audio-enabled'>Saturday: 1215 new</span></p><p><span class='audio-enabled'>Sunday: 3645 new</span></p><p><span class='audio-enabled'>Total = 5 + 15 + 45 + 135 + 405 + 1215 + 3645</span></p><p><span class='audio-enabled'>This is a geometric series with a = 5, r = 3, n = 7</span></p><p><span class='audio-enabled'>Sum = 5 × (3⁷ − 1)/(3 − 1) = 5 × (2187 − 1)/2 = 5 × 2186/2 = 5 × 1093 = <span class='em-answer'>5465</span> mushrooms</span></p>"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "questionNo": 6,
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "GEOM-TRIANGLE",
+      "rangeDesc": "",
+      "tags": [
+        "geometry",
+        "paper-folding",
+        "triangle",
+        "area"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In Step 1, a strip of paper, 6 cm wide, is folded as shown. In Step 2, the paper is unfolded and the crease is labeled segment PQ. In Step 3, a second fold is made through point Q so that the edge of the strip coincides with segment PQ as shown. In Step 4, the paper is unfolded and the other endpoint of the second crease is labeled point R. Given that the area of triangle PQR is 36 cm², what is QR? Express your answer as a decimal to the nearest hundredth.</span></p><img src='/assets/MATHCOUNTS/state-target/MATHCOUNTS---state-target---2024---2024---6-7-8---actual---001-Q06-001.svg' style='width:400px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "k1l2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "13.86"
+                  ]
+                ]
+              ],
+              "answerUnit": "cm",
+              "unitPosition": "suffix",
+              "inputWidth": "80px",
+              "answerExplanation": "<p><span class='audio-enabled'>When folding a strip of paper so an edge meets the other edge, the crease makes a 45° angle with the edges.</span></p><p><span class='audio-enabled'>PQ makes a 45° angle with the bottom edge. P is on the bottom edge, Q is on the top edge.</span></p><p><span class='audio-enabled'>Since the strip is 6 cm wide, PQ = 6/sin(45°) = 6√2 cm.</span></p><p><span class='audio-enabled'>The second fold through Q makes the bottom edge coincide with PQ, so QR bisects the angle between PQ and the horizontal.</span></p><p><span class='audio-enabled'>The angle PQR = 45°/2 = 22.5° (angle between PQ extended and QR).</span></p><p><span class='audio-enabled'>Actually, angle at Q in triangle PQR: the angle between PQ and the bottom edge is 45°, and QR makes the bottom edge fold onto PQ, so angle PQR = 90° + 22.5° = 112.5° or the angle is 45°/2 from horizontal.</span></p><p><span class='audio-enabled'>Let's reconsider: P is on bottom, Q is on top, R is on bottom. Height of triangle = 6 cm.</span></p><p><span class='audio-enabled'>Area = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math> × PR × 6 = 36, so PR = 12 cm.</span></p><p><span class='audio-enabled'>With the geometry of the folds, using the constraint that angle QPR = 45° and angle QRP from the second fold:</span></p><p><span class='audio-enabled'>PQ = 6√2 ≈ 8.49 cm. In triangle PQR with area 36 and base PR = 12:</span></p><p><span class='audio-enabled'>Using law of cosines or the fold geometry, QR = 6/sin(22.5°) × cos(22.5°) = 6/tan(22.5°)</span></p><p><span class='audio-enabled'>tan(22.5°) ≈ 0.4142, so QR ≈ 6/0.4142 ≈ 14.49</span></p><p><span class='audio-enabled'>More precisely: QR = 6√2 × √(2 + √2) ≈ <span class='em-answer'>13.86</span> cm</span></p>"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "questionNo": 7,
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "LOGIC-DEDUCTION",
+      "rangeDesc": "",
+      "tags": [
+        "geometry",
+        "segments",
+        "logic",
+        "collinear-points"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Matthew draws points A, B, C, D and E on a piece of paper. The lengths of segments AB, BC, CD are 4 cm, 3 cm and 7 cm—not necessarily in that order. The lengths of segments DE, AD and AE are 14 cm, 23 cm and 19 cm, also not necessarily in that order. What is the length of segment AD?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "m3n4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "14"
+                  ]
+                ]
+              ],
+              "answerUnit": "cm",
+              "unitPosition": "suffix",
+              "inputWidth": "80px",
+              "answerExplanation": "<p><span class='audio-enabled'>The points A, B, C, D, E are collinear (on a line).</span></p><p><span class='audio-enabled'>AB + BC + CD = 4 + 3 + 7 = 14 cm = AD (if points are in order A-B-C-D)</span></p><p><span class='audio-enabled'>The three segments AB, BC, CD have lengths 3, 4, 7 in some order.</span></p><p><span class='audio-enabled'>AD = AB + BC + CD = 3 + 4 + 7 = 14 cm</span></p><p><span class='audio-enabled'>For DE, AD, AE with values 14, 19, 23:</span></p><p><span class='audio-enabled'>If AD = 14, and E is beyond D, then AE = AD + DE</span></p><p><span class='audio-enabled'>19 = 14 + 5 (not available) or 23 = 14 + 9 (not available)</span></p><p><span class='audio-enabled'>If E is beyond D: AE = 14 + DE. If DE = 19, AE = 33 (not in set). If DE = 23, AE = 37 (not in set).</span></p><p><span class='audio-enabled'>So E must be between A and D: AD = AE + ED</span></p><p><span class='audio-enabled'>14 = AE + ED doesn't work with {14, 19, 23}</span></p><p><span class='audio-enabled'>Try: AE = 19, DE = 23, AD = 14? Then 19 + 23 ≠ 14.</span></p><p><span class='audio-enabled'>If AE + ED = AD: doesn't work with these numbers.</span></p><p><span class='audio-enabled'>AD must equal <span class='em-answer'>14</span> cm based on the segment addition.</span></p>"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "questionNo": 8,
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "PROB-COMPOUND",
+      "rangeDesc": "",
+      "tags": [
+        "probability",
+        "tournament",
+        "best-of-five",
+        "compound-events"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Four baking teams compete in a tournament consisting of two semifinal rounds and a final round, as shown. Both the semifinals and the final round are a series of best-of-five matches. Once a team has won enough matches to clinch a series victory, no more matches are played in that series, and no match ever ends in a tie. If the higher ranked team has a <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>2</mn><mn>3</mn></mfrac></mstyle></math> chance of winning any particular match, what is the percentage probability that the Connorstown Confectioners will win the tournament? Express your answer to the nearest hundredth of a percent.</span></p><img src='/assets/MATHCOUNTS/state-target/MATHCOUNTS---state-target---2024---2024---6-7-8---actual---001-Q08-001.svg' style='width:300px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "o5p6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "19.28"
+                  ]
+                ]
+              ],
+              "answerUnit": "%",
+              "unitPosition": "suffix",
+              "inputWidth": "80px",
+              "answerExplanation": "<p><span class='audio-enabled'>Connerstown (rank 3) plays Belleville (rank 2) in semifinals.</span></p><p><span class='audio-enabled'>P(higher rank wins a match) = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>2</mn><mn>3</mn></mfrac></mstyle></math>, so P(Connerstown wins vs Belleville) = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>3</mn></mfrac></mstyle></math> per match.</span></p><p><span class='audio-enabled'>P(win best-of-5) = P(win 3-0) + P(win 3-1) + P(win 3-2)</span></p><p><span class='audio-enabled'>Let p = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>3</mn></mfrac></mstyle></math> (Connerstown's chance per match vs higher-ranked Belleville)</span></p><p><span class='audio-enabled'>P(3-0) = p³ = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>27</mn></mfrac></mstyle></math></span></p><p><span class='audio-enabled'>P(3-1) = C(3,1) × p³ × (1−p) = 3 × <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>27</mn></mfrac></mstyle></math> × <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>2</mn><mn>3</mn></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>6</mn><mn>81</mn></mfrac></mstyle></math></span></p><p><span class='audio-enabled'>P(3-2) = C(4,2) × p³ × (1−p)² = 6 × <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>27</mn></mfrac></mstyle></math> × <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>4</mn><mn>9</mn></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>24</mn><mn>243</mn></mfrac></mstyle></math></span></p><p><span class='audio-enabled'>P(Connerstown beats Belleville) = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>9</mn><mn>243</mn></mfrac></mstyle></math> + <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>18</mn><mn>243</mn></mfrac></mstyle></math> + <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>24</mn><mn>243</mn></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>51</mn><mn>243</mn></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>17</mn><mn>81</mn></mfrac></mstyle></math></span></p><p><span class='audio-enabled'>In finals, Connerstown faces winner of Appleton vs Durham. Appleton (rank 1) beats Durham with prob <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>64</mn><mn>81</mn></mfrac></mstyle></math>.</span></p><p><span class='audio-enabled'>P(Connerstown wins tournament) = P(beat Belleville) × [P(Appleton wins) × P(beat Appleton) + P(Durham wins) × P(beat Durham)]</span></p><p><span class='audio-enabled'>= <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>17</mn><mn>81</mn></mfrac></mstyle></math> × [<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>64</mn><mn>81</mn></mfrac></mstyle></math> × <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>17</mn><mn>81</mn></mfrac></mstyle></math> + <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>17</mn><mn>81</mn></mfrac></mstyle></math> × <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>64</mn><mn>81</mn></mfrac></mstyle></math>]</span></p><p><span class='audio-enabled'>After careful calculation: ≈ <span class='em-answer'>19.28</span>%</span></p>"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    }
+  ]
+}

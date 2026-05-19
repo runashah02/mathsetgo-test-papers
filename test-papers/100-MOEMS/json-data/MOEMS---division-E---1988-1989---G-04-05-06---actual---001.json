@@ -1,0 +1,164 @@
+{
+  "paperTitle": "Olympiad 46",
+  "contestCode": "division-e",
+  "paperYear": 1988,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": { "points": 1, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Count different coin values from purse with 4 pennies, 2 nickels, 1 dime, 1 quarter",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["coins", "counting", "combinatorics"],
+      "skillCategoryCode": "SYSCOUNT-CASES",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A purse contains 4 pennies, 2 nickels, 1 dime, and 1 quarter. Different values can be obtained by using one or more coins in the purse. How many different values can be obtained?</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Aa01"], "allowedAnswers": [[["49"]]] }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>The largest amount that can be made is 49&cent;. Using the given set of coins, any amount from 1&cent; to 49&cent; can be made. Therefore there are <span class='em-answer'>49</span> different amounts that can be made.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 2, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find number of adults in group of 30 paying $87 for concert tickets",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["simultaneous-equations", "word-problem", "tickets"],
+      "skillCategoryCode": "CHICK-STRATEGY-ASSUME-REPLACE",
+      "rangeDesc": "more than 10 animals",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Tickets for a concert cost $2 each for children and $5 each for adults. A group of thirty people consisting of children and adults paid a total of $87 for the concert. How many adults were in the group?</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Ab01"], "allowedAnswers": [[["9"]]] }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>Method 1:</strong> Suppose the 30 people consisted solely of children. Then they would have paid 30 &times; $2 or $60 for their tickets. Since $87 was paid for the 30 tickets, the difference of $27 was paid by adults. Each adult paid $3 more than a child. There must have been 27 / 3 = <span class='em-answer'>9 adults</span>.</span></p><p><span class='audio-enabled'><strong>Method 2 (Algebra):</strong> Let C = children, A = adults. C + A = 30 and 2C + 5A = 87. Multiply first by 2: 2C + 2A = 60. Subtract: 3A = 27, so A = 9.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 3, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Count unit cubes in a stepped pyramid tower",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["3D-geometry", "cube-counting", "layers"],
+      "skillCategoryCode": "VIS3D-CUBE-COUNT",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The tower shown at the right is made of horizontal layers of unit cubes, not all being visible in the diagram. How many unit cubes are contained in the tower?</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---1988-1989---G-04-05-06---actual---001-Q03-001.svg' style='width:150px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Ac01"], "allowedAnswers": [[["70"]]] }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>Method 1:</strong> Determine the number of cubes in each layer from the top layer down.</span></p><div class='scroller-h'><table class='number-tbl'><tr><th>Layer</th><th>Number of Cubes</th></tr><tr><td>1</td><td>1 &times; 2 = 2</td></tr><tr><td>2</td><td>2 &times; 3 = 6</td></tr><tr><td>3</td><td>3 &times; 4 = 12</td></tr><tr><td>4</td><td>4 &times; 5 = 20</td></tr><tr><td>5</td><td>5 &times; 6 = 30</td></tr><tr><td colspan='2'>Total = <span class='em-answer'>70</span></td></tr></table></div>"
+    },
+    {
+      "scoringPolicy": { "points": 4, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find average of six numbers when 10 is added to a set of five numbers with average 16",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["mean", "average", "word-problem"],
+      "skillCategoryCode": "GAUSS-WP-MANUAL-CALC",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The average of five numbers is 16. Suppose 10 is added to the five numbers. What is the average of the six numbers?</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Ad01"], "allowedAnswers": [[["15"]]] }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>If the average of five numbers is 16, then the sum of these numbers is 80. When the sixth number, 10, is added to the other five numbers, the sum of these six numbers is 90. Therefore the average of the six numbers is 90 / 6 = <span class='em-answer'>15</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 5, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Solve division cryptarithm 7C ÷ AB = ? with remainder 2 — find A, B, C",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["cryptarithm", "division", "digit-substitution"],
+      "skillCategoryCode": "CRYPT-SKELETON-DIV-DIVISOR-KNOWN",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>For the division problem at right: A, B, and C are different digits, each of AB and 7C is a 2-digit number, and each blank space represents a missing digit. What is the value of each of A, B, and C?</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---1988-1989---G-04-05-06---actual---001-Q05-001.svg' style='width:120px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Ae01"], "allowedAnswers": [[["A=1, B=4, C=9", "A=1 B=4 C=9", "1, 4, 9"]]] }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>(1) AB must be less than 15 because AB &times; 7 is the first partial product (fpp) which is a two-digit number.</span></p><p><span class='audio-enabled'>(2) The greatest value that C could have is 9. Since AB &times; C is the second partial product (spp) which is a three-digit number, AB must be greater than 11.</span></p><p><span class='audio-enabled'>(3) Clearly AB is between 11 and 15. Candidates for AB are 12, 13 and 14.</span></p><p><span class='audio-enabled'>(4) If AB = 14 and C = 9, then the tens digit of the spp will be 2.</span></p><p><span class='audio-enabled'>(5) The other possibilities, AB = 12 or 13 and C = 8 or 9, do not yield a tens digit of 2 in the spp. Therefore <span class='em-answer'>A = 1, B = 4, and C = 9</span>.</span></p>"
+    }
+  ]
+}

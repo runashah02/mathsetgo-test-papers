@@ -1,0 +1,303 @@
+{
+  "paperTitle": "Olympiad 1 (Div E), November 15, 2021",
+  "contestCode": "division-e",
+  "paperYear": 2021,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the whole number equal to 1000 − 531 − 315 − 153",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 3,
+      "tags": [
+        "arithmetic",
+        "subtraction",
+        "place-value",
+        "digit-patterns"
+      ],
+      "skillCategoryCode": "SUB-TWO-NUMBERS",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Which whole number is equal to 1000 − 531 − 315 − 153?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "1a01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "1"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Find the sum of the subtrahends.</em></span></p><p><span class='audio-enabled'>Notice that the subtrahends each have a 1, 3, and 5 as digits, each in a different place value. The sums of the digits in the ones column, the digits in the tens column, and the digits in the hundreds column will each be 9, so 531 + 315 + 153 = 999. The whole number is 1000 − 999 = <strong>1</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Use the compensation method of subtraction.</em></span></p><p><span class='audio-enabled'>Subtract 1 from 1000 and then 1 from one of the subtrahends. The resulting difference is equivalent to the original equation: 1000 − 1 = 999 and 531 − 1 = 530. Then subtract: 999 − 530 = 469, 469 − 315 = 154, and 154 − 153 = <strong>1</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Count the number of stars in the given pattern",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "tags": [
+        "counting",
+        "pattern",
+        "symmetry",
+        "visual"
+      ],
+      "skillCategoryCode": "SYSCOUNT-CONSTRAINT",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>How many stars '*' are there in the pattern shown?</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---2021-2022---G-04-05-06---actual---001-Q02-001.svg' style='width:150px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "1b01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "38"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Use a line of symmetry.</em></span></p><p><span class='audio-enabled'>Notice the pattern is symmetrical using a vertical line drawn down the middle of the diagram. Counting the *s on one side, there are 7 + 6 + 4 + 2 = 19. Thus, there are 2 × 19 = <strong>38</strong> *s total.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Subtract the number of \"empty\" boxes.</em></span></p><p><span class='audio-enabled'>The grid has a total of 7 × 8 = 56 boxes. There are 18 \"empty\" boxes. There are 1 + 3 + 5 = 9 on each side of a center vertical line, making 18 empty boxes in total. Therefore, there are 56 − 18 = <strong>38</strong> boxes that contain a *.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Calculate wins after first 16 games given win-loss ratio",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "ratio",
+        "word-problem",
+        "sports",
+        "logical-reasoning"
+      ],
+      "skillCategoryCode": "RATIO-WORD-PROBLEM",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The New York Nicks had a streaky season. They began by winning 4 games in a row, and then they lost 12 games in a row. After those 12 losses, they won every game, finishing with 3 wins for every 2 losses overall. How many games did they win after the first 16 games?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "1c01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "14"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Use a ratio.</em></span></p><p><span class='audio-enabled'>If, at the end of the winning streak, 3 games were won for every 2 games lost, the total number of games won must be 3/2 times the total number of games lost. Since the number of games lost will remain 12 throughout the winning streak, the total number of wins from all the games played will be (3/2) × 12 = 18. Therefore, the winning streak was 18 − 4 = <strong>14</strong> games.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Make a table.</em></span></p><p><span class='audio-enabled'>Make a table to compare the wins and losses after each subsequent game.</span></p><div class='scroller-h'><table class='tbl-blue-grid'><tr><td>Total games</td><td>16</td><td>17</td><td>18</td><td>19</td><td>20</td><td>21</td><td>22</td><td>23</td><td>24</td><td>25</td><td>26</td><td>27</td><td>28</td><td>29</td><td>30</td></tr><tr><td>Wins</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td><td>11</td><td>12</td><td>13</td><td>14</td><td>15</td><td>16</td><td>17</td><td>18</td></tr><tr><td>Losses</td><td>12</td><td>12</td><td>12</td><td>12</td><td>12</td><td>12</td><td>12</td><td>12</td><td>12</td><td>12</td><td>12</td><td>12</td><td>12</td><td>12</td><td>12</td></tr></table></div><p><span class='audio-enabled'>After 14 additional games, there was a total of 18 wins and 12 losses, which means 3 games were won for every 2 games lost. So, there were <strong>14</strong> games in the winning streak.</span></p><p><span class='audio-enabled'><strong>METHOD 3:</strong> <em>Strategy: Set up a proportion.</em></span></p><p><span class='audio-enabled'>At the end of the winning streak, 3 games were won for every 2 games lost; therefore 3 games were won for every 5 games played. At the start of the season, 4 games were won out of 16 games played. Let x equal the number of games in the winning streak, so (4 + x)/(16 + x) = 3/5. Solve for x by multiplying, 5(4 + x) = 3(16 + x) → 20 + 5x = 48 + 3x → 2x = 28 → x = 14. There were <strong>14</strong> games in the winning streak.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the least prime greater than 17 that is the sum of four different prime numbers",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "prime-numbers",
+        "number-theory",
+        "sums"
+      ],
+      "skillCategoryCode": "MF-PRIME-COMPOSITE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The least prime that is the sum of four different prime numbers is 17 because 17 = 2 + 3 + 5 + 7. What is the least prime greater than 17 that is the sum of four different prime numbers?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "1d01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "23"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Find the least primes greater than 17 and check if they can be expressed as the sum of four different prime numbers.</em></span></p><p><span class='audio-enabled'>The next least prime is 19, which cannot be expressed as the sum of four different primes (2 + 3 + 5 + 9 = 19, but 9 is not prime; 2 + 3 + 7 + 7 = 19, but 7 is repeated). The next least prime is <strong>23</strong>, which can be expressed as the sum of four different primes in two ways: 2 + 3 + 5 + 13 or 2 + 3 + 7 + 11.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Substitute other primes in the equation.</em></span></p><p><span class='audio-enabled'>Given that 2, 3, 5, and 7 sum to 17, we must substitute another prime as an addend. The next least prime after 7 is 11. Substituting 11 for 7 gives a sum of 21. But 21 is not prime. Substituting 11 for the 5 gives a sum of 23, which is prime. So, the next least prime is <strong>23</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Calculate points earned from collecting gems with given conditions",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": [
+        "algebra",
+        "systems-of-equations",
+        "word-problem",
+        "video-game"
+      ],
+      "skillCategoryCode": "CHAIN-SYMBOL-VALUE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In a video game, Brian collects <em>unbreakable</em> gems, each of which has its own value. He earns 21 points when he collects 2 red gems and 3 yellow gems. He earns 31 points when he collects 2 yellow gems and 3 blue gems. He earns 23 points when he collects 2 blue gems and 3 red gems. When Brian collects 2 red gems, 2 yellow gems, and 2 blue gems, how many points does he earn?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "1e01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "30"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Find the points earned for 1 red gem, 1 yellow gem, and 1 blue gem.</em></span></p><p><span class='audio-enabled'>Let R = red, Y = yellow, and B = blue gems. Then, 2R + 3Y = 21 points, 2Y + 3B = 31 points, and 2B + 3R = 23 points. Adding these together results in 5R + 5Y + 5B = 75 points. This is equivalent to R + Y + B = 15 points. It follows that 2R + 2Y + 2B = <strong>30</strong> points.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Guess and check strategically.</em></span></p><p><span class='audio-enabled'>Since 2R is an even number and 2R + 3Y = 21, 3Y must be odd. (An even plus an odd is odd). Thus, 3Y must be an odd multiple of 3 and less than 21. Odd multiples of 3 less than 21 are 3, 9, and 15, so Y must be 1, 3, or 5. Let Y = 1, then 2R + 3(1) = 21 and R = 9. When R = 9, 2B + 3R = 23 has no positive solution. Similarly, when Y = 3, there is no whole number solution for 2B + 3R = 23. If Y = 5, 2R + 3(5) = 21 so R = 3. Substitute Y = 5 and R = 3 to find that B = 7. Thus, 2R + 2Y + 2B = 6 + 10 + 14 = <strong>30</strong>.</span></p>"
+    }
+  ]
+}

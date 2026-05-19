@@ -1,0 +1,309 @@
+{
+  "paperTitle": "Mathematical Olympiads for Elementary & Middle Schools, December 5, 2022",
+  "contestCode": "division-e",
+  "paperYear": 2022,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Evaluate an expression with alternating addition and subtraction of 4-digit numbers",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 3,
+      "tags": [
+        "arithmetic",
+        "grouping",
+        "addition-subtraction",
+        "mental-math"
+      ],
+      "skillCategoryCode": "GAUSS-PAIRING-ADD-SUB",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Evaluate: 6789 − 678 + 5678 − 567 + 4567 − 456.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "ignoreCommas": true,
+              "answerCodes": [
+                "2a01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "15333",
+                    "15,333"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Use structure to organize the numbers efficiently.</em></span></p><p><span class='audio-enabled'>Use parentheses: (6789 − 678) + (5678 − 567) + (4567 − 456), then solve each operation individually, and combine the sums to arrive at the correct answer.</span></p><p><span class='audio-enabled'>6789 − 678 = 6111 &nbsp;&nbsp; 5678 − 567 = 5111 &nbsp;&nbsp; 4567 − 456 = 4111</span></p><p><span class='audio-enabled'>The total value of the expression is: 6111 + 5111 + 4111 = <strong>15,333</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Group terms and add the resulting sums.</em></span></p><p><span class='audio-enabled'>Notice that 5678 − 678 = 5000 and 4567 − 567 = 4000, which sum to 9000. When subtracting the remaining two terms, 6789 − 456 = 6333. The final answer is 9000 + 6333 = <strong>15,333</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find distance between first and tenth stakes given equally spaced stakes",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "tags": [
+        "logical-reasoning",
+        "spacing",
+        "multiplication",
+        "word-problem"
+      ],
+      "skillCategoryCode": "LOGIC-INTERVAL-SPACING",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Maria is placing stakes in her garden in a straight line. The 10 stakes are equally spaced. The first and fourth stakes are 10 feet apart. How far apart, in feet, are the first and tenth stakes? [Ignore the width of the stakes.]</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "2b01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "30"
+                  ]
+                ]
+              ],
+              "answerUnit": "feet"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Use logical reasoning.</em></span></p><p><span class='audio-enabled'>There are 10 stakes, so there are 9 spaces between the stakes. There are three spaces between the first and fourth stakes. Since three spaces have a total of 10 feet, nine spaces have a length of 3 × 10 = 30 feet. Therefore, the first and tenth stakes are <strong>30</strong> feet apart.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Draw a diagram.</em></span></p><p><span class='audio-enabled'>Using the diagram of stakes along a line from 1-10, realize that we are looking at three equal distances: 1-4, 4-7, and 7-10. Since all 3 distances are equal, the total distance is 10 × 3 = <strong>30</strong> feet.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find least 3-digit number greater than 200 that is a multiple of 6 with digit sum 9",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "tags": [
+        "divisibility",
+        "digit-sum",
+        "multiples",
+        "number-theory"
+      ],
+      "skillCategoryCode": "MF-DIVISIBILITY-RULES",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Ellie's favorite number is the least 3-digit number greater than 200 that satisfies the following conditions:</span></p><p><span class='audio-enabled'>(1) it is a multiple of 6</span></p><p><span class='audio-enabled'>(2) the sum of the digits is 9</span></p><p><span class='audio-enabled'>What is Ellie's favorite number?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "2c01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "216"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Make a table or organized list.</em></span></p><p><span class='audio-enabled'>Since 200/6 = 33.3̄, the least multiple of 6 greater than 200 is 6(34) = 204. Generate a list or table of multiples of 6, starting with 204, until the sum of the digits is 9.</span></p><div class='scroller-h'><table class='tbl-blue-grid'><tr><td>Multiples of 6</td><td>204</td><td>210</td><td>216</td></tr><tr><td>Digit sum</td><td>2 + 0 + 4 = 6</td><td>2 + 1 + 0 = 3</td><td>2 + 1 + 6 = 9</td></tr></table></div><p><span class='audio-enabled'>Ellie's favorite number is <strong>216</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Use divisibility rules for 2 and 3.</em></span></p><p><span class='audio-enabled'>A number is divisible by 6 when it is divisible by both 2 and 3. Therefore, the ones digit must be even and the sum of the digits must be a multiple of 3. The least number greater than 200 that satisfies these conditions is 204 followed by 210 and 216. Only 216 has a digit sum of 9.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find total seats in theater with arithmetic sequence of seats per row",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "arithmetic-sequence",
+        "sum-of-series",
+        "Gauss-method",
+        "word-problem"
+      ],
+      "skillCategoryCode": "GAUSS-PAIRING-METHOD",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>At the Orb Theater, there are 30 rows of seats. The first row has 20 seats, and each row behind the first has 2 seats more than the row in front of it. The last row has 78 seats. What is the total number of seats in the Orb Theater?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "ignoreCommas": true,
+              "answerCodes": [
+                "2d01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "1470",
+                    "1,470"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Make an organized list, then look for a pattern.</em></span></p><div class='scroller-h'><table class='tbl-blue-grid'><tr><td>Rows 1-10</td><td>20</td><td>22</td><td>24</td><td>26</td><td>28</td><td>30</td><td>32</td><td>34</td><td>36</td><td>38</td></tr><tr><td>Rows 11-20</td><td>40</td><td>42</td><td>44</td><td>46</td><td>48</td><td>50</td><td>52</td><td>54</td><td>56</td><td>58</td></tr><tr><td>Rows 21-30</td><td>60</td><td>62</td><td>64</td><td>66</td><td>68</td><td>70</td><td>72</td><td>74</td><td>76</td><td>78</td></tr></table></div><p><span class='audio-enabled'>Find the sum of the numbers in the top row using Gauss's method:</span></p><p><span class='audio-enabled'>20 + 38 = 22 + 36 = 24 + 34 = 26 + 32 = 28 + 30 = 58 so row 1 has a sum of 5 × 58 = 290.</span></p><p><span class='audio-enabled'>Every number in the middle row is 20 more than the number in the top row. Therefore, the sum of the numbers in the middle row is 290 + 10 × 20 = 490. Similarly, every number in the bottom row is 20 more than the number in the middle row so the sum of the numbers in the bottom row is 490 + 10 × 20 = 690.</span></p><p><span class='audio-enabled'>The total number of seats in the Orb Theater is 290 + 490 + 690 = <strong>1470</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Apply Gauss's method to the entire list.</em></span></p><p><span class='audio-enabled'>Notice that 20 + 78 = 22 + 76 = 24 + 74 = ... = 48 + 50 = 98. Since there are 30 rows, there are 15 pairs of numbers whose sum is 98 and 15 × 98 = <strong>1470</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Count rectangles including squares in a given diagram",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "counting",
+        "rectangles",
+        "squares",
+        "geometry"
+      ],
+      "skillCategoryCode": "SYSCOUNT-CONSTRAINT",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>How many rectangles (including squares) are in this diagram?</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---2022-2023---G-04-05-06---actual---002-Q05-001.svg' style='width:150px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "2e01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "27"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Organize a list based on the size of the rectangle.</em></span></p><p><span class='audio-enabled'>Let the smallest rectangle, the square, have sides of length 1.</span></p><p><span class='audio-enabled'>The number of 1 × 1 rectangles is 4. The number of 2 × 1 rectangles is 6.</span></p><p><span class='audio-enabled'>The number of 2 × 2 rectangles is 4. The number of 2 × 3 rectangles is 4.</span></p><p><span class='audio-enabled'>The number of 2 × 4 rectangles is 2. The number of 2 × 5 rectangles is 2.</span></p><p><span class='audio-enabled'>The number of 2 × 6 rectangles is 2. The number of 4 × 3 rectangles is 2.</span></p><p><span class='audio-enabled'>The number of 4 × 6 rectangles is 1.</span></p><p><span class='audio-enabled'>The total number of rectangles is 4 + 6 + 4 + 4 + 2 + 2 + 2 + 2 + 1 = <strong>27</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Organize the rectangles by the number of rectangles that form them.</em></span></p><p><span class='audio-enabled'>Rectangles that are formed by 1 rectangle: 10</span></p><p><span class='audio-enabled'>Rectangles that are formed by 2 rectangles: 4</span></p><p><span class='audio-enabled'>Rectangles that are formed by 3 rectangles: 4</span></p><p><span class='audio-enabled'>Rectangles that are formed by 4 rectangles: 4</span></p><p><span class='audio-enabled'>Rectangles that are formed by 5 rectangles: 4</span></p><p><span class='audio-enabled'>Rectangles that are formed by all 10 rectangles: 1</span></p><p><span class='audio-enabled'>The total number of rectangles in the diagram is 10 + 4 + 4 + 4 + 4 + 1 = <strong>27</strong>.</span></p>"
+    }
+  ]
+}

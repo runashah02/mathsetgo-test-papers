@@ -1,0 +1,305 @@
+{
+  "paperTitle": "Olympiad 35",
+  "contestCode": "division-e",
+  "paperYear": 1985,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the minimum number of schools when 347 teams enter XYZ contest with max 4 teams per school",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 3,
+      "isQuestionCopyrighted": true,
+      "tags": [
+        "division",
+        "ceiling",
+        "optimization"
+      ],
+      "skillCategoryCode": "DIVMOD-PATTERN-DIST",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In the XYZ contest, a school may enter 1, 2, 3, or, at most, 4 teams. Suppose 347 teams are entered in the XYZ contest. What is the smallest number of schools that could have entered the XYZ contest?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "35a01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "87"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>The largest multiple of 4 at most 347 is 344 (= 86 × 4). So 86 schools enter 4 teams each (344 teams).</span></p><p><span class='audio-enabled'>The remaining 3 teams come from 1 more school. Total = 86 + 1 = <span class='em-answer'>87</span> schools.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the total of 4 rows of (1+2+3+4+5+6) plus one row of (1+2+3+4+5)",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "isQuestionCopyrighted": true,
+      "tags": [
+        "sum",
+        "arithmetic",
+        "pattern"
+      ],
+      "skillCategoryCode": "GAUSS-FIND-SEQ-FROM-SUM",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>What is the total of:</span></p><p><span class='audio-enabled'>one plus two plus three plus four plus five plus six plus</span></p><p><span class='audio-enabled'>one plus two plus three plus four plus five plus six plus</span></p><p><span class='audio-enabled'>one plus two plus three plus four plus five plus six plus</span></p><p><span class='audio-enabled'>one plus two plus three plus four plus five plus six plus</span></p><p><span class='audio-enabled'>one plus two plus three plus four plus five?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "35a02"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "99"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>4 complete rows of (1+2+3+4+5+6) = 4 × 21 = 84.</span></p><p><span class='audio-enabled'>Partial row (1+2+3+4+5) = 15.</span></p><p><span class='audio-enabled'>Total = 84 + 15 = <span class='em-answer'>99</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Express 1/(2+1/2) + 1/(3+1/3) as a simple fraction in lowest terms",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "tags": [
+        "complex-fractions",
+        "simplification",
+        "lowest-terms"
+      ],
+      "skillCategoryCode": "AGE-FRACTIONS",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Express the sum at the right as a simple fraction in lowest terms:</span></p><p style='text-align:center; font-size:1.1em;'><span class='audio-enabled'>1/(2 + 1/2) + 1/(3 + 1/3)</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "35a03"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "7/10"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>2 + 1/2 = 5/2, so 1/(2+1/2) = 2/5.</span></p><p><span class='audio-enabled'>3 + 1/3 = 10/3, so 1/(3+1/3) = 3/10.</span></p><p><span class='audio-enabled'>2/5 + 3/10 = 4/10 + 3/10 = <span class='em-answer'>7/10</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find total Math Club members after 5 weeks when each member recruits 2 new members per week",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "tags": [
+        "exponential-growth",
+        "geometric-sequence",
+        "powers"
+      ],
+      "skillCategoryCode": "PATTERN-DIGIT-BASED",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Alice started a Math Club during the first week of school. As the only member, she decided to recruit two new members during the following week of school. Each new member, during the week following the week when he or she became a member, recruits two new members. How many members will the club have at the end of five weeks?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "35a04"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "31"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>New members each week: 1, 2, 4, 8, 16 (doubling each week).</span></p><p><span class='audio-enabled'>Total members = 1 + 2 + 4 + 8 + 16 = <span class='em-answer'>31</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the first time after 1 PM when two lights (flashing every 2 min and 3½ min) flash together",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "isQuestionCopyrighted": true,
+      "tags": [
+        "LCM",
+        "fractions",
+        "time"
+      ],
+      "skillCategoryCode": "DIVMOD-PATTERN-DIST",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>One light flashes every 2 minutes and another light flashes every 3½ minutes. Suppose both lights flash together at noon. What is the first time after 1 PM that both lights will flash together?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "35a05"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "1:10 PM",
+                    "1:10"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>LCM(2, 7/2) = LCM(2/1, 7/2) = LCM(4, 7)/GCF(2, 2) = 14/2 × ... = 14 minutes. Both lights flash together every 14 minutes.</span></p><p><span class='audio-enabled'>From noon: 14, 28, 42, 56, 70 minutes → noon + 70 minutes = 1:10 PM.</span></p><p><span class='audio-enabled'>First time after 1 PM: <span class='em-answer'>1:10 PM</span>.</span></p>"
+    }
+  ]
+}

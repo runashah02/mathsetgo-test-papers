@@ -1,0 +1,306 @@
+{
+  "paperTitle": "Olympiad 4 (Div E), February 9, 2016",
+  "contestCode": "division-e",
+  "paperYear": 2016,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Simplify product/quotient expression by canceling common factors",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 3,
+      "tags": [
+        "multiplication",
+        "division",
+        "cancellation",
+        "simplify"
+      ],
+      "skillCategoryCode": "IQ-DIVISION",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Find the value of (4 &times; 6 &times; 8) &divide; (2 &times; 3 &times; 4).</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "4a01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "8"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Perform smaller division problems.</em></span></p><p><span class='audio-enabled'>Instead of multiplying the numbers in each set of parentheses consider the following equivalent expression: (4 &divide; 2) &times; (6 &divide; 3) &times; (8 &divide; 4). This equals 2 &times; 2 &times; 2 = <strong>8</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Eliminate matching factors.</em></span></p><p><span class='audio-enabled'>Find the factors that match in each of the two parts of the expression. The 8 in the first part matches the 2 &times; 4 in the second part. Since 8 &divide; (2 &times; 4) = 1, we are left with (4 &times; 6) &divide; 3 = 24 &divide; 3 = <strong>8</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Ordered list with adjacent-triple sum 20 – find value of F",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "tags": [
+        "sequence",
+        "adjacent-sum",
+        "pattern",
+        "algebra"
+      ],
+      "skillCategoryCode": "TRAIL-FILL-MISSING",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Each letter in the ordered list <em>A</em>, <em>B</em>, <em>C</em>, <em>D</em>, <em>E</em>, <em>F</em>, <em>G</em>, <em>H</em> represents a number. The numbers are not necessarily different, which means that two letters can represent the same number. The sum of the values of any three adjacent letters is 20. When <em>B</em> = 6 and <em>D</em> = 9, what is the value of <em>F</em>?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "4b01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "5"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Determine the letters one at a time.</em></span></p><p><span class='audio-enabled'>Since B + C + D = 20, and B = 6 and D = 9, we have that C = 20 &minus; 6 &minus; 9 = 5. Now find the value of E. Notice that E = 20 &minus; 5 &minus; 9 = 6. Therefore F = 20 &minus; 9 &minus; 6 = <strong>5</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Area of overlapping region of two 9×13 rectangles forming 9×22",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "area",
+        "overlap",
+        "rectangles",
+        "geometry"
+      ],
+      "skillCategoryCode": "COMPAREA-OVERLAP",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Two 9 &times; 13 rectangles overlap as shown to form a 9 &times; 22 rectangle. What is the area of the overlap region?</span></p><img src='/assets/MOEMS/O4-15-16-Q3.svg' style='width:200px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "4c01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "36"
+                  ]
+                ]
+              ],
+              "answerUnit": "sq units"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Find the area of each 9 &times; 13 rectangle.</em></span></p><p><span class='audio-enabled'>Each 9 &times; 13 rectangle has an area of 9 &times; 13 = 117. Two such rectangles have a total area of 2 &times; 117 = 234. The 9 &times; 22 rectangle has an area of 9 &times; 22 = 198, so the overlapping region has an area of 234 &minus; 198 = <strong>36 sq units</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Find the dimensions of the overlap.</em></span></p><img src='/assets/MOEMS/O4-15-16-Q3-EXPLANATION.svg' style='width:200px; height: auto;' class='mb-2' /><p><span class='audio-enabled'>The lengths of the two 9 &times; 13 rectangles add to 26. The length of the 9 &times; 22 rectangle is 22, so there are 4 units along the length of the overlap. The overlap is a rectangle whose height is 9 and whose base is 4 so the area is 4 &times; 9 = <strong>36 sq units</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Slow clock losing 51 minutes per day – time shown after 7 days",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 7,
+      "tags": [
+        "clock",
+        "time",
+        "lost-time",
+        "word-problem"
+      ],
+      "skillCategoryCode": "CLOCK-WRONG-RATE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The clock at Bernoulli Towers is slow. Every day, at noon, Karan corrects it from 11:09 am to 12:00 pm. When Karan went on vacation for 7 consecutive days, he accidentally took the key with him. With no one to reset the clock, it fell far behind. When Karan returned after vacation to correct the clock to noon, what time did the clock show?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerUnit": "am",
+              "answerCodes": [
+                "4d01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "6:03"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Determine the time lost each day.</em></span></p><p><span class='audio-enabled'>There are 51 minutes from 11:09 am to 12:00 pm (noon). For seven consecutive days, this amount of time was &ldquo;lost&rdquo;, so there was a total of 51 &times; 7 = 357 minutes lost. There are 360 minutes in six hours, so the clock lost 6 hours minus three minutes. If the clock lost six hours it would have read 6:00 am. The clock was three minutes short of losing that, so the clock read <strong>6:03</strong> (am).</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Find and extend a pattern.</em></span></p><p><span class='audio-enabled'>Recognize that 51 minutes slow is 9 minutes short of one hour. After exactly one day the time shown will be 11:09 am. Twenty-four hours later it will show 10:18, then the next day it will show the time 9:27, and so on. Each day the hours decrease by one, and the minutes increase by 9, until 6:54 on the sixth day and 5:63 on the seventh day. However, 5:63 is actually <strong>6:03</strong> am.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Count 3-digit multiples of 6 that are not multiples of 9",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 7,
+      "tags": [
+        "multiples",
+        "divisibility",
+        "counting",
+        "number-theory"
+      ],
+      "skillCategoryCode": "DIGNUM-MULTIPLES",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>How many three-digit counting numbers are exactly divisible by 6 but not also exactly divisible by 9?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "4e01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "100"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Make an organized list and count.</em></span></p><p><span class='audio-enabled'>Examine the first several multiples of 6 in order to find a pattern (relative to 9&rsquo;s). </span></p><p><span class='audio-enabled'>6 12 <span class='vertical-add-crossed-out'>18</span> 24 30 <span class='vertical-add-crossed-out'>36</span> 42 48 <span class='vertical-add-crossed-out'>54</span> 60 66 <span class='vertical-add-crossed-out'>72</span>&hellip; </span></p><p><span class='audio-enabled'>Note that every third multiple of 6 is a multiple of 9. For every 3 consecutive multiples of 6, one is also a multiple of 9, and two are not. Therefore 2/3 of all multiples of 6 are not multiples of 9. There are 166 multiples of 6 from 1 to 999. The first 16 have only two digits. Therefore 166 &minus; 16 = 150 have three digits. Since 2/3 of them are not multiples of 9, there are (2/3) &times; 150 = <strong>100</strong> multiples of 6 that are not multiples of 9.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Determine the number of multiples of 6 and of 9.</em></span></p><p><span class='audio-enabled'>Since 100/6 &asymp; 16.7, the least three-digit multiple of 6 is 17 &times; 6 = 102. Since 999/6 = 166.5, the greatest three-digit multiple of 6 is 166 &times; 6 = 996. There are 166 &minus; 17 + 1 = 150 three-digit multiples of 6. Find the multiples of 6 that are also multiples of 9. This means find multiples of 9 that are even. These are multiples of 18. The least three-digit multiple of 18 is 18 &times; 6 = 108 and the greatest three-digit multiple of 18 is 18 &times; 55 = 990. There are 55 &minus; 6 + 1 = 50 three-digit even multiples of 9 (multiples of 18). Therefore there are 150 &minus; 50 = <strong>100</strong> multiples of 6 that are not multiples of 9.</span></p>"
+    }
+  ]
+}

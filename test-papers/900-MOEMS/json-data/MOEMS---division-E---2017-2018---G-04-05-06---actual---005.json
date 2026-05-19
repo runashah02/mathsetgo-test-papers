@@ -1,0 +1,307 @@
+{
+  "paperTitle": "Olympiad 5 (Div E), March 6, 2018",
+  "contestCode": "division-e",
+  "paperYear": 2018,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find Jimmy's grade given the difference and sum of two grades",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 3,
+      "tags": [
+        "arithmetic",
+        "algebra",
+        "word-problem",
+        "sum-and-difference"
+      ],
+      "skillCategoryCode": "TWOQ-SUM-DIFF",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Jimmy scored five more points on a quiz than his sister Tammy. The sum of Jimmy's grade and Tammy's grade was 17. What was Jimmy's grade?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "5a01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "11"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Use number sense.</em></span></p><p><span class='audio-enabled'>Subtract 5 (the difference of their grades) from the total of 17 to obtain 12. Divide 12 by 2 to obtain 6. Tammy got a grade of 6, and Jimmy got 6 + 5 = <strong>11</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Use algebra to write and solve an equation.</em></span></p><p><span class='audio-enabled'>Let x be Tammy's grade. Jimmy's grade can be represented by x + 5. Solve the equation: x + (x + 5) = 17 → 2x = 12 → x = 6 so Jimmy's grade was 6 + 5 = <strong>11</strong>.</span></p><p><span class='audio-enabled'><strong>FOLLOW UP:</strong> Peter is 4 years older than his brother James. The product of their ages is 77. Find the sum of their ages. [18]</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Clock problem - hours passed since midnight is twice hours until noon",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "tags": [
+        "time",
+        "clock",
+        "ratio",
+        "word-problem"
+      ],
+      "skillCategoryCode": "ELAPSED-TIME",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Marci looked at a clock and realized that the number of hours that had passed since midnight was twice the number of hours remaining until noon. What time did the clock show? Indicate AM or PM.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "5b01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "8 AM",
+                    "8AM",
+                    "8:00 AM",
+                    "8:00AM"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Draw a tape diagram.</em></span></p><p><span class='audio-enabled'>There are 12 hours from midnight to noon. Since the number of hours that has passed is twice the number of hours that remain until noon, divide the total time into three equal units. Since 12 ÷ 3 = 4 hours, the time remaining is 4 hours and the time that has passed is 8 hours. Therefore the time was noon − 4 hours = <strong>8 AM</strong>.</span></p><div class='scroller-h'><img src='/assets/MOEMS/division-e/MOEMS---division-E---2017-2018---G-04-05-06---actual---005-Q02-001.svg' style='width:300px; height: auto;' class='mb-2' /></div><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Create a table showing time since midnight.</em></span></p><div class='scroller-h'><table class='tbl tbl-bordered'><tr><th>Number of hours since midnight</th><th>Number of hours until noon</th><th>Is number of hours since midnight twice the number until noon?</th></tr><tr><td>1</td><td>11</td><td>No</td></tr><tr><td>2</td><td>10</td><td>No</td></tr><tr><td>3</td><td>9</td><td>No</td></tr><tr><td>4</td><td>8</td><td>No</td></tr><tr><td>5</td><td>7</td><td>No</td></tr><tr><td>6</td><td>6</td><td>No</td></tr><tr><td>7</td><td>5</td><td>No</td></tr><tr><td>8</td><td>4</td><td>YES</td></tr></table></div><p><span class='audio-enabled'>Therefore, at <strong>8 AM</strong> the time since midnight is twice the time until noon.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find perimeter of H-shaped figure formed by overlapping three 2-by-6 rectangles",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "perimeter",
+        "composite-figures",
+        "H-shape",
+        "geometry"
+      ],
+      "skillCategoryCode": "MENS-FIND-PERIMETER",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The figure shown is created by overlapping three 2-by-6 rectangles. What is the perimeter of the H-shaped figure?</span></p><div><img src='/assets/MOEMS/division-e/MOEMS---division-E---2017-2018---G-04-05-06---actual---005-Q03-001.svg' style='width:100px; height: auto;' class='mb-2' /></div>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "5c01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "32"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Apply the definition of perimeter.</em></span></p><p><span class='audio-enabled'>Each \"smaller\" line segment has length 2 units. Start at the upper left corner and move around the entire figure, counting the number of \"smaller\" line segments traversed when back at the start. There are 16 \"smaller\" line segments along the path. 16 × 2 = <strong>32</strong> units. [Note: The pieces of the perimeter of the vertical rectangles hidden by the horizontal rectangle equals the two pieces of perimeter that the horizontal piece adds to the perimeter so the total perimeter is twice the perimeter of one rectangle.]</span></p><p><span class='audio-enabled'><strong>FOLLOW UPS:</strong> (1) Suppose an ant moves around the perimeter traveling at 1 unit/sec on each horizontal segment and 2 units/sec on each vertical segment. What was the average rate of speed, in units/sec, for the ant on its entire journey? [16/11 units/sec in lowest terms] (2) What is the area of the figure? [28]</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Age problem - find oldest child using age relationships",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 7,
+      "tags": [
+        "age-problem",
+        "algebra",
+        "logical-reasoning",
+        "word-problem"
+      ],
+      "skillCategoryCode": "AGE-PROBLEMS",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In a family, there are four children. Adam's age is the sum of Beth's and Carol's ages. Four years ago, David's age was the sum of Beth's age then and Carol's age then. Eight years ago, Adam's age was twice David's age then. Who is the oldest child in this family?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "5d01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "Adam"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Use logical reasoning.</em></span></p><p><span class='audio-enabled'>Since Adam's age is the sum of Beth's and Carol's ages, he must be older than either of them. Since 8 years ago Adam was twice David's age, Adam must be older than David. Therefore, <strong>Adam</strong> is the oldest child.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Make a table and use an algebraic approach.</em></span></p><div class='scroller-h'><table class='tbl tbl-bordered'><tr><th>Children</th><th>Adam</th><th>Beth</th><th>Carol</th><th>David</th></tr><tr><td>Age Now</td><td>B + C</td><td>B</td><td>C</td><td>D</td></tr><tr><td>4 years ago</td><td>B + C − 4</td><td>B − 4</td><td>C − 4</td><td>D − 4</td></tr><tr><td>8 years ago</td><td>B + C − 8</td><td>B − 8</td><td>C − 8</td><td>D − 8</td></tr></table></div><p><span class='audio-enabled'>Set up 2 equations: D − 4 = (B − 4) + (C − 4) and B + C − 8 = 2(D − 8). Simplify these equations to: D = B + C − 4 and B + C = 2D − 8. Substitute the second equation into the first to get: D = (2D − 8) − 4 so D = 12. Since D = (B + C) − 4, B + C = 16. Since both Beth and Carol existed 4 years ago, they must each be at least 4 years old at this time so neither one is older than 12. Finally we are told that Adam was twice David's age at some time so Adam is older than David. Hence, Adam is the oldest child.</span></p><p><span class='audio-enabled'><strong>FOLLOW UP:</strong> Suppose Beth and Carol are twins. How old are they? [8 years old]</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Card dealing problem - find highest card Player Three could have",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 7,
+      "tags": [
+        "logic",
+        "number-theory",
+        "card-game",
+        "sum-constraints"
+      ],
+      "skillCategoryCode": "LOGIC-CONSTRAINED-SUM",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Each of the counting numbers 1 through 9 is written on 9 cards, one number per card. Three cards are dealt to each of three players. The sum of Player One's cards is 15. The sum of Player Two's cards is 23. What is the highest single card Player Three could possibly have?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "5e01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "4"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Use the sum of the counting numbers from 1 through 9.</em></span></p><p><span class='audio-enabled'>The sum of the counting numbers from 1 through 9 is 45. Therefore, the sum of Player Three's cards is 45 − 15 − 23 = 7. Player Three has three cards that add to 7, and this can only happen if the cards are 1, 2, and 4. Note that Player One could have the cards 3, 5, and 7, while Player Two has the cards 6, 8, and 9, but those facts don't affect the solution. The greatest card Player Three could possibly have is <strong>4</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Start with the greatest sum.</em></span></p><p><span class='audio-enabled'>The greatest sum is 23. One third of that sum is greater than 7, so at least two of the cards have to be greater than 7. Could Player Two have the 8 and 9 but not the 7? Notice that 8 + 9 = 17, and it takes 6 more to make 23. So 7 would still be available for Player 1 or Player 3. If it is possible to make a sum of 15 without using the 7, then Player 3 could have the 7. However, 5 + 4 = 9 and it takes 6 more to make 15, but we have already used the 6. So Player 1 needs the 7. Notice that 7 + 5 = 12, and 3 more makes 15, leaving the 4 as the greatest number that Player 3 could have.</span></p><p><span class='audio-enabled'><strong>FOLLOW UP:</strong> In the given problem find the numbers on the cards in each of the player's hands. [Player 1: 3, 5, 7; Player 2: 6, 8, 9; Player 3: 1, 2, 4]</span></p>"
+    }
+  ]
+}

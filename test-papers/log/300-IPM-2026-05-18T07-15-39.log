@@ -1,0 +1,30 @@
+[07:15:39] ══════════════════════════════════════════════════════════════════════
+[07:15:39] STARTUP
+[07:15:39] ══════════════════════════════════════════════════════════════════════
+[07:15:39] ✅ Anthropic client initialized (model: claude-sonnet-4-6)
+[07:15:39] ✅ General prompt loaded: ./general-prompt.txt
+[07:15:39]   📄 Loaded reference: required-data\question.model.js
+[07:15:39]   📄 Loaded reference: required-data\utility.js
+[07:15:40]   📄 Loaded sample: sample-test-papers\UNIMO---class-1---2014-2015---G-1---actual---001.json
+[07:15:40]   📄 Loaded sample: sample-test-papers\UNIMO---class-1---2015-2016---G-1---actual---001.json
+[07:15:40]   📄 Loaded sample: sample-test-papers\UNIMO---class-1---2016-2017---G-1---actual---001.json
+[07:15:40] ✅ Extra prompt loaded: .\300-IPM\prompt\extra-prompt.txt
+[07:15:40] 📂 Found 162 PDF(s) in 300-IPM\docs
+[07:15:40]   ⏭️  Already processed (skipping): IPM---class-2---2012-2012---G-2---actual---001.pdf
+[07:15:40]   ⏭️  Already processed (skipping): IPM---class-2---2013-2013---G-2---actual---001.pdf
+[07:15:40] 
+[07:15:40] [1/160] 🔄 PROCESSING: IPM---class-2---2014-2014---G-2---actual---001.pdf
+[07:15:40]   [1/160] PDF loaded (2716.6 KB base64)
+[07:15:40]     [1/160] API attempt 1/5...
+[07:15:40]     [1/160] Estimated payload: 3310 KB
+[07:20:25]     [1/160] ✅ API call successful (285777ms)
+[07:20:25]   [1/160] ✅ Written: 300-IPM\json-data\IPM---class-2---2014-2014---G-2---actual---001.json
+[07:20:25]   [1/160] paperTitle: N/A
+[07:20:25]   [1/160] contestCode: N/A
+[07:20:25]   [1/160] paperYear: N/A
+[07:20:25]   [1/160] questions: 0
+[07:20:31] 
+[07:20:31] [2/160] 🔄 PROCESSING: IPM---class-2---2015-2015---G-2---actual---001.pdf
+[07:20:31]   [2/160] PDF loaded (2576.3 KB base64)
+[07:20:31]     [2/160] API attempt 1/5...
+[07:20:31]     [2/160] Estimated payload: 3170 KB

@@ -1,0 +1,309 @@
+{
+  "paperTitle": "Olympiad 20",
+  "contestCode": "division-e",
+  "paperYear": 1982,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find how far a train travels in 1 hour at a rate of 1 mile per 1 min 20 sec",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "isQuestionCopyrighted": true,
+      "tags": [
+        "speed",
+        "rate",
+        "unit-conversion"
+      ],
+      "skillCategoryCode": "SPEED-RATE-TIME",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A train is moving at the rate of 1 mile in 1 minute and 20 seconds. If the train continues at this rate, how far will it travel in one hour?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "20a01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "45",
+                    "45 miles"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>1 minute 20 seconds = 80 seconds. 1 hour = 3,600 seconds.</span></p><p><span class='audio-enabled'>Number of 80-second intervals in 1 hour: 3,600 ÷ 80 = 45.</span></p><p><span class='audio-enabled'>The train travels 45 × 1 mile = <span class='em-answer'>45 miles</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find a number between 1 and 100 that leaves remainder 1 when divided by 3 or 5 and is divisible by 7",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "tags": [
+        "modular-arithmetic",
+        "divisibility",
+        "number-theory"
+      ],
+      "skillCategoryCode": "DIVMOD-CRT-SAME-R",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>If a number is divided by 3 or 5, the remainder is 1. If it is divided by 7, there is no remainder. What number between 1 and 100 satisfies the above conditions?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "20a02"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "91"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Remainder 1 when divided by both 3 and 5 means remainder 1 when divided by 15 (LCM of 3 and 5).</span></p><p><span class='audio-enabled'>Numbers of this form between 1 and 100: 16, 31, 46, 61, 76, 91.</span></p><p><span class='audio-enabled'>Among these, only 91 = 13 × 7 is divisible by 7. The answer is <span class='em-answer'>91</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find which train length from 29-33 inches cannot be formed by combining 6-inch and 7-inch cars",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "tags": [
+        "diophantine",
+        "combinations",
+        "integer-solutions"
+      ],
+      "skillCategoryCode": "TWOQ-DIOPHANTINE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Toytrain cars made of blocks of wood either 6 inches long or 7 inches long can be hooked together to make longer trains. Which of the following train-lengths cannot be made by hooking together either 6-inch train cars, 7-inch train cars, or a combination of both:</span></p><p><span class='audio-enabled'>29 inches, 30 inches, 31 inches, 32 inches, 33 inches?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "20a03"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "29",
+                    "29 inches"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>30 = 5 × 6 (five 6-inch cars). 31 = 4 × 6 + 1 × 7. 32 = 3 × 6 + 2 × 7. 33 = 2 × 6 + 3 × 7.</span></p><p><span class='audio-enabled'>For 29: trying 6a + 7b = 29 for non-negative integers gives no solution (a=0: 7b=29 no; a=1: 7b=23 no; a=2: 7b=17 no; a=3: 7b=11 no; a=4: 7b=5 no).</span></p><p><span class='audio-enabled'><span class='em-answer'>29 inches</span> cannot be made.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the minimum time for three cyclists on a 1000-yard track to all meet again at the start",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "tags": [
+        "lcm",
+        "circular-track",
+        "rate"
+      ],
+      "skillCategoryCode": "DIVMOD-PATTERN-DIST",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A circular track is 1,000 yards in circumference. Cyclists A, B, and C start at the same place and time, and race around the track at the following rates per minute: A at 700 yards, B at 800 yards, and C at 900 yards. What is the least number of minutes it must take for all three to be together again?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "20a04"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "10",
+                    "10 minutes"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>In 10 minutes: A travels 7,000 yards = 7 laps, B travels 8,000 yards = 8 laps, C travels 9,000 yards = 9 laps.</span></p><p><span class='audio-enabled'>All three are at the starting point and together again for the first time after <span class='em-answer'>10 minutes</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the maximum cost of a ruler given that Alice (22¢ short) and Betty (3¢ short) together still cannot afford it",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "isQuestionCopyrighted": true,
+      "tags": [
+        "inequality",
+        "money",
+        "optimization"
+      ],
+      "skillCategoryCode": "TWOQ-OPTIMIZATION",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Alice and Betty each want to buy the same kind of ruler. But Alice is 22¢ short and Betty is 3¢ short. When they combine their money, they still do not have enough money. What is the most the ruler could cost?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "20a05"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "24¢",
+                    "24 cents",
+                    "24"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>If the ruler costs R¢, Alice has (R − 22)¢ and Betty has (R − 3)¢. Together they have (2R − 25)¢.</span></p><p><span class='audio-enabled'>Since they still cannot afford it: 2R − 25 &lt; R, so R &lt; 25.</span></p><p><span class='audio-enabled'>The most the ruler could cost is <span class='em-answer'>24¢</span>.</span></p>"
+    }
+  ]
+}

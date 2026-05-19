@@ -1,0 +1,154 @@
+{
+    "paperTitle": "Division E Olympiads – Set 5, Olympiad 3",
+    "contestCode": "division-e",
+    "paperYear": 1999,
+    "actualPaper": true,
+    "paperByConductingBody": true,
+    "questions": [
+        {
+            "scoringPolicy": {"points": 1, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Buy every 2 widgets at regular price, get 1 for $4; bought 9 for $90 – find regular price",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 4,
+            "tags": ["sale-price", "buy-two-get-one", "word-problem", "money", "algebra"],
+            "skillCategoryCode": "TWOQ-WP",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>For every two widgets I buy at the regular price, I can buy a third widget for $4. I bought nine widgets for a total of $90. Find, in dollars, the regular price of a widget.</span></p>",
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+                    "answerKeys": [{"caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["3a01"], "allowedAnswers": [[["13"]]], "answerUnit": "dollars"}]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Make a simpler problem.</em></span></p><p><span class='audio-enabled'>Since 9 widgets cost $90, one set of 3 widgets cost $30. The third of these 3 widgets cost $4, so two regularly priced widgets cost $26. One costs <strong>$13.</strong></span></p><p><span class='audio-enabled'><strong>METHOD 3:</strong> <em>Strategy: Remove the &ldquo;sale&rdquo; widgets.</em></span></p><p><span class='audio-enabled'>Since I buy 9 widgets, I pay for 6 at the regular price and for 3 at $4 each. For the 6 widgets at regular price, I pay a total of 90 &minus; 12 = $78. Thus the regular price of a widget is 78 &divide; 6 = <strong>$13 each.</strong></span></p>"
+        },
+        {
+            "scoringPolicy": {"points": 2, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Newton 14, father 41 – reversed digits. How many years until ages reversed again?",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 4,
+            "tags": ["age", "digit-reversal", "pattern", "years-later"],
+            "skillCategoryCode": "AGE-MULTI-STEP",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>On his birthday, Newton was 14 years old and his father was 41. Newton noticed that his age was his father&rsquo;s age with the digits reversed. How many years later will their ages next have their digits reversed?</span></p>",
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+                    "answerKeys": [{"caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["3b01"], "allowedAnswers": [[["11"]]], "answerUnit": "years"}]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Examine when the next reversal might occur.</em></span></p><p><span class='audio-enabled'>Newton&rsquo;s father is 27 years older than Newton. His father is 41 now. The next possible reversal of the digits could occur when his father is in his fifties and Newton is in his twenties. That is, at 52 and 25 years of age. Since the difference is still 27 years, the problem is solved. <strong>Their ages again have their digits reversed eleven years later.</strong></span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Make a table that keeps the age difference constant.</em></span></p><div class='scroller-h'><table class='number-tbl'><tr><th>Years later</th><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td><td><strong>11</strong></td></tr><tr><th>Newton&rsquo;s age</th><td>15</td><td>16</td><td>17</td><td>18</td><td>19</td><td>20</td><td>21</td><td>22</td><td>23</td><td>24</td><td><strong>25</strong></td></tr><tr><th>Father&rsquo;s age</th><td>42</td><td>43</td><td>44</td><td>45</td><td>46</td><td>47</td><td>48</td><td>49</td><td>50</td><td>51</td><td><strong>52</strong></td></tr></table></div><p><span class='audio-enabled'>Eleven years later the digits in their ages are reversed again.</span></p>"
+        },
+        {
+            "scoringPolicy": {"points": 3, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Slow clock loses 3 min/hour; set correctly at 1PM – what does it show when correct time is 10AM next day?",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 5,
+            "tags": ["slow-clock", "loses-time", "elapsed-hours", "time"],
+            "skillCategoryCode": "CLOCK-WRONG-RATE",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>A standard clock is set correctly at 1:00 PM. If it loses 3 minutes every hour, what will the clock show when the correct time is 10:00 AM the next day?</span></p><p><span class='audio-enabled'><em>(Note: the number of minutes in your answer must be less than 60.)</em></span></p>",
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+                    "answerKeys": [{"caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["3c01"], "allowedAnswers": [[["8:57", "8:57 AM"]]]}]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Use the number of minutes the clock loses.</em></span></p><p><span class='audio-enabled'>From 1 PM to 10 AM is 21 hours. Since the clock loses 3 minutes every hour, it loses a total of 63 minutes = 1 hour 3 minutes during the 21 hours. <strong>At 10 AM the clock shows 8:57.</strong></span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Use the number of minutes the clock actually shows.</em></span></p><p><span class='audio-enabled'>The clock shows 57 minutes for each true hour that passes. In 21 hours, the clock advances 21 &times; 57 = 1197 minutes. Since 1200 minutes = 20 hours, the clock advances 3 minutes less than 20 hours, to <strong>8:57.</strong></span></p>"
+        },
+        {
+            "scoringPolicy": {"points": 4, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Square side 6 cm; rectangle has same area, width 3 cm – find rectangle's perimeter",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 0,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 5,
+            "tags": ["area", "perimeter", "rectangle", "equal-area", "square"],
+            "skillCategoryCode": "TWOQ-SUM-DIFF",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>Each side of a square is 6 cm long. A rectangle has a width of 3 cm, and the same area as the square. Find the perimeter of the rectangle, in cm.</span></p>",
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+                    "answerKeys": [{"caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["3d01"], "allowedAnswers": [[["30"]]], "answerUnit": "cm"}]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Use the equality of the areas to find the length of the rectangle.</em></span></p><p><span class='audio-enabled'>The area of the square is 36 sq cm. Since the rectangle has the same area as the square, the area of the rectangle is also 36 sq cm. The length of the rectangle is 36 &divide; 3 = 12 cm. Hence, <strong>the perimeter of the rectangle is 3 + 12 + 3 + 12 = 30 cm.</strong></span></p>"
+        },
+        {
+            "scoringPolicy": {"points": 5, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Set of 7 different counting numbers, sum 350, average 50, one is 100 – find greatest possible number in set",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 2,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 6,
+            "tags": ["average", "maximize", "set-of-numbers", "sum", "constraint"],
+            "skillCategoryCode": "GAUSS-WP-FIND-N-FROM-SUM",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>In a set of counting numbers, all have different values. Their sum is 350. Their average is 50. One of the numbers is 100. What is the greatest number that can be in the set?</span></p>",
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+                    "answerKeys": [{"caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["3e01"], "allowedAnswers": [[["235"]]]}]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Find the number of numbers. Then minimize all but the required number.</em></span></p><p><span class='audio-enabled'>If the sum of a set is divided by its average, the result is the number of numbers in the set. In this case, the set contains 350 &divide; 50 = 7 numbers.</span></p><p><span class='audio-enabled'>Because one of those numbers is 100, the sum of the other six numbers is 250. To maximize the required number, minimize the remaining five numbers. Those five counting numbers are 1, 2, 3, 4, and 5, with a sum of 15. Then <strong>the greatest number is 250 &minus; 15 = 235.</strong></span></p>"
+        }
+    ]
+}

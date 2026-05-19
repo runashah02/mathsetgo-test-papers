@@ -1,0 +1,164 @@
+{
+  "paperTitle": "Olympiad 64",
+  "contestCode": "division-e",
+  "paperYear": 1991,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": { "points": 1, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find sum of two numbers removed from six when average changes from 7 to 8",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 3,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["mean", "average", "word-problem"],
+      "skillCategoryCode": "GAUSS-WP-MANUAL-CALC",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The average of six numbers is 7. If two of the six numbers are removed, the average of the remaining numbers is 8. What is the sum of the two numbers which were removed?</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Sa01"], "allowedAnswers": [[["10"]]] }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>If the average of 6 numbers is 7, their sum is 6&times;7 = 42. If the average of 4 numbers is 8, their sum is 4&times;8 = 32. The sum of the two numbers which were removed is 42 &minus; 32 = <span class='em-answer'>10</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 2, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find 50th term of arithmetic sequence starting 4, 7, 10, …",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["arithmetic-sequence", "nth-term", "pattern"],
+      "skillCategoryCode": "PATTERN-NTH-ELEMENT",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>If you start with 4 and count by 3s, you get the sequence 4, 7, 10, &hellip;, N where 4 is the first number, 7 is the second number, 10 is the third number, and so forth. If N is the fiftieth number, what number does N represent?</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Sb01"], "allowedAnswers": [[["151"]]] }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>After the first term 4, there are 49 increases of 3 needed to reach the 50th term. Then the 50th term is 4 + 49&times;3 = 4 + 147 = <span class='em-answer'>151</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 3, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find units digit of 7^20 given pattern of powers of 7",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["powers", "units-digit", "pattern"],
+      "skillCategoryCode": "PATTERN-DIGIT-BASED",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>7<sup>1</sup> = 7, 7<sup>2</sup> = 7&times;7 = 49, 7<sup>3</sup> = 7&times;7&times;7 = 343, and so forth. When multiplied out, 7<sup>2</sup> has a units digit of 9, 7<sup>3</sup> has a units digit of 3, and so forth. What is the units digit of 7<sup>20</sup>?</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Sc01"], "allowedAnswers": [[["1"]]] }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Make a table and look for a pattern. To get the units digit of a power of 7, multiply the units digit of the preceding power by 7. Notice that the pattern of units digits, 7, 9, 3, 1, repeats in groups of 4. Then 7<sup>20</sup> will have the same units digit as 7<sup>4</sup>, 7<sup>8</sup>, 7<sup>12</sup>, &hellip;. The units digit of 7<sup>20</sup> is <span class='em-answer'>1</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 4, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find digit A in five-digit number A6A41 divisible by 9",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["divisibility", "digit-sum", "number-theory"],
+      "skillCategoryCode": "DIVMOD-RULE-COMBINE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In the five-digit number A6A41, each of the As represents the same digit and A6A41 is divisible by 9. What digit does A represent?</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Sd01"], "allowedAnswers": [[["8"]]] }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Use the divisibility principle for 9: if a number is divisible by 9, its digit-sum is a multiple of 9. The digit-sum is A + 6 + A + 4 + 1 = 2A + 11. The candidates for 2A + 11 are 9, 18, 27, 36, &hellip; But 2A + 11 has to be greater than 9. If 2A + 11 = 18, then 2A = 7 and A = 3.5 &mdash; but A has to be a digit. If 2A + 11 = 27, then 2A = 16 and <span class='em-answer'>A = 8</span>. No other digit will work.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 5, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find minutes each of 8 people plays in 48-min game with only 5 active at a time",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["rate", "time-sharing", "word-problem"],
+      "skillCategoryCode": "IQ-DISTRIBUTE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Eight people want to play a 48-minute game as a team but only a team of exactly five is allowed to play. However during the game, a player may be replaced by someone else. Suppose each of the eight people plays in the game for the same amount of time. How many minutes will each of the eight people play?</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Se01"], "allowedAnswers": [[["30"]]],  "answerUnit": "minutes" }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Since the game-time is 48 minutes, the total playing time for the five active players is 5 &times; 48 = 240 minutes. If eight players share the total playing time, each player will play 240 / 8 = <span class='em-answer'>30 minutes</span>.</span></p>"
+    }
+  ]
+}

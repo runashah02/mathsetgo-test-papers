@@ -1,0 +1,304 @@
+{
+  "paperTitle": "Olympiad 4 (Div E), February 11, 2020",
+  "contestCode": "division-e",
+  "paperYear": 2020,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Evaluating 732 − 935 + 868 − 265 by combining terms",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 3,
+      "tags": [
+        "arithmetic",
+        "grouping",
+        "addition",
+        "subtraction"
+      ],
+      "skillCategoryCode": "GAUSS-PAIRING-ADD-SUB",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Evaluate: 732 − 935 + 868 − 265.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "4a01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "400"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><b>METHOD 1: Strategy: Combine the two numbers being added then combine the two numbers being subtracted.</b></span></p><p><span class='audio-enabled'>732 + 868 = 1600. 935 + 265 = 1200. Subtract the second result from the first: 1600 − 1200 = <b>400</b>.</span></p><p><span class='audio-enabled'><b>METHOD 2: Strategy: Reorder terms and compute from left to right.</b></span></p><p><span class='audio-enabled'>(732 + 868) − 935 − 265 = (1600 − 935) − 265 = 665 − 265 = <b>400</b>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "3-digit number with increasing digits, digit sum 9, multiple of 15",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "tags": [
+        "number-theory",
+        "divisibility",
+        "digit-properties",
+        "logic"
+      ],
+      "skillCategoryCode": "DIGNUM-DIGIT-SUM",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A 3-digit counting number has each of the following properties:</span></p><ul><li><span class='audio-enabled'>The three digits are in increasing order.</span></li><li><span class='audio-enabled'>The sum of the digits is 9.</span></li><li><span class='audio-enabled'>The number is a multiple of 15.</span></li></ul><p><span class='audio-enabled'>What is the number?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "4b01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "135"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><b>METHOD 1: Strategy: Apply logical reasoning.</b></span></p><p><span class='audio-enabled'>The number is a multiple of 15 so the units digit must be 0 or 5. Since the digits appear in increasing order, the units digit cannot be 0 so it must be five. Since the three digits sum to 9, and the units digit is already 5, the hundreds and tens digits must sum to 4. The digits must be different in order to be in increasing order so the two digits must be 1 and 3. Therefore, the solution must be <b>135</b>.</span></p><p><span class='audio-enabled'><b>METHOD 2: Strategy: Make an organized list.</b></span></p><p><span class='audio-enabled'>The only 3-digit numbers whose digits add up to 9 and that are in increasing order are: 126, 234, and 135. The only one that is a multiple of 15 is <b>135</b>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Counting remaining odd digits after removing even digits from 10-99 concatenation",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "exerciseCustomCSS": ".strikethrough {text-decoration: line-through;}",
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "counting",
+        "digit-properties",
+        "odd-even",
+        "patterns"
+      ],
+      "skillCategoryCode": "SYSCOUNT-CASES",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The numbers 10, 11, 12, ..., 98, 99 are written as one big 180-digit number (1011121314 ... 979899). All the even digits are then removed. How many digits remain?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "4c01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "95"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><b>Strategy: Solve a simpler but similar problem to find a pattern.</b></span></p><p><span class='audio-enabled'>There are 9 sets of two-digit numbers from 10 to 99. This makes 180 digits. The first set of 2-digit numbers beginning with an odd number (\"odd beginners\") is 10, 11, 12, 13, 14, 15, 16, 17, 18, 19. Count odd digits only. There are 15. There are 5 sets of two-digit \"odd beginners,\" making 75 odd digits. The first set of 2-digit numbers beginning with an even number (\"even beginners\") is <span class='strikethrough'>20</span>, <span class='strikethrough'>2</span>1, <span class='strikethrough'>22</span>, <span class='strikethrough'>2</span>3, <span class='strikethrough'>24</span>, <span class='strikethrough'>2</span>5, <span class='strikethrough'>2</span>6, <span class='strikethrough'>2</span>7, <span class='strikethrough'>28</span>, <span class='strikethrough'>2</span>9. Count odd digits only. There are 5. There are 4 sets of two-digit \"even beginners,\" making 20 odd digits. Thus, there are 75 + 20 = <b>95</b> odd digits of the 180 digits.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Least 2-digit number that is multiple of 3, one less than multiple of 4, one more than multiple of 5",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": [
+        "divisibility",
+        "number-theory",
+        "multiple-constraints"
+      ],
+      "skillCategoryCode": "DIVMOD-2DIGIT-MULTI",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>What is the least 2-digit counting number that is a multiple of 3, that is one less than a multiple of 4, and that is one more than a multiple of 5?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "4d01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "51"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><b>METHOD 1: Strategy: Use divisibility rules.</b></span></p><p><span class='audio-enabled'>There are fewer multiples of 5 than of 2 or 3. So, begin with the clue related to the multiples of 5.</span></p><p><span class='audio-enabled'>Multiples of 5 have 0 or 5 in the units place. Numbers that are one more than a multiple of 5 need to end in a 1 or a 6. Multiples of 4 are even numbers. One less than a multiple of 4 would be an odd number.</span></p><p><span class='audio-enabled'>Thus, the number must have 1 in the units place. Multiples of 3 have digits that add to 3 or a multiple of 3.</span></p><p><span class='audio-enabled'>Since we want the least number that has these attributes, list the two-digit numbers from least to greatest that have a 1 in the units place whose digits add to a multiple of 3: 21, 51, 81. Of these, all are multiples of 3 and all are one more than a multiple of 5. The only one that is one less than a multiple of 4 is <b>51</b>.</span></p><p><span class='audio-enabled'><b>METHOD 2: Strategy: Make organized lists.</b></span></p><p><span class='audio-enabled'>The shortest list will be the 2-digit numbers that are 1 more than a multiple of 5: 11, 16, 21, 26, 31, 36, 41, 46, 51, 56, 61, 66, 71, 76, 81, 86, 91, 96.</span></p><p><span class='audio-enabled'>Cross out those that are not 1 less than a multiple of 4: → 11, 31, 51, 71, 91.</span></p><p><span class='audio-enabled'>Cross out those that are not a multiple of 3: → The only number not eliminated is <b>51</b>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Maximum number of 3×3×2 bricks fitting in a 13×8×4 box",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 7,
+      "tags": [
+        "spatial-reasoning",
+        "3D-geometry",
+        "packing",
+        "volume"
+      ],
+      "skillCategoryCode": "VIS3D-CUBE-COUNT",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>What is the maximum number of 3 × 3 × 2 bricks that will fit in a box that has dimensions 13 × 8 × 4 without exceeding the dimensions of the box?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "4e01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "20"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><b>METHOD 1: Strategy: Apply spatial reasoning.</b></span></p><p><span class='audio-enabled'>A bottom layer of 3 × 3 × 2 (height) gives 4 bricks along the long side and 2 bricks along the width. This leaves a unit of 1 on the length and 2 on the width. We now have 8 bricks on the bottom layer. We have room for another layer in height, for 16 bricks. Finally, along the width we have a 2 × 3 × 3. This will fit another 4 bricks. In total <b>20</b> bricks can fit in the box.</span></p><p><span class='audio-enabled'><b>METHOD 2: Strategy: Visualize the possible arrangements of the bricks.</b></span></p><div class='scroller-h'><img src='/assets/MOEMS/O4-19-20-Q5-EXPLANATION.svg' style='width:400px; height: auto;' class='mb-2 mt-2' /></div><p><span class='audio-enabled'>Since we can fit 2 layers of bricks with the 3 × 3 side face down and a single layer of bricks with the 2 × 3 side face down, we can fit a total of 2(8) + 4 = <b>20</b> bricks in the 13 × 8 × 4 box.</span></p>"
+    }
+  ]
+}

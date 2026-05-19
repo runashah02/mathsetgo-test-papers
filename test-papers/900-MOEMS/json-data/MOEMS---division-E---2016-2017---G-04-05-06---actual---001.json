@@ -1,0 +1,304 @@
+{
+  "paperTitle": "Mathematical Olympiads for Elementary & Middle Schools, Division E, Contest 1, November 15, 2016",
+  "contestCode": "division-e",
+  "paperYear": 2016,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Evaluate expression by pairing numbers to find common difference",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "tags": [
+        "arithmetic",
+        "pairing",
+        "subtraction",
+        "mental-math"
+      ],
+      "skillCategoryCode": "GAUSS-PAIRING-ADD-SUB",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>What is the value of (100 + 90 + 80 + 70) − (50 + 40 + 30 + 20)?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "1a01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "200"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Pair the numbers to find a common difference.</em></span></p><p><span class='audio-enabled'>The difference between the first term of each group is 100 − 50 = 50. The difference between the second term of each group is also 90 − 40 = 50. This pattern continues for each of the rest of the term pairs. There are five pairs whose difference is 5, therefore the value is 5 × 5 = <strong>25</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Find each sum and then take the difference.</em></span></p><p><span class='audio-enabled'>The sum of 100 + 90 + 80 + 70 = 340. The sum of 50 + 40 + 30 + 20 = 140. The value of 340 − 140 is <strong>200</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find greatest number of Fridays in 76-day summer vacation",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "calendar",
+        "counting",
+        "division",
+        "remainder"
+      ],
+      "skillCategoryCode": "DIVMOD-PATTERN-DIGIT",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Summer vacation lasts for 76 days. During summer vacation, what is the greatest number of Fridays that could occur?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "1b01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "11"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Count the number of cycles of 7 days.</em></span></p><p><span class='audio-enabled'>We know that 76 days equals 10 weeks and 6 days. To maximize the number of Fridays, make the first day a Friday. The remaining 75 days will have 10 Fridays, so the greatest number of Fridays that could occur is 10 + 1 = <strong>11</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find greatest total perimeter when cutting 3×3 square into two pieces",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": [
+        "perimeter",
+        "geometry",
+        "optimization",
+        "cutting"
+      ],
+      "skillCategoryCode": "COMPAREA-L-SHAPE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Nine 1cm by 1cm tiles are arranged in 3 rows and 3 columns to form a single square as shown. The perimeter of the square is 12cm. If the shape is cut into exactly two pieces along edges of the tiles, what is the greatest total perimeter of the two pieces, in centimeters, that can be made?</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---2016-2017---G-04-05-06---actual---001-Q03-001.svg' style='width:100px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "1c01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "22"
+                  ]
+                ]
+              ],
+              "answerUnit": "cm"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Maximize the perimeter by cutting along as many tile edges as possible.</em></span></p><p><span class='audio-enabled'>In order to cut along the most possible tile edges, the cut should not be directly across or down. By making an indirect cut, the perimeter is maximized. The cut along the most possible tile edges will be 5cm. Since the cut will create a new edge for each figure, it will add 5 × 2 = 10cm to the original perimeter. Thus, the greatest combined perimeter of the two pieces will be 12 + 10 = <strong>22cm</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Draw pictures.</em></span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---2016-2017---G-04-05-06---actual---001-Q03-002.svg' style='width:400px; height: auto;' class='mb-2' />"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find greatest multiple of 37 with exactly 4 digits",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 7,
+      "tags": [
+        "multiples",
+        "division",
+        "4-digit-numbers"
+      ],
+      "skillCategoryCode": "MF-LCM-WP",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>What is the greatest multiple of 37 that has exactly 4 digits?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "1d01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "9990"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Use what you know about remainders.</em></span></p><p><span class='audio-enabled'>The largest 4-digit number is 9999. Divide 9999 by 37 and the quotient is 270 r 9. Subtract 9 from 9999. 9999 − 9 = <strong>9,990</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Divide 10,000 by 37.</em></span></p><p><span class='audio-enabled'>Since we want a multiple that has 4 digits, the number must be less than 10,000. If we divide 10,000 by 37, the quotient is about 270. When we multiply 37 × 270 = 9990.</span></p><p><span class='audio-enabled'><strong>METHOD 3:</strong> <em>Strategy: Multiply 37 by 3 to get 111.</em></span></p><p><span class='audio-enabled'>Since 37 × 3 = 111, 37 × 30 = 1110. To maximize the value multiply by 9 to get 9990.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Age problem - find Sherry's current age given digit reversal condition",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 8,
+      "tags": [
+        "age-problem",
+        "digit-reversal",
+        "algebra",
+        "logic"
+      ],
+      "skillCategoryCode": "AGE-NOW-FUTURE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Terry is Sherry's mother. Terry's age and Sherry's age have the same digits, but in reverse order. In 13 years, Terry will be twice as old as Sherry. How old is Sherry now?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "1e01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "14"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Make a table for all possible ages.</em></span></p><p><span class='audio-enabled'>Since Sherry's age and Terry's age have the same digits but in reverse, they could be 12 and 21; 13 and 31; 14 and 41; etc., as shown in the table below.</span></p><div class='scroller-h'><table class='tbl-blue-grid'><tr><td>Age Now</td><td>Sherry</td><td>12</td><td>13</td><td>14</td><td>15</td><td>16</td></tr><tr><td></td><td>Terry</td><td>21</td><td>31</td><td>41</td><td>51</td><td>61</td></tr><tr><td>Age in 13 years</td><td>Sherry</td><td>25</td><td>26</td><td>27</td><td>28</td><td>29</td></tr><tr><td></td><td>Terry</td><td>34</td><td>44</td><td>54</td><td>64</td><td>74</td></tr></table></div><p><span class='audio-enabled'>Looking at the ages in 13 years, there is only one pair where Terry's age would be twice Sherry's age, which is 27 and 54. Therefore, Sherry is currently <strong>14</strong> years old.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Guess and check.</em></span></p><p><span class='audio-enabled'>Start with an age for Sherry. Reverse the digits and then add 13 to both ages to see if Terry is twice Sherry's age. If Sherry is 14 now, Terry would be 41. In 13 years Terry would be 54 and Sherry would be 27. Since 54 is twice 27, we know that Sherry is currently <strong>14</strong> years old.</span></p>"
+    }
+  ]
+}

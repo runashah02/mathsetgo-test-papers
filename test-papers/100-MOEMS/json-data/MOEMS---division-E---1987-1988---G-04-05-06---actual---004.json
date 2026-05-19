@@ -1,0 +1,250 @@
+{
+  "paperTitle": "Olympiad 44",
+  "contestCode": "division-e",
+  "paperYear": 1987,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find height in inches that is a multiple of 7 and 2 more than a multiple of 6",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["number-theory", "divisibility", "remainder"],
+      "skillCategoryCode": "DIVMOD-2DIGIT-MULTI",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>I am less than 6 feet tall but more than 2 feet tall. My height in inches is a multiple of 7 and is also 2 inches more than a multiple of 6. What is my height in inches?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["9a01"],
+              "allowedAnswers": [[["56"]]],
+              "answerUnit": "inches"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>List multiples of 7 greater than 24 and less than 72. Also list that multiple of 6 which is less than and closest to each of the corresponding multiples of 7.</span></p><div class='scroller-h'><table class='number-tbl'><tr><th>Multiples of 7:</th><td>28</td><td>35</td><td>42</td><td>49</td><td>56</td><td>63</td><td>70</td></tr><tr><th>Multiples of 6:</th><td>24</td><td>30</td><td>36</td><td>48</td><td>54</td><td>60</td><td>66</td></tr></table></div><p><span class='audio-enabled'>Notice that 56 is the desired multiple of 7 which is 2 more than a multiple of 6. The required answer is <span class='em-answer'>56 inches</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find two-digit number AB where AB × 6 = BBB",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["cryptarithm", "multiplication", "digit-substitution"],
+      "skillCategoryCode": "CRYPT-ALPHA-MUL-BY-1-DIGIT",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In the multiplication example at the right, A and B represent different digits, AB is a two-digit number and BBB is a three-digit number. (* means multiply.) What two-digit number does AB represent?</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---1987-1988---G-04-05-06---actual---004-Q02-001.svg' style='width:100px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["9b01"],
+              "allowedAnswers": [[["74"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>Method 1:</strong> BBB is divisible by 111 which equals 3 &times; 37. Then AB is either 37 or a multiple of 37, which in this case can only be 74. Test 37 &times; 6 = 222: this fails the given conditions (B should be 7, not 2). However 74 &times; 6 = 444 does satisfy the given conditions. So the answer is <span class='em-answer'>74</span>.</span></p><p><span class='audio-enabled'><strong>Method 2:</strong> AB &times; 6 is an even number. Therefore B = 2, 4, 6, 8. Test each of these values for B in the given problem. Only 4 works, producing the answer 74 for AB.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find Tom's starting amount after spending 1/3 at two stores and having $12 left",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["fractions", "work-backwards", "word-problem"],
+      "skillCategoryCode": "WKBACK-WP-MONEY",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Tom went to a store and spent one-third of his money. He went to a second store where he spent one-third of what remained, and then had $12 when he left. How much money did he have to begin with at the first store?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["9c01"],
+              "allowedAnswers": [[["$27", "27"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>Method 1 (Work backwards):</strong> Had $12, before store 2 had $18, before store 1 had $27.</span></p><p><span class='audio-enabled'><strong>Method 2:</strong> Tom spent 1/3 of his money in store 1 and had 2/3 left. In store 2 he spent 1/3 of 2/3 of his original amount. In both stores he spent 1/3 + 1/3 &times; 2/3, or 3/9 + 2/9 = 5/9 of his money. Clearly he had 4/9 of his money left, which was equal to $12. Then 1/9 of his money was $3. He originally had 9 &times; $3 or <span class='em-answer'>$27</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Count cubes with red paint on exactly three faces in painted stepped tower",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["3D-geometry", "cube", "painted-faces", "counting"],
+      "skillCategoryCode": "VIS3D-PAINT-CUBE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The tower at the right has no gaps. Suppose it is painted red on all exterior sides including the bottom, and then cut into cubes along the indicated lines. How many cubes will each have red paint on just three faces?</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---1987-1988---G-04-05-06---actual---004-Q04-001.svg' style='width:130px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["9d01"],
+              "allowedAnswers": [[["11"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>In the front view, all shaded cubes have 3 red faces. However there is one cube with 3 red faces that is not visible. See bottom view for this cube. There are <span class='em-answer'>eleven cubes</span> which each have red paint on just three faces.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find digit A in A9543B divisible by 11 and 8",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["divisibility", "number-theory", "digit-substitution"],
+      "skillCategoryCode": "DIVMOD-RULE-COMBINE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A9543B represents a six-digit number in which A and B are digits different from each other. The number is divisible by 11 and also by 8. What digit does A represent?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["9e01"],
+              "allowedAnswers": [[["7"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Since the number is divisible by 8 (which equals 2 &times; 2 &times; 2 or 2<sup>3</sup>), the number 43B formed by the last three digits of the given number is divisible by 8. Digit B must be 2 (since 432 = 8 &times; 54).</span></p><p><span class='audio-enabled'>Since A95432 is divisible by 11, the difference between the sum of its odd-place digits and the sum of its even-place digits is 0 or a multiple of 11. In this case, the difference is 0. Then (A + 5 + 3) &minus; (9 + 4 + 2) = 0 is equivalent to A + 8 = 15 or <span class='em-answer'>A = 7</span>.</span></p>"
+    }
+  ]
+}

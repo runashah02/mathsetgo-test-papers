@@ -1,0 +1,259 @@
+{
+  "paperTitle": "Olympiad 70",
+  "contestCode": "division-e",
+  "paperYear": 1992,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Count even numbers between 1 and 101 that are multiples of 3",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 3,
+      "tags": ["multiples", "even-numbers", "counting"],
+      "skillCategoryCode": "DIGNUM-MULTIPLES",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "Source: MOEMS (Mathematical Olympiads for Elementary and Middle Schools), Division E, 1992–1993",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>How many even numbers between 1 and 101 are multiples of 3?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["e101"],
+              "allowedAnswers": [[["16"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>The even multiples of 3 are 6, 12, 18, &hellip; The largest multiple of 6 less than 101 is 16 &times; 6 = 96.</span></p><p><span class='audio-enabled'>Multiples of 6 less than 101 are: 1&times;6, 2&times;6, 3&times;6, 4&times;6, &hellip; , 16&times;6.</span></p><p><span class='audio-enabled'>There are <strong>16</strong> even multiples of 3 between 1 and 101.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Exchange 390 pennies: dimes = 2× quarters, nickels = 2× dimes — find number of quarters",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": ["coin-exchange", "ratio", "arithmetic"],
+      "skillCategoryCode": "CHICK-REPLACE",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "Source: MOEMS (Mathematical Olympiads for Elementary and Middle Schools), Division E, 1992–1993",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A person exchanged 390 pennies for quarters, dimes and nickels. The number of dimes in the exchange was twice the number of quarters and the number of nickels was twice the number of dimes. How many quarters were in the exchange?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["e201"],
+              "allowedAnswers": [[["6"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>Method 1:</strong> Consider the following set of coins: 1 quarter, 2 dimes, 4 nickels. The numbers 1, 2, 4 are in the same ratio as the numbers in the exchange set. The value of the small set is 65&cent;. Since the value of the exchange set is 390&cent;, we need 390 &divide; 65 = 6 small sets. Since each small set contains 1 quarter, the exchange set contained <strong>6 quarters</strong>.</span></p><p><span class='audio-enabled'><strong>Method 2:</strong> Let N represent the number of quarters. The total value in terms of N is 65N = 390, so N = <strong>6</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Two flashing lights — find shortest time until they flash together again",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": ["LCM", "flash-period", "time"],
+      "skillCategoryCode": "DIGNUM-MULTIPLES",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "Source: MOEMS (Mathematical Olympiads for Elementary and Middle Schools), Division E, 1992–1993",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A light flashes every 1 minute 15 seconds. Another flashes every 1 minute 40 seconds. Suppose they flash together at a certain time. What is the shortest amount of time that will elapse before both lights will again flash together?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["e301"],
+              "allowedAnswers": [[["5 minutes", "5 min", "300 seconds"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>Method 1:</strong> Change the times between flashes to seconds. Find the least common multiple (LCM) of the time for the first light and the time for the second light.</span></p><p><span class='audio-enabled'>1 minute 15 seconds = 75 seconds; 1 minute 40 seconds = 100 seconds.</span></p><p><span class='audio-enabled'>LCM(75, 100) = (75 &times; 100) &divide; GCF(75, 100) = 7500 &divide; 25 = 300 seconds.</span></p><p><span class='audio-enabled'>The shortest amount of time before both lights again flash together is 300 seconds, or <strong>5 minutes</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Rectangular picture frame 12 wide × 18 high with 2-inch border — find border area",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": ["area", "border", "rectangle", "composite-figure"],
+      "skillCategoryCode": "COMPAREA-SUBTRACT",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "Source: MOEMS (Mathematical Olympiads for Elementary and Middle Schools), Division E, 1992–1993",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A rectangular picture frame is 12 inches wide and 18 inches high. This includes a 2-inch border (shaded region) around the picture itself. How many square inches are in the border?</span></p><div><img src='/assets/MOEMS/division-e/MOEMS---division-E---1992-1993---G-04-05-06---actual---005-Q04-001.svg' style='width:120px; height: auto;' class='mb-2' /></div>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["e401"],
+              "allowedAnswers": [[["104"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>Method 1:</strong> The area of the border is equal to the difference between the areas of the outer and inner rectangles.</span></p><p><span class='audio-enabled'>Area = 18 &times; 12 &minus; 14 &times; 8 = 216 &minus; 112 = <strong>104</strong> square units.</span></p><p><span class='audio-enabled'><strong>Method 2:</strong> Partition the border so that it contains 4 squares, one at each of the corners, and four rectangles.</span></p><p><span class='audio-enabled'>Area = 4 &times; (2 &times; 2) + 2 &times; (14 &times; 2) + 2 &times; (8 &times; 2) = 16 + 56 + 32 = <strong>104</strong> square units.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "5-digit number 8A65B divisible by 24 — find smallest N",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": ["divisibility", "digit-puzzle", "multiples"],
+      "skillCategoryCode": "DIVMOD-2DIGIT-MULTI",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "Source: MOEMS (Mathematical Olympiads for Elementary and Middle Schools), Division E, 1992–1993",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>N is the 5-digit number 8A65B in which A and B are digits, and N is divisible by 24. What is the smallest number N can be?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["e501"],
+              "allowedAnswers": [[["82656"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Since N is divisible by 24, it is also divisible by 8 and by 3.</span></p><p><span class='audio-enabled'>The number formed by the last three digits of N, namely 65B, must be divisible by 8. B has to be 6.</span></p><p><span class='audio-enabled'>If a number is divisible by 3, the sum of its digits must be a multiple of 3. Since 8 + A + 6 + 5 + 6 = A + 25, A must be 2, 5, or 8. Since N is to be as small as possible, A is 2.</span></p><p><span class='audio-enabled'>The number N must be <strong>82656</strong>.</span></p>"
+    }
+  ]
+}

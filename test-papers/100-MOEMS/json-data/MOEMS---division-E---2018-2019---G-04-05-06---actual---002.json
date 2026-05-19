@@ -1,0 +1,305 @@
+{
+  "paperTitle": "Olympiad 2 (Div E), December 11, 2018",
+  "contestCode": "division-e",
+  "paperYear": 2018,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Sum of four numbers with digit patterns: 7643 + 6437 + 4376 + 3764",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 3,
+      "tags": [
+        "addition",
+        "place-value",
+        "digit-patterns",
+        "mental-math"
+      ],
+      "skillCategoryCode": "PATTERN-DIGIT-BASED",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>What is the value of 7643 + 6437 + 4376 + 3764?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "2a01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "22220",
+                    "22,220"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><b>METHOD 1: Strategy: Use patterns found in each place value.</b></span></p><p><span class='audio-enabled'>The ones, tens, hundreds, and thousands place digits each consist of 3, 7, 4, and 6, in some order. So, using 3 + 7 + 4 + 6 = 10 + 10 = 20 in each place value, the problem becomes 20 + 200 + 2000 + 20000, which equals <b>22,220</b>.</span></p><p><span class='audio-enabled'><b>METHOD 2: Strategy: Trade off values to simplify the problem.</b></span></p><p><span class='audio-enabled'>In each place value, the digits are 3, 4, 6, and 7. The 7 can give 2 to the 3 to make them both 5s without changing the total value. The 6 can give 1 to the 4 to make them both 5s without changing the total value. If this happens in all 4 place values, the overall value is 5555 × 4 = <b>22,220</b>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find palindrome from product with 101",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "palindrome",
+        "multiplication",
+        "division",
+        "number-theory"
+      ],
+      "skillCategoryCode": "MF-DIVISIBILITY-RULES",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Hannah is thinking of a five-digit number. The number reads the same forward as backward. The product of Hannah's number and 101 is 2488842. What is Hannah's number?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "2b01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "24642"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><b>METHOD 1: Strategy: Estimate and then make adjustments.</b></span></p><p><span class='audio-enabled'>2488842 divided by 100 is 24888.42 which 1) must be close to Hannah's number and 2) have the first two digits the same as Hannah's number. Thus Hannah's number is of the form 24?42. We also know that because 8 is in both the hundreds and ten thousands place, and 2 + 6 = 8, the ? = 6. Hannah's number is <b>24642</b>.</span></p><p><span class='audio-enabled'><b>METHOD 2: Strategy: Do the division.</b></span></p><p><span class='audio-enabled'>Divide Hannah's number (the product) by the divisor to get the quotient. 2488842 ÷ 101 = <b>24642</b>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Bus redistribution problem – find total number of people",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "algebra",
+        "word-problem",
+        "division",
+        "LCM"
+      ],
+      "skillCategoryCode": "MF-LCM-WP",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A group of people planned to go on a trip using 12 buses. The number of people on each bus was the same. They realized they didn't need quite so many buses, so they cancelled 2 of the buses and redistributed all the people equally among the remaining buses. Each bus ended up with 5 extra people. How many people were taking the trip?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "2c01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "300"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><b>METHOD 1: Strategy: Draw a picture representation (tape diagram).</b></span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---2018-2019---G-04-05-06---actual---002-Q03-001.svg' style='width:400px; height: auto;' class='mb-2' /><p><span class='audio-enabled'>Since 50 people were moved, 25 people were moved from each of the two cancelled buses. Therefore, there were originally 25 people per bus and 25 × 12 = <b>300</b> people taking the trip.</span></p><p><span class='audio-enabled'><b>METHOD 2: Strategy: Create an equation and solve it.</b></span></p><p><span class='audio-enabled'>Let N = the number of people on each of the 12 buses. Then use either of the two equations: 12N − 50 = 10N or 12N = 10N + 50. In each case N = 25 and 12N = 12 × 25 = <b>300</b>.</span></p><p><span class='audio-enabled'><b>METHOD 3: Strategy: Use the properties of common multiples.</b></span></p><p><span class='audio-enabled'>The total number of people can be evenly divided by 12 and by 10. Listing multiples of 10 and 12, we find the common multiples 60, 120, 180, ... or more simply multiples of 60. The number of people being moved off of buses is 5 × 10 = 50, so the total number must also be a multiple of 50. The common multiples of 50 and 60 are 300, 600, 900, ... each of which is a multiple of 300. Checking the numbers we see that 300 is the perfect match. 12 buses × 25 people = 10 buses × (25 + 5) people.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Folded place cards showing numbers or letters adding to 10",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": [
+        "combinatorics",
+        "counting",
+        "logic"
+      ],
+      "skillCategoryCode": "SYSCOUNT-CONSTRAINT",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The place cards shown are folded along the dotted line so that only a number or letter is visible. Chrissy enters the room and sees all five place cards, some with numbers showing and some with letters showing. The numbers that she sees add up to 10. How many different sets of numbers are possible?</span></p><div class='scroller-h'><table class='tbl-blue-grid'><tr><td>V</td><td>8</td><td>C</td><td>D</td><td>E</td></tr><tr><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td></tr></table></div>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "2d01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "3"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Simplify the problem, using the largest possibilities first.</em></span></p><p><span class='audio-enabled'>Since 5 is the greatest number and can be used only once, find other numbers that add up to five so that together they will equal 10. 5 + 4 + 1 is one combination and 5 + 3 + 2 is the other. Then, try using 4 as the highest number. Only 4 + 3 + 2 + 1 = 10 works. There are <b>3</b> sets of different numbers possible.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Perimeter of octagon formed by two overlapping squares",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 7,
+      "tags": [
+        "perimeter",
+        "geometry",
+        "overlapping-shapes",
+        "squares"
+      ],
+      "skillCategoryCode": "COMPAREA-OVERLAP",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In the figure, the octagon is made up of two overlapping squares. The overlapping region is also a square. The larger square has a side length of 6 cm. The smaller square has one corner at the center of the larger square, and the smaller square has a side length of 4 cm. How many centimeters is the perimeter of the octagon?</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---2018-2019---G-04-05-06---actual---002-Q05-001.svg' style='width:150px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "2e01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "28"
+                  ]
+                ]
+              ],
+              "answerUnit": "cm"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><b>METHOD 1: Strategy: Determine the lengths of each side of the octagon.</b></span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---2018-2019---G-04-05-06---actual---002-Q05-002.svg' style='width:200px; height: auto;' class='mb-2' /><p><span class='audio-enabled'>Since the overlap is a square and one of its vertices is at the center of the 6 × 6 square, we see that the length of a side of the overlapping square is 3. We can now use subtraction to determine the length of each side of the octagon.</span></p><p><span class='audio-enabled'>Add the lengths (in cm) of each side of the octagon. 6 + 6 + 3 + 1 + 4 + 4 + 1 + 3 = <b>28</b>.</span></p><p><span class='audio-enabled'><b>METHOD 2: Strategy: Subtract the perimeter of the overlapping square from the sum of the perimeters of the two bigger squares.</b></span></p><p><span class='audio-enabled'>The perimeter of the square whose side is 6 cm is 6 × 4 = 24 cm. The perimeter of the square whose side is 4 cm is 4 × 4 = 16 cm. The perimeter of the overlapping square whose side is 3 cm is 3 × 4 = 12 cm. Therefore the perimeter of the octagon is 24 + 16 − 12 = <b>28 cm</b>.</span></p>"
+    }
+  ]
+}

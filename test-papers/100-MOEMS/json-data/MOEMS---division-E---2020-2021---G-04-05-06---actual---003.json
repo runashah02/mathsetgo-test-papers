@@ -1,0 +1,305 @@
+{
+  "paperTitle": "Olympiad 3 (Div E), January 11, 2021",
+  "contestCode": "division-e",
+  "paperYear": 2021,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the value that replaces the symbol to make the equation true",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 3,
+      "tags": [
+        "arithmetic",
+        "addition",
+        "multiplication",
+        "algebra"
+      ],
+      "skillCategoryCode": "GAUSS-PAIRING-METHOD",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>What number replaces ⊙ to make the sentence true?</span></p><p><span class='audio-enabled'>1 + 3 + 4 + 6 + 6 + 8 + 9 + 11 = 4 × ⊙</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "3a01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "12"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Use a standard algorithm.</em></span></p><p><span class='audio-enabled'>Add the numbers on the left side of the equation, then divide the sum by four. 1 + 3 + 4 + 6 + 6 + 8 + 9 + 11 = 48 and 48 ÷ 4 = 12. Therefore, ⊙ = <strong>12</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Compute (using base ten) to find the unknown.</em></span></p><p><span class='audio-enabled'>Since 1 + 3 + 6 = 10, 4 + 6 = 10, 9 + 11 = 20, and 40 + 8 = 48 we need to find a number such that when multiplied by 4 the result is 48. Therefore, ⊙ = <strong>12</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the special number using order of operations",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "order-of-operations",
+        "algebra",
+        "word-problem",
+        "logical-reasoning"
+      ],
+      "skillCategoryCode": "CHAIN-SYMBOL-VALUE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>To figure out a special number, Tammi's mother was supposed to double her age and then add 4. Instead, Tammi's mother added 4 to her age and then doubled that number. Tammi's mother thought the special number was 80. What was the special number supposed to be?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "3b01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "76"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Use logical reasoning.</em></span></p><p><span class='audio-enabled'>Work backwards to first find her age. Since Tammi's mother thought the correct answer was 80, we know she must have doubled the number 40. We then subtract four from 40, giving us her original (correct) age of 36. Now, we follow the instructions correctly, giving us the special number (36 × 2) + 4 = <strong>76</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Use operations and algebraic thinking.</em></span></p><p><span class='audio-enabled'>Let <em>a</em> represent Tammi's mother's age. Then (<em>a</em> + 4) × 2 = 80, so 2<em>a</em> + 8 = 80 and 2<em>a</em> = 72. That means Tammi's mother's age is <em>a</em> = 36. To get the special number do the operations in the correct order: (36 × 2) + 4 = <strong>76</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Math contest scoring problem - find number of correct answers",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "algebra",
+        "word-problem",
+        "systems-of-equations",
+        "scoring"
+      ],
+      "skillCategoryCode": "TWOQ-SUM-DIFF",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Joshua took a math contest with 25 questions. Each correct answer earned 6 points while each incorrect answer deducted 4 points. Joshua answered every question and earned 100 points. How many questions did Joshua answer correctly?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "3c01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "20"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Create an organized chart.</em></span></p><div class='scroller-h'><table class='tbl-blue-grid'><tr><td># correct (6 pts)</td><td># incorrect (−4 pts)</td><td>Total Points</td></tr><tr><td>24 (144)</td><td>1 (−4)</td><td>140</td></tr><tr><td>23 (138)</td><td>2 (−8)</td><td>130</td></tr><tr><td>22 (132)</td><td>3 (−12)</td><td>120</td></tr><tr><td>21 (126)</td><td>4 (−16)</td><td>110</td></tr><tr><td><strong>20</strong> (120)</td><td>5 (−20)</td><td>100</td></tr></table></div><p><span class='audio-enabled'>Josh answered <strong>20</strong> questions correctly.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Use trial and error (success).</em></span></p><p><span class='audio-enabled'>Trial 1: 6(10) − 4(15) = 0, Trial 2: 6(15) − 4(10) = 50, Trial 3: 6(20) − 4(5) = 100. So, <strong>20</strong> correct answers.</span></p><p><span class='audio-enabled'><strong>METHOD 3:</strong> <em>Strategy: Use algebra.</em></span></p><p><span class='audio-enabled'>Let C = the number of questions answered correctly and 25 − C = the number wrong. Then set up and solve: 6 × C − 4 × (25 − C) = 100 → 6C − 100 + 4C = 100 → 10C = 200 so C = <strong>20</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 4:</strong> <em>Strategy: Assume all answers were correct and then subtract.</em></span></p><p><span class='audio-enabled'>If all the questions are answered correctly, the score would be 150 points. A score of 100 means that 50 points were lost. The difference between getting a correct answer and a incorrect answer is 10 points. Since 5 incorrect answers results in a deduction of 50 points (50 ÷ 10 = 5), Joshua got <strong>20</strong> answers correct.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Logical arrangement of colored cups in a row",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": [
+        "logic",
+        "permutations",
+        "arrangement",
+        "constraints"
+      ],
+      "skillCategoryCode": "SYSCOUNT-CONSTRAINT",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>There are 4 cups in a row from left to right.</span></p><p><span class='audio-enabled'>The green cup is somewhere between the yellow and blue cups.</span></p><p><span class='audio-enabled'>The red cup is somewhere left of the yellow cup.</span></p><p><span class='audio-enabled'>Based on that information, how many different arrangements of these cups could there be?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "3d01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "4"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Create an organized list and eliminate the unsatisfactory ones.</em></span></p><p><span class='audio-enabled'>RYGB RYBG RBYG RBGY RGBY RGYB</span></p><p><span class='audio-enabled'><s>GRYB</s> <s>GRBY</s> <s>GYRB</s> <s>GYBR</s> <s>GBRY</s> <s>GBYR</s></span></p><p><span class='audio-enabled'><s>BGYR</s> BGRY BRGY <s>BRYG</s> <s>BYGR</s> <s>BYRG</s></span></p><p><span class='audio-enabled'><s>YRGB</s> <s>YRBG</s> <s>YGBR</s> <s>YGRB</s> <s>YBGR</s> <s>YBRG</s></span></p><p><span class='audio-enabled'>Now, eliminate all that can't possibly meet the parameters: (1) all cases beginning or ending with G, and (2) all cases ending with R. This eliminates 16 cases, leaving only 8 possibilities. From there, test the two rules: the result is <strong>4</strong> arrangements that meet both parameters: RYGB RBGY BGRY BRGY.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Use logical reasoning to problem solve.</em></span></p><p><span class='audio-enabled'>Start by filling in RY. Then G can be in one of 3 places:</span></p><p><span class='audio-enabled'>1) Left of R so GRY, thus BGRY.</span></p><p><span class='audio-enabled'>2) Between R and Y so R G Y, in which case it is BRGY or RBGY.</span></p><p><span class='audio-enabled'>3) Right of Y, so RYG, in which case it is RYGB.</span></p><p><span class='audio-enabled'>Thus, there are <strong>4</strong> arrangements that meet the parameters.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find area of quadrilateral enclosed by rectangle",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 7,
+      "tags": [
+        "geometry",
+        "area",
+        "quadrilateral",
+        "triangle"
+      ],
+      "skillCategoryCode": "COMPAREA-OVERLAP",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In the figure, QUAD is a quadrilateral. QUAD is \"enclosed\" by the rectangle RECT. This means that each vertex of QUAD is on a side of rectangle RECT. Segment QA is parallel to two of the sides of the rectangle. The length of QA is 18 and the length of EC is 13. What is the area of QUAD?</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---2020-2021---G-04-05-06---actual---003-Q05-001.svg' style='width:180px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "3e01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "117"
+                  ]
+                ]
+              ],
+              "answerUnit": "sq units"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Applying the concept of area of polygons.</em></span></p><p><span class='audio-enabled'>Use the formulas for area of a rectangle (<em>A</em> = <em>b</em> × <em>h</em>), and area of a triangle (<em>A</em> = <em>b</em> × <em>h</em>/2). QUAD is made up of triangle QUA with base QA = 18, and triangle QAD also with base QA = 18. The sum of the height of these two triangles is 13. The area of QUAD = the sum of the areas of the two triangles. Therefore, the area of QUAD = (QA + sum of the heights)/2 = (18 × 13)/2 = <strong>117</strong> square units.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Draw additional lines to see a cool relationship.</em></span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---2020-2021---G-04-05-06---actual---003-Q05-002.svg' style='width:180px; height: auto;' class='mb-2' /><p><span class='audio-enabled'>Draw perpendicular line segments from D and U to line QA. Notice that the areas of the 4 resulting triangles equal the areas of the 4 triangles in rectangle RECT that are not in quadrilateral QUAD. Therefore, the area of quadrilateral QUAD = one-half the area of rectangle RECT = (18 × 13)/2 = <strong>117</strong>.</span></p>"
+    }
+  ]
+}

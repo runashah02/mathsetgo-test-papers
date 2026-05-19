@@ -1,0 +1,154 @@
+{
+    "paperTitle": "Division E Olympiads – Set 5, Olympiad 1",
+    "contestCode": "division-e",
+    "paperYear": 1999,
+    "actualPaper": true,
+    "paperByConductingBody": true,
+    "questions": [
+        {
+            "scoringPolicy": {"points": 1, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Cost to engrave OLYMPIADS: first 3 letters cost 5¢ each, each subsequent letter costs 1¢ more than preceding",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 0,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 4,
+            "tags": ["arithmetic-sequence", "sum", "incremental-cost", "counting"],
+            "skillCategoryCode": "GAUSS-PAIRING-ADD-SUB",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>To engrave a word on a metal plate, each of the first three letters costs 5 cents, and each letter after the first three costs 1 cent more than the preceding letter. Find the cost, in cents, of engraving the following word:</span></p><p><span class='audio-enabled'><strong>OLYMPIADS</strong></span></p>",
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+                    "answerKeys": [{"caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["1a01"], "allowedAnswers": [[["66"]]], "answerUnit": "cents"}]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Cost it out one letter at a time, left to right.</em></span></p><p><span class='audio-enabled'>OLYMPIADS has 9 letters. The cost is:</span></p><div class='scroller-h'><table class='number-tbl'><tr><td>Letters</td><td>O</td><td>L</td><td>Y</td><td>M</td><td>P</td><td>I</td><td>A</td><td>D</td><td>S</td></tr><tr><td>Cost (&cent;)</td><td>5</td><td>5</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td><td>11</td></tr></table></div><p><span class='audio-enabled'><strong>The sum is 66&cent;.</strong></span></p>"
+        },
+        {
+            "scoringPolicy": {"points": 2, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Logic puzzle: Jean, Krisha, Lisa practice at 10AM, noon, 2PM – determine each person's time",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 5,
+            "tags": ["logic", "scheduling", "elimination", "three-people"],
+            "skillCategoryCode": "LOGIC-GRID",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>Each of three Math Team students practices at a different time: 10:00 AM, noon, and 2:00 PM. Jean practices either at noon or at 2:00 PM. Krisha doesn&rsquo;t practice at noon. Lisa doesn&rsquo;t practice at 2:00 PM, and Krisha practices 2 hours before Lisa. At what time does each girl practice?</span></p>",
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+                    "answerKeys": [{"caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["1b01"], "allowedAnswers": [[["Krisha: 10AM, Lisa: noon, Jean: 2PM", "Krisha 10AM Lisa noon Jean 2PM"]]]}]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Make a chart. Mark an X each time that each girl does not practice.</em></span></p><div class='scroller-h'><table class='number-tbl'><tr><th></th><th>10 AM</th><th>noon</th><th>2 PM</th></tr><tr><td>Jean</td><td><strong>X</strong></td><td></td><td></td></tr><tr><td>Krisha</td><td></td><td><strong>X</strong></td><td></td></tr><tr><td>Lisa</td><td></td><td></td><td><strong>X</strong></td></tr></table></div><p><span class='audio-enabled'>(1) Jean does not practice at 10 AM.</span></p><p><span class='audio-enabled'>(2) Krisha does not practice at noon.</span></p><p><span class='audio-enabled'>(3) Lisa does not practice at 2 PM.</span></p><p><span class='audio-enabled'>(4) Since Krisha practices 2 hours before Lisa, Krisha must practice at 10 AM and Lisa at noon. <strong>Then Jean practices at 2 PM.</strong></span></p>"
+        },
+        {
+            "scoringPolicy": {"points": 3, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Find least counting number: remainder 1 when divided by 6, remainder 6 when divided by 11",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 5,
+            "tags": ["remainder", "LCM", "two-conditions", "modular-arithmetic"],
+            "skillCategoryCode": "DIVMOD-SMALLEST-R",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>Find the least counting number which when divided by 6 gives a remainder of 1, and when divided by 11 gives a remainder of 6.</span></p>",
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+                    "answerKeys": [{"caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["1c01"], "allowedAnswers": [[["61"]]]}]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Use the fact that each remainder is 5 less than the divisor.</em></span></p><p><span class='audio-enabled'>Notice that in each case the remainder is 5 less than the divisor. Therefore, if 5 is added to each remainder, the first list would become multiples of 6 and the second would become multiples of 11. The least common multiple (LCM) of 6 and 11 is 66. This, however, is 5 more than our desired number, which is 66 &minus; 5 = 61. <strong>The least counting number is 61.</strong></span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Make 2 lists and compare.</em></span></p><p><span class='audio-enabled'>Remainder = 1: 1, 7, 13, 19, 25, 31, 37, 43, 49, 55, <strong>61</strong>.</span></p><p><span class='audio-enabled'>Remainder = 6: 6, 17, 28, 39, 50, <strong>61</strong>.</span></p><p><span class='audio-enabled'>The least number on both lists is <strong>61.</strong></span></p>"
+        },
+        {
+            "scoringPolicy": {"points": 4, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Figure of 6 congruent squares, area 96 sq cm – find perimeter",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 5,
+            "tags": ["perimeter", "area", "congruent-squares", "composite-figure"],
+            "skillCategoryCode": "COMPPERIM-OVERLAP",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>The figure shown consists of 6 congruent squares. The area of the figure is 96 sq cm. What is the perimeter of the figure, in cm?</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---1999-2000---G-04-05-06---actual---001-Q04-001.svg' style='width:160px; height: auto;' class='mb-2' />",
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+                    "answerKeys": [{"caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["1d01"], "allowedAnswers": [[["56"]]], "answerUnit": "cm"}]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: First find the length of one side.</em></span></p><p><span class='audio-enabled'>(1) The area of each square is 96 &divide; 6 = 16 sq cm.</span></p><p><span class='audio-enabled'>(2) Then the length of one side of any square is 4 cm.</span></p><p><span class='audio-enabled'>(3) The perimeter consists of 14 such lengths.</span></p><p><span class='audio-enabled'>(4) <strong>The perimeter is 14 &times; 4 = 56 cm.</strong></span></p><p><span class='audio-enabled'><em>(Note: Because of the common sides, all of the squares must be congruent to each other.)</em></span></p>"
+        },
+        {
+            "scoringPolicy": {"points": 5, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Auditorium: broken seat in row 3 from front, row 18 from back; 12 left, 17 right – total seats",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 6,
+            "tags": ["counting", "rows-and-seats", "word-problem", "two-clues"],
+            "skillCategoryCode": "QUEUE-BOTH-ENDS",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>One seat in an auditorium is broken. It is in the 3<sup>rd</sup> row from the front of the auditorium and in the 18<sup>th</sup> row from the back of the auditorium. There are 12 seats to its left and 17 seats to its right. If every row has the same number of seats, what is the total number of seats in that auditorium?</span></p>",
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+                    "answerKeys": [{"caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["1e01"], "allowedAnswers": [[["600"]]]}]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'>The row with the broken chair is counted twice (3rd row from the front and 18th row from the back), so the auditorium has 3 + 18 &minus; 1 = 20 rows. In this row, the broken seat is not counted, so the row has 12 + 17 + 1 = 30 seats. Thus 20 rows of 30 seats each, or <strong>600 seats, are in the auditorium.</strong></span></p>"
+        }
+    ]
+}

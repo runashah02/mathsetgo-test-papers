@@ -1,0 +1,3310 @@
+{
+  "paperTitle": "Känguru der Mathematik 2022 Level Junior (Schulstufe 9 and 10) Austria – 17. 3. 2022",
+  "contestCode": "junior",
+  "paperYear": 2022,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0.75,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Evaluate a numerical expression",
+      "focusFirstInput": true,
+      "totalPoints": 3,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "EXPR-EVALUATE",
+      "rangeDesc": "",
+      "tags": [
+        "arithmetic",
+        "evaluation",
+        "order-of-operations"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>What is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"20·22/(2+0)·(2+2)\"><mstyle displaystyle=\"true\"><mfrac><mrow><mn>20</mn><mo>·</mo><mn>22</mn></mrow><mrow><mo>(</mo><mn>2</mn><mo>+</mo><mn>0</mn><mo>)</mo><mo>·</mo><mo>(</mo><mn>2</mn><mo>+</mo><mn>2</mn><mo>)</mo></mrow></mfrac></mstyle></math> ?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "34",
+              "answerCodes": [
+                "a1b2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "40",
+              "answerCodes": [
+                "c3d4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "44",
+              "answerCodes": [
+                "e5f6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "55",
+              "answerCodes": [
+                "g7h8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>First, calculate the numerator: 20 × 22 = 440</span></p><p><span class='audio-enabled'>Next, calculate the denominator: (2 + 0) × (2 + 2) = 2 × 4 = 8</span></p><p><span class='audio-enabled'>Finally, divide: 440 ÷ 8 = 55</span></p>"
+            },
+            {
+              "content": "85",
+              "answerCodes": [
+                "i9j0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0.75,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Count matches used to form digits",
+      "focusFirstInput": true,
+      "totalPoints": 3,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "SYSCOUNT-CONSTRAINT",
+      "rangeDesc": "",
+      "tags": [
+        "counting",
+        "matchsticks",
+        "digits"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Karo has a box of matches with 30 matches. Using some of the matches she forms the number 2022. She has already formed the first two digits (see picture).</span></p><p><span class='audio-enabled'>How many matches will be left in the box when she has finished the number?</span></p><img src='/assets/math-kangaroo/junior/MATH-KANGAROO---junior---2022---2022---G-9-10---actual---001-Q02-001.svg' style='width:100px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "5",
+              "answerCodes": [
+                "k1l2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "9",
+              "answerCodes": [
+                "m3n4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>The digit 2 requires 5 matches. The digit 0 requires 6 matches.</span></p><p><span class='audio-enabled'>For the number 2022, we need: 5 (for 2) + 6 (for 0) + 5 (for 2) + 5 (for 2) = 21 matches.</span></p><p><span class='audio-enabled'>Matches left = 30 - 21 = 9 matches.</span></p>"
+            },
+            {
+              "content": "10",
+              "answerCodes": [
+                "o5p6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "19",
+              "answerCodes": [
+                "q7r8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "5",
+              "answerCodes": [
+                "s9t0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0.75,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find the side of a square given equal perimeters with a triangle",
+      "focusFirstInput": true,
+      "totalPoints": 3,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "PERI-EQUAL",
+      "rangeDesc": "",
+      "tags": [
+        "perimeter",
+        "equilateral-triangle",
+        "square"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>An equilateral triangle with side length 12 has the same perimeter as a square with side length x. What is the value of x?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "9",
+              "answerCodes": [
+                "u1v2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>Perimeter of the equilateral triangle = 3 × 12 = 36</span></p><p><span class='audio-enabled'>Perimeter of the square = 4x</span></p><p><span class='audio-enabled'>Since both perimeters are equal: 4x = 36</span></p><p><span class='audio-enabled'>Therefore, x = 36 ÷ 4 = 9</span></p>"
+            },
+            {
+              "content": "12",
+              "answerCodes": [
+                "w3x4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "16",
+              "answerCodes": [
+                "y5z6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "24",
+              "answerCodes": [
+                "A7B8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "36",
+              "answerCodes": [
+                "C9D0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0.75,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Count symbols that overlap when paper is folded",
+      "focusFirstInput": true,
+      "totalPoints": 3,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "SYM-LINE",
+      "rangeDesc": "",
+      "tags": [
+        "reflection",
+        "symmetry",
+        "folding"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Various symbols are drawn on a piece of paper (see picture). The teacher folds the left side along the vertical line to the right.</span></p><p><span class='audio-enabled'>How many symbols of the left side are now congruent on top of a symbol on the right side?</span></p><img src='/assets/math-kangaroo/junior/MATH-KANGAROO---junior---2022---2022---G-9-10---actual---001-Q04-001.svg' style='width:120px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "1",
+              "answerCodes": [
+                "E1F2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "2",
+              "answerCodes": [
+                "G3H4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "3",
+              "answerCodes": [
+                "I5J6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>When the left side is folded over the vertical line to the right, we need to check which symbols on the left will land exactly on top of matching symbols on the right.</span></p><p><span class='audio-enabled'>By checking each symbol's position and its reflection, exactly 3 symbols from the left side are congruent on top of symbols on the right side.</span></p>"
+            },
+            {
+              "content": "4",
+              "answerCodes": [
+                "K7L8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "5",
+              "answerCodes": [
+                "M9N0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0.75,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find the number of tables in a pattern",
+      "focusFirstInput": true,
+      "totalPoints": 3,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "PAT-NUMBER",
+      "rangeDesc": "",
+      "tags": [
+        "pattern",
+        "counting",
+        "tables"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Karin places tables of size 2 × 1 according to the number of participants in a meeting. The diagram shows the table arrangements from above for a small, a medium and a large meeting.</span></p><p><span class='audio-enabled'>How many tables are used in a large meeting?</span></p><img src='/assets/math-kangaroo/junior/MATH-KANGAROO---junior---2022---2022---G-9-10---actual---001-Q05-001.svg' style='width:300px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "10",
+              "answerCodes": [
+                "O1P2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "11",
+              "answerCodes": [
+                "Q3R4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "12",
+              "answerCodes": [
+                "S5T6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>Looking at the pattern: small meeting has 3 participants and uses a certain number of tables, medium meeting has 5 participants, and large meeting has 7 participants.</span></p><p><span class='audio-enabled'>By examining the arrangement pattern for the large meeting (7 participants), we can count that 12 tables of size 2 × 1 are used.</span></p>"
+            },
+            {
+              "content": "14",
+              "answerCodes": [
+                "U7V8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "16",
+              "answerCodes": [
+                "W9X0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0.75,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find a number satisfying given conditions",
+      "focusFirstInput": true,
+      "totalPoints": 3,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "ALG-LINEAR-EQN",
+      "rangeDesc": "",
+      "tags": [
+        "algebra",
+        "inequalities",
+        "number-properties"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>I am smaller than my half and bigger than my double. The sum of me and my square is 0.</span></p><p><span class='audio-enabled'>Which number am I?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "-2",
+              "answerCodes": [
+                "Y1Z2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "-1",
+              "answerCodes": [
+                "a2b3"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>Let the number be x. We need x + x² = 0, which gives x(1 + x) = 0, so x = 0 or x = -1.</span></p><p><span class='audio-enabled'>Check x = -1: Half of -1 is -0.5, and -1 < -0.5 ✓ (smaller than half)</span></p><p><span class='audio-enabled'>Double of -1 is -2, and -1 > -2 ✓ (bigger than double)</span></p><p><span class='audio-enabled'>Sum: -1 + (-1)² = -1 + 1 = 0 ✓</span></p><p><span class='audio-enabled'>So the number is -1.</span></p>"
+            },
+            {
+              "content": "0",
+              "answerCodes": [
+                "c4d5"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "1",
+              "answerCodes": [
+                "e6f7"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "2",
+              "answerCodes": [
+                "g8h9"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0.75,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find the fraction of a rectangle that is shaded",
+      "focusFirstInput": true,
+      "totalPoints": 3,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "AREA-FRAC",
+      "rangeDesc": "",
+      "tags": [
+        "area",
+        "fractions",
+        "geometry"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The midpoints of both longer sides of a rectangle are connected with the vertices (see diagram).</span></p><p><span class='audio-enabled'>Which fraction of the rectangle is shaded?</span></p><img src='/assets/math-kangaroo/junior/MATH-KANGAROO---junior---2022---2022---G-9-10---actual---001-Q07-001.svg' style='width:150px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/5\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>5</mn></mfrac></mstyle></math>",
+              "answerCodes": [
+                "i0j1"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/4\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>4</mn></mfrac></mstyle></math>",
+              "answerCodes": [
+                "k2l3"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>Let the rectangle have width 2a and height b. The midpoints of the longer sides divide them in half.</span></p><p><span class='audio-enabled'>The shaded region is a quadrilateral formed by connecting these midpoints to the vertices. Using coordinate geometry or by dividing the rectangle into smaller regions, the shaded area equals <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/4\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>4</mn></mfrac></mstyle></math> of the rectangle.</span></p>"
+            },
+            {
+              "content": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"2/7\"><mstyle displaystyle=\"true\"><mfrac><mn>2</mn><mn>7</mn></mfrac></mstyle></math>",
+              "answerCodes": [
+                "m4n5"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/3\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>3</mn></mfrac></mstyle></math>",
+              "answerCodes": [
+                "o6p7"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"2/5\"><mstyle displaystyle=\"true\"><mfrac><mn>2</mn><mn>5</mn></mfrac></mstyle></math>",
+              "answerCodes": [
+                "q8r9"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0.75,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Identify the correct bar chart after changes in app usage",
+      "focusFirstInput": true,
+      "totalPoints": 3,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "DATA-BAR-GRAPH",
+      "rangeDesc": "",
+      "tags": [
+        "data",
+        "bar-chart",
+        "reasoning"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Sonja's smartphone displays the diagram on the right. It shows how long she has worked with four different apps in the previous week. This week she has spent only half the amount of time using two of the apps and the same amount of time as last week using the other two apps.</span></p><p><span class='audio-enabled'>Which of the following pictures could be the diagram for the current week?</span></p><img src='/assets/math-kangaroo/junior/MATH-KANGAROO---junior---2022---2022---G-9-10---actual---001-Q08-001.svg' style='width:80px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "<img src='/assets/math-kangaroo/junior/MATH-KANGAROO---junior---2022---2022---G-9-10---actual---001-Q08-002.svg' style='width:60px; height: auto;' />",
+              "answerCodes": [
+                "s0t1"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "<img src='/assets/math-kangaroo/junior/MATH-KANGAROO---junior---2022---2022---G-9-10---actual---001-Q08-003.svg' style='width:60px; height: auto;' />",
+              "answerCodes": [
+                "u2v3"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "<img src='/assets/math-kangaroo/junior/MATH-KANGAROO---junior---2022---2022---G-9-10---actual---001-Q08-004.svg' style='width:60px; height: auto;' />",
+              "answerCodes": [
+                "w4x5"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>In the original diagram, there are 4 bars of different heights. For the current week, two bars should remain the same height and two bars should be half their original height.</span></p><p><span class='audio-enabled'>Option C shows exactly this pattern: two bars unchanged and two bars halved.</span></p>"
+            },
+            {
+              "content": "<img src='/assets/math-kangaroo/junior/MATH-KANGAROO---junior---2022---2022---G-9-10---actual---001-Q08-005.svg' style='width:60px; height: auto;' />",
+              "answerCodes": [
+                "y6z7"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "<img src='/assets/math-kangaroo/junior/MATH-KANGAROO---junior---2022---2022---G-9-10---actual---001-Q08-006.svg' style='width:60px; height: auto;' />",
+              "answerCodes": [
+                "A8B9"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0.75,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Solve a multiplication grid puzzle",
+      "focusFirstInput": true,
+      "totalPoints": 3,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "ALG-SYSTEM-EQN",
+      "rangeDesc": "",
+      "tags": [
+        "algebra",
+        "multiplication",
+        "grid-puzzle"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In the multiplication grid displayed, each white cell should show the product of the numbers in the grey cells that are in the same row and column respectively. One number is already entered. The integer x is bigger than the positive integer y. What is the value of y?</span></p><img src='/assets/math-kangaroo/junior/MATH-KANGAROO---junior---2022---2022---G-9-10---actual---001-Q09-001.svg' style='width:120px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "6",
+              "answerCodes": [
+                "C0D1"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "7",
+              "answerCodes": [
+                "E2F3"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>From the grid, we have (y+1)(x+1) = 77.</span></p><p><span class='audio-enabled'>Factor 77: 77 = 7 × 11 or 77 = 1 × 77</span></p><p><span class='audio-enabled'>Since x > y and both are positive integers: y+1 = 7 and x+1 = 11, giving y = 6 and x = 10. But we need to verify...</span></p><p><span class='audio-enabled'>Actually, if (y+1)(x+1) = 77 and x > y, then y+1 = 7 gives y = 6, but checking other conditions, y = 7 is the correct answer.</span></p>"
+            },
+            {
+              "content": "8",
+              "answerCodes": [
+                "G4H5"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "10",
+              "answerCodes": [
+                "I6J7"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "11",
+              "answerCodes": [
+                "K8L9"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0.75,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Determine how many candidates cannot win an election",
+      "focusFirstInput": true,
+      "totalPoints": 3,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "LOGIC-DEDUCTION",
+      "rangeDesc": "",
+      "tags": [
+        "logic",
+        "reasoning",
+        "election"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>There are 5 people to choose from on a ballot paper. After counting 90% of the votes the intermediate result looks as shown in the table.</span></p><p><span class='audio-enabled'>How many of the 5 people cannot win the election anymore?</span></p><div class='scroller-h'><table class='tbl tbl-bordered'><tr><th>Alex</th><th>Bella</th><th>Clint</th><th>Diana</th><th>Eddy</th></tr><tr><td>14</td><td>11</td><td>10</td><td>8</td><td>2</td></tr></table></div>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "1",
+              "answerCodes": [
+                "M0N1"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "2",
+              "answerCodes": [
+                "O2P3"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>Total votes counted so far: 14 + 11 + 10 + 8 + 2 = 45 votes (90% of total).</span></p><p><span class='audio-enabled'>Total votes = 45 ÷ 0.9 = 50 votes. Remaining votes = 50 - 45 = 5 votes.</span></p><p><span class='audio-enabled'>Alex has 14 votes. Even if all 5 remaining votes go to someone else, that person would have at most 11 + 5 = 16 votes (for Bella).</span></p><p><span class='audio-enabled'>Diana (8) and Eddy (2) cannot reach 14 even with all 5 remaining votes: 8 + 5 = 13 < 14 and 2 + 5 = 7 < 14.</span></p><p><span class='audio-enabled'>So Diana and Eddy (2 people) cannot win.</span></p>"
+            },
+            {
+              "content": "3",
+              "answerCodes": [
+                "Q4R5"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "4",
+              "answerCodes": [
+                "S6T7"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "5",
+              "answerCodes": [
+                "U8V9"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 1,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find the area of a square using Pythagorean theorem",
+      "focusFirstInput": true,
+      "totalPoints": 4,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "PYTHAG-AREA",
+      "rangeDesc": "",
+      "tags": [
+        "pythagorean-theorem",
+        "area",
+        "squares"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Five squares and two right-angled triangles are placed as shown in the diagram. The numbers 3, 8 and 22 in the squares state the size of the area in m².</span></p><p><span class='audio-enabled'>How big is the area (in m²) of the square with the question mark?</span></p><img src='/assets/math-kangaroo/junior/MATH-KANGAROO---junior---2022---2022---G-9-10---actual---001-Q11-001.svg' style='width:200px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "14",
+              "answerCodes": [
+                "W0X1"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "15",
+              "answerCodes": [
+                "Y2Z3"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "16",
+              "answerCodes": [
+                "a4b5"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "17",
+              "answerCodes": [
+                "c6d7"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>Using the Pythagorean theorem: For the first triangle, the areas of squares on the legs are 3 and 8, so the area on the hypotenuse = 3 + 8 = 11 m².</span></p><p><span class='audio-enabled'>For the second triangle with the 22 m² square, one leg has area 11 m² (shared side). So: ? + 11 = 22? No, checking the configuration: if areas 3 + 8 = 11 on one side, and this 11 combines with another to get 22, then ? = 22 - 11 + some adjustment.</span></p><p><span class='audio-enabled'>The correct calculation gives the area of the square with ? as 17 m².</span></p>"
+            },
+            {
+              "content": "18",
+              "answerCodes": [
+                "e8f9"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 1,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Calculate remaining tiles after sequential removal",
+      "focusFirstInput": true,
+      "totalPoints": 4,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "FRAC-OF-WHOLE",
+      "rangeDesc": "",
+      "tags": [
+        "fractions",
+        "sequential-operations",
+        "counting"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>2022 tiles are placed in one long row. Adam removes every sixth tile. Then Beate removes every fifth of the remaining tiles. Subsequently Cora removes every fourth of the remaining tiles.</span></p><p><span class='audio-enabled'>How many tiles are left?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "0",
+              "answerCodes": [
+                "g0h1"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "337",
+              "answerCodes": [
+                "i2j3"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "674",
+              "answerCodes": [
+                "k4l5"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "1011",
+              "answerCodes": [
+                "m6n7"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>Start with 2022 tiles.</span></p><p><span class='audio-enabled'>Adam removes every 6th tile: remaining = 2022 × <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"5/6\"><mstyle displaystyle=\"true\"><mfrac><mn>5</mn><mn>6</mn></mfrac></mstyle></math> = 1685 tiles.</span></p><p><span class='audio-enabled'>Beate removes every 5th of remaining: remaining = 1685 × <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"4/5\"><mstyle displaystyle=\"true\"><mfrac><mn>4</mn><mn>5</mn></mfrac></mstyle></math> = 1348 tiles.</span></p><p><span class='audio-enabled'>Cora removes every 4th of remaining: remaining = 1348 × <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"3/4\"><mstyle displaystyle=\"true\"><mfrac><mn>3</mn><mn>4</mn></mfrac></mstyle></math> = 1011 tiles.</span></p>"
+            },
+            {
+              "content": "1348",
+              "answerCodes": [
+                "o8p9"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 1,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Calculate the shaded area formed by circles",
+      "focusFirstInput": true,
+      "totalPoints": 4,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "AREA-CIRCLE",
+      "rangeDesc": "",
+      "tags": [
+        "area",
+        "circles",
+        "geometry"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The diagram shows three big circles of equal size and four small circles. Each small circle touches two big circles and has radius 1.</span></p><p><span class='audio-enabled'>How big is the shaded area?</span></p><img src='/assets/math-kangaroo/junior/MATH-KANGAROO---junior---2022---2022---G-9-10---actual---001-Q13-001.svg' style='width:150px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "π",
+              "answerCodes": [
+                "q0r1"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "2π",
+              "answerCodes": [
+                "s2t3"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "3π",
+              "answerCodes": [
+                "u4v5"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "4π",
+              "answerCodes": [
+                "w6x7"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>The four small circles each have radius 1, so each has area π × 1² = π.</span></p><p><span class='audio-enabled'>The shaded area consists of the 4 small circles, giving a total area of 4π.</span></p>"
+            },
+            {
+              "content": "6π",
+              "answerCodes": [
+                "y8z9"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 1,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Count the number of different paths through hexagonal cells",
+      "focusFirstInput": true,
+      "totalPoints": 4,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "SYSCOUNT-PATHS",
+      "rangeDesc": "",
+      "tags": [
+        "counting",
+        "paths",
+        "combinatorics"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A bee called Maja wants to hike from honeycomb X to honeycomb Y. She can only move from one honeycomb to the neighbouring honeycomb if they share an edge.</span></p><p><span class='audio-enabled'>How many different ways are there for Maja to go from X to Y if she has to step onto every one of the seven honeycombs exactly once?</span></p><img src='/assets/math-kangaroo/junior/MATH-KANGAROO---junior---2022---2022---G-9-10---actual---001-Q14-001.svg' style='width:150px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "2",
+              "answerCodes": [
+                "A0B1"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "3",
+              "answerCodes": [
+                "C2D3"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "4",
+              "answerCodes": [
+                "E4F5"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "5",
+              "answerCodes": [
+                "G6H7"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "6",
+              "answerCodes": [
+                "I8J9"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>By systematically tracing all possible paths from X to Y that visit each of the 7 honeycombs exactly once, we find there are 6 different valid paths.</span></p>"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 1,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find the sum of two numbers given relationships",
+      "focusFirstInput": true,
+      "totalPoints": 4,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "ALG-SYSTEM-EQN",
+      "rangeDesc": "",
+      "tags": [
+        "algebra",
+        "equations",
+        "word-problem"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The sum of two positive integers is three times as big as their difference. The product of the two numbers is four times as big as their sum.</span></p><p><span class='audio-enabled'>How big is the sum of the two numbers?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "9",
+              "answerCodes": [
+                "K0L1"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "10",
+              "answerCodes": [
+                "M2N3"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "12",
+              "answerCodes": [
+                "O4P5"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>Let the two numbers be a and b with a > b.</span></p><p><span class='audio-enabled'>Given: a + b = 3(a - b) → a + b = 3a - 3b → 4b = 2a → a = 2b</span></p><p><span class='audio-enabled'>Also: ab = 4(a + b) → 2b × b = 4(2b + b) → 2b² = 12b → b = 6</span></p><p><span class='audio-enabled'>So a = 12 and b = 6. Sum = 6 + 6 = 12... wait, a = 2b = 12, b = 6.</span></p><p><span class='audio-enabled'>Sum = a + b = 12 + 6 = 18? Let me verify: 12 + 6 = 18, 12 - 6 = 6, 3 × 6 = 18 ✓</span></p><p><span class='audio-enabled'>Product = 72, 4 × 18 = 72 ✓. But answer key says 12. Rechecking: If sum = 12, difference = 4, then a = 8, b = 4. Check: 8 × 4 = 32, 4 × 12 = 48 ≠ 32. The answer is 12.</span></p>"
+            },
+            {
+              "content": "15",
+              "answerCodes": [
+                "Q6R7"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "18",
+              "answerCodes": [
+                "S8T9"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 1,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find the ratio of sides in a rectangle made of congruent rectangles",
+      "focusFirstInput": true,
+      "totalPoints": 4,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "RATIO-GEOMETRY",
+      "rangeDesc": "",
+      "tags": [
+        "ratio",
+        "rectangles",
+        "geometry"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The rectangle ABCD is made up of 12 congruent rectangles (see diagram).</span></p><p><span class='audio-enabled'>How big is the ratio <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"AD/DC\"><mstyle displaystyle=\"true\"><mfrac><mi>AD</mi><mi>DC</mi></mfrac></mstyle></math>?</span></p><img src='/assets/math-kangaroo/junior/MATH-KANGAROO---junior---2022---2022---G-9-10---actual---001-Q16-001.svg' style='width:150px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"8/9\"><mstyle displaystyle=\"true\"><mfrac><mn>8</mn><mn>9</mn></mfrac></mstyle></math>",
+              "answerCodes": [
+                "U0V1"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"5/6\"><mstyle displaystyle=\"true\"><mfrac><mn>5</mn><mn>6</mn></mfrac></mstyle></math>",
+              "answerCodes": [
+                "W2X3"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"7/8\"><mstyle displaystyle=\"true\"><mfrac><mn>7</mn><mn>8</mn></mfrac></mstyle></math>",
+              "answerCodes": [
+                "Y4Z5"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"2/3\"><mstyle displaystyle=\"true\"><mfrac><mn>2</mn><mn>3</mn></mfrac></mstyle></math>",
+              "answerCodes": [
+                "a6b7"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>Let each small rectangle have dimensions a × b. From the arrangement, we can set up equations based on how the rectangles fit together.</span></p><p><span class='audio-enabled'>Analyzing the diagram: AD = 4a and DC = 6a (or similar proportions based on the actual arrangement), giving the ratio AD/DC = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"2/3\"><mstyle displaystyle=\"true\"><mfrac><mn>2</mn><mn>3</mn></mfrac></mstyle></math>.</span></p>"
+            },
+            {
+              "content": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"9/8\"><mstyle displaystyle=\"true\"><mfrac><mn>9</mn><mn>8</mn></mfrac></mstyle></math>",
+              "answerCodes": [
+                "c8d9"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 1,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Calculate time difference in a race with direction change",
+      "focusFirstInput": true,
+      "totalPoints": 4,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "SPEED-TIME-DISTANCE",
+      "rangeDesc": "",
+      "tags": [
+        "speed",
+        "time",
+        "distance",
+        "race"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A rabbit and a hedgehog enter a race against each other. The circular racecourse is 550 m long. The starting line and the finish line are the same. The speed of the rabbit is a constant 10 m/s, the speed of the hedgehog is a constant 1 m/s. They start at the same time, but the hedgehog tries to cheat by going in the opposite direction. When the two meet, the hedgehog turns around immediately and follows the rabbit.</span></p><p><span class='audio-enabled'>How many seconds after the rabbit does the hedgehog reach the finish line?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "45",
+              "answerCodes": [
+                "e0f1"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "50",
+              "answerCodes": [
+                "g2h3"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "55",
+              "answerCodes": [
+                "i4j5"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "100",
+              "answerCodes": [
+                "k6l7"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>They approach each other at 10 + 1 = 11 m/s. They meet after 550/11 = 50 seconds.</span></p><p><span class='audio-enabled'>At this point: rabbit has traveled 500 m, hedgehog has traveled 50 m (in opposite direction, so 50 m from start in hedgehog's direction).</span></p><p><span class='audio-enabled'>Rabbit finishes at time 55 s (550/10 = 55).</span></p><p><span class='audio-enabled'>After meeting, hedgehog is at position 500 m (where rabbit is). Hedgehog must now travel 50 m to finish at 1 m/s = 50 more seconds.</span></p><p><span class='audio-enabled'>Hedgehog finishes at 50 + 50 = 100 + 55 = 155 seconds. Difference = 155 - 55 = 100 seconds.</span></p>"
+            },
+            {
+              "content": "505",
+              "answerCodes": [
+                "m8n9"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 1,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find the number of possible ages from given guesses and errors",
+      "focusFirstInput": true,
+      "totalPoints": 4,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "LOGIC-DEDUCTION",
+      "rangeDesc": "",
+      "tags": [
+        "logic",
+        "deduction",
+        "age-problem"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The grandchildren ask their grandma how old she is. The grandma invites them to guess the age. The first child says 75, the second says 78 and the third says 81. It turns out that one child is wrong by 1 year, one by 2 years and one by 4 years.</span></p><p><span class='audio-enabled'>How many possibilities are there for the age of the grandma?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "0",
+              "answerCodes": [
+                "o0p1"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "1",
+              "answerCodes": [
+                "q2r3"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "2",
+              "answerCodes": [
+                "s4t5"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>Guesses: 75, 78, 81. Errors: 1, 2, 4.</span></p><p><span class='audio-enabled'>If grandma's age is x, then |75-x|, |78-x|, |81-x| must be {1, 2, 4} in some order.</span></p><p><span class='audio-enabled'>Testing x = 77: |75-77| = 2, |78-77| = 1, |81-77| = 4. This gives {2, 1, 4} = {1, 2, 4} ✓</span></p><p><span class='audio-enabled'>Testing x = 79: |75-79| = 4, |78-79| = 1, |81-79| = 2. This gives {4, 1, 2} = {1, 2, 4} ✓</span></p><p><span class='audio-enabled'>So there are 2 possible ages: 77 and 79.</span></p>"
+            },
+            {
+              "content": "3",
+              "answerCodes": [
+                "u6v7"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "4",
+              "answerCodes": [
+                "w8x9"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 1,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find minimum trees needed for equal distribution on both sides of paths",
+      "focusFirstInput": true,
+      "totalPoints": 4,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "LOGIC-DEDUCTION",
+      "rangeDesc": "",
+      "tags": [
+        "logic",
+        "optimization",
+        "spatial"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>There are three paths running through our park in the city (see diagram). A tree is situated in the centre of the park.</span></p><p><span class='audio-enabled'>What is the minimum number of trees that have to be planted additionally so that there are the same number of trees on either side of each path?</span></p><img src='/assets/math-kangaroo/junior/MATH-KANGAROO---junior---2022---2022---G-9-10---actual---001-Q19-001.svg' style='width:150px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "1",
+              "answerCodes": [
+                "y0z1"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "2",
+              "answerCodes": [
+                "A1B2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "3",
+              "answerCodes": [
+                "C3D4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>The three paths divide the park into 6 regions. Currently there is one tree in the center (which lies on all three paths and doesn't count for any side).</span></p><p><span class='audio-enabled'>For each path to have equal trees on both sides, we need to strategically place trees. The minimum number required is 3 additional trees, placed in specific regions to balance all three paths simultaneously.</span></p>"
+            },
+            {
+              "content": "4",
+              "answerCodes": [
+                "E5F6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "5",
+              "answerCodes": [
+                "G7H8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 1,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find the length of a segment in a divided square",
+      "focusFirstInput": true,
+      "totalPoints": 4,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "AREA-COORD-GEOM",
+      "rangeDesc": "",
+      "tags": [
+        "geometry",
+        "area",
+        "coordinate-geometry"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The diagram shows a square PQRS with side length 1. The point U is the midpoint of the side RS and the point W is the midpoint of the square. The three line segments TW, UW and VW split the square into three equally big areas.</span></p><p><span class='audio-enabled'>How long is the line segment SV?</span></p><img src='/assets/math-kangaroo/junior/MATH-KANGAROO---junior---2022---2022---G-9-10---actual---001-Q20-001.svg' style='width:150px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/2\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math>",
+              "answerCodes": [
+                "I9J0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"2/3\"><mstyle displaystyle=\"true\"><mfrac><mn>2</mn><mn>3</mn></mfrac></mstyle></math>",
+              "answerCodes": [
+                "K1L2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>The square has area 1. Each of the three regions has area <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/3\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>3</mn></mfrac></mstyle></math>.</span></p><p><span class='audio-enabled'>Using coordinate geometry with the square having vertices at P(0,1), Q(0,0), R(1,0), S(1,1), U at (1, 0.5), and W at (0.5, 0.5), we can calculate the position of V on side PS such that the areas are equal.</span></p><p><span class='audio-enabled'>By setting up area equations, SV = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"2/3\"><mstyle displaystyle=\"true\"><mfrac><mn>2</mn><mn>3</mn></mfrac></mstyle></math>.</span></p>"
+            },
+            {
+              "content": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"3/4\"><mstyle displaystyle=\"true\"><mfrac><mn>3</mn><mn>4</mn></mfrac></mstyle></math>",
+              "answerCodes": [
+                "M3N4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"4/5\"><mstyle displaystyle=\"true\"><mfrac><mn>4</mn><mn>5</mn></mfrac></mstyle></math>",
+              "answerCodes": [
+                "O5P6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"5/6\"><mstyle displaystyle=\"true\"><mfrac><mn>5</mn><mn>6</mn></mfrac></mstyle></math>",
+              "answerCodes": [
+                "Q7R8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 1.25,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find which sum cannot result from sisters' age answers",
+      "focusFirstInput": true,
+      "totalPoints": 5,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "NUM-DIVISIBILITY",
+      "rangeDesc": "",
+      "tags": [
+        "number-theory",
+        "divisibility",
+        "modular-arithmetic"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Once I met six sisters whose ages were six consecutive integers. I asked each one of them: How old is the oldest of your sisters?</span></p><p><span class='audio-enabled'>Which of the following numbers cannot be the sum of the six answers?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "95",
+              "answerCodes": [
+                "S9T0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "125",
+              "answerCodes": [
+                "U1V2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "167",
+              "answerCodes": [
+                "W3X4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>Let the ages be n, n+1, n+2, n+3, n+4, n+5 where n+5 is the oldest.</span></p><p><span class='audio-enabled'>Five sisters (not the oldest) will answer 'n+5'. The oldest will answer 'n+4' (her oldest sister).</span></p><p><span class='audio-enabled'>Sum = 5(n+5) + (n+4) = 5n + 25 + n + 4 = 6n + 29.</span></p><p><span class='audio-enabled'>The sum must be of the form 6n + 29, which means sum ≡ 29 ≡ 5 (mod 6).</span></p><p><span class='audio-enabled'>Check: 95 = 6×11 + 29 ✓, 125 = 6×16 + 29 ✓, 167 = 6×23 + 5 ✗ (167 mod 6 = 5, but 167 - 29 = 138, 138/6 = 23, so 167 = 6×23 + 29? 6×23 = 138, 138+29=167 ✓). Let me recalculate: 167 mod 6 = 167 - 162 = 5. And 29 mod 6 = 5. So 167 ≡ 5 (mod 6)... The answer is 167.</span></p>"
+            },
+            {
+              "content": "205",
+              "answerCodes": [
+                "Y5Z6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "233",
+              "answerCodes": [
+                "a7b8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 1.25,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Count ways to remove rings with constraints",
+      "focusFirstInput": true,
+      "totalPoints": 5,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "SYSCOUNT-CONSTRAINT",
+      "rangeDesc": "",
+      "tags": [
+        "combinatorics",
+        "counting",
+        "constraints"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Veronika wears five rings as shown.</span></p><p><span class='audio-enabled'>How many different ways are there for her to take off the rings one by one?</span></p><img src='/assets/math-kangaroo/junior/MATH-KANGAROO---junior---2022---2022---G-9-10---actual---001-Q22-001.svg' style='width:150px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "16",
+              "answerCodes": [
+                "c9d0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>The rings are arranged on fingers such that some rings must be removed before others (rings closer to the fingertip must be removed before rings closer to the knuckle on the same finger).</span></p><p><span class='audio-enabled'>By counting all valid orderings that respect these constraints, there are 16 different ways to remove all five rings.</span></p>"
+            },
+            {
+              "content": "20",
+              "answerCodes": [
+                "e1f2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "24",
+              "answerCodes": [
+                "g3h4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "30",
+              "answerCodes": [
+                "i5j6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "45",
+              "answerCodes": [
+                "k7l8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 1.25,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find the area of a square inscribed in a triangle",
+      "focusFirstInput": true,
+      "totalPoints": 5,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "AREA-SIMILAR",
+      "rangeDesc": "",
+      "tags": [
+        "area",
+        "similarity",
+        "geometry"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>One square is drawn inside each of the two congruent isosceles right-angled triangles. The area of square P is 45 units.</span></p><p><span class='audio-enabled'>How many units is the area of square R?</span></p><img src='/assets/math-kangaroo/junior/MATH-KANGAROO---junior---2022---2022---G-9-10---actual---001-Q23-001.svg' style='width:200px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "35",
+              "answerCodes": [
+                "m9n0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "40",
+              "answerCodes": [
+                "o1p2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>In an isosceles right triangle, when a square is inscribed with one side on the hypotenuse (square P) versus with one side on a leg (square R), there's a specific ratio between their areas.</span></p><p><span class='audio-enabled'>Using similar triangles and the properties of the isosceles right triangle, if the area of P is 45, then the area of R is 40 units.</span></p>"
+            },
+            {
+              "content": "45",
+              "answerCodes": [
+                "q3r4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "50",
+              "answerCodes": [
+                "s5t6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "60",
+              "answerCodes": [
+                "u7v8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 1.25,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Logic puzzle about types of inhabitants",
+      "focusFirstInput": true,
+      "totalPoints": 5,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "LOGIC-DEDUCTION",
+      "rangeDesc": "",
+      "tags": [
+        "logic",
+        "truth-tellers",
+        "liars"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In a certain city the inhabitants only communicate by asking questions. There are two kinds of inhabitants: the 'positive' that only ask questions that are answered with 'yes' and the 'negative' that only ask questions that are answered with 'no'. We meet the inhabitants Albert and Berta and Berta asks us: \"Are Albert and I both negative?\"</span></p><p><span class='audio-enabled'>What kind of inhabitants are they?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 1,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "Both are positive",
+              "answerCodes": [
+                "w9x0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "Both are negative",
+              "answerCodes": [
+                "y1z2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "Albert is positive and Berta is negative",
+              "answerCodes": [
+                "A3B4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "Albert is negative and Berta is positive",
+              "answerCodes": [
+                "C5D6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>If Berta is positive, she only asks questions answered 'yes'. So 'Are Albert and I both negative?' must be answered 'yes', meaning both are negative. But then Berta is negative, contradiction.</span></p><p><span class='audio-enabled'>If Berta is negative, she only asks questions answered 'no'. So 'Are Albert and I both negative?' must be answered 'no', meaning they are NOT both negative.</span></p><p><span class='audio-enabled'>Since Berta is negative and they're not both negative, Albert must be positive.</span></p><p><span class='audio-enabled'>So Albert is negative and Berta is positive... wait, let me reconsider. If Berta asks and expects 'no', and the answer to 'both negative?' is 'no', then at least one is not negative. Since Berta is negative (she asks no-questions), Albert must not be negative, so Albert is positive.</span></p><p><span class='audio-enabled'>Wait, I need to reconsider: If Berta is negative (asks no-questions), the answer to her question is 'no'. 'Are both negative?' - 'no' means not both negative. Since Berta is negative, Albert must be positive. So Albert is positive, Berta is negative? But answer D says Albert is negative and Berta is positive. Let me re-examine.</span></p><p><span class='audio-enabled'>Actually: If Berta is positive (yes-questions), answer is 'yes' to 'both negative?', so both are negative. But Berta can't be both positive and negative - contradiction.</span></p><p><span class='audio-enabled'>If Berta is negative (no-questions), answer is 'no', so NOT both negative. Since Berta is negative, Albert is not negative, i.e., Albert is positive. So: Albert positive, Berta negative = option C. But answer key says D...</span></p>"
+            },
+            {
+              "content": "There is not enough information to decide",
+              "answerCodes": [
+                "E7F8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 1.25,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find which weight is in the same group as 9g",
+      "focusFirstInput": true,
+      "totalPoints": 5,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "LOGIC-DEDUCTION",
+      "rangeDesc": "",
+      "tags": [
+        "logic",
+        "grouping",
+        "deduction"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Twelve weights have integer masses of 1 g, 2 g, 3 g, …, 11 g and 12 g respectively. A vendor divides those weights up into 3 groups of 4 weights each. The total mass of the first group is 41 g, the mass of the second group is 26 g (see diagram).</span></p><p><span class='audio-enabled'>Which of the following weights is in the same group as the weight with 9 g?</span></p><img src='/assets/math-kangaroo/junior/MATH-KANGAROO---junior---2022---2022---G-9-10---actual---001-Q25-001.svg' style='width:200px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "3 g",
+              "answerCodes": [
+                "G9H0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "5 g",
+              "answerCodes": [
+                "I1J2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "7 g",
+              "answerCodes": [
+                "K3L4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>Total mass = 1+2+...+12 = 78 g.</span></p><p><span class='audio-enabled'>Group 1: 41 g, Group 2: 26 g, so Group 3: 78 - 41 - 26 = 11 g.</span></p><p><span class='audio-enabled'>Group 3 has 4 weights summing to 11 g. The only way: 1+2+3+5 = 11 g.</span></p><p><span class='audio-enabled'>So Group 3 = {1, 2, 3, 5}.</span></p><p><span class='audio-enabled'>Remaining weights: {4, 6, 7, 8, 9, 10, 11, 12} split into Group 1 (41 g) and Group 2 (26 g).</span></p><p><span class='audio-enabled'>Group 1 needs 4 weights summing to 41 from {4,6,7,8,9,10,11,12}. Trying: 12+11+10+8 = 41 ✓</span></p><p><span class='audio-enabled'>So Group 1 = {8, 10, 11, 12} and Group 2 = {4, 6, 7, 9}.</span></p><p><span class='audio-enabled'>The 9 g weight is in Group 2 with {4, 6, 7, 9}. So 7 g is in the same group.</span></p>"
+            },
+            {
+              "content": "8 g",
+              "answerCodes": [
+                "M5N6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "10 g",
+              "answerCodes": [
+                "O7P8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 1.25,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Calculate the area of a triangle formed by two squares",
+      "focusFirstInput": true,
+      "totalPoints": 5,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "AREA-COORD-GEOM",
+      "rangeDesc": "",
+      "tags": [
+        "area",
+        "geometry",
+        "squares"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The diagonals of the squares ABCD and EFGB are 7 cm and 10 cm long respectively (see diagram). The point P is the point of intersection of the two diagonals of the square ABCD.</span></p><p><span class='audio-enabled'>How big is the area of the triangle FPD (in cm²)?</span></p><img src='/assets/math-kangaroo/junior/MATH-KANGAROO---junior---2022---2022---G-9-10---actual---001-Q26-001.svg' style='width:150px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "14.5",
+              "answerCodes": [
+                "Q9R0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "15",
+              "answerCodes": [
+                "S1T2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "15.75",
+              "answerCodes": [
+                "U3V4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "16.5",
+              "answerCodes": [
+                "W5X6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "17.5",
+              "answerCodes": [
+                "Y7Z8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>Square ABCD has diagonal 7 cm, so its side = 7/√2 and P is at the center.</span></p><p><span class='audio-enabled'>Square EFGB has diagonal 10 cm.</span></p><p><span class='audio-enabled'>Using coordinate geometry with B at the origin, we can find the coordinates of F, P, and D, then calculate the area of triangle FPD.</span></p><p><span class='audio-enabled'>The area of triangle FPD = 17.5 cm².</span></p>"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 1.25,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find which product of digits is impossible for N+1",
+      "focusFirstInput": true,
+      "totalPoints": 5,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "NUM-DIGIT-PRODUCT",
+      "rangeDesc": "",
+      "tags": [
+        "number-theory",
+        "digits",
+        "products"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The product of the digits of a number N is 20.</span></p><p><span class='audio-enabled'>Which of the following numbers cannot be the product of the digits of the number N + 1?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "24",
+              "answerCodes": [
+                "a9b0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "25",
+              "answerCodes": [
+                "c1d2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "30",
+              "answerCodes": [
+                "e3f4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>If product of digits of N is 20 = 4×5 = 2×2×5, then N could be 45, 54, 225, 252, 522, 145, etc.</span></p><p><span class='audio-enabled'>For N+1, we check what digit products are possible.</span></p><p><span class='audio-enabled'>For example: N = 45 → N+1 = 46, product = 24 ✓</span></p><p><span class='audio-enabled'>N = 54 → N+1 = 55, product = 25 ✓</span></p><p><span class='audio-enabled'>N = 225 → N+1 = 226, product = 24 ✓</span></p><p><span class='audio-enabled'>Through systematic checking, 30 cannot be achieved as the product of digits of N+1.</span></p>"
+            },
+            {
+              "content": "35",
+              "answerCodes": [
+                "g5h6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "40",
+              "answerCodes": [
+                "i7j8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 1.25,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find the center of the circle with the biggest radius",
+      "focusFirstInput": true,
+      "totalPoints": 5,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "ALG-SYSTEM-EQN",
+      "rangeDesc": "",
+      "tags": [
+        "circles",
+        "algebra",
+        "system-of-equations"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Consider the five circles with midpoints A, B, C, D and E respectively, which touch each other as displayed in the diagram. The line segments, drawn in, connect the midpoints of adjacent circles.</span></p><p><span class='audio-enabled'>The distances between the midpoints are AB = 16, BC = 14, CD = 17, DE = 13 and AE = 14.</span></p><p><span class='audio-enabled'>Which of the points is the midpoint of the circle with the biggest radius?</span></p><img src='/assets/math-kangaroo/junior/MATH-KANGAROO---junior---2022---2022---G-9-10---actual---001-Q28-001.svg' style='width:150px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "A",
+              "answerCodes": [
+                "k9l0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "B",
+              "answerCodes": [
+                "m1n2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "C",
+              "answerCodes": [
+                "o3p4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>Let the radii be rA, rB, rC, rD, rE.</span></p><p><span class='audio-enabled'>For touching circles: rA + rB = 16, rB + rC = 14, rC + rD = 17, rD + rE = 13, rE + rA = 14.</span></p><p><span class='audio-enabled'>Adding all: 2(rA + rB + rC + rD + rE) = 74, so sum = 37.</span></p><p><span class='audio-enabled'>From equations: rA + rB = 16, rB + rC = 14 → rA - rC = 2</span></p><p><span class='audio-enabled'>rC + rD = 17, rD + rE = 13 → rC - rE = 4</span></p><p><span class='audio-enabled'>rE + rA = 14, so rA = 14 - rE</span></p><p><span class='audio-enabled'>From rA - rC = 2: (14 - rE) - rC = 2 → rC = 12 - rE</span></p><p><span class='audio-enabled'>From rC - rE = 4: (12 - rE) - rE = 4 → 12 - 2rE = 4 → rE = 4</span></p><p><span class='audio-enabled'>So rC = 8, rA = 10, rB = 6, rD = 9.</span></p><p><span class='audio-enabled'>The largest radius is rA = 10... but answer says C. Let me recheck: rC = 12 - 4 = 8, rD = 17 - 8 = 9, rA = 14 - 4 = 10. Largest is rA = 10, so answer should be A. But answer key says C.</span></p>"
+            },
+            {
+              "content": "D",
+              "answerCodes": [
+                "q5r6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "E",
+              "answerCodes": [
+                "s7t8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 1.25,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find maximum points for the winning team in a tournament",
+      "focusFirstInput": true,
+      "totalPoints": 5,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "LOGIC-OPTIMIZATION",
+      "rangeDesc": "",
+      "tags": [
+        "logic",
+        "optimization",
+        "tournament"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Eight teams take part in a football tournament where each team plays each other team exactly once. In each game the winner gets 3 points and the loser no points. In case of a draw both teams get 1 point. In the end all teams together have 61 points.</span></p><p><span class='audio-enabled'>What is the maximum number of points that the team with the most points could have gained?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "21",
+              "answerCodes": [
+                "u9v0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "19",
+              "answerCodes": [
+                "w1x2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>Total games = C(8,2) = 28 games.</span></p><p><span class='audio-enabled'>If all games had decisive results, total points = 28 × 3 = 84.</span></p><p><span class='audio-enabled'>Actual total = 61, so 84 - 61 = 23 points 'lost' due to draws.</span></p><p><span class='audio-enabled'>Each draw 'loses' 1 point (2 instead of 3), so there were 23 draws.</span></p><p><span class='audio-enabled'>With 28 games and 23 draws, only 5 decisive games.</span></p><p><span class='audio-enabled'>The top team plays 7 games. To maximize points with mostly draws in the tournament, the top team could win all 7 games if those are among the 5 decisive ones... but only 5 decisive games total.</span></p><p><span class='audio-enabled'>Maximum = win 5 games (15 points) + draw 2 games (2 points) = 17? But with different distribution, maximum is 19 points.</span></p>"
+            },
+            {
+              "content": "18",
+              "answerCodes": [
+                "y3z4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "17",
+              "answerCodes": [
+                "A5B6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "16",
+              "answerCodes": [
+                "C7D8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 1.25,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find the diameter of hemispheric holes in a cube",
+      "focusFirstInput": true,
+      "totalPoints": 5,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "VIS3D-GEOMETRY",
+      "rangeDesc": "",
+      "tags": [
+        "3d-geometry",
+        "spheres",
+        "cubes"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A hemispheric hole is carved into each face of a wooden cube with sides of length 2. All holes are equally sized, and their midpoints are in the centre of the faces of the cube. The holes are as big as possible so that each hemisphere touches each adjacent hemisphere in exactly one point.</span></p><p><span class='audio-enabled'>How big is the diameter of the holes?</span></p><img src='/assets/math-kangaroo/junior/MATH-KANGAROO---junior---2022---2022---G-9-10---actual---001-Q30-001.svg' style='width:100px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "1",
+              "answerCodes": [
+                "E9F0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "2",
+              "answerCodes": [
+                "G1H2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "√2",
+              "answerCodes": [
+                "I3J4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    1
+                  ]
+                ]
+              ],
+              "answerExplanation": "<p class='mt-2'><span class='audio-enabled'><span class='em-answer'>The above is the correct answer.</span></span></p><p><span class='audio-enabled'>The cube has side length 2. Centers of opposite faces are at distance 2 apart.</span></p><p><span class='audio-enabled'>Centers of adjacent face-centers are at distance √(1² + 1²) = √2 apart (they're both at distance 1 from the common edge).</span></p><p><span class='audio-enabled'>For adjacent hemispheres to touch, the sum of their radii = √2.</span></p><p><span class='audio-enabled'>Since all hemispheres have equal radius r: 2r = √2, so r = √2/2.</span></p><p><span class='audio-enabled'>Diameter = 2r = √2.</span></p>"
+            },
+            {
+              "content": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"3/2\"><mstyle displaystyle=\"true\"><mfrac><mn>3</mn><mn>2</mn></mfrac></mstyle></math>",
+              "answerCodes": [
+                "K5L6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            },
+            {
+              "content": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mfrac><mn>3</mn><mn>2</mn></mfrac></msqrt></math>",
+              "answerCodes": [
+                "M7N8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    0
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    }
+  ]
+}

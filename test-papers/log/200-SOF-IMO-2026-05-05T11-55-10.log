@@ -1,0 +1,39 @@
+[11:55:10] ══════════════════════════════════════════════════════════════════════
+[11:55:10] STARTUP
+[11:55:10] ══════════════════════════════════════════════════════════════════════
+[11:55:10] ✅ Anthropic client initialized (model: claude-sonnet-4-6)
+[11:55:10] ✅ General prompt loaded: ./general-prompt.txt
+[11:55:10] ✅ Extra prompt loaded: .\200-SOF-IMO\prompt\sof-imo-specific-prompt.txt
+[11:55:10]   📄 Loaded reference: required-data\question.model.js
+[11:55:10]   📄 Loaded reference: required-data\utility.js
+[11:55:10]   📄 Loaded sample: sample-test-papers\2014-15--MOEMS-Olympiad--1--E.json
+[11:55:10]   📄 Loaded sample: sample-test-papers\2014-15--MOEMS-Olympiad--2--E.json
+[11:55:10]   📄 Loaded sample: sample-test-papers\2014-15--MOEMS-Olympiad--3--E.json
+[11:55:10]   📄 Loaded sample: sample-test-papers\2019-20--MOEMS-Olympiad--1--E.json
+[11:55:10]   📄 Loaded sample: sample-test-papers\2019-20--MOEMS-Olympiad--2--E.json
+[11:55:10]   📄 Loaded sample: sample-test-papers\2024-24--SOF-SET--A--CLASS-4.json
+[11:55:10] 📂 Found 84 PDF(s) in 200-SOF-IMO\docs
+[11:55:10] 
+[11:55:10] [1/84] 🔄 PROCESSING: SOF-IMO---class-1---2020-2021---G-1---actual---001.pdf
+[11:55:10]   [1/84] PDF loaded (1447.2 KB base64)
+[11:55:10]     [1/84] API attempt 1/5...
+[11:58:52]     [1/84] ✅ API call successful (221621ms)
+[11:58:52]   [1/84] ✅ Written: 200-SOF-IMO\json-data\SOF-IMO---class-1---2020-2021---G-1---actual---001.json
+[11:58:52]   [1/84] paperTitle: CLASS 1, SET A, 2020-21
+[11:58:52]   [1/84] contestCode: class-1
+[11:58:52]   [1/84] paperYear: 2020
+[11:58:52]   [1/84] questions: 35
+[11:58:57] 
+[11:58:57] [2/84] 🔄 PROCESSING: SOF-IMO---class-1---2020-2021---G-1---actual---002.pdf
+[11:58:57]   [2/84] PDF loaded (1427.4 KB base64)
+[11:58:57]     [2/84] API attempt 1/5...
+[12:02:36]     [2/84] ✅ API call successful (218694ms)
+[12:02:36]   [2/84] ✅ Written: 200-SOF-IMO\json-data\SOF-IMO---class-1---2020-2021---G-1---actual---002.json
+[12:02:36]   [2/84] paperTitle: SOF International Mathematics Olympiad 2020-21, Class 1, Set B
+[12:02:36]   [2/84] contestCode: class-1
+[12:02:36]   [2/84] paperYear: 2020
+[12:02:36]   [2/84] questions: 35
+[12:02:41] 
+[12:02:41] [3/84] 🔄 PROCESSING: SOF-IMO---class-1---2021-2022---G-1---actual---001.pdf
+[12:02:41]   [3/84] PDF loaded (1424.9 KB base64)
+[12:02:41]     [3/84] API attempt 1/5...

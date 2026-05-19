@@ -1,0 +1,308 @@
+{
+  "paperTitle": "Olympiad 23",
+  "contestCode": "division-e",
+  "paperYear": 1983,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the new average when each of five numbers (average 18) is increased by 1 through 5",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "isQuestionCopyrighted": true,
+      "tags": [
+        "average",
+        "mean",
+        "arithmetic"
+      ],
+      "skillCategoryCode": "GAUSS-FIND-SEQ-FROM-SUM",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The average of five numbers is 18. Let the first number be increased by 1, the second number by 2, the third number by 3, the fourth number by 4, and the fifth number by 5. What is the average of the set of increased numbers?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "23a01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "21"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Total increase = 1 + 2 + 3 + 4 + 5 = 15.</span></p><p><span class='audio-enabled'>Average increase = 15 ÷ 5 = 3. New average = 18 + 3 = <span class='em-answer'>21</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Count the total number of cubes in a 4-step staircase constructed by layering cubes",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "tags": [
+        "3d-counting",
+        "staircase",
+        "spatial-reasoning"
+      ],
+      "skillCategoryCode": "VIS3D-IDENTIFY-NET",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The set of stairs shown at the right is constructed by placing layers of cubes on top of each other. What is the total number of cubes contained in the staircase?</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---1983-1984---G-04-05-06---actual---003-Q02-001.svg' style='width:220px; height:auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "23a02"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "48"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Slice the stairs into 4 horizontal layers: bottom layer has 21 cubes, next has 15, then 9, top has 3.</span></p><p><span class='audio-enabled'>Total = 21 + 15 + 9 + 3 = <span class='em-answer'>48</span> cubes.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Count perfect square numbers between 1000 and 2000",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "isQuestionCopyrighted": true,
+      "tags": [
+        "perfect-squares",
+        "counting",
+        "number-theory"
+      ],
+      "skillCategoryCode": "PATTERN-DIGIT-BASED",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>When a counting number is multiplied by itself, the result is a square number. Some examples of square numbers are 1, 4, 9, 16, and 25. How many square numbers are there between 1,000 and 2,000?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "23a03"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "13"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>A number whose square is between 1,000 and 2,000 must be between 31 (31² = 961 &lt; 1000) and 45 (45² = 2025 &gt; 2000).</span></p><p><span class='audio-enabled'>So it must be between 32 and 44 inclusive: 32², 33², 34², ..., 44².</span></p><p><span class='audio-enabled'>Count: 44 − 32 + 1 = <span class='em-answer'>13</span> square numbers.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the number of tricycles in a sale given total pedals (50) and total wheels (64)",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "tags": [
+        "simultaneous-equations",
+        "algebra",
+        "word-problem"
+      ],
+      "skillCategoryCode": "TWOQ-SUM-DIFF",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The owner of a bicycle store had a sale on bicycles (two-wheelers) and tricycles (three-wheelers). Each cycle had two pedals. When he counted the total number of pedals of the cycles, he got 50. When he counted the total number of wheels of the cycles, he got 64. How many tricycles were offered in the sale?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "23a04"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "14"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Total pedals = 50, each cycle has 2 pedals, so total cycles = 50 ÷ 2 = 25.</span></p><p><span class='audio-enabled'>If all 25 were bicycles: 25 × 2 = 50 wheels. But there are 64 wheels, so 64 − 50 = 14 extra wheels.</span></p><p><span class='audio-enabled'>Each tricycle adds 1 extra wheel over a bicycle, so there are <span class='em-answer'>14</span> tricycles.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the weight of a jar given it weighs 10 lb full and 5¾ lb after half the water is removed",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "tags": [
+        "fractions",
+        "algebra",
+        "weight"
+      ],
+      "skillCategoryCode": "AGE-FRACTIONS",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A jar filled with water weighs 10 pounds. When one-half of the water is poured out, the jar and remaining water weigh 5¾ pounds. How much does the jar weigh?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "23a05"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "1½ lb",
+                    "1.5",
+                    "1.5 lb",
+                    "1½",
+                    "3/2"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Water poured out = 10 − 5¾ = 4¼ pounds. This is half the water, so total water = 2 × 4¼ = 8½ pounds.</span></p><p><span class='audio-enabled'>Jar weight = 10 − 8½ = <span class='em-answer'>1½ pounds</span>.</span></p>"
+    }
+  ]
+}

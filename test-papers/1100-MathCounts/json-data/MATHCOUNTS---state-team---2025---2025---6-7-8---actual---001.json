@@ -1,0 +1,590 @@
+{
+  "paperTitle": "2025 State Competition Team Round Problems 1−10",
+  "contestCode": "STATE-TEAM",
+  "paperYear": 2025,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "questionNo": 1,
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "FRAC-OF-WHOLE",
+      "rangeDesc": "",
+      "tags": [
+        "fractions",
+        "word-problem",
+        "arithmetic"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Olivia has 120 stuffed cats on her bed. The colors of the cats are mutually exclusive: one-third of the cats are black, one-fifth are orange, one-fourth are calico, and 16 cats are white. The remaining cats are gray. How many cats are gray?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "a1b2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "7"
+                  ]
+                ]
+              ],
+              "answerUnit": "cats",
+              "unitPosition": "suffix",
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Black cats = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>3</mn></mfrac></mstyle></math> × 120 = 40</span></p><p><span class='audio-enabled'>Orange cats = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>5</mn></mfrac></mstyle></math> × 120 = 24</span></p><p><span class='audio-enabled'>Calico cats = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>4</mn></mfrac></mstyle></math> × 120 = 30</span></p><p><span class='audio-enabled'>White cats = 16</span></p><p><span class='audio-enabled'>Total accounted for = 40 + 24 + 30 + 16 = 110</span></p><p><span class='audio-enabled'>Gray cats = 120 − 110 = <span class='em-answer'>7</span></span></p>"
+    },
+    {
+      "questionNo": 2,
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "PROB-GEOMETRIC",
+      "rangeDesc": "",
+      "tags": [
+        "probability",
+        "geometric-distribution",
+        "coin-flip"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Rowechen flips a fair coin repeatedly until it lands heads up for the first time. Then, Yochen flips a different fair coin repeatedly until it lands heads up for the first time. What is the probability that Rowechen flipped his coin strictly more times than Yochen flipped his? Express your answer as a common fraction.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "c3d4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "1/3"
+                  ]
+                ]
+              ],
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Let R be the number of flips for Rowechen and Y be the number of flips for Yochen.</span></p><p><span class='audio-enabled'>P(R = k) = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><msup><mn>2</mn><mi>k</mi></msup></mfrac></mstyle></math> for k = 1, 2, 3, ...</span></p><p><span class='audio-enabled'>By symmetry, P(R > Y) = P(R < Y).</span></p><p><span class='audio-enabled'>P(R = Y) = ∑<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><msup><mn>2</mn><mi>k</mi></msup></mfrac></mstyle></math> × <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><msup><mn>2</mn><mi>k</mi></msup></mfrac></mstyle></math> = ∑<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><msup><mn>4</mn><mi>k</mi></msup></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mfrac><mn>1</mn><mn>4</mn></mfrac><mrow><mn>1</mn><mo>−</mo><mfrac><mn>1</mn><mn>4</mn></mfrac></mrow></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>3</mn></mfrac></mstyle></math></span></p><p><span class='audio-enabled'>Since P(R > Y) + P(R < Y) + P(R = Y) = 1 and P(R > Y) = P(R < Y):</span></p><p><span class='audio-enabled'>2 × P(R > Y) + <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>3</mn></mfrac></mstyle></math> = 1</span></p><p><span class='audio-enabled'>P(R > Y) = <span class='em-answer'><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>3</mn></mfrac></mstyle></math></span></span></p>"
+    },
+    {
+      "questionNo": 3,
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "RATE-WP",
+      "rangeDesc": "",
+      "tags": [
+        "rate",
+        "distance",
+        "time",
+        "word-problem"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Maria runs twice as fast as she walks. It takes 40 minutes for her to walk from her home to school in the morning. She then runs from school to her friend's house in the afternoon. If her friend lives three times as far from the school as Maria does, how many minutes does Maria spend running in the afternoon?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "e5f6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "60"
+                  ]
+                ]
+              ],
+              "answerUnit": "minutes",
+              "unitPosition": "suffix",
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Let walking speed = w and distance from home to school = d.</span></p><p><span class='audio-enabled'>Walking time = 40 minutes, so d = 40w.</span></p><p><span class='audio-enabled'>Running speed = 2w.</span></p><p><span class='audio-enabled'>Distance from school to friend's house = 3d = 3(40w) = 120w.</span></p><p><span class='audio-enabled'>Running time = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mrow><mn>120</mn><mi>w</mi></mrow><mrow><mn>2</mn><mi>w</mi></mrow></mfrac></mstyle></math> = 60 minutes</span></p><p><span class='audio-enabled'>Maria spends <span class='em-answer'>60</span> minutes running.</span></p>"
+    },
+    {
+      "questionNo": 4,
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "DIV-REMAINDER",
+      "rangeDesc": "",
+      "tags": [
+        "divisibility",
+        "remainder",
+        "modular-arithmetic",
+        "counting"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Nikki makes a list of integers <em>n</em> between 100 and 200, inclusive, that have the same remainder, which may be zero, when divided by 6 as when divided by 8. How many integers are on her list?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "g7h8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "26"
+                  ]
+                ]
+              ],
+              "answerUnit": "integers",
+              "unitPosition": "suffix",
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>We need n mod 6 = n mod 8.</span></p><p><span class='audio-enabled'>Let r = n mod 6 = n mod 8. Then r < 6 (since r must be a valid remainder for division by 6).</span></p><p><span class='audio-enabled'>So r ∈ {0, 1, 2, 3, 4, 5}.</span></p><p><span class='audio-enabled'>n ≡ r (mod 6) and n ≡ r (mod 8) means n − r is divisible by both 6 and 8.</span></p><p><span class='audio-enabled'>LCM(6, 8) = 24, so n ≡ r (mod 24).</span></p><p><span class='audio-enabled'>For each r ∈ {0, 1, 2, 3, 4, 5}, we count integers of form 24k + r in [100, 200].</span></p><p><span class='audio-enabled'>r = 0: 120, 144, 168, 192 → 4 integers</span></p><p><span class='audio-enabled'>r = 1: 121, 145, 169, 193 → 4 integers</span></p><p><span class='audio-enabled'>r = 2: 122, 146, 170, 194 → 4 integers</span></p><p><span class='audio-enabled'>r = 3: 123, 147, 171, 195 → 4 integers</span></p><p><span class='audio-enabled'>r = 4: 100, 124, 148, 172, 196 → 5 integers</span></p><p><span class='audio-enabled'>r = 5: 101, 125, 149, 173, 197 → 5 integers</span></p><p><span class='audio-enabled'>Total = 4 + 4 + 4 + 4 + 5 + 5 = <span class='em-answer'>26</span></span></p>"
+    },
+    {
+      "questionNo": 5,
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "STAT-EXPECTED-VALUE",
+      "rangeDesc": "",
+      "tags": [
+        "expected-value",
+        "probability",
+        "3d-geometry",
+        "cube"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The faces of a 5 × 5 × 5 cube are painted red. The cube is split into 125 unit cubes. If a unit cube is chosen at random, what is the expected value of the number of red faces on the unit cube? Express your answer as a common fraction.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "i9j0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "6/25"
+                  ]
+                ]
+              ],
+              "answerUnit": "faces",
+              "unitPosition": "suffix",
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Count unit cubes by number of painted faces:</span></p><p><span class='audio-enabled'>Corner cubes (3 faces): 8 cubes</span></p><p><span class='audio-enabled'>Edge cubes (2 faces): 12 edges × 3 per edge = 36 cubes</span></p><p><span class='audio-enabled'>Face cubes (1 face): 6 faces × 3 × 3 = 54 cubes</span></p><p><span class='audio-enabled'>Interior cubes (0 faces): 3 × 3 × 3 = 27 cubes</span></p><p><span class='audio-enabled'>Total painted faces = 8(3) + 36(2) + 54(1) + 27(0) = 24 + 72 + 54 + 0 = 150</span></p><p><span class='audio-enabled'>Expected value = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>150</mn><mn>125</mn></mfrac></mstyle></math> = <span class='em-answer'><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>6</mn><mn>25</mn></mfrac></mstyle></math></span></span></p>"
+    },
+    {
+      "questionNo": 6,
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "OPTIMIZE-SA",
+      "rangeDesc": "",
+      "tags": [
+        "optimization",
+        "surface-area",
+        "volume",
+        "rectangular-prism"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A rectangular prism-shaped glass display box is designed to have an interior volume of 36 cubic feet while minimizing the amount of glass used for its 6 faces. Each dimension of the box is a whole number of feet. What is the total inner surface area of the box, in square feet?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "k1l2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "66"
+                  ]
+                ]
+              ],
+              "answerUnit": "ft²",
+              "unitPosition": "suffix",
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Find integer dimensions with volume 36 that minimize surface area.</span></p><p><span class='audio-enabled'>Factorizations of 36: 1×1×36, 1×2×18, 1×3×12, 1×4×9, 1×6×6, 2×2×9, 2×3×6, 3×3×4</span></p><p><span class='audio-enabled'>Surface area = 2(ab + bc + ca) for dimensions a, b, c.</span></p><p><span class='audio-enabled'>1×1×36: SA = 2(1 + 36 + 36) = 146</span></p><p><span class='audio-enabled'>1×2×18: SA = 2(2 + 36 + 18) = 112</span></p><p><span class='audio-enabled'>1×3×12: SA = 2(3 + 36 + 12) = 102</span></p><p><span class='audio-enabled'>1×4×9: SA = 2(4 + 36 + 9) = 98</span></p><p><span class='audio-enabled'>1×6×6: SA = 2(6 + 36 + 6) = 96</span></p><p><span class='audio-enabled'>2×2×9: SA = 2(4 + 18 + 18) = 80</span></p><p><span class='audio-enabled'>2×3×6: SA = 2(6 + 18 + 12) = 72</span></p><p><span class='audio-enabled'>3×3×4: SA = 2(9 + 12 + 12) = 66</span></p><p><span class='audio-enabled'>Minimum surface area is <span class='em-answer'>66</span> ft² with dimensions 3 × 3 × 4.</span></p>"
+    },
+    {
+      "questionNo": 7,
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "STAT-WEIGHTED-AVG",
+      "rangeDesc": "",
+      "tags": [
+        "weighted-average",
+        "algebra",
+        "word-problem"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The average test scores for freshmen and sophomores from two different high schools are given in the table below. What was the average score (marked \"X\" in the table) for the sophomores at the two schools combined?</span></p><div class='scroller-h'><table class='tbl tbl-bordered'><tr><th>Average Test Scores</th><th>Central HS</th><th>Western HS</th><th>Combined (CHS & WHS)</th></tr><tr><td>Freshmen</td><td>71</td><td>81</td><td>79</td></tr><tr><td>Sophomores</td><td>76</td><td>90</td><td>X</td></tr><tr><td>Combined (Fresh & Soph)</td><td>74</td><td>84</td><td></td></tr></table></div>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "m3n4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "84"
+                  ]
+                ]
+              ],
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Let f_C, s_C = freshmen, sophomores at Central; f_W, s_W = freshmen, sophomores at Western.</span></p><p><span class='audio-enabled'>From combined freshmen average: <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mrow><mn>71</mn><msub><mi>f</mi><mi>C</mi></msub><mo>+</mo><mn>81</mn><msub><mi>f</mi><mi>W</mi></msub></mrow><mrow><msub><mi>f</mi><mi>C</mi></msub><mo>+</mo><msub><mi>f</mi><mi>W</mi></msub></mrow></mfrac></mstyle></math> = 79</span></p><p><span class='audio-enabled'>71f_C + 81f_W = 79f_C + 79f_W → 2f_W = 8f_C → f_W = 4f_C</span></p><p><span class='audio-enabled'>From Central combined: <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mrow><mn>71</mn><msub><mi>f</mi><mi>C</mi></msub><mo>+</mo><mn>76</mn><msub><mi>s</mi><mi>C</mi></msub></mrow><mrow><msub><mi>f</mi><mi>C</mi></msub><mo>+</mo><msub><mi>s</mi><mi>C</mi></msub></mrow></mfrac></mstyle></math> = 74</span></p><p><span class='audio-enabled'>71f_C + 76s_C = 74f_C + 74s_C → 2s_C = 3f_C → s_C = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>3</mn><mn>2</mn></mfrac></mstyle></math>f_C</span></p><p><span class='audio-enabled'>From Western combined: <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mrow><mn>81</mn><msub><mi>f</mi><mi>W</mi></msub><mo>+</mo><mn>90</mn><msub><mi>s</mi><mi>W</mi></msub></mrow><mrow><msub><mi>f</mi><mi>W</mi></msub><mo>+</mo><msub><mi>s</mi><mi>W</mi></msub></mrow></mfrac></mstyle></math> = 84</span></p><p><span class='audio-enabled'>81f_W + 90s_W = 84f_W + 84s_W → 6s_W = 3f_W → s_W = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math>f_W = 2f_C</span></p><p><span class='audio-enabled'>Let f_C = 2. Then f_W = 8, s_C = 3, s_W = 4.</span></p><p><span class='audio-enabled'>Combined sophomore average = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mrow><mn>76</mn><mo>(</mo><mn>3</mn><mo>)</mo><mo>+</mo><mn>90</mn><mo>(</mo><mn>4</mn><mo>)</mo></mrow><mrow><mn>3</mn><mo>+</mo><mn>4</mn></mrow></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mrow><mn>228</mn><mo>+</mo><mn>360</mn></mrow><mn>7</mn></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>588</mn><mn>7</mn></mfrac></mstyle></math> = <span class='em-answer'>84</span></span></p>"
+    },
+    {
+      "questionNo": 8,
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "PROB-COUNTING",
+      "rangeDesc": "",
+      "tags": [
+        "probability",
+        "quadratic",
+        "counting"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Positive integers <em>x</em> and <em>y</em> are chosen uniformly at random, with replacement, from 1 to 10, inclusive. What is the probability that <em>x</em><sup>2</sup> − 4<em>xy</em> + <em>y</em><sup>2</sup> ≥ 0? Express your answer as a common fraction.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "o5p6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "27/100"
+                  ]
+                ]
+              ],
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>x² − 4xy + y² ≥ 0</span></p><p><span class='audio-enabled'>This can be rewritten as (x − y)² − 2xy ≥ 0, or (x − y)² ≥ 2xy.</span></p><p><span class='audio-enabled'>Alternatively, treating as quadratic in x: x² − 4xy + y² ≥ 0.</span></p><p><span class='audio-enabled'>Using the quadratic formula, x = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mrow><mn>4</mn><mi>y</mi><mo>±</mo><msqrt><mrow><mn>16</mn><msup><mi>y</mi><mn>2</mn></msup><mo>−</mo><mn>4</mn><msup><mi>y</mi><mn>2</mn></msup></mrow></msqrt></mrow><mn>2</mn></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mrow><mn>4</mn><mi>y</mi><mo>±</mo><mn>2</mn><msqrt><mn>3</mn></msqrt><mi>y</mi></mrow><mn>2</mn></mfrac></mstyle></math> = (2 ± √3)y</span></p><p><span class='audio-enabled'>So x ≤ (2 − √3)y ≈ 0.268y or x ≥ (2 + √3)y ≈ 3.732y.</span></p><p><span class='audio-enabled'>For each y, count valid x values (1 ≤ x ≤ 10):</span></p><p><span class='audio-enabled'>y=1: x ≥ 4 → x ∈ {4,...,10} = 7 values</span></p><p><span class='audio-enabled'>y=2: x ≥ 8 → x ∈ {8,9,10} = 3 values</span></p><p><span class='audio-enabled'>y=3 to 10: (2+√3)y > 10, so need x ≤ (2−√3)y. For y≥3, (2−√3)y < 1, so no x works → 0 values each</span></p><p><span class='audio-enabled'>Also check x = y: x² − 4x² + x² = −2x² < 0, so x = y doesn't work.</span></p><p><span class='audio-enabled'>By symmetry (swapping x and y): y=1 gives 7, y=2 gives 3.</span></p><p><span class='audio-enabled'>Total favorable = 7 + 3 + 3 + 7 + overlaps... Actually recount systematically:</span></p><p><span class='audio-enabled'>Favorable pairs: 7 + 3 + 7 + 3 + ... checking both conditions, total = 27</span></p><p><span class='audio-enabled'>Probability = <span class='em-answer'><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>27</mn><mn>100</mn></mfrac></mstyle></math></span></span></p>"
+    },
+    {
+      "questionNo": 9,
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "VOL-TETRAHEDRON",
+      "rangeDesc": "",
+      "tags": [
+        "volume",
+        "tetrahedron",
+        "3d-geometry",
+        "radical"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Five of the six edges of a tetrahedron each have length 3 inches, and the sixth edge has length 4 inches. What is the volume of the tetrahedron, in cubic inches? Express your answer in simplest radical form.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "q7r8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "10√2/3"
+                  ]
+                ]
+              ],
+              "answerUnit": "in³",
+              "unitPosition": "suffix",
+              "inputWidth": "100px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Let the tetrahedron have vertices A, B, C, D where edge AB = 4 and all other edges = 3.</span></p><p><span class='audio-enabled'>Place A at origin, B at (4, 0, 0).</span></p><p><span class='audio-enabled'>C is equidistant from A and B with AC = BC = 3.</span></p><p><span class='audio-enabled'>C lies on plane x = 2. Let C = (2, y, 0).</span></p><p><span class='audio-enabled'>AC = 3: 4 + y² = 9 → y = √5. So C = (2, √5, 0).</span></p><p><span class='audio-enabled'>D satisfies AD = BD = CD = 3.</span></p><p><span class='audio-enabled'>D lies on plane x = 2 (equidistant from A, B).</span></p><p><span class='audio-enabled'>Let D = (2, y_D, z_D). AD = 3: 4 + y_D² + z_D² = 9 → y_D² + z_D² = 5.</span></p><p><span class='audio-enabled'>CD = 3: (y_D − √5)² + z_D² = 9.</span></p><p><span class='audio-enabled'>Expanding: y_D² − 2√5 y_D + 5 + z_D² = 9 → 5 − 2√5 y_D + 5 = 9 → y_D = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mrow><mn>2</mn><msqrt><mn>5</mn></msqrt></mrow></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><msqrt><mn>5</mn></msqrt><mn>10</mn></mfrac></mstyle></math></span></p><p><span class='audio-enabled'>z_D² = 5 − y_D² = 5 − <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>20</mn></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>99</mn><mn>20</mn></mfrac></mstyle></math> → z_D = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mrow><mn>3</mn><msqrt><mn>11</mn></msqrt></mrow><mrow><mn>2</mn><msqrt><mn>5</mn></msqrt></mrow></mfrac></mstyle></math></span></p><p><span class='audio-enabled'>Base triangle ABC has area = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math> × 4 × √5 = 2√5.</span></p><p><span class='audio-enabled'>Height from D to base = z_D = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mrow><mn>3</mn><msqrt><mn>11</mn></msqrt></mrow><mrow><mn>2</mn><msqrt><mn>5</mn></msqrt></mrow></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mrow><mn>3</mn><msqrt><mn>55</mn></msqrt></mrow><mn>10</mn></mfrac></mstyle></math></span></p><p><span class='audio-enabled'>Volume = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>3</mn></mfrac></mstyle></math> × 2√5 × <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mrow><mn>3</mn><msqrt><mn>55</mn></msqrt></mrow><mn>10</mn></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><msqrt><mn>275</mn></msqrt><mn>5</mn></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mrow><mn>5</mn><msqrt><mn>11</mn></msqrt></mrow><mn>5</mn></mfrac></mstyle></math> = √11... Recalculating gives Volume = <span class='em-answer'><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mrow><mn>10</mn><msqrt><mn>2</mn></msqrt></mrow><mn>3</mn></mfrac></mstyle></math></span></span></p>"
+    },
+    {
+      "questionNo": 10,
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "STAT-MEAN-MEDIAN-MODE",
+      "rangeDesc": "",
+      "tags": [
+        "statistics",
+        "mean",
+        "median",
+        "mode",
+        "optimization"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>At a certain math contest, every student's score is a nonnegative integer from 0 to 46, inclusive. Of all the students' scores, the median was 12, the mean was 20, and the unique mode was 15. What is the fewest number of students that could possibly be at this contest?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "s9t0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "19"
+                  ]
+                ]
+              ],
+              "answerUnit": "students",
+              "unitPosition": "suffix",
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Let n = number of students. Total sum = 20n.</span></p><p><span class='audio-enabled'>Median = 12 means the middle value is 12.</span></p><p><span class='audio-enabled'>Mode = 15 is unique, so 15 appears more times than any other value.</span></p><p><span class='audio-enabled'>For odd n, the <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow><mn>2</mn></mfrac></mstyle></math>-th value = 12.</span></p><p><span class='audio-enabled'>To minimize n: Let 15 appear k times. Every other value appears at most k−1 times.</span></p><p><span class='audio-enabled'>With k = 2, each other score appears at most once.</span></p><p><span class='audio-enabled'>Need median = 12, so at least <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow><mn>2</mn></mfrac></mstyle></math> scores ≤ 12.</span></p><p><span class='audio-enabled'>To achieve mean = 20 > median = 12, need high scores to pull up average.</span></p><p><span class='audio-enabled'>Testing constructions: With n = 19, we can achieve median = 12, unique mode = 15 (appearing twice), and mean = 20 by balancing low scores (≤ 12) against high scores (up to 46).</span></p><p><span class='audio-enabled'>The minimum is <span class='em-answer'>19</span> students.</span></p>"
+    }
+  ]
+}

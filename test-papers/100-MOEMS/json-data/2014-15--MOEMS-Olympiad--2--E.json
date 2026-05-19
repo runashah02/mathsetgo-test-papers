@@ -1,0 +1,305 @@
+{
+  "paperTitle": "Olympiad 2 (Div E), December 16, 2014",
+  "contestCode": "division-e",
+  "paperYear": 2014,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Sum of eight numbers by pairing complements of 100",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 3,
+      "tags": [
+        "arithmetic",
+        "pairing",
+        "addition",
+        "number-sense"
+      ],
+      "skillCategoryCode": "GAUSS-PAIRING-METHOD",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>What is the value of 9 + 26 + 83 + 55 + 45 + 17 + 74 + 91?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "2a01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "400"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Pair numbers that add to 100.</em></span></p><p><span class='audio-enabled'>9 + 26 + 83 + 55 + 45 + 17 + 74 + 91 = (9 + 91) + (26 + 74) + (83 + 17) + (55 + 45) = 4(100) = <strong>400</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Add the numbers in the order written.</em></span></p><p><span class='audio-enabled'>9 + 26 + 83 + 55 + 45 + 17 + 74 + 91 = <strong>400</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Count numbers less than 20 with an odd number of unique factors",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "tags": [
+        "factors",
+        "perfect-squares",
+        "number-theory",
+        "counting"
+      ],
+      "skillCategoryCode": "MF-FACTORS-MEANING",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The number 6 has exactly four unique factors: 1, 2, 3, and 6. How many counting numbers less than 20 have an <em>odd</em> number of unique factors?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "2b01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "4"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Consider which numbers have an odd number of factors.</em></span></p><p><span class='audio-enabled'>The number 6 factors into 6 &times; 1 or 3 &times; 2. Therefore 6 has four factors, 1, 2, 3, and 6. The number 9 factors into 9 &times; 1 and 3 &times; 3. The number 9 has only three factors, 1, 3, and 9. To have an odd number of factors, the number must factor into two factors that are the same. Therefore it must be a perfect square. Count the number of perfect squares less than 20. These numbers are: 1, 4, 9, and 16. Therefore there are <strong>4</strong> numbers less than 20 that have an odd number of factors.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: List the factors of all non-prime numbers less than 20. Prime numbers only have 2 factors.</em></span></p><div class='scroller-h'><table class='table table-bordered table-sm align-middle'><tbody><tr><td><strong>1:</strong> 1</td><td><strong>9:</strong> 1, 3, 9</td><td><strong>15:</strong> 1, 3, 5, 15</td></tr><tr><td><strong>4:</strong> 1, 2, 4</td><td><strong>10:</strong> 1, 2, 5, 10</td><td class='fw-bold'>16: 1, 2, 4, 8, 16</td></tr><tr><td><strong>6:</strong> 1, 2, 3, 6</td><td><strong>12:</strong> 1, 2, 3, 4, 6, 12</td><td><strong>18:</strong> 1, 2, 3, 6, 9, 18</td></tr><tr><td><strong>8:</strong> 1, 2, 4, 8</td><td><strong>14:</strong> 1, 2, 7, 14</td><td></td></tr></tbody></table></div><p><span class='audio-enabled'>The four bolded results each have an odd number of factors. The answer is <strong>4</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Fewest wins for a team given fractional win rates in two halves of a season",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "fractions",
+        "LCM",
+        "word-problem",
+        "sports"
+      ],
+      "skillCategoryCode": "MF-LCM-WP",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>For the first half of the season, Alpha team won <sup>2</sup>&frasl;<sub>3</sub> of their meets.</span></p><p><span class='audio-enabled'>For the second half of the season, they won <sup>3</sup>&frasl;<sub>4</sub> of their meets.</span></p><p><span class='audio-enabled'>If both halves of the season had the same number of games, what is the fewest possible number of wins that they have?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "2c01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "17"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Determine the least common denominator for the two fractions.</em></span></p><p><span class='audio-enabled'>The least common denominator for the fractions 2/3 and 3/4 is 12. Therefore the fewest possible number of games played in each half is 12. Team Alpha won (<sup>2</sup>&frasl;<sub>3</sub>) &times; 12 = 8 games in the first half and (<sup>3</sup>&frasl;<sub>4</sub>) &times; 12 = 9 games in the second half. Thus the fewest number of games won for the season was 8 + 9 = <strong>17</strong> games.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Total painted surface area of 16 unit cubes glued together",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 7,
+      "tags": [
+        "3D-geometry",
+        "surface-area",
+        "cubes",
+        "painted-faces"
+      ],
+      "skillCategoryCode": "VIS3D-PAINT-CUBE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Sixteen 1 cm &times; 1 cm &times; 1 cm cubes are glued together, face-to-face, as shown. The object is then entirely painted red. What is the total area, in sq cm, of all of the red painted surfaces?</span></p><img src='/assets/MOEMS/O2-14-15-Q4.svg' style='width:200px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "2d01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "66"
+                  ]
+                ]
+              ],
+              "answerUnit": "sq cm"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Label the cubes.</em></span></p><p><span class='audio-enabled'>There are 4 cubes with 5 red faces, 10 cubes with 4 red faces, and 2 cubes with 3 red faces. The total area of all the red faces is 4 &times; 5 + 10 &times; 4 + 2 &times; 3 = 20 + 40 + 6 = <strong>66 sq cm</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Divide the object into similar shaped pieces.</em></span></p><p><span class='audio-enabled'>The 4 prongs of three cubes each have 4 &times; 13 = 52 painted faces. The cubes that join these sets of three cubes each have 3 painted faces and 2 &times; 3 = 6. The two cubes joining the two groups of seven cubes each have 4 faces painted red and 2 &times; 4 = 8. The total area of all the painted cubes is 52 + 6 + 8 = <strong>66 sq cm</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 3:</strong> <em>Strategy: Subtract the number of unpainted faces from the total number of faces.</em></span></p><p><span class='audio-enabled'>Sixteen cubes have a total of 16 &times; 6 = 96 sq cm. There are 15 places where one cube shares a face with another cube. Since these faces are common to two cubes, we subtract 2 &times; 15 = 30 from 96 to get 96 &minus; 30 = <strong>66 sq cm</strong> of painted cubes.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "3×3 grid placement with row and column products – sum of four corners",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 7,
+      "tags": [
+        "grid",
+        "products",
+        "logical-reasoning",
+        "number-placement"
+      ],
+      "skillCategoryCode": "TRAIL-GRID-PRODUCT",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The numbers from 1 through 9 are placed in the grid, exactly one per box without repeats. The numbers shown at the end of each row are the products of the numbers in that row. The numbers shown at the bottom of each column are the products of the numbers in that column. What is the sum of the numbers in the four corners of the 3 by 3 grid?</span></p><table class='table table-borderless table-sm text-center align-middle w-auto'><tbody><tr><td class='border'></td><td class='border'></td><td class='border'></td><td>15</td></tr><tr><td class='border'></td><td class='border'></td><td class='border'></td><td>64</td></tr><tr><td class='border'></td><td class='border'></td><td class='border'></td><td>378</td></tr><tr><td>14</td><td>144</td><td>180</td><td></td></tr></tbody></table>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "2e01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "22"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Start with cases that factor uniquely.</em></span></p><p><span class='audio-enabled'>The only way to get 14 with three different factors is 14 = 1 &times; 2 &times; 7. The only way to get 15 with three different factors is 15 = 1 &times; 3 &times; 5. Therefore the upper left corner must be 1. Since 5 must be in the top row, it must be in the third column because 5 is a factor of 180 but not of 144. In column 1, either the 2 or the 7 must be in the third row. The 7 must be in the lower left corner since 7 is not a factor of 64. Note that 378/7 = 54 so the remaining numbers in the third row are 6 and 9. If 6 were in the lower right corner the number above it would be 180/(5 &times; 6) = 6, which is not possible. The fourth corner is 9 and the number above it will be 180/(5 &times; 9) = 4. The sum of the numbers in the 4 corners is 1 + 5 + 7 + 9 = <strong>22</strong>.</span></p><table class='table table-borderless table-sm text-center align-middle w-auto'><tbody><tr><td class='border'>1</td><td class='border'>3</td><td class='border'>5</td><td>15</td></tr><tr><td class='border'>2</td><td class='border'>8</td><td class='border'>4</td><td>64</td></tr><tr><td class='border'>7</td><td class='border'>6</td><td class='border'>9</td><td>378</td></tr><tr><td>14</td><td>144</td><td>180</td><td></td></tr></tbody></table>"
+    }
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "paperTitle": "Set 10: Olympiad 5 (Division M), 2021–2022",
+  "contestCode": "division-m",
+  "paperYear": 2022,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": { "points": 1, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the sum of all integers from −2019 to +2022 inclusive",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "isStarQuestion": false,
+      "tags": ["gauss-sum", "integers", "pairing", "arithmetic-series"],
+      "skillCategoryCode": "GAUSS-PAIRING-METHOD",
+      "rangeDesc": "",
+      "credit": "MOEMS Division M, 2021–2022, Olympiad 5, Problem 5A",
+      "isQuestionCopyrighted": true,
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Find the sum of all integers from &minus;2019 to +2022 inclusive.</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false, "ignoreSpaces": true,
+              "answerCodes": ["5a01"],
+              "allowedAnswers": [[["6063"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1</strong> <em>Strategy: Add pairs of integers (1).</em></span></p><p><span class='audio-enabled'>Most integers in the sum can be paired with another integer of the same magnitude but opposite sign. Since &minus;2019 + 2019 = 0, and so on, the sum of all integers from &minus;2019 to +2019 inclusive equals 0. Therefore the sum of all integers from &minus;2019 to +2022 inclusive equals 0 + 2020 + 2021 + 2022 = <strong>6063</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2</strong> <em>Strategy: Add pairs of integers (2).</em></span></p><p><span class='audio-enabled'>Each integer in the sum can be paired with another so that the sum of the two integers equals 3 (e.g. &minus;2019 + 2022 = 3, &minus;2018 + 2021 = 3, &hellip;). Each of these pairs includes one integer in the range +2 to +2022. There are 2021 such integers, giving 2021 pairs, each summing to 3. Therefore, the sum = 2021 &times; 3 = <strong>6063</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 2, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Survey of 1000 students (504 soccer, 483 tennis, 175 neither) – how many liked soccer but not tennis?",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "isStarQuestion": false,
+      "tags": ["Venn-diagram", "sets", "inclusion-exclusion", "survey"],
+      "skillCategoryCode": "LOGIC-VENN-COUNT",
+      "rangeDesc": "",
+      "credit": "MOEMS Division M, 2021–2022, Olympiad 5, Problem 5B",
+      "isQuestionCopyrighted": true,
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A survey was conducted of 1000 students. It was found that 504 liked soccer, 483 liked tennis, and 175 liked neither sport.</span></p><p><span class='audio-enabled'>How many of those surveyed liked soccer, but not tennis?</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false, "ignoreSpaces": true,
+              "answerCodes": ["5b01"],
+              "allowedAnswers": [[["342"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Draw a diagram.</em></span></p><p><span class='audio-enabled'>175 students liked neither sport, so 1000 &minus; 175 = 825 students liked at least one sport.</span></p><p><span class='audio-enabled'><strong>METHOD 1:</strong> 483 students liked tennis. Of the 825 who liked at least one sport, 825 &minus; 483 = 342 students did not like tennis. Those students must like soccer but not tennis. There are <strong>342</strong> students who like soccer but not tennis.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> 504 + 483 = 987 students if all were separate, but only 825 liked at least one sport. So 987 &minus; 825 = 162 students liked both sports. Therefore soccer-only = 504 &minus; 162 = <strong>342</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 3, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Arrow pinned at B(1,−1), tip at A(−2,5), rotated 90° anti-clockwise around B – find new tip coordinates",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "isStarQuestion": false,
+      "tags": ["coordinate-geometry", "rotation", "transformation", "anti-clockwise"],
+      "skillCategoryCode": "VIS2D-ROTATE",
+      "rangeDesc": "",
+      "credit": "MOEMS Division M, 2021–2022, Olympiad 5, Problem 5C",
+      "isQuestionCopyrighted": true,
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>An arrow is pinned on a board at point B(1, &minus;1). The tip of the arrow is touching point A(&minus;2, 5).</span></p><img src='/assets/MOEMS/division-m/MOEMS---division-M---2021-2022---G-06-07-08---actual---005-Q03-001.svg' style='width:160px; height: auto;' class='mb-2' /><p><span class='audio-enabled'>The arrow is then rotated 90&deg; anti-clockwise around point B.</span></p><p><span class='audio-enabled'>Find the (x, y) co-ordinates of the new position for the tip of the arrow.</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false, "ignoreSpaces": true,
+              "answerCodes": ["5c01"],
+              "allowedAnswers": [[["(-5, -4)"], ["(-5,-4)"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1</strong> <em>Strategy: Draw a diagram (1).</em></span></p><p><span class='audio-enabled'>Construct a right-angled triangle using the grid lattice. The vector from B(1, &minus;1) to A(&minus;2, 5) is (&minus;3, 6). Rotating this vector 90&deg; anti-clockwise gives (&minus;6, &minus;3). Adding to B: new tip = (1 + (&minus;6), &minus;1 + (&minus;3)) = (<strong>&minus;5, &minus;4</strong>). After the rotation, the arrow points at <strong>(&minus;5, &minus;4)</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2</strong> <em>Strategy: Draw a diagram (2).</em></span></p><p><span class='audio-enabled'>Shift the arrow so that B is on the origin. This moves the tip to (&minus;2 &minus; 1, 5 + 1) = (&minus;3, 6). Rotate the entire plane 90&deg; anti-clockwise: (&minus;3, 6) &rarr; (&minus;6, &minus;3). Shift back by moving B to (1, &minus;1): tip = (&minus;6 + 1, &minus;3 &minus; 1) = <strong>(&minus;5, &minus;4)</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 4, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Two identical regular hexagons overlapping – area of shaded overlap region, given area of H_A is 72 cm²",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 8,
+      "isStarQuestion": true,
+      "tags": ["hexagons", "area", "overlap", "symmetry", "tessellation"],
+      "skillCategoryCode": "COMPAREA-OVERLAP",
+      "rangeDesc": "",
+      "credit": "MOEMS Division M, 2021–2022, Olympiad 5, Problem 5D",
+      "isQuestionCopyrighted": true,
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Two identical regular hexagons H<sub>A</sub> and H<sub>B</sub> have centres at A and B respectively.</span></p><img src='/assets/MOEMS/division-m/MOEMS---division-M---2021-2022---G-06-07-08---actual---005-Q04-001.svg' style='width:160px; height: auto;' class='mb-2' /><p><span class='audio-enabled'>H<sub>A</sub> and H<sub>B</sub> overlap, so that a vertex of H<sub>A</sub> lies on point B, as shown.</span></p><p><span class='audio-enabled'>Points M and N lie on H<sub>A</sub> and are the midpoints of two sides of H<sub>B</sub>.</span></p><p><span class='audio-enabled'>The area of H<sub>A</sub> is 72 cm<sup>2</sup>.</span></p><p><span class='audio-enabled'>Find the number of square centimeters in the area of the shaded overlap region.</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false, "ignoreSpaces": true,
+              "answerCodes": ["5d01"],
+              "allowedAnswers": [[["24"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1</strong> <em>Strategy: Divide hexagon H<sub>B</sub> (1).</em></span></p><p><span class='audio-enabled'>Construct lines from B to the vertices and midpoints of the sides of H<sub>B</sub>. These lines divide H<sub>B</sub> into 12 identical right-angled triangles. The area of H<sub>A</sub> = H<sub>B</sub> = 72 cm<sup>2</sup>, so each of the 12 triangles has area 72 &divide; 12 = 6 cm<sup>2</sup>. The shaded overlap region consists of 4 such triangles. Therefore the area of the shaded region = 4 &times; 6 = <strong>24 cm<sup>2</sup></strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2</strong> <em>Strategy: Divide hexagon H<sub>B</sub> (2).</em></span></p><p><span class='audio-enabled'>Each interior angle of a regular hexagon is 120&deg;. Since a revolution is 360&deg;, three regular hexagons can tessellate. Since the construction has rotational symmetry, the shaded overlap region must be one-third of the area of H<sub>B</sub>. H<sub>A</sub> and H<sub>B</sub> are identical, so the area of H<sub>B</sub> = 72 cm<sup>2</sup>. Therefore the area of the shaded region = 72 &divide; 3 = <strong>24 cm<sup>2</sup></strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 5, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Cryptarithm SEVEN + SEVEN + SEVEN = TWENTY (E=0) – find the six-digit number TWENTY",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 9,
+      "isStarQuestion": true,
+      "tags": ["cryptarithm", "digits", "elimination", "place-value", "algebra"],
+      "skillCategoryCode": "CRYPT-ALPHA-ADD-MULTI-ADDEND",
+      "rangeDesc": "",
+      "credit": "MOEMS Division M, 2021–2022, Olympiad 5, Problem 5E",
+      "isQuestionCopyrighted": true,
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A cryptarithm is a mathematical puzzle where the digits have been replaced by letters. The same letter represents the same digit. Different letters represent different digits.</span></p><div class='scroller-h'><table style='font-family:monospace;font-size:1.1em;text-align:right;min-width:100px'><tr><td style='padding:2px 8px'>&nbsp;S</td><td style='padding:2px 6px'>E</td><td style='padding:2px 6px'>V</td><td style='padding:2px 6px'>E</td><td style='padding:2px 6px'>N</td></tr><tr><td style='padding:2px 8px'>+ S</td><td style='padding:2px 6px'>E</td><td style='padding:2px 6px'>V</td><td style='padding:2px 6px'>E</td><td style='padding:2px 6px'>N</td></tr><tr><td style='padding:2px 8px'>+ S</td><td style='padding:2px 6px'>E</td><td style='padding:2px 6px'>V</td><td style='padding:2px 6px'>E</td><td style='padding:2px 6px'>N</td></tr><tr><td colspan='5' style='border-top:2px solid #333;padding:2px 6px'>T&nbsp; W&nbsp; E&nbsp; N&nbsp; T&nbsp; Y</td></tr></table></div><p><span class='audio-enabled'>In the cryptarithm above, the letter E represents the digit 0.</span></p><p><span class='audio-enabled'>What is the six-digit number represented by the letters TWENTY?</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false, "ignoreSpaces": true,
+              "answerCodes": ["5e01"],
+              "allowedAnswers": [[["240927"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Eliminate all but one possibility.</em></span></p><p><span class='audio-enabled'>Since E = 0, the cryptarithm is S0V0N + S0V0N + S0V0N = TW0NTY. With 0s in the thousands place, there is no carrying from that column, so we can consider the ten-thousands and hundred-thousands columns separately: 3 &times; S = TW.</span></p><p><span class='audio-enabled'>Considering V + V + V = N (ones column): since N must be a one-digit number, the possible values for V are 1, 2, 3; so N can only be 3, 6, or 9. Since 0 is used, TY cannot be 09. So N can only be 6 or 9, and V can only be 2 or 3.</span></p><p><span class='audio-enabled'>If V = 2 and N = 6: TY = 18. Testing S = 3, 4, 5, 7, 9 &mdash; none work. If V = 3 and N = 9: TY = 27. Testing S = 1, 4, 5, 6, 8. It works when S = 8 and W = 4: 80903 &times; 3 = 240927, i.e. T = 2, W = 4, E = 0, N = 9, T = 2, Y = 7.</span></p><p><span class='audio-enabled'>Therefore, TWENTY represents <strong>240927</strong>.</span></p>"
+    }
+  ]
+}

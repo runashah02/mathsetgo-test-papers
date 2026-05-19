@@ -1,0 +1,303 @@
+{
+  "paperTitle": "Olympiad 2 (Div M), Set 6",
+  "contestCode": "division-m",
+  "paperYear": 2017,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the difference between two expressions with addition and subtraction",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 3,
+      "tags": [
+        "arithmetic",
+        "order-of-operations",
+        "subtraction"
+      ],
+      "skillCategoryCode": "GAUSS-PAIRING-ADD-SUB",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>By how much does 20 − 1 + 8 exceed 20 + 1 − 8?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "2a01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "14"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1 Strategy:</strong> <em>Perform the operations as indicated.</em></span></p><p><span class='audio-enabled'>The value of 20 − 1 + 8 = 27.</span></p><p><span class='audio-enabled'>The value of 20 + 1 − 8 = 13.</span></p><p><span class='audio-enabled'>Subtract 13 from 27, resulting in <strong>14</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2 Strategy:</strong> <em>Use a number line.</em></span></p><p><span class='audio-enabled'>We can eliminate the 20 since 20 − 20 = 0.</span></p><p><span class='audio-enabled'>Then:</span></p><ul><li><span class='audio-enabled'>1 less than 8 is 7 spaces to the right of 0.</span></li><li><span class='audio-enabled'>8 less than 1 is 7 spaces to the left of 0.</span></li></ul><p><span class='audio-enabled'>Therefore they are <strong>14</strong> spaces apart.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Compute the value of expression with negative exponents as a fraction",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "tags": [
+        "exponents",
+        "negative-exponents",
+        "fractions"
+      ],
+      "skillCategoryCode": "EXP-NEGATIVE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A negative exponent may be treated as the reciprocal of the equivalent positive exponent.</span></p><p><span class='audio-enabled'>For example, 5<sup>−2</sup> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/5^2\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><msup><mn>5</mn><mn>2</mn></msup></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/25\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>25</mn></mfrac></mstyle></math>.</span></p><p><span class='audio-enabled'>Compute the value of (2<sup>−3</sup>) − (3<sup>−2</sup>) as a single fraction in lowest terms.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "2b01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "1/72",
+                    "-1/72"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>Strategy:</strong> <em>Use the definition of a negative exponent given in the problem.</em></span></p><p><span class='audio-enabled'>Rewrite using positive exponents:</span></p><p><span class='audio-enabled'>2<sup>−3</sup> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/2^3\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><msup><mn>2</mn><mn>3</mn></msup></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/8\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>8</mn></mfrac></mstyle></math></span></p><p><span class='audio-enabled'>and 3<sup>−2</sup> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/3^2\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><msup><mn>3</mn><mn>2</mn></msup></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/9\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>9</mn></mfrac></mstyle></math>.</span></p><p><span class='audio-enabled'>Subtract the results:</span></p><p><span class='audio-enabled'><math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/8\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>8</mn></mfrac></mstyle></math> − <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/9\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>9</mn></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"9/72\"><mstyle displaystyle=\"true\"><mfrac><mn>9</mn><mn>72</mn></mfrac></mstyle></math> − <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"8/72\"><mstyle displaystyle=\"true\"><mfrac><mn>8</mn><mn>72</mn></mfrac></mstyle></math> = <strong><math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/72\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>72</mn></mfrac></mstyle></math></strong>.</span></p><img src='/assets/MOEMS/division-m/MOEMS---division-M---2017-2018---G-06-07-08---actual---002-Q02-001.svg' style='width:300px; height: auto;' class='mb-2' />"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the least whole number N so that a product is a perfect square",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "prime-factorization",
+        "perfect-squares",
+        "number-theory"
+      ],
+      "skillCategoryCode": "SQUARES-SMALLEST-MULTIPLE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Find the least whole number value of <em>N</em> so that 10 × 14 × 18 × <em>N</em> is a square number.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "2c01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "70"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>Strategy:</strong> <em>Use prime factors to find square numbers.</em></span></p><p><span class='audio-enabled'>Factor the given numbers into primes:</span></p><p><span class='audio-enabled'>10 × 14 × 18 = 2 × 5 × 2 × 7 × 2 × 3 × 3</span></p><p><span class='audio-enabled'>= 2<sup>3</sup> × 3<sup>2</sup> × 5 × 7.</span></p><p><span class='audio-enabled'>For 2<sup>3</sup> × 3<sup>2</sup> × 5 × 7 × <em>N</em> to be a square number, we need to be able to split the prime factors into two identical groups.</span></p><p><span class='audio-enabled'>To do this, we need all of the exponents to be even numbers, and so <em>N</em> must be a multiple of 2 × 5 × 7.</span></p><p><span class='audio-enabled'>The lowest possible value of <em>N</em> would then result in the square number</span></p><p><span class='audio-enabled'>(2<sup>4</sup> × 3<sup>2</sup> × 5<sup>2</sup> × 7<sup>2</sup>) = (2<sup>2</sup> × 3 × 5 × 7)<sup>2</sup>.</span></p><p><span class='audio-enabled'>Therefore <strong><em>N</em> = 2 × 5 × 7 = 70</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the greatest possible value of X + Y given a linear Diophantine equation",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": [
+        "algebra",
+        "linear-equations",
+        "integer-solutions",
+        "optimization"
+      ],
+      "skillCategoryCode": "TWOQ-SUM-DIFF",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Suppose <em>X</em> and <em>Y</em> represent positive integers such that 17<em>X</em> + 14<em>Y</em> = 269.</span></p><p><span class='audio-enabled'>What is the greatest possible value of <em>X</em> + <em>Y</em>?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "2d01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "19"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1 Strategy:</strong> <em>Rewrite the expression on the left of the equal sign to include (<em>X</em> + <em>Y</em>).</em></span></p><p><span class='audio-enabled'>Since 17<em>X</em> + 14<em>Y</em> = 269, we can rewrite this equation as 3<em>X</em> + 14(<em>X</em> + <em>Y</em>) = 269.</span></p><p><span class='audio-enabled'>Since 3<em>X</em> and 14(<em>X</em> + <em>Y</em>) have a fixed sum, the quantity 14(<em>X</em> + <em>Y</em>) is greatest when 3<em>X</em> is least.</span></p><p><span class='audio-enabled'>The least positive number is 1.</span></p><p><span class='audio-enabled'>Let <em>X</em> = 1, obtaining 3(1) + 14(<em>X</em> + <em>Y</em>) = 269 so 14(<em>X</em> + <em>Y</em>) = 266.</span></p><p><span class='audio-enabled'>Divide by 14 to get <em>X</em> + <em>Y</em> = 266 ÷ 14 = <strong>19</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2 Strategy:</strong> <em>Create a table of possible values.</em></span></p><p><span class='audio-enabled'>Solve for <em>Y</em> in terms of <em>X</em>:</span></p><p><span class='audio-enabled'>17<em>X</em> + 14<em>Y</em> = 269</span></p><p><span class='audio-enabled'>14<em>Y</em> = 269 − 17<em>X</em></span></p><p><span class='audio-enabled'><em>Y</em> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"(269-17X)/14\"><mstyle displaystyle=\"true\"><mfrac><mrow><mn>269</mn><mo>−</mo><mn>17</mn><mi>X</mi></mrow><mn>14</mn></mfrac></mstyle></math>.</span></p><div class='scroller-h'><table class='tbl-blue-grid'><tr><td><em>X</em></td><td>1</td><td>2 ... 14</td><td>15</td><td>16 ... 28</td><td>29</td></tr><tr><td><em>Y</em></td><td>18</td><td>Not an integer</td><td>1</td><td>Not an integer</td><td>−16</td></tr></table></div><p><span class='audio-enabled'>Notice that as <em>X</em> increases <em>Y</em> decreases. The greatest value for <em>X</em> + <em>Y</em> = 1 + 18 = <strong>19</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find perimeter of parallelogram given three vertices and triangle perimeter",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 7,
+      "tags": [
+        "coordinate-geometry",
+        "parallelogram",
+        "perimeter",
+        "distance-formula"
+      ],
+      "skillCategoryCode": "COORD-GEOM-PERIMETER",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Three of the four vertices of parallelogram <em>ABCD</em> are: <em>A</em>(−2, 0), <em>B</em>(3, 1), and <em>D</em>(3, 5).</span></p><p><span class='audio-enabled'>Vertex <em>C</em> has coordinates (<em>x</em>, <em>y</em>) where both <em>x</em> and <em>y</em> are positive integers.</span></p><p><span class='audio-enabled'>The perimeter of △<em>ABD</em> = 16.17 cm (to the nearest hundredth of a cm).</span></p><p><span class='audio-enabled'>What is the perimeter of parallelogram <em>ABCD</em>, to the nearest hundredth of a cm?</span></p><img src='/assets/MOEMS/division-m/MOEMS---division-M---2017-2018---G-06-07-08---actual---002-Q05-001.svg' style='width:200px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "2e01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "24.34"
+                  ]
+                ]
+              ],
+              "answerUnit": "cm"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>Strategy:</strong> <em>Use properties of parallelograms and the distance formula.</em></span></p><p><span class='audio-enabled'>In a parallelogram, opposite sides are equal. So <em>AB</em> = <em>CD</em> and <em>AD</em> = <em>BC</em>.</span></p><p><span class='audio-enabled'>The perimeter of parallelogram <em>ABCD</em> = 2(<em>AB</em> + <em>AD</em>).</span></p><p><span class='audio-enabled'>From the given information, the perimeter of △<em>ABD</em> = <em>AB</em> + <em>BD</em> + <em>AD</em> = 16.17 cm.</span></p><p><span class='audio-enabled'>Calculate <em>BD</em>: Since <em>B</em>(3, 1) and <em>D</em>(3, 5), <em>BD</em> = |5 − 1| = 4 cm.</span></p><p><span class='audio-enabled'>Therefore, <em>AB</em> + <em>AD</em> = 16.17 − 4 = 12.17 cm.</span></p><p><span class='audio-enabled'>Perimeter of parallelogram <em>ABCD</em> = 2 × 12.17 = <strong>24.34 cm</strong>.</span></p>"
+    }
+  ]
+}

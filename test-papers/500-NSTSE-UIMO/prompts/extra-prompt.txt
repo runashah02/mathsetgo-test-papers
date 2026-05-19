@@ -1,0 +1,478 @@
+EXTRA INSTRUCTIONS — MATH SET GO OLYMPIAD PAPER PROCESSING
+===========================================================
+These rules extend and OVERRIDE any conflicting guidance in the general prompt.
+Apply every rule below without exception.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 1 — TOP-LEVEL JSON FIELDS (FIXED VALUES)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Every question object MUST contain exactly these top-level fields in this
+order. Never add fields not listed here. Never omit a field.
+
+  questionType          → always "MULTIPLE_CHOICE" for standard MCQ papers
+  exerciseDesc          → always ""
+  focusFirstInput       → always true
+  totalPoints           → always 1
+  allowPartialScoring   → always false  (boolean, not 0)
+  twistiness            → integer 1–3; use 1 for straightforward recall,
+                          2 for application/reasoning, 3 for multi-step logic
+  variation             → always 1 (Olympiad papers use a single variation)
+  questionStatus        → always "PENDING_REVIEW"
+  skillCategoryCode     → from skill sheets only (see general prompt)
+  rangeDesc             → from the exact row of the chosen skillCategoryCode,
+                          or "" if the row has no value
+  isQuestionCopyrighted → always true
+  credit                → format: "<CONTEST> <YEAR>-<YEAR+1>, Class <N>"
+                          e.g. "UNIMO 2016-17, Class 1"
+  tags                  → array of 2–4 short lowercase kebab-case strings
+                          that describe the topic
+  explanation           → always "STATIC"
+
+scoringPolicy (always exactly):
+  {
+    "points": 1,
+    "negativePoints": 0,
+    "unansweredPenalty": 0,
+    "allowPartialScoring": 0
+  }
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 2 — PARTS STRUCTURE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Every question has exactly TWO parts:
+
+PART 1 — Question stem (autoContent: false)
+  {
+    "autoContent": false,
+    "content": "<p><span class='audio-enabled'>QUESTION TEXT</span></p>[<img .../>]",
+    "maxPossibleRepeats": 1,
+    "requiredRepeats": 1,
+    "displayRepeatCount": 0,
+    "answerKeys": []
+  }
+
+  Rules for content:
+  - Every text sentence/line must be inside <p><span class='audio-enabled'>...</span></p>
+  - Never put multiple sentences in the same <p>; one <p> per sentence/line
+  - Images go directly after the <p> containing the sentence they illustrate,
+    or after all text if they summarise the whole question
+  - Tables: wrap in <div class='scroller-h'><table class='tbl-blue'>...</table></div>
+  - MathML fractions: use the full <math xmlns=...> block as shown in general prompt
+  - HTML entities for special chars: &minus; &times; &divide; &lt; &gt; &ne;
+    &le; &ge; &ndash; &mdash; &rsquo; &lsquo; &ldquo; &rdquo; etc.
+  - Rupee symbol: &#8377;
+
+PART 2 — Answer choices (autoContent: true)
+  {
+    "autoContent": true,
+    "maxPossibleRepeats": 1,
+    "requiredRepeats": 1,
+    "displayRepeatCount": 0,
+    "answerKeysPerRow": 2,
+    "shuffleAnswerChoices": false,
+    "answerKeys": [ ... ]
+  }
+
+  Rules:
+  - shuffleAnswerChoices is ALWAYS false for actual exam papers
+  - answerKeysPerRow is ALWAYS 2
+  - answerKeys preserves the ORIGINAL order from the PDF (A, B, C, D)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 3 — ANSWER KEY STRUCTURE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Each answer key object looks like this:
+
+  {
+    "content": "...",          ← option text or image HTML; never blank
+    "answerCodes": ["uNx"],   ← u + questionNumber + option letter (a/b/c/d)
+    "allowedAnswers": [[[1]]] ← correct option
+       OR
+    "allowedAnswers": [[[0]]] ← wrong option
+  }
+
+  The correct option additionally gets:
+    "answerExplanation": "..."
+
+answerCodes convention:
+  Question 1, option A → "u1a"
+  Question 1, option B → "u1b"
+  Question 12, option C → "u12c"
+
+allowedAnswers nesting rule:
+  ALWAYS triple-nested: [[[1]]] for correct, [[[0]]] for wrong.
+  Never use [1], [[1]], or any other depth.
+
+content for image-only options:
+  "<img src='...' style='width:130px; height:auto;' class='mb-2' />"
+  Adjust width based on what looks right for the image type:
+    - Small icons / symbols → 80–100px
+    - Medium pictures       → 130–150px
+    - Wide diagrams         → 200–300px
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 4 — answerExplanation RULES (CRITICAL)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+RULE 4.1 — STRICTLY FROM PDF ONLY
+  The answerExplanation content must be taken EXACTLY from the PDF solution
+  page — word for word where possible. Do NOT:
+  - Rephrase or paraphrase
+  - Add steps not present in the PDF
+  - Summarise
+  - Generate ANY text that does not appear verbatim in the PDF solution
+
+  CRITICAL: If the PDF solution contains NO text — only an image (e.g., it
+  shows just the completed sequence, a diagram, or the answer picture with
+  no words) — then the answerExplanation must contain ONLY the <img> tag.
+  Do NOT add any text such as "This comes next in the series." or any other
+  sentence. That text is not in the PDF and must not appear.
+
+  If no explanation exists at all in the PDF, omit the answerExplanation
+  field entirely — do not add a placeholder image or invented sentence.
+
+RULE 4.2 — FORMAT
+  Every line of the explanation must be a separate <p> tag:
+    "<p><span class='audio-enabled'>Line one.</span></p>
+     <p><span class='audio-enabled'>Line two.</span></p>"
+  Never put multiple sentences in one <p>.
+  Use HTML entities for all mathematical symbols (same rules as Part 1).
+
+  If the explanation contains ONLY an image (no text at all), do not wrap it
+  in <p> tags — just emit the bare <img> tag as the entire answerExplanation:
+    "answerExplanation": "<img src='...' style='width:380px; height:auto;' class='mb-2' />"
+
+RULE 4.2a — EXPLANATION IMAGE NUMBERING
+  Images inside an answerExplanation are part of the same question's image
+  sequence and their index continues from where the question's images stopped.
+
+  How to count:
+    - Count ALL images in the question (part 1 content + all option images
+      in part 2, in the order they appear in the PDF)
+    - The first explanation image gets the NEXT index after that count
+
+  Example — Question 34 has:
+    Q34-001  sequence row image (in question stem)
+    Q34-002  option A image
+    Q34-003  option B image
+    Q34-004  option C image
+    Q34-005  option D image
+    → Explanation image (the completed sequence shown in solution) = Q34-006
+
+  Example — Question 5 has 1 question image + 4 option images:
+    Q05-001 through Q05-005
+    → First explanation image = Q05-006
+
+  NEVER restart the index at 001 for the explanation.
+  NEVER reuse an option image path for the explanation image — they are
+  separate SVG files even if they look similar.
+
+RULE 4.3 — REMOVE ALL OPTION LETTER REFERENCES
+  The answerExplanation must NEVER reference the option by its letter.
+  Do not use phrases like:
+    "Option (A) ...", "Option A ...", "option (B) ...", "(C) is correct", etc.
+
+  Instead, replace with context-appropriate alternatives:
+    - For the correct option:  "This is correct.", "This is the longest.",
+      "This comes next in the series.", "The given shape is hidden here." etc.
+    - For wrong options that are explained: use neutral factual phrasing,
+      e.g., "2 + 1 = 3" rather than "Option (A): 2 + 1 = 3"
+    - When the named subject is visible in the content (e.g., a named animal,
+      a named person, a specific value), use that name:
+      e.g., "Lizard is the lightest animal." rather than "This animal is lightest."
+    - For hidden-figure questions: "The given shape/figure/pattern is hidden here."
+    - For matching pairs: "This is the correct matching pair."
+    - For same-as questions: "This is the same as the given image/picture."
+    - For missing parts: "This is the correct missing part."
+    - For odd-one-out (named items): "The book is the odd one among all."
+    - For series/sequence: "This comes next in the given series."
+
+RULE 4.4 — PER-OPTION EXPLANATIONS (MOST IMPORTANT RULE)
+  When the PDF solution page explains EACH option individually
+  (e.g., "Option (A) → 2 rectangles  Option (B) → 3 rectangles  ..."),
+  you MUST distribute the explanation across ALL four answer key objects —
+  one explanation per option. NEVER bundle all lines into a single option.
+
+  HOW TO DETECT: The solution page lists A, B, C, D each with their own
+  value, count, working, or label — rather than simply declaring one answer.
+  Trigger phrases: "Option (A) → ...", "A: ...", "(A) has ...", arrows like →
+  pointing to a value for each lettered option.
+
+  HOW TO APPLY — STEP BY STEP:
+    Step 1. Identify the PDF text that belongs to each option letter.
+    Step 2. Place ONLY that option's text into that option's answerExplanation.
+    Step 3. Use "This" / "This figure" / "This shape" instead of any letter
+            reference ("Option A", "Figure A", "(A)") — even in the option's
+            OWN explanation.
+    Step 4. Do NOT copy another option's text into this option's explanation.
+    Step 5. The correct option may add a concluding sentence from the PDF
+            (e.g., "This figure has the second least number of rectangles.").
+
+  CONCRETE EXAMPLE (the most common failure pattern to avoid):
+
+  PDF solution says:
+    Option (A) → 2 rectangles
+    Option (B) → 3 rectangles
+    Option (C) → 5 rectangles
+    Option (D) → 1 rectangle
+    Option (A) has the second least number of rectangles.
+
+  WRONG — everything bundled into option A:
+    answerKey A (correct): "This figure has 2 rectangles. Figure B has 3
+      rectangles. Figure C has 5 rectangles. Figure D has 1 rectangle.
+      This figure has the second least number of rectangles."
+    answerKey B: (no explanation)
+    answerKey C: (no explanation)
+    answerKey D: (no explanation)
+
+  CORRECT — one explanation per option:
+    answerKey A (correct): "<p><span class='audio-enabled'>This figure has
+      2 rectangles.</span></p><p><span class='audio-enabled'>This figure has
+      the second least number of rectangles.</span></p>"
+    answerKey B (wrong):   "<p><span class='audio-enabled'>This figure has
+      3 rectangles.</span></p>"
+    answerKey C (wrong):   "<p><span class='audio-enabled'>This figure has
+      5 rectangles.</span></p>"
+    answerKey D (wrong):   "<p><span class='audio-enabled'>This figure has
+      1 rectangle.</span></p>"
+
+  CROSS-REFERENCE REMOVAL RULE (critical):
+    When distributing, the text that goes into option B's explanation must
+    NEVER mention option A, C, or D by name or letter. Strip all cross-
+    references. Each option's explanation is self-contained.
+    "Figure B has 3 rectangles" → on option B's explanation becomes
+    "This figure has 3 rectangles."
+
+  OTHER DISTRIBUTION EXAMPLES:
+
+    Arithmetic odd-one-out (PDF: "A=6, B=6, C=5, D=6"):
+      wrong A: "8 − 2 = 6"
+      wrong B: "7 − 1 = 6"
+      correct C: "9 − 4 = 5, which is different from the others."
+      wrong D: "10 − 4 = 6"
+
+    Classification (PDF: "A, B, C are fruits; D is a vegetable"):
+      wrong A: "This is a fruit."
+      wrong B: "This is a fruit."
+      wrong C: "This is a fruit."
+      correct D: "This is a vegetable, different from the other three
+                  which are fruits."
+
+    Number bond (PDF: "A: 2+1=3 ✓  B: 4+0=4 ✓  C: 7+1=8 ✓  D: 5+3≠9 ✗"):
+      wrong A: "2 + 1 = 3"
+      wrong B: "4 + 0 = 4"
+      wrong C: "7 + 1 = 8"
+      correct D: "5 + 3 &ne; 9, so this number bond is incorrect."
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 5 — IMAGE PATHS AND SIZES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Image path pattern (derive from PDF filename and contest):
+  /assets/<CONTEST>/<contest-code>/<pdf-filename>-Q<NN>-<NNN>.svg
+
+  Where:
+    <CONTEST>       = uppercase folder name, e.g. UNIMO, SOF, SASMO
+    <contest-code>  = lowercase e.g. class-1, class-4, division-m
+    Q<NN>           = 2-digit zero-padded question number, e.g. Q01, Q12
+    <NNN>           = 3-digit zero-padded image index within that question
+
+  Example for PDF "UNIMO---class-1---2016-2017---G-1---actual---001.pdf",
+  question 5, first image:
+    /assets/UNIMO/class-1/UNIMO---class-1---2016-2017---G-1---actual---001-Q05-001.svg
+
+Image sizing guidelines (width in style attribute):
+  - Full-width question illustrations (scenes, diagrams): 380px
+  - Medium diagrams (balance scales, clocks, bar graphs): 280–350px
+  - Small concept images (single objects, animals): 200–250px
+  - Option images in 2-column layout:
+      Large options (rods, jugs, containers): 130–150px
+      Small options (icons, animals, symbols): 100–120px
+      Tiny options (shapes, coins): 80–100px
+  - Inline images inside option text (e.g., embedded icons): 60px
+
+  Always add: style='width:Xpx; height:auto;' class='mb-2'
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 5a — INLINE vs. STANDALONE IMAGE PLACEMENT (CRITICAL)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+There are two and only two ways to place an image. Choose the correct one
+based purely on HOW the image appears in the PDF — not on what it shows.
+
+──────────────────────────────────────────────────────────
+INLINE — image replaces a word or noun MID-SENTENCE
+──────────────────────────────────────────────────────────
+Use this when the image is embedded INSIDE a sentence as a substitute for a
+word (a symbol, icon, or pictogram that stands in for a noun).
+
+Telltale sign: removing the image would leave an incomplete sentence.
+
+  Placement: INSIDE the <span class='audio-enabled'>, right where the word
+  would appear.
+
+  Example (analogy question):
+    <p><span class='audio-enabled'>
+      <img src='...-Q04-001.svg' style='width:30px; height:auto;' class='mb-2' />
+      is related to
+      <img src='...-Q04-002.svg' style='width:30px; height:auto;' class='mb-2' />
+      in the same way as
+      <img src='...-Q04-003.svg' style='width:30px; height:auto;' class='mb-2' />
+      is related to _____.
+    </span></p>
+
+  Sizing for inline word-replacement images: 25–40px wide.
+
+──────────────────────────────────────────────────────────
+STANDALONE — image is on its own line in the PDF
+──────────────────────────────────────────────────────────
+Use this when the image appears on a SEPARATE LINE in the PDF — even if it
+illustrates the sentence directly above it.
+
+  Placement: OUTSIDE and AFTER the <p> tag it relates to.
+
+  Example:
+    <p><span class='audio-enabled'>Which candle is the shortest?</span></p>
+    <img src='...-Q02-001.svg' style='width:320px; height:auto;' class='mb-2' />
+
+  THE GOLDEN RULE: If the image is on a new line in the PDF → STANDALONE.
+  When in doubt → STANDALONE.
+
+──────────────────────────────────────────────────────────
+IMPORTANT: "RELATED TO THE SENTENCE" ≠ INLINE
+──────────────────────────────────────────────────────────
+An image that illustrates the sentence but sits on its own line is STANDALONE,
+not inline. Example:
+
+  PDF shows: "If 1 [toothbrush-icon] means 1 unit, then the toothbrush is
+              _____ units long."
+             [large toothbrush diagram on next line]
+
+  Correct output:
+    <p><span class='audio-enabled'>If 1
+      <img src='...-Q05-001.svg' style='width:30px; height:auto;' class='mb-2' />
+      means 1 unit, then the toothbrush is _____ units long.</span></p>
+    <img src='...-Q05-002.svg' style='width:220px; height:auto;' class='mb-2' />
+
+  The small icon is INLINE (replaces "1 unit symbol").
+  The large toothbrush diagram is STANDALONE (separate line in PDF).
+
+──────────────────────────────────────────────────────────
+INLINE IMAGES IN answerExplanation (CRITICAL RULE)
+──────────────────────────────────────────────────────────
+When a PDF solution uses a PICTURE SYMBOL instead of a word (e.g., draws a
+chicken icon rather than writing "chicken"), embed that image INLINE inside
+the <span> in the answerExplanation — do NOT substitute a written word.
+
+The image used is the SAME image that appeared in the question stem for that
+object. Use its original src path.
+
+  CORRECT:
+    <p><span class='audio-enabled'>Number of
+      <img src='...-Q27-003.svg' style='width:35px; height:auto;' class='mb-2' />
+      in the farm = 8.</span></p>
+
+  WRONG (invented a word the PDF didn't use):
+    <p><span class='audio-enabled'>Number of chickens in the farm = 8.</span></p>
+
+  Sizing for inline explanation images: 25–40px wide (same as inline question images).
+
+  This rule applies wherever the PDF solution page shows a picture symbol
+  mid-sentence instead of spelling out the noun.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 6 — QUESTION TEXT CONTENT RULES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+- Copy question text EXACTLY as written in the PDF. No grammar fixes.
+- Each sentence/clause goes in its own <p><span class='audio-enabled'>...</span></p>
+- For questions where the question continues into the option set
+  (e.g., "The capacity of a glass of milk is ____ than a litre."),
+  the blank appears in the question text part, not auto-generated.
+- For sequence/pattern questions that show a series inline
+  (e.g., "72  75  ?  81  ?"), render as a single <p> with &nbsp; spacing.
+- Mathematical expressions: keep operators as plain text or HTML entities.
+  Never use LaTeX or Unicode math characters directly in HTML.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 7 — TABLES IN QUESTION CONTENT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Always wrap tables like this:
+  <div class='scroller-h'>
+    <table class='tbl-blue'>
+      <tr><th>...</th>...</tr>
+      <tr><td>...</td>...</tr>
+    </table>
+  </div>
+
+For number grids (like 1–30 grid), use <td> cells, no headers.
+For calendar-style tables, use <th> for day names.
+Bold specific cells with <strong>...</strong> inside <td>.
+Empty calendar cells: <td></td>
+Non-breaking space cell: <td>&nbsp;</td>
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 8 — TWISTINESS GUIDE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1 → Direct recall or single-step: "What is 25 − 5?", "Which day is Friday?"
+2 → Requires 1–2 reasoning steps: comparisons, word problems, pattern finding,
+    symbol equations with one unknown, hidden figures, matching pairs
+3 → Multi-step logic: two equations to solve simultaneously, chain of
+    reasoning through multiple symbols, number machine with chain operations
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 9 — WHAT IS AN IMAGE vs. WHAT IS A TABLE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Use a <table>: structured grid of numbers/text that a browser table can
+reproduce perfectly (calendars, hundreds charts, number grids, data tables,
+bar-graph data tables).
+
+Use an <img>: anything visual that cannot be reproduced perfectly as HTML —
+balance scales, clock faces, geometric figures, illustrated scenes, tree
+diagrams, number bonds, shaped/coloured containers, patterns with shapes,
+animal/object illustrations, vase/flower arrangements, ruler diagrams, etc.
+
+When in doubt, use an <img>.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 10 — FINAL QUALITY CHECKLIST
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Before outputting JSON, verify:
+
+[ ] Every question has exactly 2 parts
+[ ] Part 1 has autoContent: false and answerKeys: []
+[ ] Part 2 has autoContent: true and shuffleAnswerChoices: false
+[ ] Exactly one answerKey per question has allowedAnswers [[[1]]]
+[ ] The correct answerKey has an answerExplanation (if PDF provides one)
+[ ] No answerExplanation references "Option (A/B/C/D)" or any letter label
+[ ] Per-option explanations distributed where PDF explains each option —
+    NEVER all bundled into the correct option; each option's explanation
+    contains ONLY its own text, with no cross-references to other options
+[ ] answerExplanation contains ZERO invented text — every word comes directly
+    from the PDF solution page; if the solution has no text, no text is added
+[ ] If the PDF solution shows only an image (no words), answerExplanation is
+    just a bare <img> tag with no surrounding <p> or added sentence
+[ ] Explanation images are numbered as continuation of the question's image
+    sequence (Q34-006 not Q34-001) — never restarted, never reusing option paths
+[ ] All answerCodes follow pattern uNx (e.g., u1a, u12c)
+[ ] allowedAnswers is always triple-nested [[[0]]] or [[[1]]]
+[ ] All image paths follow the <pdf-filename>-Q<NN>-<NNN>.svg convention
+[ ] Inline images (word-replacement mid-sentence) are INSIDE the <span>
+[ ] Standalone images (own line in PDF) are OUTSIDE the <p>, after it
+[ ] answerExplanation uses inline <img> where PDF solution shows a picture
+    symbol instead of a written word — never substitute with a written word
+[ ] All question text is inside <p><span class='audio-enabled'>...</span></p>
+[ ] No hallucinated text or explanations not present in the PDF
+[ ] questionStatus is "PENDING_REVIEW" on every question
+[ ] isQuestionCopyrighted is true on every question
+[ ] credit field matches format "<CONTEST> <YEAR>-<YEAR+1>, Class <N>"
+[ ] scoringPolicy has exactly the 4 fields shown in Section 1
+[ ] explanation is "STATIC" on every question
+[ ] Output is valid JSON with no markdown fences, no extra text

@@ -1,0 +1,251 @@
+{
+  "paperTitle": "Olympiad 12",
+  "contestCode": "division-e",
+  "paperYear": 1981,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Arrange digits 1,1,2,2,3,3 as six-digit number with specified digit separations (Langford sequence)",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "isQuestionCopyrighted": true,
+      "tags": ["combinatorics", "arrangements", "logic"],
+      "skillCategoryCode": "PERM-RESTRICT",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Arrange the digits 1, 1, 2, 2, 3, 3, as a six-digit number in which the 1s are separated by one digit, the 2s are separated by two digits, and the 3s are separated by three digits. There are two answers. Find one.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["12a01"],
+              "allowedAnswers": [[["312132", "231213"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Since the 3s are separated by 3 digits, 3 must be either the first or the last digit of the six-digit number — that is, 3 * * * 3 * or * 3 * * * 3.</span></p><p><span class='audio-enabled'>Since the 2s are separated by two digits, the valid placements for 2 within the arrangements of 3s give: 3 * 2 * 3 2 or 2 3 * 2 * 3.</span></p><p><span class='audio-enabled'>The 1s fill the remaining spaces. Therefore, the two answers are <span class='em-answer'>312132</span> or 231213.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Determine day of week for yesterday given conditional clue about Wednesday",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 3,
+      "isQuestionCopyrighted": true,
+      "tags": ["days-of-week", "logic", "counting"],
+      "skillCategoryCode": "DIVMOD-CALENDAR",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Suppose five days before the day after tomorrow was Wednesday. What day of the week was yesterday?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["12b01"],
+              "allowedAnswers": [[["Friday"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Let Y = yesterday, T = today, W = tomorrow, W+1 = day after tomorrow.</span></p><p><span class='audio-enabled'>Five days before the day after tomorrow was Wednesday. Count back 5 days from W+1 and place Wednesday on the diagram:</span></p><p><span class='audio-enabled'>Wed. — — — — Y T W W+1</span></p><p><span class='audio-enabled'>Wednesday is 5 days before W+1, which means Wednesday is 4 days before W (tomorrow), 3 days before today, and 2 days before yesterday.</span></p><p><span class='audio-enabled'>Yesterday was two days after Wednesday, so yesterday was <span class='em-answer'>Friday</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Count shortest paths from A to C in a 2×2 grid square",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "tags": ["paths", "counting", "grid"],
+      "skillCategoryCode": "TRAIL-GRID-PATH",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>At the right, ABCD is a square whose sides are each 2 units long. The length of the shortest path from A to C following the lines of the diagram is 4 units. How many different shortest paths are there from A to C?</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---1981-1982---G-04-05-06---actual---002-Q03-001.svg' style='width:150px; height:auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["12c01"],
+              "allowedAnswers": [[["6"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Each shortest path from A to C must consist of exactly 2 moves right and 2 moves up (total 4 units).</span></p><p><span class='audio-enabled'>The number of ways to arrange 2 rights and 2 ups is the number of different shortest paths.</span></p><p><span class='audio-enabled'>There are <span class='em-answer'>6</span> different shortest paths from A to C.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "How many nickels and dimes make 16 coins totaling $1.00",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "isQuestionCopyrighted": true,
+      "tags": ["coin-problems", "systems-of-equations", "algebra"],
+      "skillCategoryCode": "TWOQ-DIOPHANTINE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A dollar was changed into 16 coins consisting of just nickels and dimes. How many coins of each kind were in the change?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": false,
+          "content": "<div class='question-grid'><span class='audio-enabled'>Nickels: </span><input/><span class='audio-enabled'>, Dimes: </span><input/></div>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["12d01"],
+              "allowedAnswers": [[["12"]]]
+            },
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["12d02"],
+              "allowedAnswers": [[["4"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Let N represent the number of nickels and D the number of dimes.</span></p><p><span class='audio-enabled'>Given: N + D = 16 and 5N + 10D = 100.</span></p><p><span class='audio-enabled'>Divide the second equation by 5: N + 2D = 20.</span></p><p><span class='audio-enabled'>Subtract the first equation from this: D = 4.</span></p><p><span class='audio-enabled'>Then N = 16 − 4 = 12.</span></p><p><span class='audio-enabled'>The change consisted of <span class='em-answer'>12</span> nickels and <span class='em-answer'>4</span> dimes.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find smallest number with remainders 1 (div 4), 2 (div 5), 3 (div 6) — Chinese Remainder Theorem",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "isQuestionCopyrighted": true,
+      "tags": ["remainders", "lcm", "number-theory"],
+      "skillCategoryCode": "DIVMOD-CRT-SAME-R",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A number has a remainder of 1 when divided by 4, a remainder of 2 when divided by 5, and a remainder of 3 when divided by 6. What is the smallest number that has the above properties?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["12e01"],
+              "allowedAnswers": [[["57"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Let N be the required number. Notice that when N is divided by 4, 5, or 6, the remainder is 3 less than the divisor in each case.</span></p><p><span class='audio-enabled'>If N is increased by 3, this new number N + 3 will be divisible by 4, 5, and 6.</span></p><p><span class='audio-enabled'>The smallest number that N + 3 can be is the least common multiple of 4, 5, and 6, which is 60.</span></p><p><span class='audio-enabled'>Therefore the required number is 60 − 3 = <span class='em-answer'>57</span>.</span></p>"
+    }
+  ]
+}

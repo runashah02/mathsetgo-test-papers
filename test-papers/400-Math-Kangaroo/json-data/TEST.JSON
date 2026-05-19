@@ -1,0 +1,3364 @@
+[
+    {
+        "scoringPolicy": {
+            "points": 3,
+            "negativePoints": 0.75,
+            "unansweredPenalty": 0,
+            "allowPartialScoring": 0
+        },
+        "questionType": "MULTIPLE_CHOICE",
+        "exerciseDesc": "Sum of an arithmetic sequence of two-digit numbers",
+        "focusFirstInput": true,
+        "totalPoints": 3,
+        "allowPartialScoring": false,
+        "twistiness": 1,
+        "variation": 1,
+        "questionStatus": "PENDING_REVIEW",
+        "skillCategoryCode": "GAUSS-PAIRING-METHOD",
+        "rangeDesc": "",
+        "isQuestionCopyrighted": true,
+        "credit": "© Känguru der Mathematik / Math Kangaroo, Austria, 2010",
+        "tags": [
+            "arithmetic-sequence",
+            "gauss",
+            "sum"
+        ],
+        "parts": [
+            {
+                "autoContent": false,
+                "content": "<p><span class='audio-enabled'>How much is 12 + 23 + 34 + 45 + 56 + 67 + 78 + 89?</span></p>",
+                "maxPossibleRepeats": 1,
+                "requiredRepeats": 1,
+                "displayRepeatCount": 0,
+                "answerKeys": []
+            },
+            {
+                "autoContent": true,
+                "maxPossibleRepeats": 1,
+                "requiredRepeats": 1,
+                "displayRepeatCount": 0,
+                "answerKeysPerRow": 3,
+                "shuffleAnswerChoices": false,
+                "answerKeys": [
+                    {
+                        "content": "389",
+                        "answerCodes": [
+                            "mk1a"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "396",
+                        "answerCodes": [
+                            "mk1b"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "404",
+                        "answerCodes": [
+                            "mk1c"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    1
+                                ]
+                            ]
+                        ],
+                        "answerExplanation": "<p><span class='audio-enabled'><span class='em-answer'>404 is the correct answer.</span></span></p><p><span class='audio-enabled'>Pair the terms from the ends: (12 + 89) + (23 + 78) + (34 + 67) + (45 + 56) = 101 + 101 + 101 + 101 = 4 × 101 = <span class='em-answer'>404</span>.</span></p>"
+                    },
+                    {
+                        "content": "405",
+                        "answerCodes": [
+                            "mk1d"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "another number",
+                        "answerCodes": [
+                            "mk1e"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    }
+                ]
+            }
+        ],
+        "explanation": "STATIC"
+    },
+    {
+        "scoringPolicy": {
+            "points": 3,
+            "negativePoints": 0.75,
+            "unansweredPenalty": 0,
+            "allowPartialScoring": 0
+        },
+        "questionType": "MULTIPLE_CHOICE",
+        "exerciseDesc": "Count lines of symmetry of a given figure",
+        "focusFirstInput": true,
+        "totalPoints": 3,
+        "allowPartialScoring": false,
+        "twistiness": 1,
+        "variation": 1,
+        "questionStatus": "PENDING_REVIEW",
+        "skillCategoryCode": "SYM-LINE-COUNT",
+        "rangeDesc": "",
+        "isQuestionCopyrighted": true,
+        "credit": "© Känguru der Mathematik / Math Kangaroo, Austria, 2010",
+        "tags": [
+            "symmetry",
+            "lines-of-symmetry"
+        ],
+        "parts": [
+            {
+                "autoContent": false,
+                "content": "<p><span class='audio-enabled'>How many lines of symmetry does this figure have?</span></p><img src='/assets/MATH-KANGAROO/cadet/MATH-KANGAROO---cadet---2010---2010---G-7-8---actual---001-Q02-001.svg' style='width:160px; height:auto;' class='mb-2' />",
+                "maxPossibleRepeats": 1,
+                "requiredRepeats": 1,
+                "displayRepeatCount": 0,
+                "answerKeys": []
+            },
+            {
+                "autoContent": true,
+                "maxPossibleRepeats": 1,
+                "requiredRepeats": 1,
+                "displayRepeatCount": 0,
+                "answerKeysPerRow": 3,
+                "shuffleAnswerChoices": false,
+                "answerKeys": [
+                    {
+                        "content": "0",
+                        "answerCodes": [
+                            "mk2a"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "1",
+                        "answerCodes": [
+                            "mk2b"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "2",
+                        "answerCodes": [
+                            "mk2c"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    1
+                                ]
+                            ]
+                        ],
+                        "answerExplanation": "<p><span class='audio-enabled'><span class='em-answer'>2 is the correct answer.</span></span></p><p><span class='audio-enabled'>The figure has exactly 2 lines of symmetry: one horizontal and one vertical axis about which the figure maps onto itself.</span></p>"
+                    },
+                    {
+                        "content": "4",
+                        "answerCodes": [
+                            "mk2d"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "infinitely many",
+                        "answerCodes": [
+                            "mk2e"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    }
+                ]
+            }
+        ],
+        "explanation": "STATIC"
+    },
+    {
+        "scoringPolicy": {
+            "points": 3,
+            "negativePoints": 0.75,
+            "unansweredPenalty": 0,
+            "allowPartialScoring": 0
+        },
+        "questionType": "MULTIPLE_CHOICE",
+        "exerciseDesc": "Solve leg-count equation for flies, spiders, birds and cats",
+        "focusFirstInput": true,
+        "totalPoints": 3,
+        "allowPartialScoring": false,
+        "twistiness": 1,
+        "variation": 1,
+        "questionStatus": "PENDING_REVIEW",
+        "skillCategoryCode": "CHAIN-SYMBOL-VALUE",
+        "rangeDesc": "",
+        "isQuestionCopyrighted": true,
+        "credit": "© Känguru der Mathematik / Math Kangaroo, Austria, 2010",
+        "tags": [
+            "equations",
+            "legs",
+            "animals"
+        ],
+        "parts": [
+            {
+                "autoContent": false,
+                "content": "<p><span class='audio-enabled'>A fly has 6 legs and a spider has 8. Together 2 flies and 3 spiders have as many legs as 10 birds and.......</span></p>",
+                "maxPossibleRepeats": 1,
+                "requiredRepeats": 1,
+                "displayRepeatCount": 0,
+                "answerKeys": []
+            },
+            {
+                "autoContent": true,
+                "maxPossibleRepeats": 1,
+                "requiredRepeats": 1,
+                "displayRepeatCount": 0,
+                "answerKeysPerRow": 3,
+                "shuffleAnswerChoices": false,
+                "answerKeys": [
+                    {
+                        "content": "2 cats",
+                        "answerCodes": [
+                            "mk3a"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "3 cats",
+                        "answerCodes": [
+                            "mk3b"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "4 cats",
+                        "answerCodes": [
+                            "mk3c"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    1
+                                ]
+                            ]
+                        ],
+                        "answerExplanation": "<p><span class='audio-enabled'><span class='em-answer'>4 cats is the correct answer.</span></span></p><p><span class='audio-enabled'>2 flies + 3 spiders = 2 × 6 + 3 × 8 = 12 + 24 = 36 legs.</span></p><p><span class='audio-enabled'>10 birds have 10 × 2 = 20 legs.</span></p><p><span class='audio-enabled'>Remaining legs = 36 − 20 = 16. Cats have 4 legs each, so 16 ÷ 4 = <span class='em-answer'>4 cats</span>.</span></p>"
+                    },
+                    {
+                        "content": "5 cats",
+                        "answerCodes": [
+                            "mk3d"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "6 cats",
+                        "answerCodes": [
+                            "mk3e"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    }
+                ]
+            }
+        ],
+        "explanation": "STATIC"
+    },
+    {
+        "scoringPolicy": {
+            "points": 3,
+            "negativePoints": 0.75,
+            "unansweredPenalty": 0,
+            "allowPartialScoring": 0
+        },
+        "questionType": "MULTIPLE_CHOICE",
+        "exerciseDesc": "Find number of small cubes on the bottom level of a larger cube packing",
+        "focusFirstInput": true,
+        "totalPoints": 3,
+        "allowPartialScoring": false,
+        "twistiness": 1,
+        "variation": 1,
+        "questionStatus": "PENDING_REVIEW",
+        "skillCategoryCode": "VIS3D-CUBE-COUNT",
+        "rangeDesc": "",
+        "isQuestionCopyrighted": true,
+        "credit": "© Känguru der Mathematik / Math Kangaroo, Austria, 2010",
+        "tags": [
+            "cubes",
+            "3D",
+            "packing"
+        ],
+        "parts": [
+            {
+                "autoContent": false,
+                "content": "<p><span class='audio-enabled'>For transport, games are packed in several equally sized, cube shaped boxes. Every eight of which are packed in a bigger cubic box. How many of the small boxes are on the bottom level of the bigger box?</span></p>",
+                "maxPossibleRepeats": 1,
+                "requiredRepeats": 1,
+                "displayRepeatCount": 0,
+                "answerKeys": []
+            },
+            {
+                "autoContent": true,
+                "maxPossibleRepeats": 1,
+                "requiredRepeats": 1,
+                "displayRepeatCount": 0,
+                "answerKeysPerRow": 5,
+                "shuffleAnswerChoices": false,
+                "answerKeys": [
+                    {
+                        "content": "1",
+                        "answerCodes": [
+                            "mk4a"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "2",
+                        "answerCodes": [
+                            "mk4b"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "3",
+                        "answerCodes": [
+                            "mk4c"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "4",
+                        "answerCodes": [
+                            "mk4d"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    1
+                                ]
+                            ]
+                        ],
+                        "answerExplanation": "<p><span class='audio-enabled'><span class='em-answer'>4 is the correct answer.</span></span></p><p><span class='audio-enabled'>8 small cubes fill a larger cube. Since ∛8 = 2, the arrangement is 2 × 2 × 2.</span></p><p><span class='audio-enabled'>The bottom level is a 2 × 2 grid, which holds <span class='em-answer'>4</span> small boxes.</span></p>"
+                    },
+                    {
+                        "content": "5",
+                        "answerCodes": [
+                            "mk4e"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    }
+                ]
+            }
+        ],
+        "explanation": "STATIC"
+    },
+    {
+        "scoringPolicy": {
+            "points": 3,
+            "negativePoints": 0.75,
+            "unansweredPenalty": 0,
+            "allowPartialScoring": 0
+        },
+        "questionType": "MULTIPLE_CHOICE",
+        "exerciseDesc": "Find perimeter of a staircase figure expressed in terms of a and b",
+        "focusFirstInput": true,
+        "totalPoints": 3,
+        "allowPartialScoring": false,
+        "twistiness": 1,
+        "variation": 1,
+        "questionStatus": "PENDING_REVIEW",
+        "skillCategoryCode": "COMPPERIM-MISSING",
+        "rangeDesc": "",
+        "isQuestionCopyrighted": true,
+        "credit": "© Känguru der Mathematik / Math Kangaroo, Austria, 2010",
+        "tags": [
+            "perimeter",
+            "algebra",
+            "staircase"
+        ],
+        "parts": [
+            {
+                "autoContent": false,
+                "content": "<p><span class='audio-enabled'>The perimeter of the figure pictured on the right is..............</span></p><img src='/assets/MATH-KANGAROO/cadet/MATH-KANGAROO---cadet---2010---2010---G-7-8---actual---001-Q05-001.svg' style='width:160px; height:auto;' class='mb-2' />",
+                "maxPossibleRepeats": 1,
+                "requiredRepeats": 1,
+                "displayRepeatCount": 0,
+                "answerKeys": []
+            },
+            {
+                "autoContent": true,
+                "maxPossibleRepeats": 1,
+                "requiredRepeats": 1,
+                "displayRepeatCount": 0,
+                "answerKeysPerRow": 3,
+                "shuffleAnswerChoices": false,
+                "answerKeys": [
+                    {
+                        "content": "3a + 4b",
+                        "answerCodes": [
+                            "mk5a"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "3a + 8b",
+                        "answerCodes": [
+                            "mk5b"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "6a + 4b",
+                        "answerCodes": [
+                            "mk5c"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "6a + 6b",
+                        "answerCodes": [
+                            "mk5d"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "6a + 8b",
+                        "answerCodes": [
+                            "mk5e"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    1
+                                ]
+                            ]
+                        ],
+                        "answerExplanation": "<p><span class='audio-enabled'><span class='em-answer'>6a + 8b is the correct answer.</span></span></p><p><span class='audio-enabled'>The staircase figure has horizontal segments totalling 6a and vertical segments totalling 8b, giving perimeter = <span class='em-answer'>6a + 8b</span>.</span></p>"
+                    }
+                ]
+            }
+        ],
+        "explanation": "STATIC"
+    },
+    {
+        "scoringPolicy": {
+            "points": 3,
+            "negativePoints": 0.75,
+            "unansweredPenalty": 0,
+            "allowPartialScoring": 0
+        },
+        "questionType": "MULTIPLE_CHOICE",
+        "exerciseDesc": "Determine which geometric figure cannot be formed from hexagon corner points",
+        "focusFirstInput": true,
+        "totalPoints": 3,
+        "allowPartialScoring": false,
+        "twistiness": 2,
+        "variation": 1,
+        "questionStatus": "PENDING_REVIEW",
+        "skillCategoryCode": "SYSCOUNT-CONSTRAINT",
+        "rangeDesc": "",
+        "isQuestionCopyrighted": true,
+        "credit": "© Känguru der Mathematik / Math Kangaroo, Austria, 2010",
+        "tags": [
+            "hexagon",
+            "geometry",
+            "figures"
+        ],
+        "parts": [
+            {
+                "autoContent": false,
+                "content": "<p><span class='audio-enabled'>Martina draws the six cornerpoints of a regular hexagon and then connects some of them to obtain a geometric figure. Which of the following figures cannot be generated?</span></p><img src='/assets/MATH-KANGAROO/cadet/MATH-KANGAROO---cadet---2010---2010---G-7-8---actual---001-Q06-001.svg' style='width:160px; height:auto;' class='mb-2' />",
+                "maxPossibleRepeats": 1,
+                "requiredRepeats": 1,
+                "displayRepeatCount": 0,
+                "answerKeys": []
+            },
+            {
+                "autoContent": true,
+                "maxPossibleRepeats": 1,
+                "requiredRepeats": 1,
+                "displayRepeatCount": 0,
+                "answerKeysPerRow": 3,
+                "shuffleAnswerChoices": false,
+                "answerKeys": [
+                    {
+                        "content": "trapezium",
+                        "answerCodes": [
+                            "mk6a"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "right angled triangle",
+                        "answerCodes": [
+                            "mk6b"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "square",
+                        "answerCodes": [
+                            "mk6c"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    1
+                                ]
+                            ]
+                        ],
+                        "answerExplanation": "<p><span class='audio-enabled'><span class='em-answer'>Square is the correct answer.</span></span></p><p><span class='audio-enabled'>A square requires four corners with equal sides and 90° angles. The six corners of a regular hexagon are equally spaced at 60° intervals, so no four of them form a square (equal sides at right angles). A trapezium, right-angled triangle, kite, and obtuse triangle can all be formed.</span></p>"
+                    },
+                    {
+                        "content": "kite",
+                        "answerCodes": [
+                            "mk6d"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "obtuse triangle",
+                        "answerCodes": [
+                            "mk6e"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    }
+                ]
+            }
+        ],
+        "explanation": "STATIC"
+    },
+    {
+        "scoringPolicy": {
+            "points": 3,
+            "negativePoints": 0.75,
+            "unansweredPenalty": 0,
+            "allowPartialScoring": 0
+        },
+        "questionType": "MULTIPLE_CHOICE",
+        "exerciseDesc": "Find sum of largest three of seven consecutive numbers given sum of smallest three",
+        "focusFirstInput": true,
+        "totalPoints": 3,
+        "allowPartialScoring": false,
+        "twistiness": 1,
+        "variation": 1,
+        "questionStatus": "PENDING_REVIEW",
+        "skillCategoryCode": "IQ-CONSEC-NUM",
+        "rangeDesc": "",
+        "isQuestionCopyrighted": true,
+        "credit": "© Känguru der Mathematik / Math Kangaroo, Austria, 2010",
+        "tags": [
+            "consecutive-numbers",
+            "sum"
+        ],
+        "parts": [
+            {
+                "autoContent": false,
+                "content": "<p><span class='audio-enabled'>I write down seven consecutive whole numbers. The sum of the smallest three is 33. What is the sum of the biggest three numbers?</span></p>",
+                "maxPossibleRepeats": 1,
+                "requiredRepeats": 1,
+                "displayRepeatCount": 0,
+                "answerKeys": []
+            },
+            {
+                "autoContent": true,
+                "maxPossibleRepeats": 1,
+                "requiredRepeats": 1,
+                "displayRepeatCount": 0,
+                "answerKeysPerRow": 5,
+                "shuffleAnswerChoices": false,
+                "answerKeys": [
+                    {
+                        "content": "39",
+                        "answerCodes": [
+                            "mk7a"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "37",
+                        "answerCodes": [
+                            "mk7b"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "42",
+                        "answerCodes": [
+                            "mk7c"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "48",
+                        "answerCodes": [
+                            "mk7d"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "45",
+                        "answerCodes": [
+                            "mk7e"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    1
+                                ]
+                            ]
+                        ],
+                        "answerExplanation": "<p><span class='audio-enabled'><span class='em-answer'>45 is the correct answer.</span></span></p><p><span class='audio-enabled'>Let the seven numbers be n, n+1, ..., n+6. Smallest three: n + (n+1) + (n+2) = 3n + 3 = 33, so n = 10.</span></p><p><span class='audio-enabled'>Biggest three: (n+4) + (n+5) + (n+6) = 14 + 15 + 16 = <span class='em-answer'>45</span>.</span></p>"
+                    }
+                ]
+            }
+        ],
+        "explanation": "STATIC"
+    },
+    {
+        "scoringPolicy": {
+            "points": 3,
+            "negativePoints": 0.75,
+            "unansweredPenalty": 0,
+            "allowPartialScoring": 0
+        },
+        "questionType": "MULTIPLE_CHOICE",
+        "exerciseDesc": "Find original number of wood pieces given cuts and final count (fence-post principle)",
+        "focusFirstInput": true,
+        "totalPoints": 3,
+        "allowPartialScoring": false,
+        "twistiness": 1,
+        "variation": 1,
+        "questionStatus": "PENDING_REVIEW",
+        "skillCategoryCode": "FENCE-CUT-PIECE",
+        "rangeDesc": "",
+        "isQuestionCopyrighted": true,
+        "credit": "© Känguru der Mathematik / Math Kangaroo, Austria, 2010",
+        "tags": [
+            "fence-post",
+            "cutting",
+            "pieces"
+        ],
+        "parts": [
+            {
+                "autoContent": false,
+                "content": "<p><span class='audio-enabled'>Herbert has cut firewood. After he has made 53 cuts, he realises that he has 72 pieces of wood. How many pieces of wood did he have to start with?</span></p>",
+                "maxPossibleRepeats": 1,
+                "requiredRepeats": 1,
+                "displayRepeatCount": 0,
+                "answerKeys": []
+            },
+            {
+                "autoContent": true,
+                "maxPossibleRepeats": 1,
+                "requiredRepeats": 1,
+                "displayRepeatCount": 0,
+                "answerKeysPerRow": 5,
+                "shuffleAnswerChoices": false,
+                "answerKeys": [
+                    {
+                        "content": "17",
+                        "answerCodes": [
+                            "mk8a"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "18",
+                        "answerCodes": [
+                            "mk8b"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "19",
+                        "answerCodes": [
+                            "mk8c"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    1
+                                ]
+                            ]
+                        ],
+                        "answerExplanation": "<p><span class='audio-enabled'><span class='em-answer'>19 is the correct answer.</span></span></p><p><span class='audio-enabled'>Each cut increases the total number of pieces by 1. After 53 cuts, the count increased by 53.</span></p><p><span class='audio-enabled'>Starting pieces = 72 − 53 = <span class='em-answer'>19</span>.</span></p>"
+                    },
+                    {
+                        "content": "20",
+                        "answerCodes": [
+                            "mk8d"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "21",
+                        "answerCodes": [
+                            "mk8e"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    }
+                ]
+            }
+        ],
+        "explanation": "STATIC"
+    },
+    {
+        "scoringPolicy": {
+            "points": 3,
+            "negativePoints": 0.75,
+            "unansweredPenalty": 0,
+            "allowPartialScoring": 0
+        },
+        "questionType": "MULTIPLE_CHOICE",
+        "exerciseDesc": "Minimum blocks to move in a sliding-block puzzle to create space for one more block",
+        "focusFirstInput": true,
+        "totalPoints": 3,
+        "allowPartialScoring": false,
+        "twistiness": 2,
+        "variation": 1,
+        "questionStatus": "PENDING_REVIEW",
+        "skillCategoryCode": "VIS3D-VIEWS",
+        "rangeDesc": "",
+        "isQuestionCopyrighted": true,
+        "credit": "© Känguru der Mathematik / Math Kangaroo, Austria, 2010",
+        "tags": [
+            "spatial-reasoning",
+            "sliding-blocks",
+            "minimum-moves"
+        ],
+        "parts": [
+            {
+                "autoContent": false,
+                "content": "<p><span class='audio-enabled'>In the box are seven blocks. It is possible to slide the blocks around so that another block can be added to the box. What is the minimum number of blocks that must be moved?</span></p><img src='/assets/MATH-KANGAROO/cadet/MATH-KANGAROO---cadet---2010---2010---G-7-8---actual---001-Q09-001.svg' style='width:160px; height:auto;' class='mb-2' />",
+                "maxPossibleRepeats": 1,
+                "requiredRepeats": 1,
+                "displayRepeatCount": 0,
+                "answerKeys": []
+            },
+            {
+                "autoContent": true,
+                "maxPossibleRepeats": 1,
+                "requiredRepeats": 1,
+                "displayRepeatCount": 0,
+                "answerKeysPerRow": 3,
+                "shuffleAnswerChoices": false,
+                "answerKeys": [
+                    {
+                        "content": "2",
+                        "answerCodes": [
+                            "mk9a"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "3",
+                        "answerCodes": [
+                            "mk9b"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    1
+                                ]
+                            ]
+                        ],
+                        "answerExplanation": "<p><span class='audio-enabled'><span class='em-answer'>3 is the correct answer.</span></span></p><p><span class='audio-enabled'>By carefully analysing the layout, 3 blocks must be slid to open a space large enough to fit the 8th block.</span></p>"
+                    },
+                    {
+                        "content": "4",
+                        "answerCodes": [
+                            "mk9c"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "5",
+                        "answerCodes": [
+                            "mk9d"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "It is not possible.",
+                        "answerCodes": [
+                            "mk9e"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    }
+                ]
+            }
+        ],
+        "explanation": "STATIC"
+    },
+    {
+        "scoringPolicy": {
+            "points": 3,
+            "negativePoints": 0.75,
+            "unansweredPenalty": 0,
+            "allowPartialScoring": 0
+        },
+        "questionType": "MULTIPLE_CHOICE",
+        "exerciseDesc": "Subtract sum of first 100 odd numbers from sum of first 100 even numbers",
+        "focusFirstInput": true,
+        "totalPoints": 3,
+        "allowPartialScoring": false,
+        "twistiness": 1,
+        "variation": 1,
+        "questionStatus": "PENDING_REVIEW",
+        "skillCategoryCode": "EVENODD-SUM-N",
+        "rangeDesc": "",
+        "isQuestionCopyrighted": true,
+        "credit": "© Känguru der Mathematik / Math Kangaroo, Austria, 2010",
+        "tags": [
+            "even-odd",
+            "sum",
+            "consecutive"
+        ],
+        "parts": [
+            {
+                "autoContent": false,
+                "content": "<p><span class='audio-enabled'>The sum of the first hundred positive odd numbers is deducted from the sum of the first hundred positive even numbers. What is the result?</span></p>",
+                "maxPossibleRepeats": 1,
+                "requiredRepeats": 1,
+                "displayRepeatCount": 0,
+                "answerKeys": []
+            },
+            {
+                "autoContent": true,
+                "maxPossibleRepeats": 1,
+                "requiredRepeats": 1,
+                "displayRepeatCount": 0,
+                "answerKeysPerRow": 3,
+                "shuffleAnswerChoices": false,
+                "answerKeys": [
+                    {
+                        "content": "0",
+                        "answerCodes": [
+                            "mk10a"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "50",
+                        "answerCodes": [
+                            "mk10b"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "100",
+                        "answerCodes": [
+                            "mk10c"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    1
+                                ]
+                            ]
+                        ],
+                        "answerExplanation": "<p><span class='audio-enabled'><span class='em-answer'>100 is the correct answer.</span></span></p><p><span class='audio-enabled'>The n-th even number minus the n-th odd number = 2n − (2n − 1) = 1.</span></p><p><span class='audio-enabled'>There are 100 such pairs, so the total difference = 100 × 1 = <span class='em-answer'>100</span>.</span></p>"
+                    },
+                    {
+                        "content": "10100",
+                        "answerCodes": [
+                            "mk10d"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "15150",
+                        "answerCodes": [
+                            "mk10e"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    }
+                ]
+            }
+        ],
+        "explanation": "STATIC"
+    },
+    {
+        "scoringPolicy": {
+            "points": 4,
+            "negativePoints": 1,
+            "unansweredPenalty": 0,
+            "allowPartialScoring": 0
+        },
+        "questionType": "MULTIPLE_CHOICE",
+        "exerciseDesc": "Find minimum pieces to cut a cake so it can be shared equally by 3, 5, or 6 people",
+        "focusFirstInput": true,
+        "totalPoints": 4,
+        "allowPartialScoring": false,
+        "twistiness": 2,
+        "variation": 1,
+        "questionStatus": "PENDING_REVIEW",
+        "skillCategoryCode": "DIVMOD-PATTERN-DIST",
+        "rangeDesc": "",
+        "isQuestionCopyrighted": true,
+        "credit": "© Känguru der Mathematik / Math Kangaroo, Austria, 2010",
+        "tags": [
+            "LCM",
+            "cake",
+            "equal-sharing"
+        ],
+        "parts": [
+            {
+                "autoContent": false,
+                "content": "<p><span class='audio-enabled'>Grandma has baked a cake for her grandchildren. She does not know if today 3, 5 or all 6 grandchildren will come. Into how many pieces does she have to cut the cake in order to be sure that all grandchildren present will get the same amount of cake?</span></p>",
+                "maxPossibleRepeats": 1,
+                "requiredRepeats": 1,
+                "displayRepeatCount": 0,
+                "answerKeys": []
+            },
+            {
+                "autoContent": true,
+                "maxPossibleRepeats": 1,
+                "requiredRepeats": 1,
+                "displayRepeatCount": 0,
+                "answerKeysPerRow": 5,
+                "shuffleAnswerChoices": false,
+                "answerKeys": [
+                    {
+                        "content": "12",
+                        "answerCodes": [
+                            "mk11a"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "15",
+                        "answerCodes": [
+                            "mk11b"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "18",
+                        "answerCodes": [
+                            "mk11c"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "24",
+                        "answerCodes": [
+                            "mk11d"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "30",
+                        "answerCodes": [
+                            "mk11e"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    1
+                                ]
+                            ]
+                        ],
+                        "answerExplanation": "<p><span class='audio-enabled'><span class='em-answer'>30 is the correct answer.</span></span></p><p><span class='audio-enabled'>The cake must be divisible equally by 3, 5, or 6 people. The LCM(3, 5, 6) = 30.</span></p><p><span class='audio-enabled'>Cutting into <span class='em-answer'>30</span> pieces ensures equal portions for any of the three possible group sizes.</span></p>"
+                    }
+                ]
+            }
+        ],
+        "explanation": "STATIC"
+    },
+    {
+        "scoringPolicy": {
+            "points": 4,
+            "negativePoints": 1,
+            "unansweredPenalty": 0,
+            "allowPartialScoring": 0
+        },
+        "questionType": "MULTIPLE_CHOICE",
+        "exerciseDesc": "Find smallest two-digit number not expressible as sum of three different single-digit natural numbers",
+        "focusFirstInput": true,
+        "totalPoints": 4,
+        "allowPartialScoring": false,
+        "twistiness": 2,
+        "variation": 1,
+        "questionStatus": "PENDING_REVIEW",
+        "skillCategoryCode": "SYSCOUNT-NO-REPEAT",
+        "rangeDesc": "",
+        "isQuestionCopyrighted": true,
+        "credit": "© Känguru der Mathematik / Math Kangaroo, Austria, 2010",
+        "tags": [
+            "single-digit",
+            "sum",
+            "smallest"
+        ],
+        "parts": [
+            {
+                "autoContent": false,
+                "content": "<p><span class='audio-enabled'>Which of the following two-digit numbers is the smallest which cannot be made by adding three different single-digit natural numbers?</span></p>",
+                "maxPossibleRepeats": 1,
+                "requiredRepeats": 1,
+                "displayRepeatCount": 0,
+                "answerKeys": []
+            },
+            {
+                "autoContent": true,
+                "maxPossibleRepeats": 1,
+                "requiredRepeats": 1,
+                "displayRepeatCount": 0,
+                "answerKeysPerRow": 5,
+                "shuffleAnswerChoices": false,
+                "answerKeys": [
+                    {
+                        "content": "10",
+                        "answerCodes": [
+                            "mk12a"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "15",
+                        "answerCodes": [
+                            "mk12b"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "23",
+                        "answerCodes": [
+                            "mk12c"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "25",
+                        "answerCodes": [
+                            "mk12d"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    1
+                                ]
+                            ]
+                        ],
+                        "answerExplanation": "<p><span class='audio-enabled'><span class='em-answer'>25 is the correct answer.</span></span></p><p><span class='audio-enabled'>The maximum sum of three different single-digit naturals is 7 + 8 + 9 = 24. So any number ≥ 25 cannot be formed. Since 24 = 7+8+9 and 23 = 6+8+9 are possible, the smallest two-digit number that cannot be formed is <span class='em-answer'>25</span>.</span></p>"
+                    },
+                    {
+                        "content": "28",
+                        "answerCodes": [
+                            "mk12e"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    }
+                ]
+            }
+        ],
+        "explanation": "STATIC"
+    },
+    {
+        "scoringPolicy": {
+            "points": 4,
+            "negativePoints": 1,
+            "unansweredPenalty": 0,
+            "allowPartialScoring": 0
+        },
+        "questionType": "MULTIPLE_CHOICE",
+        "exerciseDesc": "Find angle ABC in quadrilateral ABCD with AD=BC and given angles",
+        "focusFirstInput": true,
+        "totalPoints": 4,
+        "allowPartialScoring": false,
+        "twistiness": 3,
+        "variation": 1,
+        "questionStatus": "PENDING_REVIEW",
+        "skillCategoryCode": "QUAD-ANGLE-SUM-APPLY",
+        "rangeDesc": "",
+        "isQuestionCopyrighted": true,
+        "credit": "© Känguru der Mathematik / Math Kangaroo, Austria, 2010",
+        "tags": [
+            "quadrilateral",
+            "angles",
+            "isosceles-triangle"
+        ],
+        "parts": [
+            {
+                "autoContent": false,
+                "content": "<p><span class='audio-enabled'>In the quadrilateral ABCD AD = BC, ∠DAC = 50°, ∠DCA = 65° and ∠ACB = 70°. How big is ∠ABC?</span></p><img src='/assets/MATH-KANGAROO/cadet/MATH-KANGAROO---cadet---2010---2010---G-7-8---actual---001-Q13-001.svg' style='width:180px; height:auto;' class='mb-2' />",
+                "maxPossibleRepeats": 1,
+                "requiredRepeats": 1,
+                "displayRepeatCount": 0,
+                "answerKeys": []
+            },
+            {
+                "autoContent": true,
+                "maxPossibleRepeats": 1,
+                "requiredRepeats": 1,
+                "displayRepeatCount": 0,
+                "answerKeysPerRow": 3,
+                "shuffleAnswerChoices": false,
+                "answerKeys": [
+                    {
+                        "content": "50°",
+                        "answerCodes": [
+                            "mk13a"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "55°",
+                        "answerCodes": [
+                            "mk13b"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    1
+                                ]
+                            ]
+                        ],
+                        "answerExplanation": "<p><span class='audio-enabled'><span class='em-answer'>55° is the correct answer.</span></span></p><p><span class='audio-enabled'>In triangle DAC: ∠DAC = 50°, ∠DCA = 65°, so ∠ADC = 180° − 50° − 65° = 65°.</span></p><p><span class='audio-enabled'>Since ∠DCA = ∠ADC = 65°, triangle DAC is isosceles with AD = AC.</span></p><p><span class='audio-enabled'>Given AD = BC, we get BC = AC, so triangle ABC is isosceles.</span></p><p><span class='audio-enabled'>∠ACB = 70°, so ∠ABC = (180° − 70°) ÷ 2 = <span class='em-answer'>55°</span>.</span></p>"
+                    },
+                    {
+                        "content": "60°",
+                        "answerCodes": [
+                            "mk13c"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "65°",
+                        "answerCodes": [
+                            "mk13d"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "It is not clear.",
+                        "answerCodes": [
+                            "mk13e"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    }
+                ]
+            }
+        ],
+        "explanation": "STATIC"
+    },
+    {
+        "scoringPolicy": {
+            "points": 4,
+            "negativePoints": 1,
+            "unansweredPenalty": 0,
+            "allowPartialScoring": 0
+        },
+        "questionType": "MULTIPLE_CHOICE",
+        "exerciseDesc": "Proportional time to sew strips together (fence-post principle for seams)",
+        "focusFirstInput": true,
+        "totalPoints": 4,
+        "allowPartialScoring": false,
+        "twistiness": 1,
+        "variation": 1,
+        "questionStatus": "PENDING_REVIEW",
+        "skillCategoryCode": "FENCE-WP",
+        "rangeDesc": "",
+        "isQuestionCopyrighted": true,
+        "credit": "© Känguru der Mathematik / Math Kangaroo, Austria, 2010",
+        "tags": [
+            "proportional-reasoning",
+            "sewing",
+            "seams"
+        ],
+        "parts": [
+            {
+                "autoContent": false,
+                "content": "<p><span class='audio-enabled'>In order to sew together three short strips of cloth to get one long strip Cathy needs 18 minutes. How much time does she need to sew together a really long piece consisting of six short strips?</span></p>",
+                "maxPossibleRepeats": 1,
+                "requiredRepeats": 1,
+                "displayRepeatCount": 0,
+                "answerKeys": []
+            },
+            {
+                "autoContent": true,
+                "maxPossibleRepeats": 1,
+                "requiredRepeats": 1,
+                "displayRepeatCount": 0,
+                "answerKeysPerRow": 3,
+                "shuffleAnswerChoices": false,
+                "answerKeys": [
+                    {
+                        "content": "27 minutes",
+                        "answerCodes": [
+                            "mk14a"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "30 minutes",
+                        "answerCodes": [
+                            "mk14b"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "36 minutes",
+                        "answerCodes": [
+                            "mk14c"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "45 minutes",
+                        "answerCodes": [
+                            "mk14d"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    1
+                                ]
+                            ]
+                        ],
+                        "answerExplanation": "<p><span class='audio-enabled'><span class='em-answer'>45 minutes is the correct answer.</span></span></p><p><span class='audio-enabled'>Joining 3 strips requires 2 seams (3 − 1 = 2), which takes 18 minutes, so 1 seam = 9 minutes.</span></p><p><span class='audio-enabled'>Joining 6 strips requires 5 seams (6 − 1 = 5). Time = 5 × 9 = <span class='em-answer'>45 minutes</span>.</span></p>"
+                    },
+                    {
+                        "content": "60 minutes",
+                        "answerCodes": [
+                            "mk14e"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    }
+                ]
+            }
+        ],
+        "explanation": "STATIC"
+    },
+    {
+        "scoringPolicy": {
+            "points": 4,
+            "negativePoints": 1,
+            "unansweredPenalty": 0,
+            "allowPartialScoring": 0
+        },
+        "questionType": "MULTIPLE_CHOICE",
+        "exerciseDesc": "Visual rotation of wood with a band wrapped around it",
+        "focusFirstInput": true,
+        "totalPoints": 4,
+        "allowPartialScoring": false,
+        "twistiness": 2,
+        "variation": 1,
+        "questionStatus": "PENDING_REVIEW",
+        "skillCategoryCode": "VIS2D-ROTATE",
+        "rangeDesc": "",
+        "isQuestionCopyrighted": true,
+        "credit": "© Känguru der Mathematik / Math Kangaroo, Austria, 2010",
+        "tags": [
+            "spatial-rotation",
+            "visual-reasoning"
+        ],
+        "parts": [
+            {
+                "autoContent": false,
+                "content": "<p><span class='audio-enabled'>Andrea wraps a band around a piece of wood. She then turns the wood around as pictured. What does the wood now look like?</span></p><img src='/assets/MATH-KANGAROO/cadet/MATH-KANGAROO---cadet---2010---2010---G-7-8---actual---001-Q15-001.svg' style='width:200px; height:auto;' class='mb-2' />",
+                "maxPossibleRepeats": 1,
+                "requiredRepeats": 1,
+                "displayRepeatCount": 0,
+                "answerKeys": []
+            },
+            {
+                "autoContent": true,
+                "maxPossibleRepeats": 1,
+                "requiredRepeats": 1,
+                "displayRepeatCount": 0,
+                "answerKeysPerRow": 3,
+                "shuffleAnswerChoices": false,
+                "answerKeys": [
+                    {
+                        "content": "<img src='/assets/MATH-KANGAROO/cadet/MATH-KANGAROO---cadet---2010---2010---G-7-8---actual---001-Q15-002.svg' style='width:160px; height:auto;' class='mb-2' />",
+                        "answerCodes": [
+                            "mk15a"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "<img src='/assets/MATH-KANGAROO/cadet/MATH-KANGAROO---cadet---2010---2010---G-7-8---actual---001-Q15-003.svg' style='width:160px; height:auto;' class='mb-2' />",
+                        "answerCodes": [
+                            "mk15b"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    1
+                                ]
+                            ]
+                        ],
+                        "answerExplanation": "<p><span class='audio-enabled'><span class='em-answer'>This is the correct answer.</span></span></p><p><span class='audio-enabled'>After rotating the wood as shown, the band's crossing pattern shifts to match this view.</span></p>"
+                    },
+                    {
+                        "content": "<img src='/assets/MATH-KANGAROO/cadet/MATH-KANGAROO---cadet---2010---2010---G-7-8---actual---001-Q15-004.svg' style='width:160px; height:auto;' class='mb-2' />",
+                        "answerCodes": [
+                            "mk15c"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "<img src='/assets/MATH-KANGAROO/cadet/MATH-KANGAROO---cadet---2010---2010---G-7-8---actual---001-Q15-005.svg' style='width:160px; height:auto;' class='mb-2' />",
+                        "answerCodes": [
+                            "mk15d"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "<img src='/assets/MATH-KANGAROO/cadet/MATH-KANGAROO---cadet---2010---2010---G-7-8---actual---001-Q15-006.svg' style='width:160px; height:auto;' class='mb-2' />",
+                        "answerCodes": [
+                            "mk15e"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    }
+                ]
+            }
+        ],
+        "explanation": "STATIC"
+    },
+    {
+        "scoringPolicy": {
+            "points": 4,
+            "negativePoints": 1,
+            "unansweredPenalty": 0,
+            "allowPartialScoring": 0
+        },
+        "questionType": "MULTIPLE_CHOICE",
+        "exerciseDesc": "Count distinct black-and-white colorings of a 2×2 grid under rotation",
+        "focusFirstInput": true,
+        "totalPoints": 4,
+        "allowPartialScoring": false,
+        "twistiness": 2,
+        "variation": 1,
+        "questionStatus": "PENDING_REVIEW",
+        "skillCategoryCode": "DIVMOD-PATTERN-COLOR",
+        "rangeDesc": "",
+        "isQuestionCopyrighted": true,
+        "credit": "© Känguru der Mathematik / Math Kangaroo, Austria, 2010",
+        "tags": [
+            "coloring",
+            "rotation",
+            "symmetry",
+            "counting"
+        ],
+        "parts": [
+            {
+                "autoContent": false,
+                "content": "<p><span class='audio-enabled'>A square is split into 4 smaller squares. All small squares should either be coloured in white or black. How many ways are there to colour the big square? (patterns are the same if they can be – as shown in the picture – transformed into one another by rotation.)</span></p><img src='/assets/MATH-KANGAROO/cadet/MATH-KANGAROO---cadet---2010---2010---G-7-8---actual---001-Q16-001.svg' style='width:160px; height:auto;' class='mb-2' />",
+                "maxPossibleRepeats": 1,
+                "requiredRepeats": 1,
+                "displayRepeatCount": 0,
+                "answerKeys": []
+            },
+            {
+                "autoContent": true,
+                "maxPossibleRepeats": 1,
+                "requiredRepeats": 1,
+                "displayRepeatCount": 0,
+                "answerKeysPerRow": 5,
+                "shuffleAnswerChoices": false,
+                "answerKeys": [
+                    {
+                        "content": "5",
+                        "answerCodes": [
+                            "mk16a"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "6",
+                        "answerCodes": [
+                            "mk16b"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    1
+                                ]
+                            ]
+                        ],
+                        "answerExplanation": "<p><span class='audio-enabled'><span class='em-answer'>6 is the correct answer.</span></span></p><p><span class='audio-enabled'>The 6 distinct patterns (up to rotation) are: all white (1), all black (1), one black corner (1), two adjacent black squares (1), two diagonal black squares (1), three black squares (1). Total = <span class='em-answer'>6</span>.</span></p>"
+                    },
+                    {
+                        "content": "7",
+                        "answerCodes": [
+                            "mk16c"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "8",
+                        "answerCodes": [
+                            "mk16d"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "9",
+                        "answerCodes": [
+                            "mk16e"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    }
+                ]
+            }
+        ],
+        "explanation": "STATIC"
+    },
+    {
+        "scoringPolicy": {
+            "points": 4,
+            "negativePoints": 1,
+            "unansweredPenalty": 0,
+            "allowPartialScoring": 0
+        },
+        "questionType": "MULTIPLE_CHOICE",
+        "exerciseDesc": "Find difference between white and red counters given constraints",
+        "focusFirstInput": true,
+        "totalPoints": 4,
+        "allowPartialScoring": false,
+        "twistiness": 2,
+        "variation": 1,
+        "questionStatus": "PENDING_REVIEW",
+        "skillCategoryCode": "ALGEBRA-WP",
+        "rangeDesc": "",
+        "isQuestionCopyrighted": true,
+        "credit": "© Känguru der Mathematik / Math Kangaroo, Austria, 2010",
+        "tags": [
+            "algebra",
+            "counters",
+            "equations"
+        ],
+        "parts": [
+            {
+                "autoContent": false,
+                "content": "<p><span class='audio-enabled'>In a box are 50 counters: white ones, blue ones and red ones. There are eleven times as many white ones as blue ones. There are less red ones than white ones, but more red ones than blue ones. By how much is the number of red counters less than the number of white counters in the box?</span></p>",
+                "maxPossibleRepeats": 1,
+                "requiredRepeats": 1,
+                "displayRepeatCount": 0,
+                "answerKeys": []
+            },
+            {
+                "autoContent": true,
+                "maxPossibleRepeats": 1,
+                "requiredRepeats": 1,
+                "displayRepeatCount": 0,
+                "answerKeysPerRow": 5,
+                "shuffleAnswerChoices": false,
+                "answerKeys": [
+                    {
+                        "content": "2",
+                        "answerCodes": [
+                            "mk17a"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "11",
+                        "answerCodes": [
+                            "mk17b"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "19",
+                        "answerCodes": [
+                            "mk17c"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    1
+                                ]
+                            ]
+                        ],
+                        "answerExplanation": "<p><span class='audio-enabled'><span class='em-answer'>19 is the correct answer.</span></span></p><p><span class='audio-enabled'>Let blue = b, white = 11b. Then 11b + b + red = 50, so red = 50 − 12b.</span></p><p><span class='audio-enabled'>Constraint: b &lt; red &lt; 11b. Try b = 3: red = 50 − 36 = 14. Check: 3 &lt; 14 &lt; 33. ✓</span></p><p><span class='audio-enabled'>White − red = 33 − 14 = <span class='em-answer'>19</span>.</span></p>"
+                    },
+                    {
+                        "content": "22",
+                        "answerCodes": [
+                            "mk17d"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "30",
+                        "answerCodes": [
+                            "mk17e"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    }
+                ]
+            }
+        ],
+        "explanation": "STATIC"
+    },
+    {
+        "scoringPolicy": {
+            "points": 4,
+            "negativePoints": 1,
+            "unansweredPenalty": 0,
+            "allowPartialScoring": 0
+        },
+        "questionType": "MULTIPLE_CHOICE",
+        "exerciseDesc": "Find length PX given that grey area equals half of rectangle ABCD",
+        "focusFirstInput": true,
+        "totalPoints": 4,
+        "allowPartialScoring": false,
+        "twistiness": 2,
+        "variation": 1,
+        "questionStatus": "PENDING_REVIEW",
+        "skillCategoryCode": "COMPAREA-SHADED",
+        "rangeDesc": "",
+        "isQuestionCopyrighted": true,
+        "credit": "© Känguru der Mathematik / Math Kangaroo, Austria, 2010",
+        "tags": [
+            "area",
+            "rectangle",
+            "square",
+            "overlap"
+        ],
+        "parts": [
+            {
+                "autoContent": false,
+                "content": "<p><span class='audio-enabled'>In the figure ABCD is a rectangle and PQRS a square. The area of the grey part is half as big as the area of ABCD. How long is the side PX?</span></p><img src='/assets/MATH-KANGAROO/cadet/MATH-KANGAROO---cadet---2010---2010---G-7-8---actual---001-Q18-001.svg' style='width:220px; height:auto;' class='mb-2' />",
+                "maxPossibleRepeats": 1,
+                "requiredRepeats": 1,
+                "displayRepeatCount": 0,
+                "answerKeys": []
+            },
+            {
+                "autoContent": true,
+                "maxPossibleRepeats": 1,
+                "requiredRepeats": 1,
+                "displayRepeatCount": 0,
+                "answerKeysPerRow": 5,
+                "shuffleAnswerChoices": false,
+                "answerKeys": [
+                    {
+                        "content": "1",
+                        "answerCodes": [
+                            "mk18a"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    1
+                                ]
+                            ]
+                        ],
+                        "answerExplanation": "<p><span class='audio-enabled'><span class='em-answer'>1 is the correct answer.</span></span></p><p><span class='audio-enabled'>Rectangle ABCD: width = 10, height = 6. Area = 60. Half = 30.</span></p><p><span class='audio-enabled'>Square PQRS has side = 6. It overhangs the rectangle by PX on the left. Grey area (part of square inside rectangle) = (6 − PX) × 6 = 30.</span></p><p><span class='audio-enabled'>6 − PX = 5, so PX = <span class='em-answer'>1</span>.</span></p>"
+                    },
+                    {
+                        "content": "1.5",
+                        "answerCodes": [
+                            "mk18b"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "2",
+                        "answerCodes": [
+                            "mk18c"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "2.5",
+                        "answerCodes": [
+                            "mk18d"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "4",
+                        "answerCodes": [
+                            "mk18e"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    }
+                ]
+            }
+        ],
+        "explanation": "STATIC"
+    },
+    {
+        "scoringPolicy": {
+            "points": 4,
+            "negativePoints": 1,
+            "unansweredPenalty": 0,
+            "allowPartialScoring": 0
+        },
+        "questionType": "MULTIPLE_CHOICE",
+        "exerciseDesc": "Minimum number of lines to divide a plane into exactly 5 sections",
+        "focusFirstInput": true,
+        "totalPoints": 4,
+        "allowPartialScoring": false,
+        "twistiness": 2,
+        "variation": 1,
+        "questionStatus": "PENDING_REVIEW",
+        "skillCategoryCode": "SYSCOUNT-CASES",
+        "rangeDesc": "",
+        "isQuestionCopyrighted": true,
+        "credit": "© Känguru der Mathematik / Math Kangaroo, Austria, 2010",
+        "tags": [
+            "lines",
+            "plane-division",
+            "sections"
+        ],
+        "parts": [
+            {
+                "autoContent": false,
+                "content": "<p><span class='audio-enabled'>What is the smallest number of straight lines with which a plane can be divided into exactly 5 sections?</span></p>",
+                "maxPossibleRepeats": 1,
+                "requiredRepeats": 1,
+                "displayRepeatCount": 0,
+                "answerKeys": []
+            },
+            {
+                "autoContent": true,
+                "maxPossibleRepeats": 1,
+                "requiredRepeats": 1,
+                "displayRepeatCount": 0,
+                "answerKeysPerRow": 3,
+                "shuffleAnswerChoices": false,
+                "answerKeys": [
+                    {
+                        "content": "3",
+                        "answerCodes": [
+                            "mk19a"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "4",
+                        "answerCodes": [
+                            "mk19b"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    1
+                                ]
+                            ]
+                        ],
+                        "answerExplanation": "<p><span class='audio-enabled'><span class='em-answer'>4 is the correct answer.</span></span></p><p><span class='audio-enabled'>4 parallel lines divide the plane into 5 strips (sections). With fewer lines, 5 sections cannot be achieved: 3 lines give at most 7 sections but cannot give exactly 5 with minimum lines. 4 parallel lines gives exactly <span class='em-answer'>5 sections</span>.</span></p>"
+                    },
+                    {
+                        "content": "5",
+                        "answerCodes": [
+                            "mk19c"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "6",
+                        "answerCodes": [
+                            "mk19d"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "another number",
+                        "answerCodes": [
+                            "mk19e"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    }
+                ]
+            }
+        ],
+        "explanation": "STATIC"
+    },
+    {
+        "scoringPolicy": {
+            "points": 4,
+            "negativePoints": 1,
+            "unansweredPenalty": 0,
+            "allowPartialScoring": 0
+        },
+        "questionType": "MULTIPLE_CHOICE",
+        "exerciseDesc": "Determine the largest of five variables given a chain of equalities",
+        "focusFirstInput": true,
+        "totalPoints": 4,
+        "allowPartialScoring": false,
+        "twistiness": 1,
+        "variation": 1,
+        "questionStatus": "PENDING_REVIEW",
+        "skillCategoryCode": "ALGEBRA-VARIABLE",
+        "rangeDesc": "",
+        "isQuestionCopyrighted": true,
+        "credit": "© Känguru der Mathematik / Math Kangaroo, Austria, 2010",
+        "tags": [
+            "algebra",
+            "variables",
+            "chain-equality"
+        ],
+        "parts": [
+            {
+                "autoContent": false,
+                "content": "<p><span class='audio-enabled'>Which of the numbers a, b, c, d and e is biggest if a − 1 = b + 2 = c − 3 = d + 4 = e − 4?</span></p>",
+                "maxPossibleRepeats": 1,
+                "requiredRepeats": 1,
+                "displayRepeatCount": 0,
+                "answerKeys": []
+            },
+            {
+                "autoContent": true,
+                "maxPossibleRepeats": 1,
+                "requiredRepeats": 1,
+                "displayRepeatCount": 0,
+                "answerKeysPerRow": 5,
+                "shuffleAnswerChoices": false,
+                "answerKeys": [
+                    {
+                        "content": "a",
+                        "answerCodes": [
+                            "mk20a"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "b",
+                        "answerCodes": [
+                            "mk20b"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "c",
+                        "answerCodes": [
+                            "mk20c"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "d",
+                        "answerCodes": [
+                            "mk20d"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "e",
+                        "answerCodes": [
+                            "mk20e"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    1
+                                ]
+                            ]
+                        ],
+                        "answerExplanation": "<p><span class='audio-enabled'><span class='em-answer'>e is the correct answer.</span></span></p><p><span class='audio-enabled'>Let the common value = k. Then a = k+1, b = k−2, c = k+3, d = k−4, e = k+4.</span></p><p><span class='audio-enabled'>The largest value is e = k + 4, so <span class='em-answer'>e</span> is the biggest.</span></p>"
+                    }
+                ]
+            }
+        ],
+        "explanation": "STATIC"
+    },
+    {
+        "scoringPolicy": {
+            "points": 5,
+            "negativePoints": 1.25,
+            "unansweredPenalty": 0,
+            "allowPartialScoring": 0
+        },
+        "questionType": "MULTIPLE_CHOICE",
+        "exerciseDesc": "Find the grey fraction of area in a figure with nested semicircles",
+        "focusFirstInput": true,
+        "totalPoints": 5,
+        "allowPartialScoring": false,
+        "twistiness": 3,
+        "variation": 1,
+        "questionStatus": "PENDING_REVIEW",
+        "skillCategoryCode": "CIRCGEO-AREA-SECTOR",
+        "rangeDesc": "",
+        "isQuestionCopyrighted": true,
+        "credit": "© Känguru der Mathematik / Math Kangaroo, Austria, 2010",
+        "tags": [
+            "semicircle",
+            "area",
+            "fraction"
+        ],
+        "parts": [
+            {
+                "autoContent": false,
+                "content": "<p><span class='audio-enabled'>In the figure we see semicircles with radii 2 cm, 4 cm or 8 cm. What fraction of the area is grey?</span></p><img src='/assets/MATH-KANGAROO/cadet/MATH-KANGAROO---cadet---2010---2010---G-7-8---actual---001-Q21-001.svg' style='width:200px; height:auto;' class='mb-2' />",
+                "maxPossibleRepeats": 1,
+                "requiredRepeats": 1,
+                "displayRepeatCount": 0,
+                "answerKeys": []
+            },
+            {
+                "autoContent": true,
+                "maxPossibleRepeats": 1,
+                "requiredRepeats": 1,
+                "displayRepeatCount": 0,
+                "answerKeysPerRow": 3,
+                "shuffleAnswerChoices": false,
+                "answerKeys": [
+                    {
+                        "content": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/3\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>3</mn></mfrac></mstyle></math>",
+                        "answerCodes": [
+                            "mk21a"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/4\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>4</mn></mfrac></mstyle></math>",
+                        "answerCodes": [
+                            "mk21b"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    1
+                                ]
+                            ]
+                        ],
+                        "answerExplanation": "<p><span class='audio-enabled'><span class='em-answer'>1/4 is the correct answer.</span></span></p><p><span class='audio-enabled'>Large semicircle (r=8) area = 32π. The grey region has area 8π (equal to the medium semicircle r=4 minus the small semicircle r=2, combined appropriately).</span></p><p><span class='audio-enabled'>Grey fraction = 8π ÷ 32π = <span class='em-answer'>1/4</span>.</span></p>"
+                    },
+                    {
+                        "content": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/5\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>5</mn></mfrac></mstyle></math>",
+                        "answerCodes": [
+                            "mk21c"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"3/4\"><mstyle displaystyle=\"true\"><mfrac><mn>3</mn><mn>4</mn></mfrac></mstyle></math>",
+                        "answerCodes": [
+                            "mk21d"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"2/3\"><mstyle displaystyle=\"true\"><mfrac><mn>2</mn><mn>3</mn></mfrac></mstyle></math>",
+                        "answerCodes": [
+                            "mk21e"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    }
+                ]
+            }
+        ],
+        "explanation": "STATIC"
+    },
+    {
+        "scoringPolicy": {
+            "points": 5,
+            "negativePoints": 1.25,
+            "unansweredPenalty": 0,
+            "allowPartialScoring": 0
+        },
+        "questionType": "MULTIPLE_CHOICE",
+        "exerciseDesc": "Find the number in the question-mark region of overlapping circles where each circle sums to 11",
+        "focusFirstInput": true,
+        "totalPoints": 5,
+        "allowPartialScoring": false,
+        "twistiness": 3,
+        "variation": 1,
+        "questionStatus": "PENDING_REVIEW",
+        "skillCategoryCode": "MAGIC-FILL-MULTI",
+        "rangeDesc": "3x3",
+        "isQuestionCopyrighted": true,
+        "credit": "© Känguru der Mathematik / Math Kangaroo, Austria, 2010",
+        "tags": [
+            "circles",
+            "regions",
+            "number-placement"
+        ],
+        "parts": [
+            {
+                "autoContent": false,
+                "content": "<p><span class='audio-enabled'>In the figure there are nine regions inside the circles. The numbers 1 to 9 should be written in the regions so that the sum of the numbers in each circle is exactly 11. Which number has to go in the region with the question mark?</span></p><img src='/assets/MATH-KANGAROO/cadet/MATH-KANGAROO---cadet---2010---2010---G-7-8---actual---001-Q22-001.svg' style='width:200px; height:auto;' class='mb-2' />",
+                "maxPossibleRepeats": 1,
+                "requiredRepeats": 1,
+                "displayRepeatCount": 0,
+                "answerKeys": []
+            },
+            {
+                "autoContent": true,
+                "maxPossibleRepeats": 1,
+                "requiredRepeats": 1,
+                "displayRepeatCount": 0,
+                "answerKeysPerRow": 5,
+                "shuffleAnswerChoices": false,
+                "answerKeys": [
+                    {
+                        "content": "5",
+                        "answerCodes": [
+                            "mk22a"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "6",
+                        "answerCodes": [
+                            "mk22b"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    1
+                                ]
+                            ]
+                        ],
+                        "answerExplanation": "<p><span class='audio-enabled'><span class='em-answer'>6 is the correct answer.</span></span></p><p><span class='audio-enabled'>With three circles each summing to 11, the total = 33. Numbers 1–9 sum to 45. Each overlapping region is counted twice, so 2 × (sum of overlapping regions) = 45 − (sum of non-overlapping) requires careful placement.</span></p><p><span class='audio-enabled'>Working through the constraints systematically gives <span class='em-answer'>6</span> for the question-mark region.</span></p>"
+                    },
+                    {
+                        "content": "7",
+                        "answerCodes": [
+                            "mk22c"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "8",
+                        "answerCodes": [
+                            "mk22d"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "9",
+                        "answerCodes": [
+                            "mk22e"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    }
+                ]
+            }
+        ],
+        "explanation": "STATIC"
+    },
+    {
+        "scoringPolicy": {
+            "points": 5,
+            "negativePoints": 1.25,
+            "unansweredPenalty": 0,
+            "allowPartialScoring": 0
+        },
+        "questionType": "MULTIPLE_CHOICE",
+        "exerciseDesc": "Find minimum hens needed to buy a goose, a turkey and a cock via exchanges",
+        "focusFirstInput": true,
+        "totalPoints": 5,
+        "allowPartialScoring": false,
+        "twistiness": 3,
+        "variation": 1,
+        "questionStatus": "PENDING_REVIEW",
+        "skillCategoryCode": "CHAIN-SYMBOL-VALUE",
+        "rangeDesc": "",
+        "isQuestionCopyrighted": true,
+        "credit": "© Känguru der Mathematik / Math Kangaroo, Austria, 2010",
+        "tags": [
+            "exchange",
+            "equivalence",
+            "optimization"
+        ],
+        "parts": [
+            {
+                "autoContent": false,
+                "content": "<p><span class='audio-enabled'>At the Lumpimarket only exchanges can be made. A cock is worth 4 hens, 3 cocks are worth 1 goose and 2 hens and 5 cocks are worth 5 turkeys. Mister Gagač goes to the market with a load of hens in order to buy a goose, a turkey and a cock. What is the least amount of hens he has to take with him?</span></p>",
+                "maxPossibleRepeats": 1,
+                "requiredRepeats": 1,
+                "displayRepeatCount": 0,
+                "answerKeys": []
+            },
+            {
+                "autoContent": true,
+                "maxPossibleRepeats": 1,
+                "requiredRepeats": 1,
+                "displayRepeatCount": 0,
+                "answerKeysPerRow": 5,
+                "shuffleAnswerChoices": false,
+                "answerKeys": [
+                    {
+                        "content": "15",
+                        "answerCodes": [
+                            "mk23a"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "27",
+                        "answerCodes": [
+                            "mk23b"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "34",
+                        "answerCodes": [
+                            "mk23c"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    1
+                                ]
+                            ]
+                        ],
+                        "answerExplanation": "<p><span class='audio-enabled'><span class='em-answer'>34 is the correct answer.</span></span></p><p><span class='audio-enabled'>1 cock = 4 hens. 1 goose = 3 cocks − 2 hens = 12 − 2 = 10 hens net. 5 turkeys = 2 hens + 5 cocks = 22 hens.</span></p><p><span class='audio-enabled'>Strategy: Trade 12h → 3c → 1g + 2h (net cost 10h). Trade 20h → 5c, use the 2h returned from the goose exchange → 5t (net 20h). Buy 1c → 4h.</span></p><p><span class='audio-enabled'>Total = 10 + 20 + 4 = 34, using the 2h returned from the goose deal for the turkey exchange: <span class='em-answer'>34 hens</span>.</span></p>"
+                    },
+                    {
+                        "content": "41",
+                        "answerCodes": [
+                            "mk23d"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "42",
+                        "answerCodes": [
+                            "mk23e"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    }
+                ]
+            }
+        ],
+        "explanation": "STATIC"
+    },
+    {
+        "scoringPolicy": {
+            "points": 5,
+            "negativePoints": 1.25,
+            "unansweredPenalty": 0,
+            "allowPartialScoring": 0
+        },
+        "questionType": "MULTIPLE_CHOICE",
+        "exerciseDesc": "Identify the impossible paper-strip fold view from five options",
+        "focusFirstInput": true,
+        "totalPoints": 5,
+        "allowPartialScoring": false,
+        "twistiness": 3,
+        "variation": 1,
+        "questionStatus": "PENDING_REVIEW",
+        "skillCategoryCode": "VIS2D-FOLD-PREDICT",
+        "rangeDesc": "",
+        "isQuestionCopyrighted": true,
+        "credit": "© Känguru der Mathematik / Math Kangaroo, Austria, 2010",
+        "tags": [
+            "paper-folding",
+            "spatial-reasoning",
+            "2D-visualization"
+        ],
+        "parts": [
+            {
+                "autoContent": false,
+                "content": "<p><span class='audio-enabled'>A paperstrip is folded three times in the middle. It is then opened again and looked at from the side so that one can see all 7 folds from the side at the same time. Which of the following views is not a possible result?</span></p>",
+                "maxPossibleRepeats": 1,
+                "requiredRepeats": 1,
+                "displayRepeatCount": 0,
+                "answerKeys": []
+            },
+            {
+                "autoContent": true,
+                "maxPossibleRepeats": 1,
+                "requiredRepeats": 1,
+                "displayRepeatCount": 0,
+                "answerKeysPerRow": 1,
+                "shuffleAnswerChoices": false,
+                "answerKeys": [
+                    {
+                        "content": "<img src='/assets/MATH-KANGAROO/cadet/MATH-KANGAROO---cadet---2010---2010---G-7-8---actual---001-Q24-001.svg' style='width:320px; height:auto;' class='mb-2' />",
+                        "answerCodes": [
+                            "mk24a"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "<img src='/assets/MATH-KANGAROO/cadet/MATH-KANGAROO---cadet---2010---2010---G-7-8---actual---001-Q24-002.svg' style='width:320px; height:auto;' class='mb-2' />",
+                        "answerCodes": [
+                            "mk24b"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "<img src='/assets/MATH-KANGAROO/cadet/MATH-KANGAROO---cadet---2010---2010---G-7-8---actual---001-Q24-003.svg' style='width:320px; height:auto;' class='mb-2' />",
+                        "answerCodes": [
+                            "mk24c"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "<img src='/assets/MATH-KANGAROO/cadet/MATH-KANGAROO---cadet---2010---2010---G-7-8---actual---001-Q24-004.svg' style='width:320px; height:auto;' class='mb-2' />",
+                        "answerCodes": [
+                            "mk24d"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    1
+                                ]
+                            ]
+                        ],
+                        "answerExplanation": "<p><span class='audio-enabled'><span class='em-answer'>This view is not a possible result.</span></span></p><p><span class='audio-enabled'>When a strip is folded three times, each fold doubles the number of layers. The resulting fold pattern must be consistent with consecutive folds in the middle. Option D shows a fold pattern that cannot be produced by three successive middle folds.</span></p>"
+                    },
+                    {
+                        "content": "<img src='/assets/MATH-KANGAROO/cadet/MATH-KANGAROO---cadet---2010---2010---G-7-8---actual---001-Q24-005.svg' style='width:320px; height:auto;' class='mb-2' />",
+                        "answerCodes": [
+                            "mk24e"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    }
+                ]
+            }
+        ],
+        "explanation": "STATIC"
+    },
+    {
+        "scoringPolicy": {
+            "points": 5,
+            "negativePoints": 1.25,
+            "unansweredPenalty": 0,
+            "allowPartialScoring": 0
+        },
+        "questionType": "MULTIPLE_CHOICE",
+        "exerciseDesc": "Find number of cards with 4 written given sum of all 18 cards is divisible by 17",
+        "focusFirstInput": true,
+        "totalPoints": 5,
+        "allowPartialScoring": false,
+        "twistiness": 2,
+        "variation": 1,
+        "questionStatus": "PENDING_REVIEW",
+        "skillCategoryCode": "DIVMOD-EQUATION-FILL",
+        "rangeDesc": "",
+        "isQuestionCopyrighted": true,
+        "credit": "© Känguru der Mathematik / Math Kangaroo, Austria, 2010",
+        "tags": [
+            "divisibility",
+            "modular-arithmetic",
+            "cards"
+        ],
+        "parts": [
+            {
+                "autoContent": false,
+                "content": "<p><span class='audio-enabled'>On every one of 18 cards either a 4 or 5 is written. The sum of the numbers on all cards is divisible by 17. On how many cards is the number 4 written?</span></p>",
+                "maxPossibleRepeats": 1,
+                "requiredRepeats": 1,
+                "displayRepeatCount": 0,
+                "answerKeys": []
+            },
+            {
+                "autoContent": true,
+                "maxPossibleRepeats": 1,
+                "requiredRepeats": 1,
+                "displayRepeatCount": 0,
+                "answerKeysPerRow": 5,
+                "shuffleAnswerChoices": false,
+                "answerKeys": [
+                    {
+                        "content": "4",
+                        "answerCodes": [
+                            "mk25a"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "5",
+                        "answerCodes": [
+                            "mk25b"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    1
+                                ]
+                            ]
+                        ],
+                        "answerExplanation": "<p><span class='audio-enabled'><span class='em-answer'>5 is the correct answer.</span></span></p><p><span class='audio-enabled'>Let n = number of cards with 4. Sum = 4n + 5(18 − n) = 90 − n.</span></p><p><span class='audio-enabled'>For sum divisible by 17: 90 − n ≡ 0 (mod 17). Since 90 = 5 × 17 + 5, we get 5 − n ≡ 0 (mod 17), so n = 5.</span></p><p><span class='audio-enabled'>Check: 90 − 5 = 85 = 5 × 17. ✓ Answer: <span class='em-answer'>5 cards</span>.</span></p>"
+                    },
+                    {
+                        "content": "6",
+                        "answerCodes": [
+                            "mk25c"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "7",
+                        "answerCodes": [
+                            "mk25d"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "9",
+                        "answerCodes": [
+                            "mk25e"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    }
+                ]
+            }
+        ],
+        "explanation": "STATIC"
+    },
+    {
+        "scoringPolicy": {
+            "points": 5,
+            "negativePoints": 1.25,
+            "unansweredPenalty": 0,
+            "allowPartialScoring": 0
+        },
+        "questionType": "MULTIPLE_CHOICE",
+        "exerciseDesc": "Find the invariant final number after repeatedly replacing two numbers with their sum minus 1",
+        "focusFirstInput": true,
+        "totalPoints": 5,
+        "allowPartialScoring": false,
+        "twistiness": 3,
+        "variation": 1,
+        "questionStatus": "PENDING_REVIEW",
+        "skillCategoryCode": "GAUSS-WP",
+        "rangeDesc": "",
+        "isQuestionCopyrighted": true,
+        "credit": "© Känguru der Mathematik / Math Kangaroo, Austria, 2010",
+        "tags": [
+            "invariant",
+            "operations",
+            "sum"
+        ],
+        "parts": [
+            {
+                "autoContent": false,
+                "content": "<p><span class='audio-enabled'>The numbers from 1 to 10 are written 10 times each on a board. Now the children play the following game: One child deletes two numbers off the board and writes instead the sum of the two numbers minus 1. Then a second child does the same, and so on until there is only one number left on the board. The last number is</span></p>",
+                "maxPossibleRepeats": 1,
+                "requiredRepeats": 1,
+                "displayRepeatCount": 0,
+                "answerKeys": []
+            },
+            {
+                "autoContent": true,
+                "maxPossibleRepeats": 1,
+                "requiredRepeats": 1,
+                "displayRepeatCount": 0,
+                "answerKeysPerRow": 3,
+                "shuffleAnswerChoices": false,
+                "answerKeys": [
+                    {
+                        "content": "less than 11",
+                        "answerCodes": [
+                            "mk26a"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "11",
+                        "answerCodes": [
+                            "mk26b"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "46",
+                        "answerCodes": [
+                            "mk26c"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    1
+                                ]
+                            ]
+                        ],
+                        "answerExplanation": "<p><span class='audio-enabled'><span class='em-answer'>46 is the correct answer.</span></span></p><p><span class='audio-enabled'>Each operation replaces a, b with (a + b − 1), reducing the total sum by 1. Starting sum = 1 + 2 + ⋯ + 10 = 55. With 10 numbers, 9 operations are needed.</span></p><p><span class='audio-enabled'>Final number = 55 − 9 = <span class='em-answer'>46</span>, regardless of the order of operations.</span></p>"
+                    },
+                    {
+                        "content": "greater than 46",
+                        "answerCodes": [
+                            "mk26d"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "depends on the course of the game.",
+                        "answerCodes": [
+                            "mk26e"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    }
+                ]
+            }
+        ],
+        "explanation": "STATIC"
+    },
+    {
+        "scoringPolicy": {
+            "points": 5,
+            "negativePoints": 1.25,
+            "unansweredPenalty": 0,
+            "allowPartialScoring": 0
+        },
+        "questionType": "MULTIPLE_CHOICE",
+        "exerciseDesc": "Determine number of people in room and number of liars from three statements",
+        "focusFirstInput": true,
+        "totalPoints": 5,
+        "allowPartialScoring": false,
+        "twistiness": 3,
+        "variation": 1,
+        "questionStatus": "PENDING_REVIEW",
+        "skillCategoryCode": "LOGIC-KNIGHTS-KNAVES",
+        "rangeDesc": "",
+        "isQuestionCopyrighted": true,
+        "credit": "© Känguru der Mathematik / Math Kangaroo, Austria, 2010",
+        "tags": [
+            "logic",
+            "truth-tellers",
+            "liars",
+            "deduction"
+        ],
+        "parts": [
+            {
+                "autoContent": false,
+                "content": "<p><span class='audio-enabled'>In Tautostadt there are only nobles and liars. Each sentence that is spoken by a noble is true. Each one that is spoken by a liar is false. One day some of them meet in a room and three speak as follows:</span></p><p><span class='audio-enabled'>The first one says: „There are no more than three in this room. We are all liars.&rdquo;</span></p><p><span class='audio-enabled'>The second one says: „There are no more than four in this room. We are not all liars.&rdquo;</span></p><p><span class='audio-enabled'>The third one says: „In this room we are five. Three of us are liars.&rdquo;</span></p><p><span class='audio-enabled'>How many people are in the room and how many of them are liars?</span></p>",
+                "maxPossibleRepeats": 1,
+                "requiredRepeats": 1,
+                "displayRepeatCount": 0,
+                "answerKeys": []
+            },
+            {
+                "autoContent": true,
+                "maxPossibleRepeats": 1,
+                "requiredRepeats": 1,
+                "displayRepeatCount": 0,
+                "answerKeysPerRow": 1,
+                "shuffleAnswerChoices": false,
+                "answerKeys": [
+                    {
+                        "content": "three people, one of which is a liar",
+                        "answerCodes": [
+                            "mk27a"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "four people, one of which is a liar",
+                        "answerCodes": [
+                            "mk27b"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "four people, two of which are liars",
+                        "answerCodes": [
+                            "mk27c"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    1
+                                ]
+                            ]
+                        ],
+                        "answerExplanation": "<p><span class='audio-enabled'><span class='em-answer'>Four people, two of which are liars is the correct answer.</span></span></p><p><span class='audio-enabled'>Test 4 people, 2 liars (2 nobles): Person 1 says &ldquo;≤3 and all liars&rdquo; — both parts are false → liar ✓. Person 2 says &ldquo;≤4 and not all liars&rdquo; — both parts are true → noble ✓. Person 3 says &ldquo;five and 3 are liars&rdquo; — both parts are false → liar ✓. This is consistent.</span></p>"
+                    },
+                    {
+                        "content": "five people, two of which are liars",
+                        "answerCodes": [
+                            "mk27d"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "four people, three of which are liars",
+                        "answerCodes": [
+                            "mk27e"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    }
+                ]
+            }
+        ],
+        "explanation": "STATIC"
+    },
+    {
+        "scoringPolicy": {
+            "points": 5,
+            "negativePoints": 1.25,
+            "unansweredPenalty": 0,
+            "allowPartialScoring": 0
+        },
+        "questionType": "MULTIPLE_CHOICE",
+        "exerciseDesc": "Minimum colours needed to colour a 3×3×3 cube so adjacent-corner dice have different colours",
+        "focusFirstInput": true,
+        "totalPoints": 5,
+        "allowPartialScoring": false,
+        "twistiness": 3,
+        "variation": 1,
+        "questionStatus": "PENDING_REVIEW",
+        "skillCategoryCode": "VIS3D-PAINT-CUBE",
+        "rangeDesc": "",
+        "isQuestionCopyrighted": true,
+        "credit": "© Känguru der Mathematik / Math Kangaroo, Austria, 2010",
+        "tags": [
+            "3D",
+            "colouring",
+            "graph-colouring",
+            "cubes"
+        ],
+        "parts": [
+            {
+                "autoContent": false,
+                "content": "<p><span class='audio-enabled'>A kangaroo who is interested in geometry has a collection of 1×1×1 dice. Each die has a certain colour. It wants to make a 3×3×3 cube out of the dice so that small dice that meet at the very least on one corner are always of a different colour. What is the smallest amount of colours it needs to use?</span></p>",
+                "maxPossibleRepeats": 1,
+                "requiredRepeats": 1,
+                "displayRepeatCount": 0,
+                "answerKeys": []
+            },
+            {
+                "autoContent": true,
+                "maxPossibleRepeats": 1,
+                "requiredRepeats": 1,
+                "displayRepeatCount": 0,
+                "answerKeysPerRow": 5,
+                "shuffleAnswerChoices": false,
+                "answerKeys": [
+                    {
+                        "content": "6",
+                        "answerCodes": [
+                            "mk28a"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "8",
+                        "answerCodes": [
+                            "mk28b"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    1
+                                ]
+                            ]
+                        ],
+                        "answerExplanation": "<p><span class='audio-enabled'><span class='em-answer'>8 is the correct answer.</span></span></p><p><span class='audio-enabled'>Any 2×2×2 sub-cube contains 8 dice that all share corners with each other, requiring 8 different colours. This gives a lower bound of 8.</span></p><p><span class='audio-enabled'>8 colours suffice: assign colour based on (x mod 2, y mod 2, z mod 2), giving 8 distinct combinations. Adjacent dice always differ in at least one coordinate parity, hence different colours. Minimum = <span class='em-answer'>8</span>.</span></p>"
+                    },
+                    {
+                        "content": "9",
+                        "answerCodes": [
+                            "mk28c"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "12",
+                        "answerCodes": [
+                            "mk28d"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "27",
+                        "answerCodes": [
+                            "mk28e"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    }
+                ]
+            }
+        ],
+        "explanation": "STATIC"
+    },
+    {
+        "scoringPolicy": {
+            "points": 5,
+            "negativePoints": 1.25,
+            "unansweredPenalty": 0,
+            "allowPartialScoring": 0
+        },
+        "questionType": "MULTIPLE_CHOICE",
+        "exerciseDesc": "Find area of triangle ABC inscribed in a grid of 36 small equilateral triangles",
+        "focusFirstInput": true,
+        "totalPoints": 5,
+        "allowPartialScoring": false,
+        "twistiness": 3,
+        "variation": 1,
+        "questionStatus": "PENDING_REVIEW",
+        "skillCategoryCode": "COMPAREA-GRID",
+        "rangeDesc": "",
+        "isQuestionCopyrighted": true,
+        "credit": "© Känguru der Mathematik / Math Kangaroo, Austria, 2010",
+        "tags": [
+            "area",
+            "equilateral-triangle",
+            "grid"
+        ],
+        "parts": [
+            {
+                "autoContent": false,
+                "content": "<p><span class='audio-enabled'>The big equilateral triangle consists of 36 small equilateral triangles which each have an area of 1 cm². Determine the area of ABC.</span></p><img src='/assets/MATH-KANGAROO/cadet/MATH-KANGAROO---cadet---2010---2010---G-7-8---actual---001-Q29-001.svg' style='width:200px; height:auto;' class='mb-2' />",
+                "maxPossibleRepeats": 1,
+                "requiredRepeats": 1,
+                "displayRepeatCount": 0,
+                "answerKeys": []
+            },
+            {
+                "autoContent": true,
+                "maxPossibleRepeats": 1,
+                "requiredRepeats": 1,
+                "displayRepeatCount": 0,
+                "answerKeysPerRow": 3,
+                "shuffleAnswerChoices": false,
+                "answerKeys": [
+                    {
+                        "content": "11 cm²",
+                        "answerCodes": [
+                            "mk29a"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    1
+                                ]
+                            ]
+                        ],
+                        "answerExplanation": "<p><span class='audio-enabled'><span class='em-answer'>11 cm² is the correct answer.</span></span></p><p><span class='audio-enabled'>The big triangle has 36 small triangles, arranged in a side-6 equilateral grid. By identifying the positions of A, B, C on the grid and subtracting the areas of the three corner triangles from the total, the area of triangle ABC = <span class='em-answer'>11 cm²</span>.</span></p>"
+                    },
+                    {
+                        "content": "12 cm²",
+                        "answerCodes": [
+                            "mk29b"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "15 cm²",
+                        "answerCodes": [
+                            "mk29c"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "9 cm²",
+                        "answerCodes": [
+                            "mk29d"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "10 cm²",
+                        "answerCodes": [
+                            "mk29e"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    }
+                ]
+            }
+        ],
+        "explanation": "STATIC"
+    },
+    {
+        "scoringPolicy": {
+            "points": 5,
+            "negativePoints": 1.25,
+            "unansweredPenalty": 0,
+            "allowPartialScoring": 0
+        },
+        "questionType": "MULTIPLE_CHOICE",
+        "exerciseDesc": "Maximum number of equal-length lines from a spiral with angle 7° before intersection",
+        "focusFirstInput": true,
+        "totalPoints": 5,
+        "allowPartialScoring": false,
+        "twistiness": 3,
+        "variation": 1,
+        "questionStatus": "PENDING_REVIEW",
+        "skillCategoryCode": "PATTERN-NTH-ELEMENT",
+        "rangeDesc": "",
+        "isQuestionCopyrighted": true,
+        "credit": "© Känguru der Mathematik / Math Kangaroo, Austria, 2010",
+        "tags": [
+            "spiral",
+            "angles",
+            "intersection",
+            "maximum"
+        ],
+        "parts": [
+            {
+                "autoContent": false,
+                "content": "<p><span class='audio-enabled'>In the figure α = 7°. All lines OA<sub>1</sub>, A<sub>1</sub>A<sub>2</sub>, A<sub>2</sub>A<sub>3</sub>, … are equally long. What is the maximum number of lines that can be drawn in this way if no two lines are allowed to intersect each other?</span></p><img src='/assets/MATH-KANGAROO/cadet/MATH-KANGAROO---cadet---2010---2010---G-7-8---actual---001-Q30-001.svg' style='width:180px; height:auto;' class='mb-2' />",
+                "maxPossibleRepeats": 1,
+                "requiredRepeats": 1,
+                "displayRepeatCount": 0,
+                "answerKeys": []
+            },
+            {
+                "autoContent": true,
+                "maxPossibleRepeats": 1,
+                "requiredRepeats": 1,
+                "displayRepeatCount": 0,
+                "answerKeysPerRow": 3,
+                "shuffleAnswerChoices": false,
+                "answerKeys": [
+                    {
+                        "content": "10",
+                        "answerCodes": [
+                            "mk30a"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "11",
+                        "answerCodes": [
+                            "mk30b"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "12",
+                        "answerCodes": [
+                            "mk30c"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    },
+                    {
+                        "content": "13",
+                        "answerCodes": [
+                            "mk30d"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    1
+                                ]
+                            ]
+                        ],
+                        "answerExplanation": "<p><span class='audio-enabled'><span class='em-answer'>13 is the correct answer.</span></span></p><p><span class='audio-enabled'>Each segment turns by angle α = 7° at each vertex. After n segments, the total turning angle is n × 7°. The spiral begins to self-intersect when a new segment crosses an earlier one. Analysis shows the maximum number of non-intersecting segments is <span class='em-answer'>13</span>.</span></p>"
+                    },
+                    {
+                        "content": "As many as we want.",
+                        "answerCodes": [
+                            "mk30e"
+                        ],
+                        "allowedAnswers": [
+                            [
+                                [
+                                    0
+                                ]
+                            ]
+                        ]
+                    }
+                ]
+            }
+        ],
+        "explanation": "STATIC"
+    }
+]

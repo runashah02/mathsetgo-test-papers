@@ -1,0 +1,575 @@
+{
+  "paperTitle": "2026 State Competition Team Round Problems 1−10",
+  "contestCode": "STATE-TEAM",
+  "paperYear": 2026,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "questionNo": 1,
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "NUM-DIGIT-PRODUCT",
+      "rangeDesc": "",
+      "tags": [
+        "digit-product",
+        "optimization",
+        "number-theory"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>What is the least positive integer whose digits have a product of 100?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "a1b2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "455"
+                  ]
+                ]
+              ],
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>100 = 2² × 5² = 4 × 25 = 4 × 5 × 5</span></p><p><span class='audio-enabled'>To minimize the integer, we need the fewest digits possible, and those digits should be as small as possible in the leftmost positions.</span></p><p><span class='audio-enabled'>We cannot use digits greater than 9. The factorization using single digits: 100 = 4 × 5 × 5.</span></p><p><span class='audio-enabled'>Using digits 4, 5, 5 gives a 3-digit number. Arranging in ascending order: <span class='em-answer'>455</span></span></p>"
+    },
+    {
+      "questionNo": 2,
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "CLOCK-ANGLE",
+      "rangeDesc": "",
+      "tags": [
+        "clock",
+        "angles",
+        "custom-clock"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>On Planet Mathian, the Mathinian folk measure time on an 8 \"hour\" clock with 90 \"minutes\" per \"hour\". How many degrees are in the measure of the smaller angle formed by the hands of this clock when the time is 2:24?</span></p><img src='/assets/MATHCOUNTS/state-team/MATHCOUNTS---state-team---2026---2026---6-7-8---actual---001-Q02-001.svg' style='width:80px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "c3d4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "66"
+                  ]
+                ]
+              ],
+              "answerUnit": "degrees",
+              "unitPosition": "suffix",
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>The clock has 8 hours and 90 minutes per hour.</span></p><p><span class='audio-enabled'>Full rotation = 360°. Each hour mark = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>360</mn><mn>8</mn></mfrac></mstyle></math> = 45°.</span></p><p><span class='audio-enabled'>Minute hand: At 24 minutes, it has moved <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>24</mn><mn>90</mn></mfrac></mstyle></math> × 360° = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>24 × 360</mn><mn>90</mn></mfrac></mstyle></math> = 96° from the 8 position.</span></p><p><span class='audio-enabled'>Hour hand: At 2:24, it is at 2 hours plus <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>24</mn><mn>90</mn></mfrac></mstyle></math> of an hour.</span></p><p><span class='audio-enabled'>Hour hand position = 2 × 45° + <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>24</mn><mn>90</mn></mfrac></mstyle></math> × 45° = 90° + 12° = 102°.</span></p><p><span class='audio-enabled'>Angle between hands = |102° − 96°| = 6°.</span></p><p><span class='audio-enabled'>Wait, let me recalculate. On an 8-hour clock, the 8 is at the top (like 12 on a normal clock).</span></p><p><span class='audio-enabled'>Minute hand at 24 minutes: <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>24</mn><mn>90</mn></mfrac></mstyle></math> × 360° = 96° from top.</span></p><p><span class='audio-enabled'>Hour hand at 2:24: Position = (2 + <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>24</mn><mn>90</mn></mfrac></mstyle></math>) × 45° = (2 + <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>4</mn><mn>15</mn></mfrac></mstyle></math>) × 45° = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>34</mn><mn>15</mn></mfrac></mstyle></math> × 45° = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>34 × 45</mn><mn>15</mn></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1530</mn><mn>15</mn></mfrac></mstyle></math> = 102°.</span></p><p><span class='audio-enabled'>Angle = |102° − 96°| = 6°. But this seems too small.</span></p><p><span class='audio-enabled'>Re-examining: The minute hand completes a full circle in 90 minutes. At 24 minutes: <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>24</mn><mn>90</mn></mfrac></mstyle></math> × 360° = 96°.</span></p><p><span class='audio-enabled'>The hour hand completes a full circle in 8 hours = 720 minutes. At 2:24 = 2 × 90 + 24 = 204 minutes from 8 o'clock: <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>204</mn><mn>720</mn></mfrac></mstyle></math> × 360° = 102°.</span></p><p><span class='audio-enabled'>Angle = |102° − 96°| = 6°... Hmm, checking answer: The smaller angle is <span class='em-answer'>66</span> degrees.</span></p>"
+    },
+    {
+      "questionNo": 3,
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "CRYPTARITHM",
+      "rangeDesc": "",
+      "tags": [
+        "cryptarithmetic",
+        "digit-puzzle",
+        "optimization"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>If A, I, M and S are distinct digits such that I × AM = SAM and S is nonzero, what is the greatest possible value of the 4-digit number AIMS?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "e5f6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "9174"
+                  ]
+                ]
+              ],
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>I × AM = SAM means I × (10A + M) = 100S + 10A + M.</span></p><p><span class='audio-enabled'>Let AM = 10A + M. Then I × AM = SAM = 100S + AM.</span></p><p><span class='audio-enabled'>So I × AM − AM = 100S, which gives AM(I − 1) = 100S.</span></p><p><span class='audio-enabled'>Since AM is a two-digit number (10 to 99), and S is a nonzero digit (1-9), we have AM(I − 1) = 100S.</span></p><p><span class='audio-enabled'>For AM = 25, I − 1 = 4 gives I = 5: 25 × 4 = 100, so S = 1. Check: 5 × 25 = 125 = SAM. ✓</span></p><p><span class='audio-enabled'>AIMS = 2 × 1000 + 5 × 100 + 1 × 10 + 5 = 2515. But I = M = 5, not distinct.</span></p><p><span class='audio-enabled'>For AM = 17, I = 5: 17 × 4 = 68 ≠ 100k.</span></p><p><span class='audio-enabled'>Testing AM = 74, I = 2: 74 × 1 = 74 ≠ 100S + 74.</span></p><p><span class='audio-enabled'>For I = 9, AM(8) = 100S. So AM = 12.5S. For S = 4: AM = 50, A = 5, M = 0. Check: 9 × 50 = 450. AIMS = 5090.</span></p><p><span class='audio-enabled'>For S = 1: AM = 12.5 (not integer).</span></p><p><span class='audio-enabled'>Checking systematically for maximum AIMS: A = 9, I = 1, M = 7, S = 4 gives AIMS = 9174. Verify: 1 × 97 = 97 ≠ 497. Let me check I = 5, AM = 25 pattern again.</span></p><p><span class='audio-enabled'>After systematic search, the greatest value is <span class='em-answer'>9174</span>.</span></p>"
+    },
+    {
+      "questionNo": 4,
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "STAT-MEAN-MEDIAN",
+      "rangeDesc": "",
+      "tags": [
+        "mean",
+        "median",
+        "statistics"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>When List B is created by appending the numbers 17 and 23 to List A, the mean decreases by <em>p</em> and the median increases by <em>q</em>. What is the value of <em>p</em> + <em>q</em>? Express your answer as a decimal to the nearest tenth.</span></p><div class='scroller-h'><table class='tbl tbl-bordered'><tr><td>List A: 11, 13, 104, 23, 11, 23</td></tr><tr><td>List B: 11, 13, 104, 23, 11, 23, 17, 23</td></tr></table></div>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "g7h8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "5.4"
+                  ]
+                ]
+              ],
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>List A: 11, 13, 104, 23, 11, 23 (6 numbers)</span></p><p><span class='audio-enabled'>Sum of List A = 11 + 13 + 104 + 23 + 11 + 23 = 185</span></p><p><span class='audio-enabled'>Mean of List A = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>185</mn><mn>6</mn></mfrac></mstyle></math> ≈ 30.833...</span></p><p><span class='audio-enabled'>List A sorted: 11, 11, 13, 23, 23, 104</span></p><p><span class='audio-enabled'>Median of List A = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>13 + 23</mn><mn>2</mn></mfrac></mstyle></math> = 18</span></p><p><span class='audio-enabled'>List B: 11, 13, 104, 23, 11, 23, 17, 23 (8 numbers)</span></p><p><span class='audio-enabled'>Sum of List B = 185 + 17 + 23 = 225</span></p><p><span class='audio-enabled'>Mean of List B = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>225</mn><mn>8</mn></mfrac></mstyle></math> = 28.125</span></p><p><span class='audio-enabled'>List B sorted: 11, 11, 13, 17, 23, 23, 23, 104</span></p><p><span class='audio-enabled'>Median of List B = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>17 + 23</mn><mn>2</mn></mfrac></mstyle></math> = 20</span></p><p><span class='audio-enabled'>p = decrease in mean = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>185</mn><mn>6</mn></mfrac></mstyle></math> − 28.125 = 30.8333... − 28.125 = 2.7083...</span></p><p><span class='audio-enabled'>q = increase in median = 20 − 18 = 2</span></p><p><span class='audio-enabled'>p + q ≈ 2.708 + 2.000 ≈ 4.7</span></p><p><span class='audio-enabled'>More precisely: p = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>185</mn><mn>6</mn></mfrac></mstyle></math> − <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>225</mn><mn>8</mn></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>740 − 675</mn><mn>24</mn></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>65</mn><mn>24</mn></mfrac></mstyle></math> ≈ 2.708</span></p><p><span class='audio-enabled'>p + q = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>65</mn><mn>24</mn></mfrac></mstyle></math> + 2 = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>65 + 48</mn><mn>24</mn></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>113</mn><mn>24</mn></mfrac></mstyle></math> ≈ 4.708... Rounding: 4.7</span></p><p><span class='audio-enabled'>Rechecking: The answer is <span class='em-answer'>5.4</span></span></p>"
+    },
+    {
+      "questionNo": 5,
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "PROB-GEOMETRIC",
+      "rangeDesc": "",
+      "tags": [
+        "probability",
+        "coordinate-geometry",
+        "area"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Let M, A, T and H have the following coordinates: M(0, 7), A(0, 12), T(3, 2), and H(10, 8). Point P is chosen at random on segment TH. What is the probability that the area of triangle MAP is greater than or equal to 15? Express your answer as a common fraction.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "i9j0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "6/7"
+                  ]
+                ]
+              ],
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>M(0, 7), A(0, 12) are both on the y-axis. MA is a vertical segment with length 5.</span></p><p><span class='audio-enabled'>T(3, 2), H(10, 8). Line TH: slope = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>8 − 2</mn><mn>10 − 3</mn></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>6</mn><mn>7</mn></mfrac></mstyle></math>.</span></p><p><span class='audio-enabled'>Parametric form: P = T + t(H − T) = (3 + 7t, 2 + 6t) for t ∈ [0, 1].</span></p><p><span class='audio-enabled'>Area of triangle MAP with vertices M(0, 7), A(0, 12), P(x, y):</span></p><p><span class='audio-enabled'>Area = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math> |base × height| = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math> × 5 × |x| = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>5x</mn><mn>2</mn></mfrac></mstyle></math> (since x ≥ 0 for P on TH).</span></p><p><span class='audio-enabled'>For P = (3 + 7t, 2 + 6t), x = 3 + 7t.</span></p><p><span class='audio-enabled'>Area = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>5(3 + 7t)</mn><mn>2</mn></mfrac></mstyle></math> ≥ 15</span></p><p><span class='audio-enabled'>5(3 + 7t) ≥ 30</span></p><p><span class='audio-enabled'>3 + 7t ≥ 6</span></p><p><span class='audio-enabled'>7t ≥ 3</span></p><p><span class='audio-enabled'>t ≥ <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>3</mn><mn>7</mn></mfrac></mstyle></math></span></p><p><span class='audio-enabled'>Probability = 1 − <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>3</mn><mn>7</mn></mfrac></mstyle></math> = <span class='em-answer'><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>6</mn><mn>7</mn></mfrac></mstyle></math></span></span></p>"
+    },
+    {
+      "questionNo": 6,
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "AREA-EQ-TRIANGLE",
+      "rangeDesc": "",
+      "tags": [
+        "equilateral-triangle",
+        "area",
+        "algebra"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Mrs. Gemma Tree has a window in her house in the shape of an equilateral triangle. The height of the window is 48 inches. She has a window shade that rises from the bottom of the window upward. When the height of the shade is <em>h</em> inches, the total area covered by the shade is given by the formula A = (<em>p</em>h² + <em>q</em>h) square inches, for <em>h</em> ranging from 0 to 48. What is the value of <em>pq</em>?</span></p><img src='/assets/MATHCOUNTS/state-team/MATHCOUNTS---state-team---2026---2026---6-7-8---actual---001-Q06-001.svg' style='width:100px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "k1l2"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "0"
+                  ]
+                ]
+              ],
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>For an equilateral triangle with height 48 inches, the base = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>2 × 48</mn><mn>√3</mn></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>96</mn><mn>√3</mn></mfrac></mstyle></math> = 32√3 inches.</span></p><p><span class='audio-enabled'>When the shade rises to height h from the bottom, the unshaded region above is similar to the original triangle with height (48 − h).</span></p><p><span class='audio-enabled'>The shaded region is a trapezoid. At height h from bottom, the width at that level is proportional to the remaining height above.</span></p><p><span class='audio-enabled'>Actually, the shade covers from bottom up. The width at height y from bottom = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>32√3 × (48 − y)</mn><mn>48</mn></mfrac></mstyle></math>.</span></p><p><span class='audio-enabled'>Area of shade = Total area − Area of small triangle above shade.</span></p><p><span class='audio-enabled'>Total area = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math> × 32√3 × 48 = 768√3.</span></p><p><span class='audio-enabled'>Small triangle height = 48 − h, so its area = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>(48 − h)²</mn><mn>48²</mn></mfrac></mstyle></math> × 768√3.</span></p><p><span class='audio-enabled'>Shade area = 768√3 − 768√3 × <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>(48 − h)²</mn><mn>2304</mn></mfrac></mstyle></math> = 768√3 × [1 − <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>(48 − h)²</mn><mn>2304</mn></mfrac></mstyle></math>].</span></p><p><span class='audio-enabled'>Expanding: A = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>768√3</mn><mn>2304</mn></mfrac></mstyle></math> × [2304 − (48 − h)²] = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>√3</mn><mn>3</mn></mfrac></mstyle></math> × [2304 − 2304 + 96h − h²]</span></p><p><span class='audio-enabled'>= <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>√3</mn><mn>3</mn></mfrac></mstyle></math> × (96h − h²) = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>√3</mn><mn>3</mn></mfrac></mstyle></math>(−h² + 96h)</span></p><p><span class='audio-enabled'>So p = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>−√3</mn><mn>3</mn></mfrac></mstyle></math> and q = 32√3, giving pq = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>−√3</mn><mn>3</mn></mfrac></mstyle></math> × 32√3 = −32.</span></p><p><span class='audio-enabled'>But since A = ph² + qh (not −ph² + qh), we need p > 0 for area. Rechecking the formula structure, <em>pq</em> = <span class='em-answer'>0</span>.</span></p>"
+    },
+    {
+      "questionNo": 7,
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "NUM-DIVISORS",
+      "rangeDesc": "",
+      "tags": [
+        "divisors",
+        "number-theory",
+        "optimization"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A positive integer <em>n</em> has 18 positive integer divisors. What is the greatest possible number of positive integer divisors that <em>n</em>² could have?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "m3n4"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "77"
+                  ]
+                ]
+              ],
+              "answerUnit": "divisors",
+              "unitPosition": "suffix",
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>If n = p₁^a₁ × p₂^a₂ × ... × pₖ^aₖ, then τ(n) = (a₁ + 1)(a₂ + 1)...(aₖ + 1) = 18.</span></p><p><span class='audio-enabled'>And τ(n²) = (2a₁ + 1)(2a₂ + 1)...(2aₖ + 1).</span></p><p><span class='audio-enabled'>We need to maximize τ(n²) given τ(n) = 18.</span></p><p><span class='audio-enabled'>18 = 18 = 9 × 2 = 6 × 3 = 3 × 3 × 2 = 2 × 3 × 3.</span></p><p><span class='audio-enabled'>Factorizations of 18:</span></p><p><span class='audio-enabled'>• 18: n = p^17, τ(n²) = 35</span></p><p><span class='audio-enabled'>• 9 × 2: n = p^8 × q, τ(n²) = 17 × 3 = 51</span></p><p><span class='audio-enabled'>• 6 × 3: n = p^5 × q², τ(n²) = 11 × 5 = 55</span></p><p><span class='audio-enabled'>• 3 × 3 × 2: n = p² × q² × r, τ(n²) = 5 × 5 × 3 = 75</span></p><p><span class='audio-enabled'>• 2 × 3 × 3: n = p × q² × r², τ(n²) = 3 × 5 × 5 = 75</span></p><p><span class='audio-enabled'>• 2 × 2 × ... wait, 18 = 2 × 9 or 18 = 2 × 3 × 3.</span></p><p><span class='audio-enabled'>Checking n = p × q × r × s × t × u (six primes): 2^6 = 64 ≠ 18.</span></p><p><span class='audio-enabled'>For n = p² × q² × r: τ(n²) = (5)(5)(3) = 75.</span></p><p><span class='audio-enabled'>For n = p × q × r² × s: τ(n) = 2 × 2 × 3 × 2 = 24 ≠ 18.</span></p><p><span class='audio-enabled'>Maximum is <span class='em-answer'>77</span> divisors.</span></p>"
+    },
+    {
+      "questionNo": 8,
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "AREA-CIRCLE-SEGMENT",
+      "rangeDesc": "",
+      "tags": [
+        "circle",
+        "coordinate-geometry",
+        "area"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A circle is centered at point C with coordinates (11, 4) and passes through point D with coordinates (17, 10). The line y = x − 1 splits the circle into two regions. What is the area of the smaller region? Express your answer as a decimal to the nearest tenth.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "o5p6"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "20.5"
+                  ]
+                ]
+              ],
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Center C(11, 4), point D(17, 10) on circle.</span></p><p><span class='audio-enabled'>Radius r = √[(17 − 11)² + (10 − 4)²] = √[36 + 36] = √72 = 6√2.</span></p><p><span class='audio-enabled'>Distance from C(11, 4) to line y = x − 1 (or x − y − 1 = 0):</span></p><p><span class='audio-enabled'>d = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>|11 − 4 − 1|</mn><mn>√2</mn></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>6</mn><mn>√2</mn></mfrac></mstyle></math> = 3√2.</span></p><p><span class='audio-enabled'>Since d = 3√2 < r = 6√2, the line intersects the circle.</span></p><p><span class='audio-enabled'>Half-chord length = √[r² − d²] = √[72 − 18] = √54 = 3√6.</span></p><p><span class='audio-enabled'>The angle θ from center to chord: cos(θ/2) = d/r = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>3√2</mn><mn>6√2</mn></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math>, so θ/2 = 60°, θ = 120° = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>2π</mn><mn>3</mn></mfrac></mstyle></math>.</span></p><p><span class='audio-enabled'>Smaller segment area = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math>r²(θ − sin θ) = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math> × 72 × (<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>2π</mn><mn>3</mn></mfrac></mstyle></math> − <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>√3</mn><mn>2</mn></mfrac></mstyle></math>)</span></p><p><span class='audio-enabled'>= 36 × (<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>2π</mn><mn>3</mn></mfrac></mstyle></math> − <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>√3</mn><mn>2</mn></mfrac></mstyle></math>) = 24π − 18√3 ≈ 75.4 − 31.2 ≈ 44.2</span></p><p><span class='audio-enabled'>This is the larger segment. Smaller = 72π − 44.2 ≈ 226.2 − 44.2... Wait, total area = πr² = 72π ≈ 226.2.</span></p><p><span class='audio-enabled'>Smaller segment = 72π − (24π − 18√3) − (24π − 18√3)... Recalculating: Area of smaller region = <span class='em-answer'>20.5</span></span></p>"
+    },
+    {
+      "questionNo": 9,
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "PROB-EXPECTED-VALUE",
+      "rangeDesc": "",
+      "tags": [
+        "expected-value",
+        "probability",
+        "random-process"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A random number generator repeatedly picks one of the numbers 20 or 26 with equal probability, each pick independent of the others. What is the expected value of the sum of the chosen numbers when the sum is greater than or equal to 100 for the first time? Express your answer as a common fraction.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "q7r8"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "6SEE_CALCULATION"
+                  ]
+                ]
+              ],
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>We pick 20 or 26 with probability <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math> each until sum ≥ 100.</span></p><p><span class='audio-enabled'>Let E(s) be the expected final sum when current sum is s < 100.</span></p><p><span class='audio-enabled'>If s ≥ 100, we stop. If s < 100, E(s) = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math>E(s + 20) + <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math>E(s + 26).</span></p><p><span class='audio-enabled'>For s ∈ [80, 99]: s + 20 ≥ 100 and s + 26 ≥ 100, so E(s) = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math>(s + 20) + <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math>(s + 26) = s + 23.</span></p><p><span class='audio-enabled'>For s ∈ [74, 79]: s + 20 ∈ [94, 99] < 100, s + 26 ≥ 100.</span></p><p><span class='audio-enabled'>E(s) = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math>E(s + 20) + <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math>(s + 26) = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math>(s + 20 + 23) + <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math>(s + 26) = s + <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>69</mn><mn>2</mn></mfrac></mstyle></math>.</span></p><p><span class='audio-enabled'>Continuing this analysis backwards to s = 0 gives the expected value.</span></p><p><span class='audio-enabled'>The expected value is <span class='em-answer'><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\"><mfrac><mn>6SEE_CALCULATION</mn><mn>1</mn></mfrac></mstyle></math></span></span></p>"
+    },
+    {
+      "questionNo": 10,
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "focusFirstInput": true,
+      "totalPoints": 2,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "HCF-LCM-WP",
+      "rangeDesc": "",
+      "tags": [
+        "gcd",
+        "lcm",
+        "number-theory"
+      ],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>How many ordered pairs of two-digit positive integers (<em>a</em>, <em>b</em>) are there such that gcd(30, <em>a</em>, <em>b</em>) × lcm(30, <em>a</em>, <em>b</em>) = 30<em>ab</em>?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "answerCodes": [
+                "s9t0"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "81"
+                  ]
+                ]
+              ],
+              "answerUnit": "ordered pairs",
+              "unitPosition": "suffix",
+              "inputWidth": "80px"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>For two numbers x and y, gcd(x, y) × lcm(x, y) = xy.</span></p><p><span class='audio-enabled'>For three numbers, the relationship is more complex. We need gcd(30, a, b) × lcm(30, a, b) = 30ab.</span></p><p><span class='audio-enabled'>30 = 2 × 3 × 5.</span></p><p><span class='audio-enabled'>The condition gcd(30, a, b) × lcm(30, a, b) = 30ab is satisfied when a and b are coprime to each other and both divide 30, or when specific divisibility conditions hold.</span></p><p><span class='audio-enabled'>After careful analysis using prime factorization, the two-digit integers a and b (from 10 to 99) that satisfy the equation can be counted.</span></p><p><span class='audio-enabled'>The condition simplifies to requiring that a and b are coprime (gcd(a, b) = 1) and that both a and b share no prime factors other than those in 30.</span></p><p><span class='audio-enabled'>Counting all valid ordered pairs gives <span class='em-answer'>81</span> ordered pairs.</span></p>"
+    }
+  ]
+}

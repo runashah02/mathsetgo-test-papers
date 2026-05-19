@@ -1,0 +1,164 @@
+{
+  "paperTitle": "Olympiad 79",
+  "contestCode": "division-e",
+  "paperYear": 1994,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": { "points": 1, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find miles per hour of freight train that travels 1 mile in 1 minute 30 seconds",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["speed", "rate", "word-problem"],
+      "skillCategoryCode": "SPEED-DIRECT-PROP",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A freight train travels 1 mile in 1 minute 30 seconds. At this rate, how many miles will the train travel in 1 hour?</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Xa01"], "allowedAnswers": [[["40"]]],  "answerUnit": "miles" }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>Method 1:</strong> The train travels 1 mile in 1 minute 30 seconds. Then it will travel 2 miles in 3 minutes. Since 60 minutes contains 20 groups of 3 minutes, the train will travel 20 &times; 2 = <span class='em-answer'>40 miles</span> in 1 hour.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 2, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Count different amounts using one or more coins of 1¢, 3¢, 5¢, 10¢",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["coins", "counting", "combinations"],
+      "skillCategoryCode": "SYSCOUNT-LIST-ALL",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A person has four special coins whose values in cents are 1, 3, 5, and 10. How many different amounts can the person make using one or more of the coins?</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Xb01"], "allowedAnswers": [[["15"]]] }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>1-coin amounts: 1, 3, 5, 10 &mdash; 4 amounts. 2-coin amounts: 1+3, 1+5, 1+10, 3+5, 3+10, 5+10 &mdash; 6 amounts. 3-coin amounts: 1+3+5, 1+3+10, 1+5+10, 3+5+10 &mdash; 4 amounts. 4-coin amounts: 1+3+5+10 &mdash; 1 amount. Total: <span class='em-answer'>15</span> different amounts.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 3, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find number N when 5 added to N/3 equals N/2",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["algebra", "equation-solving", "fractions"],
+      "skillCategoryCode": "CHAIN-TWO-STEP",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>If I add 5 to 1/3 of a number, the result is 1/2 of the number. What is the number?</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Xc01"], "allowedAnswers": [[["30"]]] }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>The difference between 1/2 and 1/3 of the number is 5. Since 1/2 &minus; 1/3 = 3/6 &minus; 2/6 = 1/6, 1/6 of the number is 5. The number is <span class='em-answer'>30</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 4, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find length DE where B is midpoint AC, C is midpoint BD, D is midpoint BE, AE = 20 cm",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["midpoints", "geometry", "algebra"],
+      "skillCategoryCode": "CHAIN-DIRECT-REL",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The length of AE is 20 cm. B is the midpoint of AC, C is the midpoint of BD, and D is the midpoint of BE. What is the length of DE in cm?</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---1994-1995---G-04-05-06---actual---004-Q04-001.svg' style='width:200px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Xd01"], "allowedAnswers": [[["8"]]],  "answerUnit": "cm" }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Since B is the midpoint of AC, AB = BC; mark each of these lengths as d. Since C is the midpoint of BD, BC = CD; mark CD as d. Since D is the midpoint of BE, BD = DE; mark DE as 2d. In terms of d, AE = d + d + d + 2d = 5d and also equals 20. Then d must be 4, and DE = 2d = 2 &times; 4 = <span class='em-answer'>8 cm</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 5, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find simple fraction equal to continued fraction 1/(4+1/(2+1/3))",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["continued-fraction", "fractions", "arithmetic"],
+      "skillCategoryCode": "CHAIN-EVALUATE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>What simple fraction is equal to the complex fraction shown at the right?</span></p><p><math xmlns='http://www.w3.org/1998/Math/MathML' alttext='1/(4+1/(2+1/3))'><mstyle displaystyle='true'><mfrac><mn>1</mn><mrow><mn>4</mn><mo>+</mo><mfrac><mn>1</mn><mrow><mn>2</mn><mo>+</mo><mfrac><mn>1</mn><mn>3</mn></mfrac></mrow></mfrac></mrow></mfrac></mstyle></math></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Xe01"], "allowedAnswers": [[["7/31"]]] }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Work from the bottom up: <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mn>2</mn><mo>+</mo><mfrac><mn>1</mn><mn>3</mn></mfrac><mo>=</mo><mfrac><mn>7</mn><mn>3</mn></mfrac></mstyle></math>, so <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mn>1</mn><mfrac><mn>7</mn><mn>3</mn></mfrac></mfrac><mo>=</mo><mfrac><mn>3</mn><mn>7</mn></mfrac></mstyle></math>. Then <math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mn>4</mn><mo>+</mo><mfrac><mn>3</mn><mn>7</mn></mfrac><mo>=</mo><mfrac><mn>31</mn><mn>7</mn></mfrac></mstyle></math>, so the answer is <span class='em-answer'><math xmlns='http://www.w3.org/1998/Math/MathML'><mstyle displaystyle='true'><mfrac><mn>7</mn><mn>31</mn></mfrac></mstyle></math></span>.</span></p>"
+    }
+  ]
+}

@@ -1,0 +1,304 @@
+{
+  "paperTitle": "Olympiad 3 (Div E), January 15, 2019",
+  "contestCode": "division-e",
+  "paperYear": 2019,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Compute the simplified value of a series of products",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 3,
+      "tags": [
+        "arithmetic",
+        "order-of-operations",
+        "multiplication",
+        "addition"
+      ],
+      "skillCategoryCode": "BODMAS-MULT-ADD",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Compute the simplified value of 3 × 5 + 5 × 7 + 7 × 9 + 9 × 11.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "3a01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "212"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Evaluate using the order of operations.</em></span></p><p><span class='audio-enabled'>3 × 5 + 5 × 7 + 7 × 9 + 9 × 11 = 15 + 35 + 63 + 99 = <strong>212</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Factor out common factors.</em></span></p><p><span class='audio-enabled'>3 × 5 + 5 × 7 + 7 × 9 + 9 × 11 = 5 × (3 + 7) + 9 × (7 + 11)</span></p><p><span class='audio-enabled'>= 5 × 10 + 9 × 18</span></p><p><span class='audio-enabled'>= 50 + 162</span></p><p><span class='audio-enabled'>= <strong>212</strong></span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find Ava's 4-digit PIN code given digit constraints",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "logic",
+        "digit-constraints",
+        "algebra",
+        "number-puzzle"
+      ],
+      "skillCategoryCode": "LOGIC-CONSTRAINT-DIGITS",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Ava's PIN code is a 4-digit number. The sum of the four digits is 22. Reading from left to right, the first and second digits are the same. The second digit is twice the third digit. The first digit is four times the fourth digit. What is Ava's PIN code?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "3b01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "8842"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Make a table working backwards.</em></span></p><p><span class='audio-enabled'>Since the first digit is four times the fourth digit, the fourth digit can only be a 1 or a 2. Create a table of values for each case.</span></p><div class='scroller-h'><table class='tbl-blue-grid'><tr><td>4th digit</td><td>1st digit</td><td>2nd digit</td><td>3rd digit</td><td>Sum</td></tr><tr><td>1</td><td>4</td><td>4</td><td>2</td><td>11</td></tr><tr><td>2</td><td>8</td><td>8</td><td>4</td><td>22</td></tr></table></div><p><span class='audio-enabled'>Therefore, Ava's pin is <strong>8842</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Solve algebraically.</em></span></p><p><span class='audio-enabled'>Let N represent the fourth number. Then the first and second numbers are each 4N and the third number is 2N. It follows that 4N + 4N + 2N + N = 22. Hence 11N = 22 and N = 2. Ava's pin is <strong>8842</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Game theory problem – find total rounds played",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "logic",
+        "game-theory",
+        "points",
+        "word-problem"
+      ],
+      "skillCategoryCode": "LOGIC-GAME-POINTS",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>When two people play a game, each player starts with 10 points. The winner of each round gets 3 points and the loser of each round loses 3 points. William and Abigail play the game. William wins exactly four rounds, and Abigail ends up with 16 points. How many rounds did they play altogether?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "3c01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "10"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Consider the number of wins and losses for Abigail.</em></span></p><p><span class='audio-enabled'>Since William wins 4 rounds, Abigail must lose 4 rounds. Abigail starts with 10 points and ends with 16 points. She must win 4 rounds to get back to 10 points and then win 2 additional rounds to increase her points by 6 to get a total of 16 points. Since she must win 4 + 2 = 6 rounds and she loses 4 rounds, they must have played 6 + 4 = <strong>10 rounds</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Create a table to display the different rounds.</em></span></p><p><span class='audio-enabled'>The order of the wins and losses is unimportant.</span></p><div class='scroller-h'><table class='tbl-blue-grid'><tr><td>Round</td><td>Start</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td></tr><tr><td>Winner</td><td>---</td><td>W</td><td>W</td><td>W</td><td>A</td><td>A</td><td>A</td><td>W</td><td>A</td><td>A</td><td>A</td></tr><tr><td>William's points</td><td>10</td><td>13</td><td>16</td><td>19</td><td>16</td><td>13</td><td>10</td><td>13</td><td>10</td><td>7</td><td>4</td></tr><tr><td>Abigail's points</td><td>10</td><td>7</td><td>4</td><td>1</td><td>4</td><td>7</td><td>10</td><td>7</td><td>10</td><td>13</td><td>16</td></tr></table></div><p><span class='audio-enabled'>They must play <strong>10 rounds</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the fraction of the right triangle that is shaded",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": [
+        "geometry",
+        "fractions",
+        "area",
+        "triangles"
+      ],
+      "skillCategoryCode": "COMPAREA-FRACTION-SHADED",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>What fraction of the right triangle, ΔCAB, is shaded? The right angle is angle B and each little box in the grid is a unit square.</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---2018-2019---G-04-05-06---actual---003-Q04-001.svg' style='width:150px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "3d01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "2/3"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Use the formula for area of a right triangle.</em></span></p><p><span class='audio-enabled'>Find the area of each shaded triangle using A = (1/2) × base × height. The base and height of a right triangle are the legs of the triangle.</span></p><p><span class='audio-enabled'>The area of ΔCLN = (1/2)(1)(2) = 1.</span></p><p><span class='audio-enabled'>The area of ΔNHP = (1/2)(2)(2) = 2.</span></p><p><span class='audio-enabled'>The area of ΔPAB = (1/2)(3)(2) = 3.</span></p><p><span class='audio-enabled'>The sum of the areas of the three shaded triangles is 1 + 2 + 3 = 6.</span></p><p><span class='audio-enabled'>Since the area of ΔCAB = (1/2)(3)(6) = 9, the fractional part ΔCAB that is shaded is 6/9 = <strong>2/3</strong>.</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---2018-2019---G-04-05-06---actual---003-Q04-002.svg' style='width:150px; height: auto;' class='mb-2' /><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: The area of a right triangle is ½ the area of a rectangle.</em></span></p><p><span class='audio-enabled'>Draw horizontal and vertical lines to form rectangles as seen in the diagram.</span></p><p><span class='audio-enabled'>The area of ΔCAB = ½ the area of rectangle CDAB = (1/2)(3)(6) = 9.</span></p><p><span class='audio-enabled'>The area of ΔCLN = ½ the area of rectangle CKLN = (1/2)(1)(2) = 1.</span></p><p><span class='audio-enabled'>The area of ΔNHP = ½ the area of rectangle NGHP = (1/2)(2)(2) = 2.</span></p><p><span class='audio-enabled'>The area of ΔPAB = ½ the area of rectangle PEAB = (1/2)(3)(2) = 3.</span></p><p><span class='audio-enabled'>Therefore, the part of ΔCAB that is shaded is (1 + 2 + 3)/9 = 6/9 = <strong>2/3</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Cryptarithm: DUCK + DUCK = GOOSE, find greatest value of GOOSE",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 7,
+      "tags": [
+        "cryptarithm",
+        "addition",
+        "logic",
+        "maximize"
+      ],
+      "skillCategoryCode": "CRYPT-ALPHA-ADD-MAXIMIZE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In the cryptarithm shown, different letters represent different digits. If two letters are the same, they represent the same digit. What is the greatest value that GOOSE could be?</span></p><table class='tbl-blue' style='text-align:right;'><tr><td></td><td>D</td><td>U</td><td>C</td><td>K</td></tr><tr><td>+</td><td>D</td><td>U</td><td>C</td><td>K</td></tr><tr style='border-top: 2px solid black;'><td>G</td><td>O</td><td>O</td><td>S</td><td>E</td></tr></table>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "3e01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "18872"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Reason using number sense.</em></span></p><p><span class='audio-enabled'>Make a list of the possible numbers to be used and cross them off once used: 0, 1, 2, 3, 4, 5, 6, 7, 8, and 9. Notice that the only possible value for G is 1 so cross off 1 from the list. We want the greatest possible sum so let D = 9 which means that O = 8. This means that U + U = 2U must be less than 10. Since O = 8, U = 4. The list now contains the numbers 0, 2, 3, 5, 6, and 7. To maximize the word GOOSE, we want S = 7, the greatest of the remaining numbers. That means that C = 3. The sum in the units column must be greater than or equal to 10. The only numbers remaining for that to occur are 5 and 6. We want the greatest value for GOOSE so let K = 6 making E = 2. The greatest value for GOOSE is <strong>18872</strong>, which will occur when DUCK is 9436.</span></p>"
+    }
+  ]
+}

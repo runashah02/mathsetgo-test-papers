@@ -1,0 +1,304 @@
+{
+  "paperTitle": "Olympiad 3 (Div E), January 14, 2014",
+  "contestCode": "division-e",
+  "paperYear": 2014,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Finding N in a balanced multiplication equation",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 3,
+      "tags": [
+        "equations",
+        "multiplication",
+        "balancing-equations"
+      ],
+      "skillCategoryCode": "CHAIN-COMPARE-EQ",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>What number does N represent in the equation 6 × 7 × 40 = 5 × 8 × N?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "3a01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "42"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><b>METHOD 1: Strategy: Compose/Decompose or balance the equation.</b></span></p><p><span class='audio-enabled'>Recognize that both sides of the equal sign must have the same value. The 40 on the left side is represented by the 5 × 8 on the right side. The 6 × 7 on the left is represented by the N on the right side. <b>Therefore, N = 6 × 7 = <span class='em-answer'>42</span>.</b></span></p><p><span class='audio-enabled'><b>METHOD 2: Strategy: Multiply and divide.</b></span></p><p><span class='audio-enabled'>Multiply each side of the equation separately. Then 1680 = 40N. Divide each side by 40 to get N = 42.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Finding position of a mark on an evenly spaced meter stick",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "tags": [
+        "number-line",
+        "evenly-spaced",
+        "division",
+        "measurement"
+      ],
+      "skillCategoryCode": "FENCE-STRAIGHT-SPACING",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>There are 8 marks evenly spaced from each other along a meter stick. The first mark is at 27 cm. The eighth mark is at 62 cm. Where, in centimeters, is the third mark?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "3b01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "37"
+                  ]
+                ]
+              ],
+              "answerUnit": "cm"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><b>Strategy:</b> Draw a diagram.</span></p><img src='/assets/MOEMS/O3-13-14-Q2.svg' style='width:200px; height: auto;' class='mb-2' /><p><span class='audio-enabled'>Realize that although there are 8 marks, there are only 7 spaces that take up the distance from the first mark to the last mark. This means that each space between marks is 1/7 of the distance from 27 to 62. First find the distance between the first and last mark and then divide that distance by 7: (62 − 27) ÷ 7 = 35/7 = 5. Count by 5's to find the value at the third mark. <b>Therefore the value of the third mark is 27 + 5 + 5 = <span class='em-answer'>37</span>.</b> [Verify that this is the case by determining all 8 marks: 27, 32, 37, 42, 47, 52, 57, and 62.]</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Finding the starting page number of a chapter given sum of pages",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": [
+        "consecutive-numbers",
+        "sum",
+        "average",
+        "algebra"
+      ],
+      "skillCategoryCode": "GAUSS-WP",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The sum of the page numbers of Chapter 3 (of a certain book) is 374. If there are 11 pages in Chapter 3, on what page does Chapter 3 begin?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "3d01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "29"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><b>METHOD 1: Strategy: Divide the sum of the numbers by the number of values added to get the average or middle page number.</b></span></p><p><span class='audio-enabled'>Since the sum of the 11 pages is 374, the average or middle page number is 374/11 = 34. Count backwards 5 pages to get the lowest numbered page: 34, 33, 32, 31, 30, and finally 29. <b>The first page number in Chapter 3 is <span class='em-answer'>29</span>.</b> List all 11 page numbers to check the result: 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, and 39.</span></p><p><span class='audio-enabled'><b>METHOD 2: Strategy: Represent the page numbers algebraically.</b></span></p><p><span class='audio-enabled'>Let n be the lowest page number. Then n + 1 is the next numbered page. Each page number is one more than the previous page number so the remaining numbered pages are n + 2, n + 3, n + 4, n + 5, n + 6, n + 7, n + 8, n + 9, and n + 10. The sum of these 11 numbers is 11n + 55 = 374. Subtract 55 from each side of the equation to get 11n = 319. Divide each side by 11 to get n = 29.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Product of missing digits using divisibility by 3",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "divisibility-by-3",
+        "digit-sum",
+        "number-theory"
+      ],
+      "skillCategoryCode": "MF-DIVISIBILITY-RULES",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The numbers 541A3, 541B3, and 541C3 are all different multiples of 3. The letters A, B, and C represent digits within the numbers. What is the product A × B × C?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "3c01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "80"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><b>Strategy:</b> Use the rule for divisibility by 3.</span></p><p><span class='audio-enabled'>The divisibility rule for 3 states that if a number is a multiple of 3, then the sum of its digits is also a multiple of 3. Since 541A3 is a 5-digit number divisible by 3, and 5 + 4 + 3 = 12 is already divisible by 3, then 1 + A must be a multiple of 3. Thus A can be 2, since 1 + 2 = 3. It can also be 5 or 8 since 1 + 5 = 6 and 1 + 8 = 9. It follows that A can be 2, 5, or 8. Similarly, this is true for B and C. Since we want the product A × B × C, it doesn't matter which number is assigned to each letter. <b>The product A × B × C = 2 × 5 × 8 = <span class='em-answer'>80</span>.</b></span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Cryptarithm: TENT + ENT = RARES, find NEAR",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 7,
+      "tags": [
+        "cryptarithm",
+        "addition",
+        "logic",
+        "digit-substitution",
+        "carry-over"
+      ],
+      "skillCategoryCode": "CRYPT-ALPHA-ADD-3-PLUS-DIGIT",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Each letter represents a different digit. What 4-digit number does NEAR represent?</span></p><table class='tbl-blue' style='text-align:right;'><tr><td></td><td>T</td><td>E</td><td>N</td><td>T</td></tr><tr><td>+</td><td></td><td>E</td><td>N</td><td>T</td></tr><tr style='border-top: 2px solid black;'><td>R</td><td>A</td><td>R</td><td>E</td><td>S</td></tr></table><p><span class='audio-enabled'></span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "3e01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "7501"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><b>Strategy:</b> Consider carrying when adding numbers whose sum is greater than 10.</span></p><p><span class='audio-enabled'>The only way to get a 5-digit sum by adding a 4-digit number and a 3-digit number is if carry-overs occur. Therefore, RARES begins with 101 and T = 9 and R = 1. Next, look at the hundreds places (E + E = 11) to get that E = 5. Next, look at the tens place (N + N = 15) to get the N = 7. (Note: T + T = 18 so S = 8). <b>So, the value of the word NEAR is <span class='em-answer'>7501</span>.</b></span></p>"
+    }
+  ]
+}

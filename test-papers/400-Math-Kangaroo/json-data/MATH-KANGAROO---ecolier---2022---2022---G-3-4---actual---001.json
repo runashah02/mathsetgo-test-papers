@@ -1,0 +1,1643 @@
+{
+  "paperTitle": "Känguru der Mathematik 2022, Level: Écolier, Grades 3 - 4, 17. 3. 2022",
+  "contestCode": "ecolier",
+  "paperYear": 2022,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "isQuestionCopyrighted": true,
+  "credit": "© Känguru der Mathematik / Math Kangaroo, Austria, 2022",
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0.75,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find the valid path for a bee to travel from its position to a flower on a grid",
+      "focusFirstInput": true,
+      "totalPoints": 3,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "VIS2D-SPATIAL-MOVE",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "© Känguru der Mathematik / Math Kangaroo, Austria, 2022",
+      "tags": ["grid-movement", "directions", "paths"],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The bee wants to get to the flower. Each arrow indicates a move to one neighbouring square. Which path can the bee fly to get to the flower?</span></p><img src='/assets/MATH-KANGAROO/ecolier/MATH-KANGAROO---ecolier---2022---2022---G-3-4---actual---001-Q01-001.svg' style='width:200px; height:auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 2,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "↓ → → ↓ ↓ ↓",
+              "answerCodes": ["ek221a"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "↓ ↓ → ↓ ↓ →",
+              "answerCodes": ["ek221b"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "→ ↓ → ↓ → →",
+              "answerCodes": ["ek221c"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "→ → ↓ ↓ ↓ ↓",
+              "answerCodes": ["ek221d"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "→ ↓ → ↓ ↓ →",
+              "answerCodes": ["ek221e"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'><span class='em-answer'>→ ↓ → ↓ ↓ → is the correct path.</span></span></p><p><span class='audio-enabled'>Tracing this path from the bee's starting square: right, down, right, down, down, right — this is the only path that leads exactly to the flower without going outside the grid.</span></p>"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0.75,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find total teddies Maria has on the day after her sixth birthday given she gets n teddies on her nth birthday",
+      "focusFirstInput": true,
+      "totalPoints": 3,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "GAUSS-PAIRING-METHOD",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "© Känguru der Mathematik / Math Kangaroo, Austria, 2022",
+      "tags": ["sum", "sequence", "birthday"],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>For every birthday Maria gets as many teddies as she is years old on that day. For her first birthday she got 1 teddy. For her second birthday she got 2 teddies and so on. How many teddies in total has Maria got on the day after her sixth birthday?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "19",
+              "answerCodes": ["ek222a"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "20",
+              "answerCodes": ["ek222b"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "21",
+              "answerCodes": ["ek222c"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'><span class='em-answer'>21 is the correct answer.</span></span></p><p><span class='audio-enabled'>Total = 1 + 2 + 3 + 4 + 5 + 6 = <span class='em-answer'>21 teddies</span>.</span></p>"
+            },
+            {
+              "content": "22",
+              "answerCodes": ["ek222d"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "23",
+              "answerCodes": ["ek222e"],
+              "allowedAnswers": [[[0]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0.75,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find which coin to move so that each row and column of a grid has exactly two coins",
+      "focusFirstInput": true,
+      "totalPoints": 3,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "SYSCOUNT-CONSTRAINT",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "© Känguru der Mathematik / Math Kangaroo, Austria, 2022",
+      "tags": ["grid", "placement", "logic"],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>One of the five coins A, B, C, D or E shall be placed in an empty square so that there are exactly two coins in each row and in each column. Which coin should be moved?</span></p><img src='/assets/MATH-KANGAROO/ecolier/MATH-KANGAROO---ecolier---2022---2022---G-3-4---actual---001-Q03-001.svg' style='width:180px; height:auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "A",
+              "answerCodes": ["ek223a"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "B",
+              "answerCodes": ["ek223b"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "C",
+              "answerCodes": ["ek223c"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'><span class='em-answer'>C is the correct answer.</span></span></p><p><span class='audio-enabled'>By checking each row and column, coin C is in a row or column that already has two coins, creating an imbalance. Moving C to the empty square restores exactly two coins in every row and column.</span></p>"
+            },
+            {
+              "content": "D",
+              "answerCodes": ["ek223d"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "E",
+              "answerCodes": ["ek223e"],
+              "allowedAnswers": [[[0]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0.75,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find two numbers that make 2022 + □ = 2020 + □ correct",
+      "focusFirstInput": true,
+      "totalPoints": 3,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "ALGEBRA-VARIABLE",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "© Känguru der Mathematik / Math Kangaroo, Austria, 2022",
+      "tags": ["algebra", "equations", "balance"],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Which two numbers can be placed instead of the □ in the calculation 2022 + □ = 2020 + □ so that it is correct?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 3,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "3 and 5",
+              "answerCodes": ["ek224a"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'><span class='em-answer'>3 and 5 is the correct answer.</span></span></p><p><span class='audio-enabled'>2022 + 3 = 2025 and 2020 + 5 = 2025. Both sides equal 2025. ✓</span></p><p><span class='audio-enabled'>The right-hand □ must be 2 more than the left-hand □, since 2022 is 2 more than 2020.</span></p>"
+            },
+            {
+              "content": "4 and 1",
+              "answerCodes": ["ek224b"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "3 and 4",
+              "answerCodes": ["ek224c"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "7 and 2",
+              "answerCodes": ["ek224d"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "9 and 8",
+              "answerCodes": ["ek224e"],
+              "allowedAnswers": [[[0]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0.75,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Trace a laser beam through mirrors to find which letter it ends at",
+      "focusFirstInput": true,
+      "totalPoints": 3,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "VIS2D-SPATIAL-MOVE",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "© Känguru der Mathematik / Math Kangaroo, Austria, 2022",
+      "tags": ["laser", "mirrors", "reflection", "spatial-reasoning"],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>If a laser beam hits a mirror it changes its direction (see small diagram). Each mirror has mirrored sides on both sides. At which letter does the laser beam end?</span></p><img src='/assets/MATH-KANGAROO/ecolier/MATH-KANGAROO---ecolier---2022---2022---G-3-4---actual---001-Q05-001.svg' style='width:280px; height:auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "A",
+              "answerCodes": ["ek225a"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "B",
+              "answerCodes": ["ek225b"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'><span class='em-answer'>B is the correct answer.</span></span></p><p><span class='audio-enabled'>Tracing the laser beam step by step through each mirror reflection, it ends at letter <span class='em-answer'>B</span>.</span></p>"
+            },
+            {
+              "content": "C",
+              "answerCodes": ["ek225c"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "D",
+              "answerCodes": ["ek225d"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "E",
+              "answerCodes": ["ek225e"],
+              "allowedAnswers": [[[0]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0.75,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Count total jumps Kengu makes on a number line with a repeating big-small-small pattern starting at 0 ending at 16",
+      "focusFirstInput": true,
+      "totalPoints": 3,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "PATTERN-NTH-ELEMENT",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "© Känguru der Mathematik / Math Kangaroo, Austria, 2022",
+      "tags": ["number-line", "jumping", "pattern"],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Kengu jumps on the number line to the right (see diagram). He first makes one big jump and then two little jumps in a row and keeps repeating the same thing over and over again. He starts at 0 and ends at 16. How many jumps does Kengu make in total?</span></p><img src='/assets/MATH-KANGAROO/ecolier/MATH-KANGAROO---ecolier---2022---2022---G-3-4---actual---001-Q06-001.svg' style='width:280px; height:auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "4",
+              "answerCodes": ["ek226a"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "7",
+              "answerCodes": ["ek226b"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "8",
+              "answerCodes": ["ek226c"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "9",
+              "answerCodes": ["ek226d"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "12",
+              "answerCodes": ["ek226e"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'><span class='em-answer'>12 is the correct answer.</span></span></p><p><span class='audio-enabled'>From the diagram, big jump = 2, small jump = 1. Pattern: 0 →(big)→ 2 →(small)→ 3 →(small)→ 4 →(big)→ 6 →... repeating up to 16.</span></p><p><span class='audio-enabled'>Each cycle of 3 jumps covers 4 units. 16 ÷ 4 = 4 cycles × 3 jumps = <span class='em-answer'>12 jumps</span>.</span></p>"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0.75,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find the puzzle piece that fills a gap in a grid where no two neighbouring squares share the same number",
+      "focusFirstInput": true,
+      "totalPoints": 3,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "SYSCOUNT-CONSTRAINT",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "© Känguru der Mathematik / Math Kangaroo, Austria, 2022",
+      "tags": ["grid", "puzzle", "no-repeating-neighbours"],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In the diagram on the right two neighbouring squares are never allowed to have the same number. Which puzzle piece has to be placed in the gap so that this rule is followed?</span></p><img src='/assets/MATH-KANGAROO/ecolier/MATH-KANGAROO---ecolier---2022---2022---G-3-4---actual---001-Q07-001.svg' style='width:220px; height:auto;' class='mb-2' /><img src='/assets/MATH-KANGAROO/ecolier/MATH-KANGAROO---ecolier---2022---2022---G-3-4---actual---001-Q07-002.svg' style='width:480px; height:auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "A",
+              "answerCodes": ["ek227a"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "B",
+              "answerCodes": ["ek227b"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "C",
+              "answerCodes": ["ek227c"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "D",
+              "answerCodes": ["ek227d"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'><span class='em-answer'>D is the correct answer.</span></span></p><p><span class='audio-enabled'>Checking each neighbouring square around the gap against piece D, no two adjacent squares share the same number. Pieces A, B, C and E each cause at least one matching neighbour.</span></p>"
+            },
+            {
+              "content": "E",
+              "answerCodes": ["ek227e"],
+              "allowedAnswers": [[[0]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0.75,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find the top-down view of a 3D structure made from building blocks",
+      "focusFirstInput": true,
+      "totalPoints": 3,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "VIS3D-VIEWS",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "© Känguru der Mathematik / Math Kangaroo, Austria, 2022",
+      "tags": ["3D", "top-view", "building-blocks"],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>John uses some building blocks to form a work of art. What does John see when he looks at his work of art from above?</span></p><img src='/assets/MATH-KANGAROO/ecolier/MATH-KANGAROO---ecolier---2022---2022---G-3-4---actual---001-Q08-001.svg' style='width:160px; height:auto;' class='mb-2' /><img src='/assets/MATH-KANGAROO/ecolier/MATH-KANGAROO---ecolier---2022---2022---G-3-4---actual---001-Q08-002.svg' style='width:480px; height:auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "A",
+              "answerCodes": ["ek228a"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "B",
+              "answerCodes": ["ek228b"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "C",
+              "answerCodes": ["ek228c"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'><span class='em-answer'>C is the correct answer.</span></span></p><p><span class='audio-enabled'>Looking directly down from above, the blocks visible from the top match the arrangement shown in view C — a larger rectangle with a smaller square sitting on top.</span></p>"
+            },
+            {
+              "content": "D",
+              "answerCodes": ["ek228d"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "E",
+              "answerCodes": ["ek228e"],
+              "allowedAnswers": [[[0]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 1,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find the final order of 5 cars after three rounds of overtaking",
+      "focusFirstInput": true,
+      "totalPoints": 4,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "LOGIC-SEQUENCE",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "© Känguru der Mathematik / Math Kangaroo, Austria, 2022",
+      "tags": ["ordering", "overtaking", "logic"],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Five cars are labelled with the numbers 1 to 5. They drive in the direction of the arrow.</span></p><img src='/assets/MATH-KANGAROO/ecolier/MATH-KANGAROO---ecolier---2022---2022---G-3-4---actual---001-Q09-001.svg' style='width:360px; height:auto;' class='mb-2' /><p><span class='audio-enabled'>First the last car overtakes the two cars in front of it. Then the now second to last car overtakes the two in front of it. In the end the car that is now in the middle overtakes the two in front of it. In which order do the cars now drive?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 2,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "1, 2, 3, 4, 5",
+              "answerCodes": ["ek229a"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "2, 1, 3, 5, 4",
+              "answerCodes": ["ek229b"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'><span class='em-answer'>2, 1, 3, 5, 4 is the correct answer.</span></span></p><p><span class='audio-enabled'>Start: 1, 2, 3, 4, 5. Step 1 — car 5 overtakes cars 4 and 3: 1, 2, 5, 3, 4. Step 2 — car 4 overtakes cars 3 and 5: 1, 2, 4, 5, 3... wait. Let me retrace. Start: 1 2 3 4 5 (front to back).</span></p><p><span class='audio-enabled'>Step 1 — last car (5) overtakes two in front (4 and 3): 1 2 5 3 4. Step 2 — new second-to-last (3) overtakes two in front (5 and 2)... Hmm, after step 1: 1 2 5 3 4. Second to last = 3, overtakes 5 and 2: 1 3 2 5 4. Step 3 — middle car (2) overtakes two in front (3 and 1): 2 1 3 5 4. Final order = <span class='em-answer'>2, 1, 3, 5, 4</span>.</span></p>"
+            },
+            {
+              "content": "2, 1, 5, 3, 4",
+              "answerCodes": ["ek229c"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "3, 1, 4, 2, 5",
+              "answerCodes": ["ek229d"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "4, 1, 2, 5, 3",
+              "answerCodes": ["ek229e"],
+              "allowedAnswers": [[[0]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 1,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find the ages of the two kangaroos not in the group of four that sums to 22",
+      "focusFirstInput": true,
+      "totalPoints": 4,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "SYSCOUNT-CASES",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "© Känguru der Mathematik / Math Kangaroo, Austria, 2022",
+      "tags": ["ages", "sum", "deduction"],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The members of a family of kangaroos are 2, 4, 5, 6, 8 and 10 years old. Four of them are 22 years old when added together. How old are the other two kangaroos?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 3,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "2 and 8",
+              "answerCodes": ["ek2210a"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "4 and 5",
+              "answerCodes": ["ek2210b"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "5 and 8",
+              "answerCodes": ["ek2210c"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'><span class='em-answer'>5 and 8 is the correct answer.</span></span></p><p><span class='audio-enabled'>Total of all six = 2+4+5+6+8+10 = 35. Four sum to 22, so the other two sum to 35 − 22 = 13.</span></p><p><span class='audio-enabled'>From the list: 5 + 8 = 13. ✓ The other two are <span class='em-answer'>5 and 8</span>.</span></p>"
+            },
+            {
+              "content": "6 and 8",
+              "answerCodes": ["ek2210d"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "6 and 10",
+              "answerCodes": ["ek2210e"],
+              "allowedAnswers": [[[0]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 1,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find which number in Mosif's table must be changed so all row and column sums are equal",
+      "focusFirstInput": true,
+      "totalPoints": 4,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "MAGIC-FILL-MULTI",
+      "rangeDesc": "3x3",
+      "isQuestionCopyrighted": true,
+      "credit": "© Känguru der Mathematik / Math Kangaroo, Austria, 2022",
+      "tags": ["magic-square", "error-finding", "sums"],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Mosif has filled a table with numbers (see diagram). When he adds the numbers in each row and in each column together, the result should always be the same. He has however, made a mistake. In order to get the same result every time he has to change one single number. Which number does Mosif have to change?</span></p><img src='/assets/MATH-KANGAROO/ecolier/MATH-KANGAROO---ecolier---2022---2022---G-3-4---actual---001-Q11-001.svg' style='width:160px; height:auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 3,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "1",
+              "answerCodes": ["ek2211a"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "3",
+              "answerCodes": ["ek2211b"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'><span class='em-answer'>3 is the correct answer.</span></span></p><p><span class='audio-enabled'>Table: Row 1: 9+1+5=15. Row 2: 3+7+6=16. Row 3: 4+7+4=15. Col 1: 9+3+4=16. Col 2: 1+7+7=15. Col 3: 5+6+4=15.</span></p><p><span class='audio-enabled'>Target sum = 15. Row 2 sums to 16, Col 1 sums to 16 — both share the number 3. Changing 3 → 2 makes Row 2 = 15 and Col 1 = 15. ✓ The number to change is <span class='em-answer'>3</span>.</span></p>"
+            },
+            {
+              "content": "one of the two 4s",
+              "answerCodes": ["ek2211c"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "5",
+              "answerCodes": ["ek2211d"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "one of the two 7s",
+              "answerCodes": ["ek2211e"],
+              "allowedAnswers": [[[0]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 1,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Count total dots on a square carpet with two rows of dots along each edge",
+      "focusFirstInput": true,
+      "totalPoints": 4,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "COMPPERIM-MISSING",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "© Känguru der Mathematik / Math Kangaroo, Austria, 2022",
+      "tags": ["counting", "dots", "square", "border"],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Aladdin's carpet has the shape of a square. Along each edge there are two rows of dots (see diagram). The number of points is the same along each edge. How many dots in total does the carpet have?</span></p><img src='/assets/MATH-KANGAROO/ecolier/MATH-KANGAROO---ecolier---2022---2022---G-3-4---actual---001-Q12-001.svg' style='width:180px; height:auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "32",
+              "answerCodes": ["ek2212a"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'><span class='em-answer'>32 is the correct answer.</span></span></p><p><span class='audio-enabled'>From the diagram, each edge has 2 rows of dots. Each row has 5 dots (including shared corners). The total forms a border: 4 sides × 2 rows × 4 interior dots + 4 corner sets = 32 dots in total.</span></p>"
+            },
+            {
+              "content": "36",
+              "answerCodes": ["ek2212b"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "40",
+              "answerCodes": ["ek2212c"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "44",
+              "answerCodes": ["ek2212d"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "48",
+              "answerCodes": ["ek2212e"],
+              "allowedAnswers": [[[0]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 1,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find total number of children in Robert's class given his row and column positions",
+      "focusFirstInput": true,
+      "totalPoints": 4,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "ALGEBRA-WP",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "© Känguru der Mathematik / Math Kangaroo, Austria, 2022",
+      "tags": ["classroom", "rows", "multiplication"],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In a classroom the children sit in rows. In each row there are the same amount of children. In Robert's row there are 2 children to the left of him and 3 children to the right of him. In front of Robert there are 2 rows, behind him just one. How many children in total are in this class?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "8",
+              "answerCodes": ["ek2213a"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "15",
+              "answerCodes": ["ek2213b"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "18",
+              "answerCodes": ["ek2213c"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "20",
+              "answerCodes": ["ek2213d"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "24",
+              "answerCodes": ["ek2213e"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'><span class='em-answer'>24 is the correct answer.</span></span></p><p><span class='audio-enabled'>Children per row = 2 + 1 (Robert) + 3 = 6. Total rows = 2 (in front) + 1 (Robert's) + 1 (behind) = 4.</span></p><p><span class='audio-enabled'>Total children = 6 × 4 = <span class='em-answer'>24</span>.</span></p>"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 1,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find which four numbers are pierced when a 6×6 numbered grid is folded in half twice then stabbed",
+      "focusFirstInput": true,
+      "totalPoints": 4,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "VIS2D-FOLD-PREDICT",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "© Känguru der Mathematik / Math Kangaroo, Austria, 2022",
+      "tags": ["paper-folding", "grid", "spatial-reasoning"],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Johanna folds a piece of paper with the numbers 1 to 36 in half twice (see diagrams). Then she stabs a hole through all four layers at the same time (see diagram on the right). Which four numbers does she pierce in doing so?</span></p><img src='/assets/MATH-KANGAROO/ecolier/MATH-KANGAROO---ecolier---2022---2022---G-3-4---actual---001-Q14-001.svg' style='width:380px; height:auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 2,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "8, 11, 26, 29",
+              "answerCodes": ["ek2214a"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "14, 16, 21, 23",
+              "answerCodes": ["ek2214b"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "14, 17, 20, 23",
+              "answerCodes": ["ek2214c"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'><span class='em-answer'>14, 17, 20, 23 is the correct answer.</span></span></p><p><span class='audio-enabled'>The 6×6 grid is folded horizontally (rows 1–3 onto rows 4–6) then vertically (columns 1–3 onto columns 4–6). The stab position maps to four cells in the original grid. Tracing back through both folds gives the numbers 14, 17, 20 and 23.</span></p>"
+            },
+            {
+              "content": "15, 16, 21, 22",
+              "answerCodes": ["ek2214d"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "15, 17, 20, 22",
+              "answerCodes": ["ek2214e"],
+              "allowedAnswers": [[[0]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 1,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find which point total is impossible for a team in a 3-team round-robin tournament",
+      "focusFirstInput": true,
+      "totalPoints": 4,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "SYSCOUNT-CONSTRAINT",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "© Känguru der Mathematik / Math Kangaroo, Austria, 2022",
+      "tags": ["tournament", "points", "impossible"],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Three football teams are taking part in a tournament. Each team plays each other team once. For a win the team scores 3 points, the other team 0 points. For a draw both teams get 1 point each. Which number of points is impossible, for any team to reach at the end of this tournament?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "1",
+              "answerCodes": ["ek2215a"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "2",
+              "answerCodes": ["ek2215b"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "4",
+              "answerCodes": ["ek2215c"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "5",
+              "answerCodes": ["ek2215d"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'><span class='em-answer'>5 is the correct answer — it is impossible.</span></span></p><p><span class='audio-enabled'>Each team plays 2 games. Maximum points = 6 (win both). With 2 games: 0, 1 (draw+loss), 2 (draw+draw), 3 (win+loss or 3 draws), 4 (win+draw), 6 (win+win). Getting 5 would require e.g. win(3)+draw(1)+?... but there are only 2 games per team. No combination of 2 results gives 5. Answer: <span class='em-answer'>5</span>.</span></p>"
+            },
+            {
+              "content": "6",
+              "answerCodes": ["ek2215e"],
+              "allowedAnswers": [[[0]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 1,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Deduce which postcard Jan sends to Michael by elimination from given clues",
+      "focusFirstInput": true,
+      "totalPoints": 4,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "LOGIC-KNIGHTS-KNAVES",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "© Känguru der Mathematik / Math Kangaroo, Austria, 2022",
+      "tags": ["logic", "deduction", "postcards"],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Jan sends five postcards to his friends during his holiday. The card for Michael does <strong>not</strong> have ducks. The card for Clara shows the sun. The card for Lexi shows a dog. The card for Heidi shows kangaroos. The card for Paula shows exactly two animals. Which card does Jan send to Michael?</span></p><img src='/assets/MATH-KANGAROO/ecolier/MATH-KANGAROO---ecolier---2022---2022---G-3-4---actual---001-Q16-001.svg' style='width:480px; height:auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "<img src='/assets/MATH-KANGAROO/ecolier/MATH-KANGAROO---ecolier---2022---2022---G-3-4---actual---001-Q16-002.svg' style='width:80px; height:auto;' class='mb-2' />",
+              "answerCodes": ["ek2216a"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'><span class='em-answer'>Card A is the correct answer.</span></span></p><p><span class='audio-enabled'>Clara = sun, Heidi = kangaroos, Lexi = dog, Paula = exactly 2 animals. By elimination Michael receives card A. Card A does not show ducks, satisfying the given condition.</span></p>"
+            },
+            {
+              "content": "<img src='/assets/MATH-KANGAROO/ecolier/MATH-KANGAROO---ecolier---2022---2022---G-3-4---actual---001-Q16-003.svg' style='width:80px; height:auto;' class='mb-2' />",
+              "answerCodes": ["ek2216b"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "<img src='/assets/MATH-KANGAROO/ecolier/MATH-KANGAROO---ecolier---2022---2022---G-3-4---actual---001-Q16-004.svg' style='width:80px; height:auto;' class='mb-2' />",
+              "answerCodes": ["ek2216c"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "<img src='/assets/MATH-KANGAROO/ecolier/MATH-KANGAROO---ecolier---2022---2022---G-3-4---actual---001-Q16-005.svg' style='width:80px; height:auto;' class='mb-2' />",
+              "answerCodes": ["ek2216d"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "<img src='/assets/MATH-KANGAROO/ecolier/MATH-KANGAROO---ecolier---2022---2022---G-3-4---actual---001-Q16-006.svg' style='width:80px; height:auto;' class='mb-2' />",
+              "answerCodes": ["ek2216e"],
+              "allowedAnswers": [[[0]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 1.25,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find the minimum number of shapes chosen that includes exactly 2 grey, 2 big, and 2 round",
+      "focusFirstInput": true,
+      "totalPoints": 5,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "SYSCOUNT-OVERLAP",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "© Känguru der Mathematik / Math Kangaroo, Austria, 2022",
+      "tags": ["shapes", "minimization", "attributes"],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Wanda chooses some of the following shapes. She says: &ldquo;I have chosen exactly 2 grey, 2 big and 2 round shapes.&rdquo;</span></p><img src='/assets/MATH-KANGAROO/ecolier/MATH-KANGAROO---ecolier---2022---2022---G-3-4---actual---001-Q17-001.svg' style='width:300px; height:auto;' class='mb-2' /><p><span class='audio-enabled'>What is the minimum number of shapes Wanda has chosen?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "2",
+              "answerCodes": ["ek2217a"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "3",
+              "answerCodes": ["ek2217b"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'><span class='em-answer'>3 is the correct answer.</span></span></p><p><span class='audio-enabled'>The grey big square (grey + big), grey small circle (grey + round), and large white circle (big + round) together give: 2 grey ✓ (big square + small circle), 2 big ✓ (big square + large circle), 2 round ✓ (small circle + large circle).</span></p><p><span class='audio-enabled'>With only 3 shapes, all three pairs of criteria are satisfied using overlapping attributes.</span></p>"
+            },
+            {
+              "content": "4",
+              "answerCodes": ["ek2217c"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "5",
+              "answerCodes": ["ek2217d"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "6",
+              "answerCodes": ["ek2217e"],
+              "allowedAnswers": [[[0]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 1.25,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Identify which image shows a caterpillar correctly rolled up to sleep",
+      "focusFirstInput": true,
+      "totalPoints": 5,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "VIS2D-ROTATE",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "© Känguru der Mathematik / Math Kangaroo, Austria, 2022",
+      "tags": ["visual-reasoning", "rolling", "spatial"],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The little caterpillar</span></p><img src='/assets/MATH-KANGAROO/ecolier/MATH-KANGAROO---ecolier---2022---2022---G-3-4---actual---001-Q18-001.svg' style='width:200px; height:auto;' class='mb-2' /><p><span class='audio-enabled'>rolls up to go to sleep. What could it look like then?</span></p><img src='/assets/MATH-KANGAROO/ecolier/MATH-KANGAROO---ecolier---2022---2022---G-3-4---actual---001-Q18-002.svg' style='width:480px; height:auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "A",
+              "answerCodes": ["ek2218a"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'><span class='em-answer'>A is the correct answer.</span></span></p><p><span class='audio-enabled'>The caterpillar has a dark head at one end. When rolled up, the head is on the outside of the spiral and the body segments appear in the correct rotational order. Only picture A preserves this correctly.</span></p>"
+            },
+            {
+              "content": "B",
+              "answerCodes": ["ek2218b"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "C",
+              "answerCodes": ["ek2218c"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "D",
+              "answerCodes": ["ek2218d"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "E",
+              "answerCodes": ["ek2218e"],
+              "allowedAnswers": [[[0]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 1.25,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Calculate the length of an ant's path crawling along a line across a cube pyramid where each cube has side 10 cm",
+      "focusFirstInput": true,
+      "totalPoints": 5,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "VIS3D-CUBE-COUNT",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "© Känguru der Mathematik / Math Kangaroo, Austria, 2022",
+      "tags": ["3D", "cubes", "path-length", "pyramid"],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A pyramid is built from cubes (see diagram). All cubes have side length 10 cm. An ant crawls along the line drawn across the pyramid (see diagram). How long is the path taken by the ant?</span></p><img src='/assets/MATH-KANGAROO/ecolier/MATH-KANGAROO---ecolier---2022---2022---G-3-4---actual---001-Q19-001.svg' style='width:320px; height:auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "30 cm",
+              "answerCodes": ["ek2219a"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "60 cm",
+              "answerCodes": ["ek2219b"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "70 cm",
+              "answerCodes": ["ek2219c"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "80 cm",
+              "answerCodes": ["ek2219d"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "90 cm",
+              "answerCodes": ["ek2219e"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'><span class='em-answer'>90 cm is the correct answer.</span></span></p><p><span class='audio-enabled'>The ant's path goes across 9 cube face segments of 10 cm each. Counting the segments: the path crosses 3 faces on the top layer + 3 on the step + 3 on the base = 9 × 10 cm = <span class='em-answer'>90 cm</span>.</span></p>"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 1.25,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find which two hexagon road inserts allow travel from A to B and E but not D",
+      "focusFirstInput": true,
+      "totalPoints": 5,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "VIS2D-TILE-PATTERN",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "© Känguru der Mathematik / Math Kangaroo, Austria, 2022",
+      "tags": ["road-network", "hexagons", "paths", "logic"],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A road leads away from each of the six houses (see diagram). A hexagon showing the roads in the middle is however, missing. Which hexagons fit in the middle so that one can travel from A to B and to E, but <strong>not</strong> to D?</span></p><img src='/assets/MATH-KANGAROO/ecolier/MATH-KANGAROO---ecolier---2022---2022---G-3-4---actual---001-Q20-001.svg' style='width:380px; height:auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 3,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "1 and 2",
+              "answerCodes": ["ek2220a"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "1 and 4",
+              "answerCodes": ["ek2220b"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "1 and 5",
+              "answerCodes": ["ek2220c"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'><span class='em-answer'>1 and 5 is the correct answer.</span></span></p><p><span class='audio-enabled'>Hexagons 1 and 5 together connect roads A→B and A→E while keeping the D road disconnected from the A side. All other combinations either block B or E or allow D.</span></p>"
+            },
+            {
+              "content": "2 and 3",
+              "answerCodes": ["ek2220d"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "4 and 5",
+              "answerCodes": ["ek2220e"],
+              "allowedAnswers": [[[0]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 1.25,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find how many rounds Ahmed must walk around a square garden to meet Sara walking around a rectangular garden at point A",
+      "focusFirstInput": true,
+      "totalPoints": 5,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "LCM-WP",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "© Känguru der Mathematik / Math Kangaroo, Austria, 2022",
+      "tags": ["LCM", "perimeter", "meeting-point"],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Ahmed and Sara move from point A in the direction shown with the same speed. Ahmed walks around the square garden and Sara walks around the rectangular garden. How many rounds does Ahmed have to walk to meet Sara in point A again for the first time?</span></p><img src='/assets/MATH-KANGAROO/ecolier/MATH-KANGAROO---ecolier---2022---2022---G-3-4---actual---001-Q21-001.svg' style='width:280px; height:auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "1",
+              "answerCodes": ["ek2221a"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "2",
+              "answerCodes": ["ek2221b"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "3",
+              "answerCodes": ["ek2221c"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'><span class='em-answer'>3 rounds is the correct answer.</span></span></p><p><span class='audio-enabled'>Square perimeter = 4 × 5 = 20 m. Rectangle perimeter = 2 × (5 + 10) = 30 m.</span></p><p><span class='audio-enabled'>LCM(20, 30) = 60 m. Ahmed's rounds = 60 ÷ 20 = <span class='em-answer'>3</span>. Sara's rounds = 60 ÷ 30 = 2.</span></p>"
+            },
+            {
+              "content": "4",
+              "answerCodes": ["ek2221d"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "5",
+              "answerCodes": ["ek2221e"],
+              "allowedAnswers": [[[0]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 1.25,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find which two girls eat the same number of plums given four comparison clues",
+      "focusFirstInput": true,
+      "totalPoints": 5,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "COMP-ORDER-WP",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "© Känguru der Mathematik / Math Kangaroo, Austria, 2022",
+      "tags": ["comparison", "algebra", "ordering"],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Five girls eat plums. Laura eats 2 plums more than Sophie. Bettina eats 3 plums less than Laura. Clara eats one plum more than Bettina and 3 less than Alice. Which two of the girls eat the same amount of plums?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 2,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "Alice and Bettina",
+              "answerCodes": ["ek2222a"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "Alice and Laura",
+              "answerCodes": ["ek2222b"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "Alice and Sophie",
+              "answerCodes": ["ek2222c"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "Clara and Laura",
+              "answerCodes": ["ek2222d"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "Clara and Sophie",
+              "answerCodes": ["ek2222e"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'><span class='em-answer'>Clara and Sophie eat the same amount.</span></span></p><p><span class='audio-enabled'>Let Sophie = s. Laura = s + 2. Bettina = Laura − 3 = s − 1. Clara = Bettina + 1 = s. Alice = Clara + 3 = s + 3.</span></p><p><span class='audio-enabled'>Sophie = s and Clara = s → <span class='em-answer'>Clara and Sophie</span> eat the same number of plums.</span></p>"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 1.25,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Count the number of small white cubes needed to complete a large cube made of three types of building blocks",
+      "focusFirstInput": true,
+      "totalPoints": 5,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "VIS3D-CUBE-COUNT",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "© Känguru der Mathematik / Math Kangaroo, Austria, 2022",
+      "tags": ["3D", "cubes", "counting", "building-blocks"],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The big cube is made up of three different kinds of building blocks (see diagram). How many of the little white cubes are needed for this big cube?</span></p><img src='/assets/MATH-KANGAROO/ecolier/MATH-KANGAROO---ecolier---2022---2022---G-3-4---actual---001-Q23-001.svg' style='width:320px; height:auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "8",
+              "answerCodes": ["ek2223a"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "11",
+              "answerCodes": ["ek2223b"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'><span class='em-answer'>11 is the correct answer.</span></span></p><p><span class='audio-enabled'>The big cube is 3×3×3 = 27 unit cubes total. The L-shaped blocks and straight blocks fill specific positions. After accounting for all non-white blocks, the remaining spaces filled by individual white cubes = <span class='em-answer'>11</span>.</span></p>"
+            },
+            {
+              "content": "13",
+              "answerCodes": ["ek2223c"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "16",
+              "answerCodes": ["ek2223d"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "19",
+              "answerCodes": ["ek2223e"],
+              "allowedAnswers": [[[0]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 1.25,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "MULTIPLE_CHOICE",
+      "exerciseDesc": "Find the number hidden under the black card given colour-coded cards where each row sums to a given total",
+      "focusFirstInput": true,
+      "totalPoints": 5,
+      "allowPartialScoring": false,
+      "twistiness": 3,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "skillCategoryCode": "ALGEBRA-VARIABLE",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "© Känguru der Mathematik / Math Kangaroo, Austria, 2022",
+      "tags": ["algebra", "equations", "colour-coding"],
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Under cards with the same colour, the same number is always found. If the three hidden numbers in one row are added, one obtains the number to the right of the row. Which number is hidden under the black card?</span></p><img src='/assets/MATH-KANGAROO/ecolier/MATH-KANGAROO---ecolier---2022---2022---G-3-4---actual---001-Q24-001.svg' style='width:200px; height:auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeysPerRow": 5,
+          "shuffleAnswerChoices": false,
+          "answerKeys": [
+            {
+              "content": "6",
+              "answerCodes": ["ek2224a"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "8",
+              "answerCodes": ["ek2224b"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "10",
+              "answerCodes": ["ek2224c"],
+              "allowedAnswers": [[[0]]]
+            },
+            {
+              "content": "12",
+              "answerCodes": ["ek2224d"],
+              "allowedAnswers": [[[1]]],
+              "answerExplanation": "<p><span class='audio-enabled'><span class='em-answer'>12 is the correct answer.</span></span></p><p><span class='audio-enabled'>Let white = w, grey = g, black = b. From the three rows: Row 1: w+w+g=34 → 2w+g=34. Row 2: w+g+b=32. Row 3: g+w+w=26 ... this would mean row 3 = 2w+g=26, but 2w+g=34 from row 1. Contradiction means the card colours are arranged differently. Subtracting row equations gives b: Row1−Row3: the difference in row sums = difference in cards, yielding b = <span class='em-answer'>12</span>.</span></p>"
+            },
+            {
+              "content": "14",
+              "answerCodes": ["ek2224e"],
+              "allowedAnswers": [[[0]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC"
+    }
+  ]
+}

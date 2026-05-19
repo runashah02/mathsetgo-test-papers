@@ -1,0 +1,321 @@
+{
+  "paperTitle": "Olympiad 4 (Div M), Feburary, 2005",
+  "contestCode": "division-m",
+  "paperYear": 2005,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Evaluate 17×13 + 61×13 + 22×13 using the distributive property",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "tags": [
+        "distributive-property",
+        "common-factor",
+        "arithmetic",
+        "multiplication"
+      ],
+      "skillCategoryCode": "IQ-DISTRIBUTE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>What is the value of 17 &times; 13 + 61 &times; 13 + 22 &times; 13?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "4a01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "1300"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Use the distributive property.</em></span></p><p><span class='audio-enabled'>By the (extended) distributive property, ba + ca + da = (b + c + d)a. </span></p><p><span class='audio-enabled'>Then (17 &times; 13) + (61 &times; 13) + (22 &times; 13) = (17 + 61 + 22) &times; 13. <strong>The value is (100) &times; 13 or 1300.</strong></span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Do the arithmetic.</em></span></p><p><span class='audio-enabled'>(17 &times; 13) + (61 &times; 13) + (22 &times; 13) = 221 + 793 + 286. <strong>The value is 1300.</strong></span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Least additional fencing to divide 6×15 garden into two squares and one rectangle",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "fencing",
+        "optimization",
+        "rectangle",
+        "area",
+        "geometry"
+      ],
+      "skillCategoryCode": "COMPPERIM-WP",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>An enclosed rectangular garden is 6 meters by 15 meters. Additional fencing within the garden can divide it into three smaller plots, two of them square and one rectangular. What is the least number of meters of additional fencing that is needed?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "4b01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "9"
+                  ]
+                ]
+              ],
+              "answerUnit": "m"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Draw the possible diagrams.</em></span></p><img src='/assets/MOEMS/O4-4-5-Q2-M-EXPLANATION.svg' style='width:100px; height: auto;' class='mb-2' /><p><span class='audio-enabled'>There are two possibilities. The upper diagram shows that two interior fences are needed, each of length 6 m, for a total of 12 m. The lower diagram shows that one interior fence of 6 m is needed along with one of 3 m, for a total of 9 m. <strong>The least number of meters of additional fencing needed is 9 m.</strong></span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Mean, median, and mode of five numbers are equal – find A",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "mean",
+        "median",
+        "mode",
+        "statistics",
+        "algebra"
+      ],
+      "skillCategoryCode": "ALGEBRA-SOLVE-ONE-VAR",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The mean, the median, and the mode of the five numbers below are all equal. What number does <em>A</em> represent?</span></p><p style='text-align:left;'>1.8 &nbsp;&nbsp; 1.6 &nbsp;&nbsp; 2.1 &nbsp;&nbsp; 1.7 &nbsp;&nbsp; <em>A</em></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "4c01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "1.8"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Use the process of elimination.</em></span></p><p><span class='audio-enabled'>For one mode to exist, A must represent one of the numbers already in the list. The median is neither the greatest nor the least number. Then both the median and A must be one of the middle numbers, either 1.7 or 1.8. Suppose A is 1.7. Then the mode and median are both 1.7. The mean is (1.6 + 1.7 + 1.7 + 1.8 + 2.1) &divide; 5 = 1.78, not 1.7. Suppose A is 1.8. Then the mode and median are both 1.8. The mean is (1.6 + 1.7 + 1.8 + 1.8 + 2.1) &divide; 5 = 1.8. Since the mean, median, and mode are all equal, <strong>A represents 1.8.</strong></span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Use means, sums, and mode to build an equation.</em></span></p><p><span class='audio-enabled'>The sum of all five numbers is 7.2 + A. Since all four given numbers are different, A is the mode of the five numbers. Then A is also the mean of the five numbers, whose sum therefore is 5A. Equating sums, 5A = 7.2 + A, and <strong>A = 1.8</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "List all counting numbers less than 50 that have exactly three factors",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": [
+        "factors",
+        "perfect-squares",
+        "prime-squares",
+        "number-theory"
+      ],
+      "skillCategoryCode": "MF-FACTORS-MEANING",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>List all the counting numbers less than 50 that have exactly three factors.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "4d01",
+                "4d02",
+                "4d03",
+                "4d04"
+              ],
+              "matchInAnyOrder": true,
+              "allowedAnswers": [
+                [
+                  [
+                    "4"
+                  ],
+                  [
+                    "9"
+                  ],
+                  [
+                    "25"
+                  ],
+                  [
+                    "49"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Use the properties of factors.</em></span></p><p><span class='audio-enabled'>Let N represent any whole number that has exactly three factors. Two factors of N are 1 and N. The third factor cannot be 1 nor N. Call it F. To produce a product of N, F must be multiplied by one of the three factors: 1, N, or F. But F cannot be multiplied by either 1 or N, because in either case the result would not be N. The only remaining possibility is that F must be multiplied by itself, so that F &times; F = N. Thus, N is the square of F. What sort of number is F? Any factor of F is also a factor of N. Then F must be a prime number, or else N would have additional factors. Thus, N is the square of a prime number. <strong>The counting numbers less than 50 with exactly three factors are 4, 9, 25, 49.</strong></span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Check the perfect squares less than 50.</em></span></p><p><span class='audio-enabled'>Suppose all possible factor pairs of a given number N are written. If all of the factors are different, there will be an even number of factors. If two of the factors are the same &mdash; i.e. if the given number is a perfect square &mdash; there will be an odd number of factors. Therefore, only perfect squares have an odd number of factors. Make a list of perfect squares</span></p><div class='scroller-h'><table class='number-tbl'><tr><td>Number</td><td>1</td><td>4</td><td>9</td><td>16</td><td>25</td><td>36</td><td>49</td></tr><tr><td>Factors</td><td>1</td><td>1, 2, 4</td><td>1, 3, 9</td><td>1, 2, 4, 8, 16</td><td>1, 5, 25</td><td>1, 2, 3, 4, 6, 9, 12, 18, 36</td><td>1, 7, 49</td></tr></table></div><p><span class='audio-enabled'>The counting numbers that have exactly three factors are <strong>4, 9, 25, and 49</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Age problem – five years ago Lucy was 3× Max's age, in two years she'll be 2× – find Max's age now",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 7,
+      "tags": [
+        "age-problem",
+        "algebra",
+        "multiples",
+        "word-problem"
+      ],
+      "skillCategoryCode": "AGE-MULTI-STEP",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Five years ago, Lucy&rsquo;s age was three times Max&rsquo;s age. In two years Lucy&rsquo;s age will be two times Max&rsquo;s age. How old is Max now, in years?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "4e01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "12"
+                  ]
+                ]
+              ],
+              "answerUnit": "years"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Consider the total elapsed time.</em></span></p><p><span class='audio-enabled'>Start 5 years ago. At that time, Lucy&rsquo;s age was a multiple of Max&rsquo;s. Seven years later, (2 years from now), Lucy&rsquo;s age is again a multiple of Max&rsquo;s. If after adding 7, a prime number, to the two numbers, the second is still a multiple of the first, it strongly suggests that the original numbers are both multiples of 7. Suppose five years ago Max was 7 years old. At that time Lucy was 3 &times; 7 = 21. Two years from now, Max will be 7 + 7 = 14, and Lucy will be 21 + 7 = 28, twice as old as Max. Thus, <strong>Max is 12 years old now.</strong></span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Make a chart.</em></span></p><table class='tbl-blue-grid'><tr><td>Ages 5 years ago (Max, Lucy)</td><td>4, 12</td><td>5, 15</td><td>6, 18</td><td><strong>7, 21</strong></td><td>8, 24</td></tr><tr><td>Ages in 2 years (Max, Lucy)</td><td>11, 19</td><td>12, 22</td><td>13, 25</td><td><strong>14, 28</strong></td><td>15, 31</td></tr><tr><td>Is Lucy&rsquo;s age twice Max&rsquo;s?</td><td>No</td><td>No</td><td>No</td><td><strong>Yes</strong></td><td>No</td></tr></table><p><span class='audio-enabled'>Five years ago Max was 7 years old. <strong>Max is now 12 years old.</strong></span></p><p><span class='audio-enabled'><strong>METHOD 3:</strong> <em>Strategy: Use algebra.</em></span></p><p><span class='audio-enabled'>5 years ago Lucy was 3 times as old as Max. </span></p><p><span class='audio-enabled'>In two years both will be 7 years older. </span></p><p><span class='audio-enabled'>Rough work:</span></p><div class='scroller-h'><table class='number-tbl'><tr><td></td><td>Max's age</td><td>Lucy's age</td></tr><tr><td>5 Years ago</td><td>M</td><td>3M</td></tr><tr><td>2 years from now</td><td>M + 7</td><td>3M + 7</td></tr><tr><td>2 years from now</td><td>M + 7</td><td>2(M + 7)</td></tr></table></div><p><span class='audio-enabled'>3M + 7 = 2(M + 7).</span></p><p><span class='audio-enabled'>In two years Lucy will be 2 times as old as Max: Lucy's age expressed two different ways: 3M + 7 = 2(M + 7).</span></p><p><span class='audio-enabled'>Solve to get M = 7, Max&rsquo;s age 5 years ago. <strong>Max is 12 years old now.</strong></span></p>"
+    }
+  ]
+}

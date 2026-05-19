@@ -1,0 +1,244 @@
+{
+  "paperTitle": "Olympiad 14",
+  "contestCode": "division-e",
+  "paperYear": 1981,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "How many rectangles with different shapes have perimeter 20 feet and whole-number sides",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "isQuestionCopyrighted": true,
+      "tags": ["perimeter", "rectangles", "counting"],
+      "skillCategoryCode": "IQ-PERIMETER",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The perimeter of a rectangle is 20 feet and the foot-measure of each side is a whole number. How many rectangles with different shapes satisfy these conditions?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["14a01"],
+              "allowedAnswers": [[["5"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>The sum of the length and width is the semi-perimeter = 10 feet.</span></p><div class='scroller-h'><table class='tbl-blue-grid'><tr><td><b>Length</b></td><td>9</td><td>8</td><td>7</td><td>6</td><td>5</td></tr><tr><td><b>Width</b></td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td></tr></table></div><p><span class='audio-enabled'>There are <span class='em-answer'>5</span> rectangles having different shapes, a perimeter of 20 feet, and sides whose foot-measure is a whole number. (Note: a square is a rectangle.)</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "How many correct answers given 10 problems: 5 pts correct, 2 pts deducted incorrect, score 29",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "tags": ["algebra", "systems-of-equations", "word-problem"],
+      "skillCategoryCode": "TWOQ-WP",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In a math contest of 10 problems, 5 points was given for each correct answer and 2 points was deducted for each incorrect answer. If Nancy answered all 10 problems and scored 29 points, how many correct answers did she have?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["14b01"],
+              "allowedAnswers": [[["7"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>The maximum score of 50 occurs when all ten answers are correct. For each incorrect answer, one has to deduct 7 points from the maximum score: 5 points for the loss of the problem score and 2 points for the incorrect answer.</span></p><p><span class='audio-enabled'>Since Nancy scored 29 points, 21 points were deducted for incorrect answers. This represents 3 incorrect answers.</span></p><p><span class='audio-enabled'>Therefore Nancy had 10 − 3 = <span class='em-answer'>7</span> correct answers.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Under which column letter will 101 appear when counting numbers arranged in 4 columns",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "isQuestionCopyrighted": true,
+      "tags": ["patterns", "division", "remainders", "columns"],
+      "skillCategoryCode": "DIVMOD-PATTERN-DIST",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The counting numbers are arranged in four columns as shown at the right. Under which column letter will 101 appear?</span></p><div class='scroller-h'><table class='tbl-blue-grid'><tr><td>A</td><td>B</td><td>C</td><td>D</td></tr><tr><td>1</td><td>2</td><td>3</td><td>4</td></tr><tr><td>8</td><td>7</td><td>6</td><td>5</td></tr><tr><td>9</td><td>10</td><td>11</td><td>12</td></tr><tr><td>…</td><td>…</td><td>14</td><td>13</td></tr></table></div>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["14c01"],
+              "allowedAnswers": [[["D"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Each group of 8 consecutive numbers, beginning with 1, is arranged the same way in the table.</span></p><p><span class='audio-enabled'>If 101 is divided by 8, we get 12 with a remainder of 5.</span></p><p><span class='audio-enabled'>This means 12 groups of 8 ending with 96 in column A, and 1 partial group of 5. The partial group starts with 97 in column A.</span></p><p><span class='audio-enabled'>The 5th number (101) in this partial group appears in column <span class='em-answer'>D</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Time to fill pool when three pipes used together (8h, 12h, 24h rates)",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "isQuestionCopyrighted": true,
+      "tags": ["work-rate", "fractions", "combined-rates"],
+      "skillCategoryCode": "BAR-WORK-RATE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Three water pipes are used to fill a swimming pool. The first pipe alone takes 8 hours to fill the pool, the second pipe alone takes 12 hours to fill the pool, and the third pipe alone takes 24 hours to fill the pool. If all three pipes are opened at the same time, how long will it take to fill the pool?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["14d01"],
+              "allowedAnswers": [[["4", "4 hours"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>In one hour, the first pipe will fill <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/8\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>8</mn></mfrac></mstyle></math> of the pool, the second pipe <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/12\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>12</mn></mfrac></mstyle></math>, and the third pipe <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/24\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>24</mn></mfrac></mstyle></math>.</span></p><p><span class='audio-enabled'>Together, in one hour, they will fill <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/8 + 1/12 + 1/24\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>8</mn></mfrac><mo>+</mo><mfrac><mn>1</mn><mn>12</mn></mfrac><mo>+</mo><mfrac><mn>1</mn><mn>24</mn></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"3/24 + 2/24 + 1/24\"><mstyle displaystyle=\"true\"><mfrac><mn>3</mn><mn>24</mn></mfrac><mo>+</mo><mfrac><mn>2</mn><mn>24</mn></mfrac><mo>+</mo><mfrac><mn>1</mn><mn>24</mn></mfrac></mstyle></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"6/24 = 1/4\"><mstyle displaystyle=\"true\"><mfrac><mn>6</mn><mn>24</mn></mfrac><mo>=</mo><mfrac><mn>1</mn><mn>4</mn></mfrac></mstyle></math> of the pool.</span></p><p><span class='audio-enabled'>Therefore the three pipes will fill the entire pool in <span class='em-answer'>4</span> hours.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find value of N in a 4×4 magic square with given entries",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "tags": ["magic-square", "logic", "algebra"],
+      "skillCategoryCode": "MAGIC-4X4-FILL",
+      "rangeDesc": "4x4 and beyond",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In the \"magic square\" at the right, the four numbers in each column, in each row, and in each of the two diagonals, have the same sum. What value should N have?</span></p><div class='scroller-h'><table class='tbl-blue-grid' style='text-align:center;'><tr><td></td><td></td><td>7</td><td>12</td></tr><tr><td>N</td><td>4</td><td>9</td><td></td></tr><tr><td></td><td>5</td><td>16</td><td>3</td></tr><tr><td>8</td><td>11</td><td></td><td></td></tr></table></div>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["14e01"],
+              "allowedAnswers": [[["15"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>The sum of the entries in the diagonal beginning at the lower left is 8 + 5 + 9 + 12 = 34. Therefore the magic sum is 34.</span></p><p><span class='audio-enabled'>The entry in column 3, row 1 is 2; the entry in column 4, row 1 is 13; the entry in column 4, row 3 is 6.</span></p><p><span class='audio-enabled'>The sum of the entries in row 3 is N + 4 + 9 + 6 = N + 19. Since this must equal 34, N = 34 − 19 = <span class='em-answer'>15</span>.</span></p>"
+    }
+  ]
+}

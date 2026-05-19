@@ -1,0 +1,302 @@
+{
+  "paperTitle": "Olympiad 3 (Div E), January 9, 2023",
+  "contestCode": "division-e",
+  "paperYear": 2023,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Order of operations with parentheses - find the difference between correct and incorrect evaluation",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 3,
+      "tags": [
+        "order-of-operations",
+        "parentheses",
+        "arithmetic"
+      ],
+      "skillCategoryCode": "BODMAS-WITH-BRACKETS",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Ann and Andy are asked to evaluate 9 − (5 − 2). Ann evaluates the expression correctly. Andy evaluates incorrectly by ignoring the parentheses. Ann's answer is greater than Andy's answer by the number N. What is the value of N?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "3a01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "4"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Use order of operations.</em></span></p><p><span class='audio-enabled'>Write the equation as Andy did, without the parentheses: 9 − 5 − 2 = 4 − 2 = 2.</span></p><p><span class='audio-enabled'>Write the equation as Ann did and evaluate the expression in the parentheses first: 9 − (5 − 2) = 9 − 3 = 6. It follows that N = 6 − 2 = <strong>4</strong>.</span></p><p><span class='audio-enabled'>[Note: 9 − (5 − 2) = 9 − 5 + 2 = 6]</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Count 4-digit numbers of form B0BB divisible by 6",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "divisibility",
+        "number-theory",
+        "counting"
+      ],
+      "skillCategoryCode": "MF-DIVISIBILITY-RULES",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The number 2022 is a multiple of 6. Including 2022, how many 4-digit counting numbers of the form B0BB, where B is a digit and the second digit is zero, are divisible by 6?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "3b01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "4"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Use divisibility tests.</em></span></p><p><span class='audio-enabled'>The divisibility test for the number 6 states that numbers divisible by 6 must be divisible by both 2 and 3. Since the number must be divisible by 2, the ones digit must be 2, 4, 6, or 8. The only numbers of the form B0BB that are even are 2022, 4044, 6066, and 8088. The divisibility test for 3 states that if the sum of the digits is a multiple of 3 so is the number itself. Since the sums of the digits of the four numbers above are 6, 12, 18, and 24, all multiples of 3, the four numbers are all multiples of 6. Thus, there are <strong>4</strong> numbers of the given form divisible by 6.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Apply logical reasoning with the divisibility rules.</em></span></p><p><span class='audio-enabled'>All multiples of 6 are even multiples of 3. All even multiples of the form B0BB will be multiples of 6 because there are 3 Bs in each number. By definition, 3 × B is a multiple of 3. There are 4 possible values for B: 2, 4, 6, and 8.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Lemonade sales word problem - find number of lemonades sold",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": [
+        "money",
+        "word-problem",
+        "division",
+        "remainders"
+      ],
+      "skillCategoryCode": "MONEY-MULTI-STEP-WP",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Lenny sold lemonade at a lemonade stand for $1.25 per cup. He had some change in the drawer at the beginning of the day, and that change was less than the price of one lemonade. At the end of the day, Lenny had $29.22 in the drawer. How many lemonades did Lenny sell that day?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "3c01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "23"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Use multiples of $1.25 to close in on target of $29.22.</em></span></p><p><span class='audio-enabled'>Since 10 cups of lemonade would net 10 × $1.25 = $12.50, 20 cups would net $25. Therefore, there is $29.22 − $25 = $4.22 remaining. Three cups will net $3.75 but 1 more cup will result in a total that is greater than $4.22. Hence, Lenny sold 20 + 3 = <strong>23</strong> cups of lemonade.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Divide the cost of one lemonade into the total amount of money in the drawer.</em></span></p><p><span class='audio-enabled'>Adding the sum of the costs of the lemonades sold to the change Lenny had at the beginning of the day resulted in $29.22. Dividing $29.22 by $1.25 results in 23 lemonades and a remainder of $0.47, the amount of change in the drawer initially.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find fraction of shaded area in a concentric square pattern",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": [
+        "fractions",
+        "area",
+        "patterns",
+        "counting"
+      ],
+      "skillCategoryCode": "FRAC-RECOGNIZE-SHADED",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>What fraction of the figure shown is shaded?</span></p><p><span class='audio-enabled'>[Note: The figure is composed entirely of 1 × 1 squares.]</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---2022-2023---G-04-05-06---actual---003-Q04-001.svg' style='width:150px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "3d01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "32/81"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Find a pattern to the number of squares in each ring.</em></span></p><p><span class='audio-enabled'>The innermost ring, the center square, contains only 1 square. The shaded ring surrounding that square consists of 2 × (3 + 1) = 8 squares. The next unshaded ring consists of 2 × (5 + 3) = 16 squares. The next shaded ring consists of 2 × (7 + 5) = 24 squares. The outermost unshaded ring consists of 2 × (9 + 7) = 32 squares. The total number of shaded squares is 8 + 24 = 32 and there are 9 × 9 = 81 squares in the entire figure. Therefore, the fraction requested is <strong>32/81</strong>.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Count the squares.</em></span></p><p><span class='audio-enabled'>The two shaded figures have 8 and 24 squares for a total of 32 shaded squares. There are 9 × 9 = 81 squares in all. Thus, the fraction of the figure shaded is <strong>32/81</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Count paths from A to B in a network diagram moving only to lower rows",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 7,
+      "tags": [
+        "counting",
+        "paths",
+        "combinatorics",
+        "graph"
+      ],
+      "skillCategoryCode": "SYSCOUNT-PATH",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Given the following diagram, how many different paths are there starting at A and ending at B while traveling along the given lines? Each step must move to the next lower row.</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---2022-2023---G-04-05-06---actual---003-Q05-001.svg' style='width:150px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "3e01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "8"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Work from the diagram, counting paths from level to level.</em></span></p><p><span class='audio-enabled'>There are 3 paths from the first level (A) to the second level. From the second level to the third level, the first point has two additional paths, the second point has only the one path, and the third point has one additional path. So, we have the 3 paths plus 2 + 1 = 3 additional paths for a total of 6 paths so far. From the third level to the fourth, the first point has only the one path. The second point has two additional paths, and the third point had no paths at all. The fourth and the fifth points have one path each. So, we have 6 paths plus 0 + 2 = 2 additional paths for a total of 8 paths so far. From the fourth level to the final level (B), each point has only the one path. Hence, there are only <strong>8</strong> paths from A to B.</span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Label the intersections (nodes) and make an organized list.</em></span></p><p><span class='audio-enabled'>Paths that start at A and initially travel left.</span></p><p><span class='audio-enabled'>A148B</span></p><p><span class='audio-enabled'>A158B</span></p><p><span class='audio-enabled'>A159B</span></p><p><span class='audio-enabled'>A1510B</span></p><p><span class='audio-enabled'>A1610B</span></p><p><span class='audio-enabled'>Paths that start at A and travel down or to the right.</span></p><p><span class='audio-enabled'>A2610B</span></p><p><span class='audio-enabled'>A3610B</span></p><p><span class='audio-enabled'>A3710B</span></p><p><span class='audio-enabled'>Thus, there are 5 + 3 = <strong>8</strong> paths from A to B.</span></p>"
+    }
+  ]
+}

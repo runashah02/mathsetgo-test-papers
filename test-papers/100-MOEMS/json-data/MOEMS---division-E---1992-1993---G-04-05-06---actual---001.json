@@ -1,0 +1,259 @@
+{
+  "paperTitle": "Olympiad 66",
+  "contestCode": "division-e",
+  "paperYear": 1992,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Open pages of a book — sum of page numbers given, find next page",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 3,
+      "tags": ["consecutive-numbers", "page-numbers", "arithmetic"],
+      "skillCategoryCode": "IQ-CONSEC-NUM",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "Source: MOEMS (Mathematical Olympiads for Elementary and Middle Schools), Division E, 1992–1993",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>When I open my Math book, two pages face me and the sum of the two page numbers is 317. What is the number of the very next page?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["a101"],
+              "allowedAnswers": [[["160"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>The average of the two consecutive page numbers is 317 &divide; 2 = 158.5.</span></p><p><span class='audio-enabled'>The page numbers are 158 and 159, with 159 being the number of the right-hand page.</span></p><p><span class='audio-enabled'>The next page number is <strong>160</strong>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Sum of three ages with given differences — find the youngest age",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": ["age-problems", "algebra", "sum-of-ages"],
+      "skillCategoryCode": "AGE-THREE-PLUS",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "Source: MOEMS (Mathematical Olympiads for Elementary and Middle Schools), Division E, 1992–1993",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The sum of the ages of Alice, Betty, and Clara is 29 years. Betty is 4 years older than Alice and Clara is 6 years older than Betty. What is Alice&rsquo;s age?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["a201"],
+              "allowedAnswers": [[["5"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>Method 1:</strong> Make a table and look for a pattern. Start with A = 9. A decrease of 1 in A's age decreases the sum of the 3 ages by 3. Since the desired sum of 29 is 9 less than 38 (when A = 8), three more decreases will bring A to 5 years old.</span></p><p><span class='audio-enabled'><strong>Method 2 (Algebra):</strong> Let A, B, and C represent the ages of Alice, Betty, and Clara respectively.</span></p><p><span class='audio-enabled'>Given: A + B + C = 29, B = A + 4, C = B + 6 = A + 10.</span></p><p><span class='audio-enabled'>Substituting: A + (A + 4) + (A + 10) = 29 &rArr; 3A + 14 = 29 &rArr; 3A = 15 &rArr; <strong>A = 5</strong>.</span></p><p><span class='audio-enabled'>Alice is <strong>5</strong> years old.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Car travels 1 mile in 1 min 12 sec — find miles in 1 hour",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": ["speed", "distance", "time", "unit-conversion"],
+      "skillCategoryCode": "SPEED-FIND-DIST",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "Source: MOEMS (Mathematical Olympiads for Elementary and Middle Schools), Division E, 1992–1993",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A car can travel 1 mile in 1 minute 12 seconds. How many miles will the car travel in 1 hour at the given rate?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["a301"],
+              "allowedAnswers": [[["50"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>Method 1:</strong> 1 mile requires 1 minute 12 seconds, or 72 seconds. Since 1 hour = 60 minutes = 3600 seconds, the car travels 1 mile for every 72 seconds in 3600 seconds. Since 3600 &divide; 72 = 50, the car will travel <strong>50 miles</strong> in 1 hour.</span></p><p><span class='audio-enabled'><strong>Method 2:</strong> 1 mile requires 1 min 12 sec = 1&frac15; minutes. 5 miles require 5 &times; 6/5 minutes = 6 minutes. For every 6 minutes in 1 hour, the car travels 5 miles. Since 1 hour &divide; 6 minutes = 10, the car will travel 10 &times; 5 = <strong>50 miles</strong> in 1 hour.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Buy 23¢ and 15¢ stamps for exactly $2.50 — find number of 15¢ stamps",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": ["coin-stamp-problems", "arithmetic", "guess-check"],
+      "skillCategoryCode": "CHICK-REPLACE",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "Source: MOEMS (Mathematical Olympiads for Elementary and Middle Schools), Division E, 1992–1993",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Henry was able to buy some 23&cent; stamps and some 15&cent; stamps for a total of exactly $2.50. How many 15&cent; stamps did he buy?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["a401"],
+              "allowedAnswers": [[["9"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>The number of cents spent for 15&cent;-stamps must end in 0 or 5. Since $2.50 ends in 0, the number of cents spent for 23&cent;-stamps must also end in 0 or 5.</span></p><p><span class='audio-enabled'>If Henry buys 10 23&cent;-stamps, he will spend 230&cent; and thus leave 20&cent; for 15&cent;-stamps. But this does not satisfy the given conditions.</span></p><p><span class='audio-enabled'>If Henry buys 5 23&cent;-stamps, he will spend 115&cent; and thus leave 135&cent; for 15&cent;-stamps. Since 9 &times; 15&cent; = 135&cent;, Henry bought <strong>9</strong> 15&cent;-stamps.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Composite L-shaped figure with right angles — find total area",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": ["area", "composite-figure", "right-angles", "L-shape"],
+      "skillCategoryCode": "COMPAREA-L-SHAPE",
+      "rangeDesc": "",
+      "isQuestionCopyrighted": true,
+      "credit": "Source: MOEMS (Mathematical Olympiads for Elementary and Middle Schools), Division E, 1992–1993",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In the figure at the right, all corner angles are right angles and each number represents the unit-length of the segment which is nearest to it. How many square units of area does the figure have?</span></p><div><img src='/assets/MOEMS/division-e/MOEMS---division-E---1992-1993---G-04-05-06---actual---001-Q05-001.svg' style='width:150px; height: auto;' class='mb-2' /></div>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "hideOptionInExplanation": false,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["a501"],
+              "allowedAnswers": [[["62"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>Method 1:</strong> Partition the figure into rectangles. The area of each rectangle is shown by a circled number.</span></p><p><span class='audio-enabled'>Total area = 30 + 12 + 20 = <strong>62</strong> square units.</span></p><p><span class='audio-enabled'><strong>Method 2:</strong> Complete the 6 &times; 12 rectangle. The area of the large completed rectangle is 6 &times; 12 = 72 square units. We subtract the sum of the areas of the two rectangles added to the original figure: area = 72 &minus; (6 + 4) = <strong>62</strong> square units.</span></p>"
+    }
+  ]
+}

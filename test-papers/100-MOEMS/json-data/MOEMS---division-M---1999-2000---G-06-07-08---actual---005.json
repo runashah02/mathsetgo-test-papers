@@ -1,0 +1,301 @@
+{
+  "paperTitle": "SET 12 OLYMPIAD 5",
+  "contestCode": "division-m",
+  "paperYear": 1999,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Count two-digit numbers where tens digit is larger than ones digit",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "tags": [
+        "counting",
+        "two-digit-numbers",
+        "digit-comparison"
+      ],
+      "skillCategoryCode": "SYSCOUNT-CONSTRAINT",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>How many two-digit counting numbers exist such that the tens digit is larger than the ones digit?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "5a01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "45"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Partition the set according to =, >, and <.</em></span></p><p><span class='audio-enabled'>Nine counting numbers less than 100 have equal digits: 11, 22, 33, ..., 99. This leaves 90 one- or two-digit numbers whose digits are not equal. Of these 90, 45 have their tens digit greater than the ones digit and the other 45 have their tens digit less than the ones digit. <strong>The required set contains 45 numbers.</strong></span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Partition the set of numbers by tens.</em></span></p><div class='scroller-h'><table class='tbl tbl-bordered'><tr><th>List of Numbers</th><th>Quantity</th></tr><tr><td>10</td><td>1</td></tr><tr><td>20, 21</td><td>2</td></tr><tr><td>30, 31, 32</td><td>3</td></tr><tr><td>...</td><td>...</td></tr><tr><td>90, 91, 92, ..., 98</td><td>9</td></tr><tr><td><strong>TOTAL</strong></td><td><strong>45</strong></td></tr></table></div><p><span class='audio-enabled'>The required set contains 45 numbers, as shown.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find area N of fourth rectangle given areas of other three rectangles",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "tags": [
+        "area",
+        "rectangles",
+        "factors",
+        "geometry"
+      ],
+      "skillCategoryCode": "COMPAREA-RECTANGLE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A rectangle is divided into four smaller rectangles whose areas in sq cm are 35, 42, 10, and <em>N</em>, as shown. The length of each side of every rectangle is a whole number. What is the value of <em>N</em> in sq cm?</span></p><img src='/assets/MOEMS/division-m/MOEMS---division-M---1999-2000---G-06-07-08---actual---005-Q02-001.svg' style='width:150px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "5b01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "12"
+                  ]
+                ]
+              ],
+              "answerUnit": "sq cm"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Find the dimensions of each rectangle.</em></span></p><p><span class='audio-enabled'>The area of a rectangle equals the product of its length and width. Then <em>a</em> × <em>c</em> = 35 and <em>a</em> × <em>d</em> = 10. The value of <em>a</em> is either 5 or 1. But <em>a</em> cannot be 1, or else <em>c</em> would be 35 and 42 would have to be a multiple of 35. Thus, <em>a</em> = 5. Then <em>c</em> = 7, <em>d</em> = 2 and <em>b</em> = 6.</span></p><p><span class='audio-enabled'>It follows that <em>N</em> = <em>b</em> × <em>d</em> = 6 × 2. <strong>The value of <em>N</em> is 12.</strong></span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find largest difference between Karen's and Rob's totals from numbered slips",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": [
+        "number-sense",
+        "optimization",
+        "arithmetic"
+      ],
+      "skillCategoryCode": "GAUSS-PAIRING-METHOD",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A hat contains 20 slips numbered consecutively from 71 to 90. Karen draws 10 slips from the hat including the \"74\". Rob draws the other 10 slips including the \"89\". Each adds the numbers written on his or her slips. What is the largest amount by which Karen's total can be greater than Rob's total?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "5c01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "70"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Subtract corresponding terms to get a constant difference.</em></span></p><p><span class='audio-enabled'>To maximize Karen's total, choose the nine greatest values available. Then Rob's total must come from the nine least values available. Subtract each from its counterpart so as to get the common difference. Enter the given values as adjustments to the totals.</span></p><p><span class='audio-enabled'>Karen's total = (81 + 82 + 83 + ... + 90) − 89 + 74</span></p><p><span class='audio-enabled'>Rob's total = (71 + 72 + 73 + ... + 80) + 89 − 74</span></p><p><span class='audio-enabled'>Karen's total = (81 + 82 + 83 + ... + 90) − 15</span></p><p><span class='audio-enabled'>Rob's total = (71 + 72 + 73 + ... + 80) + 15</span></p><p><span class='audio-enabled'>Subtracting, (10 + 10 + 10 + ... + 10) − 30</span></p><p><span class='audio-enabled'>Difference = (100) − 30</span></p><p><span class='audio-enabled'>Difference = 70</span></p><p><span class='audio-enabled'><strong>Karen's total is 70 more than Rob's total.</strong></span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find number of girls in Math Club given payment conditions",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 7,
+      "tags": [
+        "algebra",
+        "word-problem",
+        "systems-of-equations"
+      ],
+      "skillCategoryCode": "TWOQ-SUM-DIFF",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>All members of the Math Club paid the same amount for their End-of-Year Party. The girls paid a total of $90 and the boys paid a total of $60. However, buying gifts raised the total cost to $210, so each member paid an additional $2. How many members are girls?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "5d01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "18"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Find the cost of the gifts and then the number of members.</em></span></p><p><span class='audio-enabled'>The members originally paid $90 + $60 = $150 for the party. Buying gifts cost $210 − $150 = $60. At $2 each, a total of 30 members participate. Since the 30 members at first raised $150, each originally paid $5. To raise $90 at $5 each, <strong>there must be 18 girls.</strong></span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find value of C in multiplication AB × C = AAA",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": [
+        "cryptarithm",
+        "multiplication",
+        "number-theory"
+      ],
+      "skillCategoryCode": "CRYPT-MIXED-MULT",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In the multiplication example <em>AB</em> × <em>C</em> = <em>AAA</em>, different letters represent different digits. <em>AB</em> represents a two-digit number, and <em>AAA</em> represents a three-digit number. What is the value of <em>C</em>?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "5e01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "9"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Use the fact that all 3 digits of AAA are equal.</em></span></p><p><span class='audio-enabled'><em>AAA</em> is a multiple of 111. Factor 111: 37 × 3 = 111. Since <em>AB</em> × <em>C</em> = <em>AAA</em>, <em>AB</em> = 37 and <em>AAA</em> = 333.</span></p><p><span class='audio-enabled'>Then <em>C</em> = 333 ÷ 37 = 9. <strong>The value of <em>C</em> is 9.</strong></span></p>"
+    }
+  ]
+}

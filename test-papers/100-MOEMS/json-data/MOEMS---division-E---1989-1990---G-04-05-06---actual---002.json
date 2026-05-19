@@ -1,0 +1,164 @@
+{
+  "paperTitle": "Olympiad 52",
+  "contestCode": "division-e",
+  "paperYear": 1989,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": { "points": 1, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find number N when adding 24 equals multiplying by 3",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["algebra", "equation-solving"],
+      "skillCategoryCode": "CHAIN-TWO-STEP",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>When 24 is added to a number, the result is the same as when the number is multiplied by 3. What is the number?</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Ga01"], "allowedAnswers": [[["12"]]] }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Since the sum of the number and 24 is equal to three times the number, 24 must be equal to twice the number. The number must be <span class='em-answer'>12</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 2, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find column in zigzag letter-column arrangement where 300 appears",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["pattern", "modular-arithmetic", "columns"],
+      "skillCategoryCode": "DIVMOD-U-PATTERN",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Suppose all counting numbers are arranged in columns as shown at the right. Under what letter will the number 300 appear?</span></p><div class='scroller-h'><table class='number-tbl'><tr><th>A</th><th>B</th><th>C</th><th>D</th><th>E</th><th>F</th><th>G</th></tr><tr><td>1</td><td></td><td>2</td><td></td><td>3</td><td></td><td>4</td></tr><tr><td></td><td>7</td><td>6</td><td>5</td><td></td><td></td><td></td></tr><tr><td>8</td><td></td><td>9</td><td>10</td><td></td><td>11</td><td></td></tr><tr><td>14</td><td>13</td><td>12</td><td></td><td></td><td></td><td></td></tr><tr><td>15</td><td>16</td><td>&hellip;</td><td></td><td></td><td></td><td></td></tr></table></div>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Gb01"], "allowedAnswers": [[["D", "column D"]]] }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>If each of the numbers shown is divided by 7, the numbers which have a remainder of 1 appear in column A, those with remainder 2 appear in column C, those with remainder 3 in column E, and so forth. Divide 300 by 7. The quotient is 42 and the remainder is 6, so 300 will appear in column <span class='em-answer'>D</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 3, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find total value of equal numbers of nickels and quarters when quarters exceed nickels by $1.80",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["coins", "word-problem", "algebra"],
+      "skillCategoryCode": "CHICK-CONTEXT-COMMON",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Mrs. Bailey has equal numbers of nickels and quarters but the value of the quarters is $1.80 more than the value of the nickels. What is the total value of all coins together in dollars and cents?</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Gc01"], "allowedAnswers": [[["$2.70", "2.70"]]] }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>A quarter and a nickel differ in value by 20&cent;, 2 quarters and 2 nickels differ in value by 2 &times; 20&cent; or 40&cent;, and so forth. Since the total difference $1.80 equals 9 &times; 20&cent;, there must be 9 quarters and 9 nickels. Their total value is 9 &times; 30&cent; or <span class='em-answer'>$2.70</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 4, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find digit A in addition BA + AB + AB = CAA",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["cryptarithm", "addition", "digit-substitution"],
+      "skillCategoryCode": "CRYPT-MIXED-ADD-SOME-REVEALED",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In the addition problem at the right, AB and BA each represent a two-digit number, and A and B stand for different digits. Find the value of A.</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---1989-1990---G-04-05-06---actual---002-Q04-001.svg' style='width:100px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Gd01"], "allowedAnswers": [[["4"]]] }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>From the units column, B must equal 5. Then there is a carry of 1 in the tens column, so 1 + 5 + A + A must equal 10 + A. Therefore 1 + 5 + A must equal 10, so <span class='em-answer'>A = 4</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 5, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Count occurrences of digit 3 in all odd numbers from 1 through 301",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["digit-counting", "odd-numbers", "systematic-counting"],
+      "skillCategoryCode": "IQ-DIGIT-COUNT",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Let all the odd numbers from 1 through 301 inclusive be written. How many times will the digit 3 appear?</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Ge01"], "allowedAnswers": [[["46"]]] }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Count the number of 3s that appear in the units, tens, and hundreds places, separately.</span></p><p><span class='audio-enabled'><strong>Units Place:</strong> In each group of 10 consecutive numbers (1&ndash;10, 11&ndash;20, &hellip;, 291&ndash;300), 3 appears in the units place once. There are 30 groups of 10 consecutive numbers in 1 through 300. Therefore, 3 appears 30 times in the units place.</span></p><p><span class='audio-enabled'><strong>Tens Place:</strong> In each group of 100 consecutive numbers, 3 appears in the tens place 10 times. But half of the above 30 numbers are even and half are odd. Therefore, 3 appears in the tens place of the odd numbers 15 times.</span></p><p><span class='audio-enabled'><strong>Hundreds Place:</strong> 301 is the only number to consider. It is odd and 3 appears in the hundreds place just 1 time.</span></p><p><span class='audio-enabled'>Answer: The digit 3 appears 30 + 15 + 1 = <span class='em-answer'>46</span> times.</span></p>"
+    }
+  ]
+}

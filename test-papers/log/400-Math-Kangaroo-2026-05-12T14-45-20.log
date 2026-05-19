@@ -1,0 +1,267 @@
+[14:45:20] ══════════════════════════════════════════════════════════════════════
+[14:45:20] STARTUP
+[14:45:20] ══════════════════════════════════════════════════════════════════════
+[14:45:20] ✅ Anthropic client initialized (model: claude-opus-4-5-20251101)
+[14:45:20] ✅ General prompt loaded: ./general-prompt.txt
+[14:45:20]   📄 Loaded reference: required-data\question.model.js
+[14:45:20]   📄 Loaded reference: required-data\utility.js
+[14:45:20]   📄 Loaded sample: sample-test-papers\MATH-KANGAROO---benjamin---2009---2009---G-5-6---actual---001.json
+[14:45:20]   📄 Loaded sample: sample-test-papers\MK---2014-pre-ecolier-g1-and-g2-001.json
+[14:45:20]   📄 Loaded sample: sample-test-papers\MK---2015-pre-ecolier-g1-and-g2-001.json
+[14:45:20] ✅ Extra prompt loaded: .\400-Math-Kangaroo\prompt\scoring-point-prompts.txt
+[14:45:20] 📂 Found 91 PDF(s) in 400-Math-Kangaroo\docs
+[14:45:20]   ⏭️  Already processed (skipping): MATH-KANGAROO---benjamin---2009---2009---G-5-6---actual---001.pdf
+[14:45:20]   ⏭️  Already processed (skipping): MATH-KANGAROO---benjamin---2010---2010---G-5-6---actual---001.pdf
+[14:45:20]   ⏭️  Already processed (skipping): MATH-KANGAROO---benjamin---2011---2011---G-5-6---actual---001.pdf
+[14:45:20]   ⏭️  Already processed (skipping): MATH-KANGAROO---benjamin---2012---2012---G-5-6---actual---001.pdf
+[14:45:20]   ⏭️  Already processed (skipping): MATH-KANGAROO---benjamin---2013---2013---G-5-6---actual---001.pdf
+[14:45:20]   ⏭️  Already processed (skipping): MATH-KANGAROO---benjamin---2014---2014---G-5-6---actual---001.pdf
+[14:45:20]   ⏭️  Already processed (skipping): MATH-KANGAROO---benjamin---2015---2015---G-5-6---actual---001.pdf
+[14:45:20]   ⏭️  Already processed (skipping): MATH-KANGAROO---benjamin---2017---2017---G-5-6---actual---001.pdf
+[14:45:20]   ⏭️  Already processed (skipping): MATH-KANGAROO---benjamin---2018---2018---G-5-6---actual---001.pdf
+[14:45:20]   ⏭️  Already processed (skipping): MATH-KANGAROO---benjamin---2019---2019---G-5-6---actual---001.pdf
+[14:45:20]   ⏭️  Already processed (skipping): MATH-KANGAROO---benjamin---2020---2020---G-5-6---actual---001.pdf
+[14:45:20]   ⏭️  Already processed (skipping): MATH-KANGAROO---benjamin---2021---2021---G-5-6---actual---001.pdf
+[14:45:20]   ⏭️  Already processed (skipping): MATH-KANGAROO---benjamin---2023---2023---G-5-6---actual---001.pdf
+[14:45:20]   ⏭️  Already processed (skipping): MATH-KANGAROO---benjamin---2024---2024---G-5-6---actual---001.pdf
+[14:45:20]   ⏭️  Already processed (skipping): MATH-KANGAROO---benjamin---2025---2025---G-5-6---actual---001.pdf
+[14:45:20]   ⏭️  Already processed (skipping): MATH-KANGAROO---cadet---2009---2009---G-7-8---actual---001.pdf
+[14:45:20]   ⏭️  Already processed (skipping): MATH-KANGAROO---cadet---2011---2011---G-7-8---actual---001.pdf
+[14:45:20]   ⏭️  Already processed (skipping): MATH-KANGAROO---cadet---2012---2012---G-7-8---actual---001.pdf
+[14:45:20]   ⏭️  Already processed (skipping): MATH-KANGAROO---cadet---2013---2013---G-7-8---actual---001.pdf
+[14:45:20]   ⏭️  Already processed (skipping): MATH-KANGAROO---cadet---2014---2014---G-7-8---actual---001.pdf
+[14:45:20]   ⏭️  Already processed (skipping): MATH-KANGAROO---cadet---2015---2015---G-7-8---actual---001.pdf
+[14:45:20]   ⏭️  Already processed (skipping): MATH-KANGAROO---cadet---2017---2017---G-7-8---actual---001.pdf
+[14:45:20]   ⏭️  Already processed (skipping): MATH-KANGAROO---cadet---2018---2018---G-7-8---actual---001.pdf
+[14:45:20]   ⏭️  Already processed (skipping): MATH-KANGAROO---cadet---2019---2019---G-7-8---actual---001.pdf
+[14:45:20]   ⏭️  Already processed (skipping): MATH-KANGAROO---cadet---2020---2020---G-7-8---actual---001.pdf
+[14:45:20]   ⏭️  Already processed (skipping): MATH-KANGAROO---cadet---2021---2021---G-7-8---actual---001.pdf
+[14:45:20]   ⏭️  Already processed (skipping): MATH-KANGAROO---cadet---2022---2022---G-7-8---actual---001.pdf
+[14:45:20]   ⏭️  Already processed (skipping): MATH-KANGAROO---cadet---2023---2023---G-7-8---actual---001.pdf
+[14:45:20]   ⏭️  Already processed (skipping): MATH-KANGAROO---cadet---2024---2024---G-7-8---actual---001.pdf
+[14:45:20]   ⏭️  Already processed (skipping): MATH-KANGAROO---cadet---2025---2025---G-7-8---actual---001.pdf
+[14:45:20]   ⏭️  Already processed (skipping): MATH-KANGAROO---ecolier---2009---2009---G-3-4---actual---001.pdf
+[14:45:20]   ⏭️  Already processed (skipping): MATH-KANGAROO---ecolier---2012---2012---G-3-4---actual---001.pdf
+[14:45:20]   ⏭️  Already processed (skipping): MATH-KANGAROO---ecolier---2013---2013---G-3-4---actual---001.pdf
+[14:45:20]   ⏭️  Already processed (skipping): MATH-KANGAROO---ecolier---2014---2014---G-3-4---actual---001.pdf
+[14:45:20]   ⏭️  Already processed (skipping): MATH-KANGAROO---ecolier---2015---2015---G-3-4---actual---001.pdf
+[14:45:20]   ⏭️  Already processed (skipping): MATH-KANGAROO---ecolier---2017---2017---G-3-4---actual---001.pdf
+[14:45:20]   ⏭️  Already processed (skipping): MATH-KANGAROO---ecolier---2018---2018---G-3-4---actual---001.pdf
+[14:45:20]   ⏭️  Already processed (skipping): MATH-KANGAROO---ecolier---2019---2019---G-3-4---actual---001.pdf
+[14:45:20]   ⏭️  Already processed (skipping): MATH-KANGAROO---ecolier---2020---2020---G-3-4---actual---001.pdf
+[14:45:20]   ⏭️  Already processed (skipping): MATH-KANGAROO---ecolier---2021---2021---G-3-4---actual---001.pdf
+[14:45:20]   ⏭️  Already processed (skipping): MATH-KANGAROO---ecolier---2023---2023---G-3-4---actual---001.pdf
+[14:45:20]   ⏭️  Already processed (skipping): MATH-KANGAROO---ecolier---2024---2024---G-3-4---actual---001.pdf
+[14:45:20]   ⏭️  Already processed (skipping): MATH-KANGAROO---ecolier---2025---2025---G-3-4---actual---001.pdf
+[14:45:20]   ⏭️  Already processed (skipping): MATH-KANGAROO---junior---2009---2009---G-9-10---actual---001.pdf
+[14:45:20]   ⏭️  Already processed (skipping): MATH-KANGAROO---junior---2011---2011---G-9-10---actual---001.pdf
+[14:45:20]   ⏭️  Already processed (skipping): MATH-KANGAROO---junior---2012---2012---G-9-10---actual---001.pdf
+[14:45:20]   ⏭️  Already processed (skipping): MATH-KANGAROO---junior---2013---2013---G-9-10---actual---001.pdf
+[14:45:20]   ⏭️  Already processed (skipping): MATH-KANGAROO---junior---2015---2015---G-9-10---actual---001.pdf
+[14:45:20]   ⏭️  Already processed (skipping): MATH-KANGAROO---junior---2017---2017---G-9-10---actual---001.pdf
+[14:45:20]   ⏭️  Already processed (skipping): MATH-KANGAROO---junior---2018---2018---G-9-10---actual---001.pdf
+[14:45:20]   ⏭️  Already processed (skipping): MATH-KANGAROO---junior---2019---2019---G-9-10---actual---001.pdf
+[14:45:20]   ⏭️  Already processed (skipping): MATH-KANGAROO---junior---2020---2020---G-9-10---actual---001.pdf
+[14:45:20]   ⏭️  Already processed (skipping): MATH-KANGAROO---junior---2021---2021---G-9-10---actual---001.pdf
+[14:45:20]   ⏭️  Already processed (skipping): MATH-KANGAROO---junior---2022---2022---G-9-10---actual---001.pdf
+[14:45:20]   ⏭️  Already processed (skipping): MATH-KANGAROO---junior---2023---2023---G-9-10---actual---001.pdf
+[14:45:20]   ⏭️  Already processed (skipping): MATH-KANGAROO---junior---2024---2024---G-9-10---actual---001.pdf
+[14:45:20]   ⏭️  Already processed (skipping): MATH-KANGAROO---junior---2025---2025---G-9-10---actual---001.pdf
+[14:45:20]   ⏭️  Already processed (skipping): MATH-KANGAROO---pre-ecolier---2014---2014---G-1-2---actual---001.pdf
+[14:45:20]   ⏭️  Already processed (skipping): MATH-KANGAROO---pre-ecolier---2015---2015---G-1-2---actual---001.pdf
+[14:45:20]   ⏭️  Already processed (skipping): MATH-KANGAROO---pre-ecolier---2017---2017---G-1-2---actual---001.pdf
+[14:45:20]   ⏭️  Already processed (skipping): MATH-KANGAROO---pre-ecolier---2018---2018---G-1-2---actual---001.pdf
+[14:45:20]   ⏭️  Already processed (skipping): MATH-KANGAROO---pre-ecolier---2019---2019---G-1-2---actual---001.pdf
+[14:45:20]   ⏭️  Already processed (skipping): MATH-KANGAROO---pre-ecolier---2020---2020---G-1-2---actual---001.pdf
+[14:45:20]   ⏭️  Already processed (skipping): MATH-KANGAROO---pre-ecolier---2021---2021---G-1-2---actual---001.pdf
+[14:45:20]   ⏭️  Already processed (skipping): MATH-KANGAROO---pre-ecolier---2022---2022---G-1-2---actual---001.pdf
+[14:45:20]   ⏭️  Already processed (skipping): MATH-KANGAROO---pre-ecolier---2023---2023---G-1-2---actual---001.pdf
+[14:45:20]   ⏭️  Already processed (skipping): MATH-KANGAROO---pre-ecolier---2024---2024---G-1-2---actual---001.pdf
+[14:45:20]   ⏭️  Already processed (skipping): MATH-KANGAROO---pre-ecolier---2025---2025---G-1-2---actual---001.pdf
+[14:45:20]   ⏭️  Already processed (skipping): MATH-KANGAROO---student---2009---2009---G-11-12---actual---001.pdf
+[14:45:20]   ⏭️  Already processed (skipping): MATH-KANGAROO---student---2010---2010---G-11-12---actual---001.pdf
+[14:45:20]   ⏭️  Already processed (skipping): MATH-KANGAROO---student---2012---2012---G-11-12---actual---001.pdf
+[14:45:20] 
+[14:45:20] [1/20] 🔄 PROCESSING: MATH-KANGAROO---benjamin---2022---2022---G-5-6---actual---001.pdf
+[14:45:20]   [1/20] PDF loaded (1941.8 KB base64)
+[14:45:20]     [1/20] API attempt 1/5...
+[14:50:03]     [1/20] ✅ API call successful (282297ms)
+[14:50:03]   [1/20] ✅ Written: 400-Math-Kangaroo\json-data\MATH-KANGAROO---benjamin---2022---2022---G-5-6---actual---001.json
+[14:50:03]   [1/20] paperTitle: Känguru der Mathematik 2022 Level Benjamin (Schulstufe 5 and 6) Austria – 17. 3. 2022
+[14:50:03]   [1/20] contestCode: benjamin
+[14:50:03]   [1/20] paperYear: 2022
+[14:50:03]   [1/20] questions: 24
+[14:50:08] 
+[14:50:08] [2/20] 🔄 PROCESSING: MATH-KANGAROO---cadet---2010---2010---G-7-8---actual---001.pdf
+[14:50:08]   [2/20] PDF loaded (592.8 KB base64)
+[14:50:08]     [2/20] API attempt 1/5...
+[14:55:07]     [2/20] ✅ API call successful (299024ms)
+[14:55:07]     [2/20] ⚠️  Direct parse failed, trying brace extraction...
+[14:55:07] ❌ [2/20] FAILED: MATH-KANGAROO---cadet---2010---2010---G-7-8---actual---001.pdf
+[14:55:07]    Error: Expected ',' or '}' after property value in JSON at position 93604 (line 2893 column 381)
+[14:55:12] 
+[14:55:12] [3/20] 🔄 PROCESSING: MATH-KANGAROO---ecolier---2010---2010---G-3-4---actual---001.pdf
+[14:55:12]   [3/20] PDF loaded (607.3 KB base64)
+[14:55:12]     [3/20] API attempt 1/5...
+[14:59:22]     [3/20] ✅ API call successful (249661ms)
+[14:59:22]     [3/20] ⚠️  Direct parse failed, trying brace extraction...
+[14:59:22] ❌ [3/20] FAILED: MATH-KANGAROO---ecolier---2010---2010---G-3-4---actual---001.pdf
+[14:59:22]    Error: Expected ',' or '}' after property value in JSON at position 71095 (line 2233 column 125)
+[14:59:22] 
+[14:59:22] ⏸️  BATCH PAUSE — processed 3 PDFs
+[14:59:22]    Waiting 60s...
+[15:00:22] 
+[15:00:22] [4/20] 🔄 PROCESSING: MATH-KANGAROO---ecolier---2011---2011---G-3-4---actual---001.pdf
+[15:00:22] ❌ [4/20] FAILED: MATH-KANGAROO---ecolier---2011---2011---G-3-4---actual---001.pdf
+[15:00:22]    Error: ENOENT: no such file or directory, open 'D:\mathsetgo1.0.0.question-generators\test-papers\400-Math-Kangaroo\docs\MATH-KANGAROO---ecolier---2011---2011---G-3-4---actual---001.pdf'
+[15:00:27] 
+[15:00:27] [5/20] 🔄 PROCESSING: MATH-KANGAROO---ecolier---2022---2022---G-3-4---actual---001.pdf
+[15:00:27] ❌ [5/20] FAILED: MATH-KANGAROO---ecolier---2022---2022---G-3-4---actual---001.pdf
+[15:00:27]    Error: ENOENT: no such file or directory, open 'D:\mathsetgo1.0.0.question-generators\test-papers\400-Math-Kangaroo\docs\MATH-KANGAROO---ecolier---2022---2022---G-3-4---actual---001.pdf'
+[15:00:32] 
+[15:00:32] [6/20] 🔄 PROCESSING: MATH-KANGAROO---junior---2010---2010---G-9-10---actual---001.pdf
+[15:00:32] ❌ [6/20] FAILED: MATH-KANGAROO---junior---2010---2010---G-9-10---actual---001.pdf
+[15:00:32]    Error: ENOENT: no such file or directory, open 'D:\mathsetgo1.0.0.question-generators\test-papers\400-Math-Kangaroo\docs\MATH-KANGAROO---junior---2010---2010---G-9-10---actual---001.pdf'
+[15:00:32] 
+[15:00:32] ⏸️  BATCH PAUSE — processed 3 PDFs
+[15:00:32]    Waiting 60s...
+[15:01:33] 
+[15:01:33] [7/20] 🔄 PROCESSING: MATH-KANGAROO---junior---2014---2014---G-9-10---actual---001.pdf
+[15:01:33] ❌ [7/20] FAILED: MATH-KANGAROO---junior---2014---2014---G-9-10---actual---001.pdf
+[15:01:33]    Error: ENOENT: no such file or directory, open 'D:\mathsetgo1.0.0.question-generators\test-papers\400-Math-Kangaroo\docs\MATH-KANGAROO---junior---2014---2014---G-9-10---actual---001.pdf'
+[15:01:38] 
+[15:01:38] [8/20] 🔄 PROCESSING: MATH-KANGAROO---student---2011---2011---G-11-12---actual---001.pdf
+[15:01:38] ❌ [8/20] FAILED: MATH-KANGAROO---student---2011---2011---G-11-12---actual---001.pdf
+[15:01:38]    Error: ENOENT: no such file or directory, open 'D:\mathsetgo1.0.0.question-generators\test-papers\400-Math-Kangaroo\docs\MATH-KANGAROO---student---2011---2011---G-11-12---actual---001.pdf'
+[15:01:43] 
+[15:01:43] [9/20] 🔄 PROCESSING: MATH-KANGAROO---student---2013---2013---G-11-12---actual---001.pdf
+[15:01:43]   [9/20] PDF loaded (657.0 KB base64)
+[15:01:43]     [9/20] API attempt 1/5...
+[15:06:59]     [9/20] ✅ API call successful (315807ms)
+[15:06:59]   [9/20] ✅ Written: 400-Math-Kangaroo\json-data\MATH-KANGAROO---student---2013---2013---G-11-12---actual---001.json
+[15:06:59]   [9/20] paperTitle: Mathematical Kangaroo 2013 Group Student (Grade 11. and above) Austria - 21.3.2013
+[15:06:59]   [9/20] contestCode: student
+[15:06:59]   [9/20] paperYear: 2013
+[15:06:59]   [9/20] questions: 30
+[15:06:59] 
+[15:06:59] ⏸️  BATCH PAUSE — processed 3 PDFs
+[15:06:59]    Waiting 60s...
+[15:07:59] 
+[15:07:59] [10/20] 🔄 PROCESSING: MATH-KANGAROO---student---2014---2014---G-11-12---actual---001.pdf
+[15:07:59]   [10/20] PDF loaded (605.0 KB base64)
+[15:07:59]     [10/20] API attempt 1/5...
+[15:13:34]     [10/20] ✅ API call successful (334825ms)
+[15:13:34]   [10/20] ✅ Written: 400-Math-Kangaroo\json-data\MATH-KANGAROO---student---2014---2014---G-11-12---actual---001.json
+[15:13:34]   [10/20] paperTitle: Mathematical Kangaroo 2014 Group Student (Grade 11 onwards) Austria - 20.3.2014
+[15:13:34]   [10/20] contestCode: student
+[15:13:34]   [10/20] paperYear: 2014
+[15:13:34]   [10/20] questions: 30
+[15:13:40] 
+[15:13:40] [11/20] 🔄 PROCESSING: MATH-KANGAROO---student---2015---2015---G-11-12---actual---001.pdf
+[15:13:40]   [11/20] PDF loaded (1778.5 KB base64)
+[15:13:40]     [11/20] API attempt 1/5...
+[15:19:04]     [11/20] ✅ API call successful (324708ms)
+[15:19:04]   [11/20] ✅ Written: 400-Math-Kangaroo\json-data\MATH-KANGAROO---student---2015---2015---G-11-12---actual---001.json
+[15:19:04]   [11/20] paperTitle: Mathematical Kangaroo 2015 Group Student (Grade 11 and above) Austria - 23. 3. 2015
+[15:19:04]   [11/20] contestCode: student
+[15:19:04]   [11/20] paperYear: 2015
+[15:19:04]   [11/20] questions: 30
+[15:19:10] 
+[15:19:10] [12/20] 🔄 PROCESSING: MATH-KANGAROO---student---2017---2017---G-11-12---actual---001.pdf
+[15:19:10]   [12/20] PDF loaded (703.4 KB base64)
+[15:19:10]     [12/20] API attempt 1/5...
+[15:25:16]     [12/20] ✅ API call successful (366267ms)
+[15:25:16]   [12/20] ✅ Written: 400-Math-Kangaroo\json-data\MATH-KANGAROO---student---2017---2017---G-11-12---actual---001.json
+[15:25:16]   [12/20] paperTitle: Känguru der Mathematik 2017 Level Student (Grade 11 to 13) Österreich - 16. 3. 2017
+[15:25:16]   [12/20] contestCode: student
+[15:25:16]   [12/20] paperYear: 2017
+[15:25:16]   [12/20] questions: 30
+[15:25:16] 
+[15:25:16] ⏸️  BATCH PAUSE — processed 3 PDFs
+[15:25:16]    Waiting 60s...
+[15:26:16] 
+[15:26:16] [13/20] 🔄 PROCESSING: MATH-KANGAROO---student---2018---2018---G-11-12---actual---001.pdf
+[15:26:16]   [13/20] PDF loaded (677.0 KB base64)
+[15:26:16]     [13/20] API attempt 1/5...
+[15:31:49]     [13/20] ✅ API call successful (333059ms)
+[15:31:49]   [13/20] ✅ Written: 400-Math-Kangaroo\json-data\MATH-KANGAROO---student---2018---2018---G-11-12---actual---001.json
+[15:31:49]   [13/20] paperTitle: Känguru der Mathematik 2018 Level Student (Grade 11 onwards) Austria - 15.3.2018
+[15:31:49]   [13/20] contestCode: student
+[15:31:49]   [13/20] paperYear: 2018
+[15:31:49]   [13/20] questions: 30
+[15:31:54] 
+[15:31:54] [14/20] 🔄 PROCESSING: MATH-KANGAROO---student---2019---2019---G-11-12---actual---001.pdf
+[15:31:54]   [14/20] PDF loaded (1496.1 KB base64)
+[15:31:54]     [14/20] API attempt 1/5...
+[15:37:23]     [14/20] ✅ API call successful (328830ms)
+[15:37:23]   [14/20] ✅ Written: 400-Math-Kangaroo\json-data\MATH-KANGAROO---student---2019---2019---G-11-12---actual---001.json
+[15:37:23]   [14/20] paperTitle: Känguru der Mathematik 2019 Level Student (Schulstufe 11, 12 and 13) Austria – 21. 3. 2019
+[15:37:23]   [14/20] contestCode: student
+[15:37:23]   [14/20] paperYear: 2019
+[15:37:23]   [14/20] questions: 30
+[15:37:29] 
+[15:37:29] [15/20] 🔄 PROCESSING: MATH-KANGAROO---student---2020---2020---G-11-12---actual---001.pdf
+[15:37:29]   [15/20] PDF loaded (607.1 KB base64)
+[15:37:29]     [15/20] API attempt 1/5...
+[15:43:11]     [15/20] ✅ API call successful (342128ms)
+[15:43:11]   [15/20] ✅ Written: 400-Math-Kangaroo\json-data\MATH-KANGAROO---student---2020---2020---G-11-12---actual---001.json
+[15:43:11]   [15/20] paperTitle: Canguru de Matemática Brasil – LEVEL S – 2020 – Second Application
+[15:43:11]   [15/20] contestCode: student
+[15:43:11]   [15/20] paperYear: 2020
+[15:43:11]   [15/20] questions: 30
+[15:43:11] 
+[15:43:11] ⏸️  BATCH PAUSE — processed 3 PDFs
+[15:43:11]    Waiting 60s...
+[15:44:11] 
+[15:44:11] [16/20] 🔄 PROCESSING: MATH-KANGAROO---student---2021---2021---G-11-12---actual---001.pdf
+[15:44:11]   [16/20] PDF loaded (777.6 KB base64)
+[15:44:11]     [16/20] API attempt 1/5...
+[15:49:52]     [16/20] ✅ API call successful (341184ms)
+[15:49:52]   [16/20] ✅ Written: 400-Math-Kangaroo\json-data\MATH-KANGAROO---student---2021---2021---G-11-12---actual---001.json
+[15:49:52]   [16/20] paperTitle: KSF 2021 – Student (S)
+[15:49:52]   [16/20] contestCode: student
+[15:49:52]   [16/20] paperYear: 2021
+[15:49:52]   [16/20] questions: 30
+[15:49:57] 
+[15:49:57] [17/20] 🔄 PROCESSING: MATH-KANGAROO---student---2022---2022---G-11-12---actual---001.pdf
+[15:49:57]   [17/20] PDF loaded (1965.3 KB base64)
+[15:49:57]     [17/20] API attempt 1/5...
+[15:55:12]     [17/20] ✅ API call successful (315044ms)
+[15:55:12]   [17/20] ✅ Written: 400-Math-Kangaroo\json-data\MATH-KANGAROO---student---2022---2022---G-11-12---actual---001.json
+[15:55:12]   [17/20] paperTitle: Känguru der Mathematik 2022 Level Student (Schulstufe 11, 12 and 13) Austria – 18. 3. 2021
+[15:55:12]   [17/20] contestCode: student
+[15:55:12]   [17/20] paperYear: 2022
+[15:55:12]   [17/20] questions: 30
+[15:55:17] 
+[15:55:17] [18/20] 🔄 PROCESSING: MATH-KANGAROO---student---2023---2023---G-11-12---actual---001.pdf
+[15:55:17]   [18/20] PDF loaded (1603.4 KB base64)
+[15:55:17]     [18/20] API attempt 1/5...
+[16:00:31]     [18/20] ✅ API call successful (313254ms)
+[16:00:31]   [18/20] ✅ Written: 400-Math-Kangaroo\json-data\MATH-KANGAROO---student---2023---2023---G-11-12---actual---001.json
+[16:00:31]   [18/20] paperTitle: Känguru der Mathematik 2023 Level Student (Schulstufe 11, 12 and 13) Austria – 16. 3. 2023
+[16:00:31]   [18/20] contestCode: student
+[16:00:31]   [18/20] paperYear: 2023
+[16:00:31]   [18/20] questions: 30
+[16:00:31] 
+[16:00:31] ⏸️  BATCH PAUSE — processed 3 PDFs
+[16:00:31]    Waiting 60s...
+[16:01:31] 
+[16:01:31] [19/20] 🔄 PROCESSING: MATH-KANGAROO---student---2024---2024---G-11-12---actual---001.pdf
+[16:01:31]   [19/20] PDF loaded (1885.6 KB base64)
+[16:01:31]     [19/20] API attempt 1/5...
+[16:07:06]     [19/20] ✅ API call successful (335043ms)
+[16:07:06]   [19/20] ✅ Written: 400-Math-Kangaroo\json-data\MATH-KANGAROO---student---2024---2024---G-11-12---actual---001.json
+[16:07:06]   [19/20] paperTitle: Känguru der Mathematik 2024 Level Student (Schulstufe 11, 12 and 13) Austria – 21. 3. 2024
+[16:07:06]   [19/20] contestCode: student
+[16:07:06]   [19/20] paperYear: 2024
+[16:07:06]   [19/20] questions: 30
+[16:07:11] 
+[16:07:11] [20/20] 🔄 PROCESSING: MATH-KANGAROO---student---2025---2025---G-11-12---actual---001.pdf
+[16:07:11]   [20/20] PDF loaded (1430.3 KB base64)
+[16:07:11]     [20/20] API attempt 1/5...
+[16:12:35]     [20/20] ✅ API call successful (324031ms)
+[16:12:35]   [20/20] ✅ Written: 400-Math-Kangaroo\json-data\MATH-KANGAROO---student---2025---2025---G-11-12---actual---001.json
+[16:12:35]   [20/20] paperTitle: Känguru der Mathematik 2025 Level Student (Schulstufe 11, 12 and 13) Austria – 20th March 2025
+[16:12:35]   [20/20] contestCode: student
+[16:12:35]   [20/20] paperYear: 2025
+[16:12:35]   [20/20] questions: 30

@@ -1,0 +1,243 @@
+{
+  "paperTitle": "Olympiad 1 (Div E), November 12, 2011",
+  "contestCode": "division-e",
+  "paperYear": 2011,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Day of the week calculation",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "tags": ["days-of-week", "modular-arithmetic", "calendar"],
+      "skillCategoryCode": "DIVMOD-CALENDAR",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Suppose today is Tuesday. What day of the week will it be 100 days from now?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["day1"],
+              "allowedAnswers": [[["Thursday"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Every 7 days from \"today\" will be Tuesday. Since 98 is a multiple of 7, the 98th day from today will be Tuesday. Then the 100th day from today will be Thursday.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Counting combinations with stamps",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": ["combinations", "counting", "stamps", "money"],
+      "skillCategoryCode": "SYSCOUNT-TABLE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>I have four 3¢-stamps and three 5¢-stamps. Using one or more of these stamps, how many different amounts of postage can I make?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["amt1"],
+              "allowedAnswers": [[["19"]]],
+              "answerUnit": "amounts"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<div><p><span class='audio-enabled'><strong>Method 1</strong></span></p><p><span class='audio-enabled'>List the amounts in an organized manner.</span></p><table class='tbl-blue-grid'><tr><td>Type of stamps used</td><td>Amounts</td><td>Number</td></tr><tr><td>Amounts from 3¢-stamps:</td><td>3, 6, 9, 12</td><td>4</td></tr><tr><td>Amounts from 5¢-stamps:</td><td>5, 10, 15</td><td>3</td></tr><tr><td>Amounts from combining<br/>3¢-stamps and 5¢-stamps:</td><td>3+5, 3+10, 3+15<br/>6+5, 6+10, 6+15<br/>9+5, 9+10, 9+15<br/>12+5, 12+10, 12+15</td><td>3<br/>3<br/>3<br/>3</td></tr><tr><td colspan='2'>Total</td><td>19</td></tr></table></div>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Sum of consecutive integers",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": ["arithmetic-series", "sum", "consecutive-numbers"],
+      "skillCategoryCode": "GAUSS-PAIRING-METHOD",
+      "rangeDesc": "1...n, step size = 1",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Find the sum of the counting numbers from 1 to 25 inclusive. In other words, if S = 1 + 2 + 3 + ... + 24 + 25, find the value of S.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["sum1"],
+              "allowedAnswers": [[["325"]]]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>The sum is 325. Using the formula: S = n(n+1)/2 = 25×26/2 = 325.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Unit pricing problem with pencils and pens",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "tags": ["unit-price", "systems-of-equations", "word-problem"],
+      "skillCategoryCode": "TWOQ-SUM-DIFF-EQ",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>In a stationery store, pencils have one price and pens have another price. Two pencils and three pens cost 78¢. But three pencils and two pens cost 72¢. How much does one pencil cost?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["pric"],
+              "allowedAnswers": [[["12"]]],
+              "answerUnit": "¢"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>A pencil costs 12¢.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Work rate problem with crew sizes",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "tags": ["work-rate", "proportions", "word-problem"],
+      "skillCategoryCode": "RATIO-WORK-COMBINED",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A work crew of 3 people requires 3 weeks and 2 days to do a certain job. How long would it take a work crew of 4 people to do the same job if each person of both crews works at the same rate as each of the others? Note: each week contains six work days.</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": ["day1"],
+              "allowedAnswers": [[["15"]]],
+              "answerUnit": "days"
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Each person of the work crew of three people worked 20 days. Thus the number of individual work days needed to do the job was 60. Then each member of the work crew of four people must work 15 days in order to provide a total of 60 individual work days.</span></p>"
+    }
+  ]
+}

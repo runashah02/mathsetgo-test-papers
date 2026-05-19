@@ -1,0 +1,164 @@
+{
+  "paperTitle": "Olympiad 48",
+  "contestCode": "division-e",
+  "paperYear": 1988,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": { "points": 1, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Count unordered triples of counting numbers with sum 10",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["counting", "combinations", "systematic-listing"],
+      "skillCategoryCode": "SYSCOUNT-LIST-ALL",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>(1, 1, 8) is a triple of counting numbers which has a sum of 10. Consider (1, 8, 1) and (8, 1, 1) to be the same triple as (1, 1, 8). How many different triples of counting numbers have a sum of 10? Include (1, 1, 8) as one of your triples.</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Ca01"], "allowedAnswers": [[["8"]]] }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Remember that a number may be repeated in a triple. List the triples so that the numbers in each triple are arranged according to size to prevent duplication.</span></p><p><span class='audio-enabled'>(1,1,8), (1,2,7), (1,3,6), (1,4,5), (2,2,6), (2,3,5), (2,4,4), (3,3,4).</span></p><p><span class='audio-enabled'>There are <span class='em-answer'>8</span> triples which each have a sum of 10.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 2, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find Patricia's amount given relationships with Rhoda and Sarah and their total",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 0,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["algebra", "word-problem", "sum-difference"],
+      "skillCategoryCode": "TWOQ-SUM-DIFF-3QTY",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>Patricia has $12 more than Rhoda and $15 more than Sarah. Together all three have $87. How much does Patricia have?</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Cb01"], "allowedAnswers": [[["$38", "38"]]] }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>If we add $12 to what Rhoda has, she will have as much as Patricia. If we add $15 to what Sarah has, she will also have as much as Patricia. Since all three together have $87, then $87 + $12 + $15 or $114 represents three times what Patricia has. Thus Patricia has $114 / 3 = <span class='em-answer'>$38</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 3, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find unit squares in staircase extended to 12 units tall",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["Gauss-sum", "triangular-numbers", "pattern"],
+      "skillCategoryCode": "GAUSS-PAIRING-METHOD",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The &ldquo;staircase&rdquo; at the right is 4 units tall and contains 10 unit squares. Suppose the staircase were extended until it was 12 units tall. How many unit squares would it then contain all together?</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---1988-1989---G-04-05-06---actual---003-Q03-001.svg' style='width:120px; height: auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Cc01"], "allowedAnswers": [[["78"]]] }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'><strong>Method 1:</strong> Let S be the sum of the numbers from 1 to 12. S = 1 + 2 + 3 + &hellip; + 12 = 6 &times; 13 = <span class='em-answer'>78</span>.</span></p><p><span class='audio-enabled'><strong>Method 2:</strong> Extend the given staircase until it is 12 units tall. Notice that it contains 3 of the original staircases 4 units tall and also 3 (4 &times; 4) squares. Then the total number of unit squares is 3 &times; 10 + 3 &times; 16 = 78.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 4, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find 10th term of arithmetic sequence given 2nd and 5th terms",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["arithmetic-sequence", "nth-term", "word-problem"],
+      "skillCategoryCode": "PATTERN-NTH-ELEMENT",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>If I start with the number 7 and count by 4s, the following sequence is obtained: 7, 11, 15, 19, 23, and so forth. A new sequence is formed when I start with a different number and count by a different number. Suppose the 2nd number of the new sequence is 8 and the 5th number is 17. What is the 10th number of the new sequence?</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Cd01"], "allowedAnswers": [[["32"]]] }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>It takes 3 uniform increases to get from 8 to 17. Since the difference of 8 and 17 is 9, each increase must be 3. It takes 5 increases of 3 to get from 17 to the 10th number. Thus the 10th number is 17 + 15 = <span class='em-answer'>32</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": { "points": 5, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0 },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find number of eligible Alpha Club members after one is disqualified increasing each share by $1",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 7,
+      "isQuestionCopyrighted": true,
+      "credit": "© Math Olympiads for Elementary and Middle Schools (MOEMS)",
+      "tags": ["factors", "word-problem", "divisibility"],
+      "skillCategoryCode": "TWOQ-EQUALIZE-ONE",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>The entire treasury of the Alpha club, consisting of $240, was to be divided into equal shares for each club member. When it was discovered that one member was not eligible for a share, the share of each of the remaining members increased by $1. How many eligible members got a share of the $240?</span></p>",
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+          "answerKeys": [{ "caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["Ce01"], "allowedAnswers": [[["15"]]] }]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>List some of the possible share values and the corresponding number of members (M) for each share value. Examine the table for a place where the value of a share increases by $1 as M decreases by 1.</span></p><div class='scroller-h'><table class='number-tbl'><tr><th>Share ($)</th><td>$1</td><td>$2</td><td>$3</td><td>$4</td><td>$5</td><td>$6</td><td>$8</td><td>$10</td><td>$12</td><td>$15</td><td>$16</td></tr><tr><th>M</th><td>240</td><td>120</td><td>80</td><td>60</td><td>48</td><td>40</td><td>30</td><td>24</td><td>20</td><td>16</td><td>15</td></tr></table></div><p><span class='audio-enabled'>When the value of the original share is $15 for 16 members, the value of a share becomes $16 when there is 1 less member, or when there are 15 members. Therefore <span class='em-answer'>15 members</span> got a share of the $240.</span></p>"
+    }
+  ]
+}

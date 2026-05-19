@@ -1,0 +1,304 @@
+{
+  "paperTitle": "Olympiad 29",
+  "contestCode": "division-e",
+  "paperYear": 1984,
+  "actualPaper": true,
+  "paperByConductingBody": true,
+  "questions": [
+    {
+      "scoringPolicy": {
+        "points": 1,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Count the multiples of 3 between 10 and 226",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "isQuestionCopyrighted": true,
+      "tags": [
+        "multiples",
+        "counting",
+        "arithmetic-sequence"
+      ],
+      "skillCategoryCode": "GAUSS-FIND-N-FROM-SUM",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>3, 6, 9, 12, ... are some multiples of 3. How many multiples of 3 are there between 10 and 226?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "29a01"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "72"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>The multiples of 3 between 10 and 226 are 12, 15, 18, ..., 225 (which are 4×3, 5×3, ..., 75×3).</span></p><p><span class='audio-enabled'>Count = 75 − 4 + 1 = <span class='em-answer'>72</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 2,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the area of triangle EFG formed by midpoints of sides in a rectangle ABCD with area 36",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "tags": [
+        "area",
+        "midpoints",
+        "triangle"
+      ],
+      "skillCategoryCode": "IQ-PERIMETER",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>ABCD is a rectangle with area equal to 36 square units. Points E, F, and G are midpoints of the sides on which they are located. How many square units are there in the area of triangle EFG?</span></p><img src='/assets/MOEMS/division-e/MOEMS---division-E---1984-1985---G-04-05-06---actual---004-Q02-001.svg' style='width:200px; height:auto;' class='mb-2' />",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "29a02"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "9"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Partitioning rectangle ABCD into congruent right triangles, the rectangle contains 8 such triangles and triangle EFG contains 2 of them.</span></p><p><span class='audio-enabled'>Area of EFG = 2/8 × 36 = 1/4 × 36 = <span class='em-answer'>9</span> square units.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 3,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Find the sum of two whole numbers given their sum×difference=85 and difference≠1",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 4,
+      "isQuestionCopyrighted": true,
+      "tags": [
+        "sum-difference",
+        "factoring",
+        "algebra"
+      ],
+      "skillCategoryCode": "TWOQ-DIFF-MULT",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>When the sum of two whole numbers is multiplied by the difference of the numbers, the result is 85. If the difference of the two numbers is not 1, what is their sum?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "29a03"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "17"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>85 = 17 × 5 or 85 × 1. In each case, the larger factor is the sum and the smaller is the difference.</span></p><p><span class='audio-enabled'>Since the difference cannot be 1, the sum must be <span class='em-answer'>17</span> (and the difference is 5).</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 4,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Count how many times the prime factor 5 appears in the prime factorization of 30!",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 2,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 5,
+      "isQuestionCopyrighted": true,
+      "tags": [
+        "factorial",
+        "prime-factorization",
+        "trailing-zeros"
+      ],
+      "skillCategoryCode": "DIVMOD-TRAILING-ZEROS",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>30! represents the product of all counting numbers from 1 through 30 inclusive: 1 × 2 × 3 × 4 × 5 × &#8943; × 28 × 29 × 30. If the product is factored into primes, how many 5s will the factorization contain?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "29a04"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "7"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Numbers from 1 to 30 with factor 5: 5, 10, 15, 20, 25, 30. Note 25 = 5².</span></p><p><span class='audio-enabled'>Count of 5s: ⌊30/5⌋ + ⌊30/25⌋ = 6 + 1 = <span class='em-answer'>7</span>.</span></p>"
+    },
+    {
+      "scoringPolicy": {
+        "points": 5,
+        "negativePoints": 0,
+        "unansweredPenalty": 0,
+        "allowPartialScoring": 0
+      },
+      "questionType": "FILL_IN_THE_BLANKS",
+      "exerciseDesc": "Count total pieces of type needed to number pages 1 to 150",
+      "focusFirstInput": true,
+      "totalPoints": 1,
+      "allowPartialScoring": false,
+      "twistiness": 1,
+      "variation": 1,
+      "questionStatus": "PENDING_REVIEW",
+      "estimatedTimeInMinutes": 6,
+      "isQuestionCopyrighted": true,
+      "tags": [
+        "counting",
+        "digits",
+        "arithmetic"
+      ],
+      "skillCategoryCode": "GAUSS-FIND-SEQ-FROM-SUM",
+      "rangeDesc": "",
+      "parts": [
+        {
+          "autoContent": false,
+          "content": "<p><span class='audio-enabled'>A printer has to number the pages of a book from 1 to 150. Suppose the printer uses a separate piece of type for each digit in each number. How many pieces of type will the printer have to use?</span></p>",
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": []
+        },
+        {
+          "autoContent": true,
+          "maxPossibleRepeats": 1,
+          "requiredRepeats": 1,
+          "displayRepeatCount": 0,
+          "answerKeys": [
+            {
+              "caseSensitive": false,
+              "ignoreSpaces": true,
+              "answerCodes": [
+                "29a05"
+              ],
+              "allowedAnswers": [
+                [
+                  [
+                    "342"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "explanation": "STATIC",
+      "answerExplanation": "<p><span class='audio-enabled'>Pages 1–9 (1-digit): 9 × 1 = 9 pieces.</span></p><p><span class='audio-enabled'>Pages 10–99 (2-digit): 90 × 2 = 180 pieces.</span></p><p><span class='audio-enabled'>Pages 100–150 (3-digit): 51 × 3 = 153 pieces.</span></p><p><span class='audio-enabled'>Total = 9 + 180 + 153 = <span class='em-answer'>342</span> pieces.</span></p>"
+    }
+  ]
+}

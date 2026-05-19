@@ -1,0 +1,154 @@
+{
+    "paperTitle": "Division E Olympiads – Set 4, Olympiad 3",
+    "contestCode": "division-e",
+    "paperYear": 1998,
+    "actualPaper": true,
+    "paperByConductingBody": true,
+    "questions": [
+        {
+            "scoringPolicy": {"points": 1, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Sandy writes 1 to 100 – how many times does she write the digit 2?",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 0,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 4,
+            "tags": ["digit-count", "counting", "ones-place", "tens-place", "systematic"],
+            "skillCategoryCode": "DIVMOD-PATTERN-DIGIT",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>Suppose Sandy writes every whole number from 1 to 100 without skipping any numbers. How many times will Sandy write the digit &ldquo;2&rdquo;?</span></p>",
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+                    "answerKeys": [{"caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["3a01"], "allowedAnswers": [[["20"]]]}]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Examine each digit separately.</em></span></p><p><span class='audio-enabled'>The digit &ldquo;2&rdquo; appears in the ones place 10 times: 2, 12, 22, &hellip;, 92.</span></p><p><span class='audio-enabled'>The digit &ldquo;2&rdquo; appears in the tens place 10 times: 20, 21, 22, &hellip;, 29.</span></p><p><span class='audio-enabled'>The digit &ldquo;2&rdquo; appears no other times. <strong>Sandy wrote the digit &ldquo;2&rdquo; 10 + 10 = 20 times.</strong></span></p>"
+        },
+        {
+            "scoringPolicy": {"points": 2, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Chain: Susan=4, Charles=12×Susan, Jennifer=½×Charles, Paul=½×Jennifer – find Charles+Paul",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 0,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 4,
+            "tags": ["chain-multiplication", "fractions", "work-backwards", "candy", "word-problem"],
+            "skillCategoryCode": "CHAIN-MULTIPLY-EQ",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>Paul has half as many pieces of candy as Jennifer. Jennifer has half as many as Charles. Charles has 12 times as many as Susan. Susan has 4 pieces. How many pieces do Charles and Paul have altogether?</span></p>",
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+                    "answerKeys": [{"caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["3b01"], "allowedAnswers": [[["60"]]]}]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><em>Strategy: Work backwards from Susan&rsquo;s 4 pieces.</em></span></p><p><span class='audio-enabled'>Susan has 4 pieces.</span></p><p><span class='audio-enabled'>Charles has 12 &times; 4 = 48 pieces.</span></p><p><span class='audio-enabled'>Jennifer has <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/2\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math> &times; 48 = 24 pieces.</span></p><p><span class='audio-enabled'>Paul has <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1/2\"><mstyle displaystyle=\"true\"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></math> &times; 24 = 12 pieces.</span></p><p><span class='audio-enabled'><strong>Charles and Paul have 48 + 12 = 60 pieces altogether.</strong></span></p>"
+        },
+        {
+            "scoringPolicy": {"points": 3, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Pairs of counting numbers with sum < 11 – how many different products are possible?",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 2,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 5,
+            "tags": ["products", "counting", "pairs", "constraint", "systematic"],
+            "skillCategoryCode": "SYSCOUNT-TABLE",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>Consider all pairs of counting numbers whose sum is less than 11. The two members of a pair could be either the same as each other or different. How many different products are possible if the two numbers are multiplied?</span></p>",
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+                    "answerKeys": [{"caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["3c01"], "allowedAnswers": [[["19"]]]}]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Eliminate the impossible.</em></span></p><p><span class='audio-enabled'>The possible products range from 1 &times; 1 = 1 to 5 &times; 5 = 25. From the 25 possibilities (1 through 25), eliminate those which are (a) prime numbers greater than 9 and (b) multiples of these primes.</span></p><p><span class='audio-enabled'>(a) Eliminate 11, 13, 17, 19 and 23: 5 products.</span></p><p><span class='audio-enabled'>(b) Eliminate 22 = 11 &times; 2: 1 product.</span></p><p><span class='audio-enabled'>Then 25 &minus; 5 &minus; 1 = <strong>19 products are possible.</strong></span></p><p><span class='audio-enabled'><strong>METHOD 2:</strong> <em>Strategy: Make a table and cross out duplicates.</em></span></p><div class='scroller-h'><table class='number-tbl'><tr><td><em>P</em></td><td><em>Q</em></td><td><em>P</em> &times; <em>Q</em></td><td></td></tr><tr><td>1</td><td>1,2,3,...,9</td><td>1,2,3,4,5,6,7,8,9</td><td>9 products</td></tr><tr><td>2</td><td>1,2,3,...,8</td><td><s>2,4,6,8</s>,10,12,14,16</td><td>4 new products</td></tr><tr><td>3</td><td>1,2,3,...,7</td><td><s>3,6,9,12</s>,15,18,21</td><td>3 new products</td></tr><tr><td>4</td><td>1,2,3,4,5,6</td><td><s>4,8,12,16</s>,20,24</td><td>2 new products</td></tr><tr><td>5</td><td>1,2,3,4,5</td><td><s>5,10,15,20</s>,25</td><td>1 new product</td></tr></table></div><p><span class='audio-enabled'><em>TOTAL</em> = <strong>19 products are possible.</strong></span></p>"
+        },
+        {
+            "scoringPolicy": {"points": 4, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "Mary and Kevin: rectangular gardens area 36 sq m; Mary 1m wider, Kevin 3m longer – Mary's width",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 1,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 6,
+            "tags": ["area", "rectangle", "factor-pairs", "constraint", "word-problem"],
+            "skillCategoryCode": "TWOQ-WP",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>Mary and Kevin each have a rectangular garden whose area is 36 square meters. Each side is measured in whole meters. Mary&rsquo;s garden is 1 m wider than Kevin&rsquo;s garden, but Kevin&rsquo;s garden is 3 m longer than Mary&rsquo;s garden. How wide is Mary&rsquo;s garden, in meters?</span></p>",
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+                    "answerKeys": [{"caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["3d01"], "allowedAnswers": [[["4"]]], "answerUnit": "meters"}]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Make a table of all possible dimensions based on an area of 36.</em></span></p><div class='scroller-h'><table class='number-tbl'><tr><th colspan='3'>Area = Width &times; Length</th></tr><tr><td>36 = 1 &times; 36</td><td></td><td></td></tr><tr><td>36 = 2 &times; 18</td><td></td><td></td></tr><tr><td>36 = <strong>3</strong> &times; <strong>12</strong></td><td>[Kevin&rsquo;s garden is 3 m wide.]</td><td></td></tr><tr><td>36 = <strong>4</strong> &times; <strong>9</strong></td><td>[Mary&rsquo;s garden is 4 m wide.]</td><td></td></tr><tr><td>36 = 6 &times; 6</td><td></td><td></td></tr></table></div><p><span class='audio-enabled'>Find a row in which the width increases by 1 and the length decreases by 3. This occurs when we compare Row 4 against Row 3 above. Therefore <strong>Mary&rsquo;s garden is 4 m wide.</strong></span></p>"
+        },
+        {
+            "scoringPolicy": {"points": 5, "negativePoints": 0, "unansweredPenalty": 0, "allowPartialScoring": 0},
+            "questionType": "FILL_IN_THE_BLANKS",
+            "exerciseDesc": "8 traffic lights: green 2 min, turn green 10 sec apart – how long are all 8 green simultaneously?",
+            "focusFirstInput": true,
+            "totalPoints": 1,
+            "allowPartialScoring": false,
+            "twistiness": 2,
+            "variation": 1,
+            "questionStatus": "PENDING_REVIEW",
+            "estimatedTimeInMinutes": 7,
+            "tags": ["traffic-lights", "time", "overlap", "simultaneous", "seconds"],
+            "skillCategoryCode": "CLOCK-WP",
+            "rangeDesc": "",
+            "parts": [
+                {
+                    "autoContent": false,
+                    "content": "<p><span class='audio-enabled'>Main Street has eight traffic lights. Each shows green for 2 minutes, then switches to another color. The traffic lights turn green 10 seconds apart, from the first light to the eighth light. From the time that the first light turns green until it switches to another color, for how long will all eight lights show green at the same time, in seconds?</span></p>",
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0, "answerKeys": []
+                },
+                {
+                    "autoContent": true,
+                    "maxPossibleRepeats": 1, "requiredRepeats": 1, "displayRepeatCount": 0,
+                    "answerKeys": [{"caseSensitive": false, "ignoreSpaces": true, "answerCodes": ["3e01"], "allowedAnswers": [[["50"]]], "answerUnit": "seconds"}]
+                }
+            ],
+            "explanation": "STATIC",
+            "answerExplanation": "<p><span class='audio-enabled'><strong>METHOD 1:</strong> <em>Strategy: Track the situation, introducing one traffic light at a time.</em></span></p><p><span class='audio-enabled'>Suppose we call it &ldquo;0 seconds&rdquo; when light #1 turns green. Then light #2 turns green at the 10-second mark, light #3 at the 20-second mark, and so on until light #8 turns green at the 70-second mark. The next change occurs when light #1 switches to another color at the 120-second mark. <strong>Thus all eight lights show green at the same time for 50 seconds.</strong></span></p><p><span class='audio-enabled'><strong>METHOD 3:</strong> <em>Strategy: Make an organized chart.</em></span></p><div class='scroller-h'><table class='number-tbl'><tr><th>Light #</th><th>Time On &ndash; Time Off</th></tr><tr><td>1</td><td>0 &ndash; 120</td></tr><tr><td>2</td><td>10 &ndash; 130</td></tr><tr><td>3</td><td>20 &ndash; 140</td></tr><tr><td>4</td><td>30 &ndash; 150</td></tr><tr><td>5</td><td>40 &ndash; 160</td></tr><tr><td>6</td><td>50 &ndash; 170</td></tr><tr><td>7</td><td>60 &ndash; 180</td></tr><tr><td>8</td><td>70 &ndash; 190</td></tr></table></div><p><span class='audio-enabled'>All lights show green from second 70 to second 120, i.e., for <strong>50 seconds</strong>.</span></p>"
+        }
+    ]
+}
